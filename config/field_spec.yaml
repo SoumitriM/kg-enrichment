@@ -1,0 +1,165 @@
+# Which metadata a paper should have, based on the UPB knowledge graph
+# (http://upbkg.data.dice-research.org/sparql), mapped onto RIS JSON fields.
+#
+# Each field:
+#   kg_property   property of the paper node in the KG
+#   label         human-readable name used in the report
+#   ris           RIS JSON paths that can hold the value; any non-empty one counts.
+#                 "a.b" walks into a dict, "a[].b" into every item of a list.
+#   check         optional special rule (see checker.py): page_start, page_end, language
+#   required_for  type groups / RIS types for which a missing value is reported as "required"
+#   optional_for  type groups / RIS types for which a missing value is reported as "optional"
+# A field is not checked for types listed in neither.
+
+type_groups:
+  article_like: [journal_article, review, newspaper_article]
+  in_proceedings: [conference, conference_abstract]
+  in_book: [book_chapter, encyclopedia_article]
+  whole_book: [book, book_editor, conference_editor, journal_editor, dissertation,
+               habilitation, mastersthesis, report, working_paper, preprint]
+  other: [misc, research_data]
+  all: [article_like, in_proceedings, in_book, whole_book, other]
+  edited_volume: [book_editor, conference_editor, journal_editor]
+
+fields:
+  - kg_property: schema:name
+    label: title
+    ris: [title]
+    required_for: [all]
+
+  - kg_property: schema:datePublished
+    label: year
+    ris: [year]
+    required_for: [all]
+
+  - kg_property: schema:author
+    label: authors
+    ris: [author]
+    required_for: [article_like, in_proceedings, in_book, book, dissertation, habilitation,
+                   mastersthesis, report, working_paper, preprint, other]
+
+  - kg_property: schema:editor
+    label: editors
+    ris: [editor]
+    required_for: [in_book, edited_volume]
+    optional_for: [in_proceedings]
+
+  - kg_property: "schema:identifier (DOI:) / schema:sameAs"
+    label: doi
+    ris: [doi]
+    required_for: [article_like, in_proceedings, in_book]
+    optional_for: [whole_book, other]
+
+  - kg_property: schema:isPartOf -> schema:Periodical / venue
+    label: venue (journal / proceedings / book title)
+    ris: [publication]
+    required_for: [article_like, in_proceedings, in_book]
+
+  - kg_property: "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn"
+    label: issn
+    ris: [publication_identifier.issn, publication_identifier.eissn]
+    required_for: [article_like]
+    optional_for: [in_proceedings]
+
+  - kg_property: "schema:isbn / schema:identifier (ISBN:/EISBN:)"
+    label: isbn
+    ris: [publication_identifier.isbn, publication_identifier.eisbn]
+    required_for: [in_book, book, book_editor, conference_editor]
+    optional_for: [in_proceedings, dissertation, habilitation, report, working_paper]
+
+  - kg_property: schema:volumeNumber
+    label: volume
+    ris: [volume, intvolume]
+    required_for: [article_like]
+    optional_for: [in_proceedings, in_book]
+
+  - kg_property: schema:issueNumber
+    label: issue
+    ris: [issue]
+    required_for: [journal_article]
+
+  - kg_property: schema:pageStart
+    label: first page (or article number)
+    ris: [page, article_number]
+    check: page_start
+    required_for: [article_like, in_proceedings, in_book]
+
+  - kg_property: schema:pageEnd
+    label: last page (or article number)
+    ris: [page, article_number]
+    check: page_end
+    required_for: [article_like, in_proceedings, in_book]
+
+  - kg_property: schema:numberOfPages
+    label: number of pages
+    ris: [page]
+    optional_for: [whole_book]
+
+  - kg_property: schema:publisher
+    label: publisher
+    ris: [publisher]
+    required_for: [in_proceedings, in_book, book, book_editor, conference_editor]
+    optional_for: [article_like, dissertation, habilitation, report, working_paper]
+
+  - kg_property: schema:publisher -> schema:location
+    label: publisher place
+    ris: [place]
+    optional_for: [in_proceedings, in_book, whole_book]
+
+  - kg_property: schema:inLanguage
+    label: language
+    ris: ["language[].iso"]
+    check: language
+    required_for: [all]
+
+  - kg_property: schema:abstract
+    label: abstract
+    ris: ["abstract[].text"]
+    required_for: [article_like, in_proceedings, in_book, book, dissertation, habilitation,
+                   report, working_paper, preprint]
+    optional_for: [edited_volume, other, mastersthesis]
+
+  - kg_property: schema:keywords
+    label: keywords
+    ris: [keyword]
+    required_for: [all]
+
+  - kg_property: schema:url
+    label: full-text / landing-page url
+    ris: ["main_file_link[].url", "file[].file_name", "link[].url"]
+    optional_for: [all]
+
+  - kg_property: dcterms:accessRights
+    label: open-access status
+    ris: [oa]
+    optional_for: [all]
+
+  - kg_property: upbv:peerReviewed
+    label: peer-reviewed flag
+    ris: [quality_controlled]
+    optional_for: [article_like, in_proceedings]
+
+  - kg_property: schema:bookEdition
+    label: edition
+    ris: [edition]
+    optional_for: [book, book_editor]
+
+# Checked for every author (KG schema:Person node).
+author_fields:
+  - kg_property: schema:name
+    label: full name
+    check: name            # first and last name present, first name not just initials
+  - kg_property: "schema:sameAs (https://orcid.org/...)"
+    label: orcid
+    ris: [orcid]
+  - kg_property: schema:affiliation
+    label: affiliation at time of publication
+    ris: [affiliation]     # RIS has no such field today, so this is always reported missing
+
+# KG properties on paper nodes that are deliberately not checked.
+not_checked:
+  "upbv:publicationType / upbv:documentType": derived from RIS `type`, always present
+  "schema:about": OpenAlex topic IRIs added by the KG pipeline, no RIS equivalent
+  "schema:alternateName": alternative title, only applies to a few papers
+  "schema:codeRepository": rare (<1% of KG papers), no stable RIS field
+  "dcterms:license": rare (<1% of KG papers)

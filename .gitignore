@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+node_modules/
+.claude/settings.local.json
+
+# API response caches (re-created on demand)
+output/**/cache/
+# Publisher PDFs downloaded for human review: copyrighted, keep local only
+output/enrichment/review_pdfs/
+# Raw full-page screenshots; the *_crop.png files used by the deck are committed
+scripts/deck/shots/ris.png
+scripts/deck/shots/springer.png
+scripts/deck/shots/crossref.png
+scripts/deck/shots/orcid.png

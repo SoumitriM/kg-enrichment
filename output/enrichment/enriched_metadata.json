@@ -1,0 +1,2276 @@
+{
+  "generated_at": "2026-10-12T12:33:11+00:00",
+  "input_report": "output/missing_metadata.json",
+  "agents": {
+    "researcher": {
+      "runner": "claude-code",
+      "model": "sonnet"
+    },
+    "verifier": {
+      "runner": "claude-code",
+      "model": "sonnet"
+    }
+  },
+  "records": [
+    {
+      "ris_id": "46297",
+      "ris_url": "https://ris.uni-paderborn.de/record/46297",
+      "title": "Nullifying the Inherent Bias of Non-invariant Exploratory Landscape Analysis Features",
+      "canonical_link": "https://doi.org/10.1007/978-3-031-30229-9_27",
+      "openalex_id": "https://openalex.org/W4362725068",
+      "paper_status": "found",
+      "completeness_before": 0.818,
+      "completeness_after": 1.0,
+      "fields": [
+        {
+          "field": "title",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Nullifying the Inherent Bias of Non-invariant Exploratory Landscape Analysis Features"
+        },
+        {
+          "field": "year",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "2023"
+        },
+        {
+          "field": "authors",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            {
+              "full_name": "Prager, Raphael Patrick",
+              "last_name": "Prager",
+              "first_name": "Raphael Patrick"
+            },
+            {
+              "first_name": "Heike",
+              "orcid": "0000-0002-9788-8282",
+              "last_name": "Trautmann",
+              "full_name": "Trautmann, Heike",
+              "id": "100740"
+            }
+          ]
+        },
+        {
+          "field": "editors",
+          "level": "optional",
+          "status": "present_in_ris",
+          "value": [
+            {
+              "full_name": "Correia, João",
+              "last_name": "Correia",
+              "first_name": "João"
+            },
+            {
+              "full_name": "Smith, Stephen",
+              "first_name": "Stephen",
+              "last_name": "Smith"
+            },
+            {
+              "last_name": "Qaddoura",
+              "first_name": "Raneem",
+              "full_name": "Qaddoura, Raneem"
+            }
+          ]
+        },
+        {
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Applications of Evolutionary Computation"
+        },
+        {
+          "field": "isbn",
+          "level": "optional",
+          "status": "present_in_ris",
+          "value": [
+            "978-3-031-30229-9"
+          ]
+        },
+        {
+          "field": "first page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "411"
+        },
+        {
+          "field": "last page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "425"
+        },
+        {
+          "field": "publisher",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Springer Nature Switzerland"
+        },
+        {
+          "field": "publisher place",
+          "level": "optional",
+          "status": "present_in_ris",
+          "value": "Cham"
+        },
+        {
+          "field": "language",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            "eng"
+          ]
+        },
+        {
+          "field": "abstract",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Exploratory landscape analysis (ELA) in single-objective black-box optimization relies on a comprehensive and large set of numerical features characterizing problem instances. Those foster problem understanding and serve as basis for constructing automated algorithm selection models choosing the best suited algorithm for a problem at hand based on the aforementioned features computed prior to optimization. This work specifically points to the sensitivity of a substantial proportion of these features to absolute objective values, i.e., we observe a lack of shift and scale invariance. We show that this unfortunately induces bias within automated algorithm selection models, an overfitting to specific benchmark problem sets used for training and thereby hinders generalization capabilities to unseen problems. We tackle these issues by presenting an appropriate objective normalization to be used prior to ELA feature computation and empirically illustrate the respective effectiveness focusing on the BBOB benchmark set."
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "doi",
+          "level": "required",
+          "method": "api",
+          "value": "10.1007/978-3-031-30229-9_27",
+          "source": "crossref",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-30229-9_27",
+          "evidence": "DOI = \"10.1007/978-3-031-30229-9_27\"",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "verdict": "skipped_api_agreement"
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "issn",
+          "level": "optional",
+          "method": "api",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source": "crossref",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-30229-9_27",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "id": "c1",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Crossref lists ISSN 0302-9743/1611-3349; this is the LNCS series ISSN (Springer page itself shows no ISSN)."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "full-text / landing-page url",
+          "level": "optional",
+          "method": "api",
+          "value": "https://doi.org/10.1007/978-3-031-30229-9_27",
+          "source": "doi",
+          "source_url": "https://doi.org/10.1007/978-3-031-30229-9_27",
+          "evidence": "canonical DOI link",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "id": "c2",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "DOI resolves to the Springer chapter page for this paper."
+          },
+          "spot_check": true
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "open-access status",
+          "level": "optional",
+          "method": "api",
+          "value": "green",
+          "source": "openalex",
+          "source_url": "https://api.openalex.org/works/W4362725068",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://research.utwente.nl/en/publications/13578d18-a48d-4155-837d-8173b15de688",
+          "agreeing_sources": [],
+          "status": "filled",
+          "verifier": {
+            "id": "c3",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "OpenAlex oa_status green; Twente repository page for the same paper has a downloadable final published version."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "keywords",
+          "level": "required",
+          "api_insufficient_reason": "unreliable_for_field",
+          "status": "filled",
+          "method": "web_search",
+          "value": [
+            "Exploratory Landscape Analysis",
+            "Invariance",
+            "Automated Algorithm Selection"
+          ],
+          "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-30229-9_27",
+          "source_type": "publisher",
+          "evidence": "Keywords: Exploratory Landscape Analysis; Invariance; Automated Algorithm Selection",
+          "confidence": "high",
+          "verifier": {
+            "id": "c7",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "volume",
+          "level": "optional",
+          "api_insufficient_reason": "empty",
+          "status": "filled",
+          "method": "web_search",
+          "value": "13989",
+          "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-30229-9_27",
+          "source_type": "publisher",
+          "evidence": "Part of the book series: Lecture Notes in Computer Science ((LNCS,volume 13989))",
+          "confidence": "high",
+          "verifier": {
+            "id": "c8",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Springer page: LNCS volume 13989 (Applications of Evolutionary Computation, EvoApplications 2023)."
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "peer-reviewed flag",
+          "level": "optional",
+          "api_insufficient_reason": "unreliable_for_field",
+          "status": "not_found",
+          "method": "web_search",
+          "searched": [
+            "springer chapter page"
+          ],
+          "note": "no explicit statement found"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Prager, Raphael Patrick",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Prager, Raphael Patrick",
+              "field": "orcid",
+              "level": "author",
+              "method": "api",
+              "value": "0000-0003-1237-4248",
+              "source": "orcid",
+              "source_url": "https://pub.orcid.org/v3.0/0000-0003-1237-4248/works",
+              "evidence": "ORCID works list contains this paper",
+              "agreeing_sources": [
+                "openalex"
+              ],
+              "status": "filled",
+              "verifier": {
+                "id": "c4",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID record name Raphael Patrick Prager; works list contains this DOI."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Prager, Raphael Patrick",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4362725068",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c5",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Trautmann, Heike",
+          "fields": [
+            {
+              "field": "orcid",
+              "status": "present_in_ris",
+              "value": "0000-0002-9788-8282"
+            },
+            {
+              "target": "author",
+              "author_position": 2,
+              "author_name": "Trautmann, Heike",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Data Management and Biometrics, University of Twente, Enschede, The Netherlands",
+                "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4362725068",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c6",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "46298",
+      "ris_url": "https://ris.uni-paderborn.de/record/46298",
+      "title": "Peak-A-Boo! Generating Multi-objective Multiple Peaks Benchmark Problems with Precise Pareto Sets",
+      "canonical_link": "https://doi.org/10.1007/978-3-031-27250-9_21",
+      "openalex_id": "https://openalex.org/W4323643611",
+      "paper_status": "found",
+      "completeness_before": 0.818,
+      "completeness_after": 1.0,
+      "fields": [
+        {
+          "field": "title",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Peak-A-Boo! Generating Multi-objective Multiple Peaks Benchmark Problems with Precise Pareto Sets"
+        },
+        {
+          "field": "year",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "2023"
+        },
+        {
+          "field": "authors",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            {
+              "full_name": "Schäpermeier, Lennart",
+              "last_name": "Schäpermeier",
+              "first_name": "Lennart"
+            },
+            {
+              "full_name": "Kerschke, Pascal",
+              "last_name": "Kerschke",
+              "first_name": "Pascal"
+            },
+            {
+              "last_name": "Grimme",
+              "first_name": "Christian",
+              "full_name": "Grimme, Christian"
+            },
+            {
+              "id": "100740",
+              "full_name": "Trautmann, Heike",
+              "first_name": "Heike",
+              "orcid": "0000-0002-9788-8282",
+              "last_name": "Trautmann"
+            }
+          ]
+        },
+        {
+          "field": "editors",
+          "level": "optional",
+          "status": "present_in_ris",
+          "value": [
+            {
+              "last_name": "Emmerich",
+              "first_name": "Michael",
+              "full_name": "Emmerich, Michael"
+            },
+            {
+              "full_name": "Deutz, André",
+              "first_name": "André",
+              "last_name": "Deutz"
+            },
+            {
+              "first_name": "Hao",
+              "last_name": "Wang",
+              "full_name": "Wang, Hao"
+            },
+            {
+              "full_name": "Kononova, Anna V.",
+              "first_name": "Anna V.",
+              "last_name": "Kononova"
+            },
+            {
+              "full_name": "Naujoks, Boris",
+              "first_name": "Boris",
+              "last_name": "Naujoks"
+            },
+            {
+              "last_name": "Li",
+              "first_name": "Ke",
+              "full_name": "Li, Ke"
+            },
+            {
+              "last_name": "Miettinen",
+              "first_name": "Kaisa",
+              "full_name": "Miettinen, Kaisa"
+            },
+            {
+              "first_name": "Iryna",
+              "last_name": "Yevseyeva",
+              "full_name": "Yevseyeva, Iryna"
+            }
+          ]
+        },
+        {
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Evolutionary Multi-Criterion Optimization"
+        },
+        {
+          "field": "isbn",
+          "level": "optional",
+          "status": "present_in_ris",
+          "value": [
+            "978-3-031-27250-9"
+          ]
+        },
+        {
+          "field": "first page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "291"
+        },
+        {
+          "field": "last page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "304"
+        },
+        {
+          "field": "publisher",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Springer Nature Switzerland"
+        },
+        {
+          "field": "publisher place",
+          "level": "optional",
+          "status": "present_in_ris",
+          "value": "Cham"
+        },
+        {
+          "field": "language",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            "eng"
+          ]
+        },
+        {
+          "field": "abstract",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "The design and choice of benchmark suites are ongoing topics of discussion in the multi-objective optimization community. Some suites provide a good understanding of their Pareto sets and fronts, such as the well-known DTLZ and ZDT problems. However, they lack diversity in their landscape properties and do not provide a mechanism for creating multiple distinct problem instances. Other suites, like bi-objective BBOB, possess diverse and challenging landscape properties, but their optima are not well understood and can only be approximated empirically without any guarantees."
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "doi",
+          "level": "required",
+          "method": "api",
+          "value": "10.1007/978-3-031-27250-9_21",
+          "source": "crossref",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21",
+          "evidence": "DOI = \"10.1007/978-3-031-27250-9_21\"",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "id": "c1",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          },
+          "spot_check": true
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "issn",
+          "level": "optional",
+          "method": "api",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source": "crossref",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "id": "c2",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Crossref ISSN; this is the LNCS series ISSN."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "full-text / landing-page url",
+          "level": "optional",
+          "method": "api",
+          "value": "https://doi.org/10.1007/978-3-031-27250-9_21",
+          "source": "doi",
+          "source_url": "https://doi.org/10.1007/978-3-031-27250-9_21",
+          "evidence": "canonical DOI link",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "verdict": "skipped_api_agreement"
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "open-access status",
+          "level": "optional",
+          "method": "api",
+          "value": "closed",
+          "source": "openalex",
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None",
+          "agreeing_sources": [],
+          "status": "filled",
+          "verifier": {
+            "id": "c3",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "OpenAlex says closed; Springer page shows subscription preview only."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "keywords",
+          "level": "required",
+          "api_insufficient_reason": "unreliable_for_field",
+          "status": "filled",
+          "method": "web_search",
+          "value": [
+            "Multi-objective optimization",
+            "Multimodal optimization",
+            "Numeric optimization",
+            "Benchmarking",
+            "Problem generator"
+          ],
+          "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-27250-9_21",
+          "source_type": "publisher",
+          "evidence": "Keywords: Multi-objective optimization; Multimodal optimization; Numeric optimization; Benchmarking; Problem generator",
+          "confidence": "high",
+          "verifier": {
+            "id": "c11",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "volume",
+          "level": "optional",
+          "api_insufficient_reason": "empty",
+          "status": "filled",
+          "method": "web_search",
+          "value": "13970",
+          "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-27250-9_21",
+          "source_type": "publisher",
+          "evidence": "Part of the book series: Lecture Notes in Computer Science ((LNCS,volume 13970))",
+          "confidence": "high",
+          "verifier": {
+            "id": "c12",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Springer page: LNCS volume 13970."
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "peer-reviewed flag",
+          "level": "optional",
+          "api_insufficient_reason": "unreliable_for_field",
+          "status": "not_found",
+          "method": "web_search",
+          "searched": [
+            "springer chapter page"
+          ],
+          "note": "no explicit statement found"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Schäpermeier, Lennart",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Schäpermeier, Lennart",
+              "field": "orcid",
+              "level": "author",
+              "method": "api",
+              "value": "0000-0003-3929-7465",
+              "source": "orcid",
+              "source_url": "https://pub.orcid.org/v3.0/0000-0003-3929-7465/works",
+              "evidence": "ORCID works list contains this paper",
+              "agreeing_sources": [
+                "openalex"
+              ],
+              "status": "filled",
+              "verifier": {
+                "id": "c4",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID name Lennart Schäpermeier; works list contains this DOI."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Schäpermeier, Lennart",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Big Data Analytics in Transportation, TU Dresden & ScaDS.AI, Dresden, Germany"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4323643611",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c5",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Kerschke, Pascal",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 2,
+              "author_name": "Kerschke, Pascal",
+              "field": "orcid",
+              "level": "author",
+              "method": "api",
+              "value": "0000-0003-2862-1418",
+              "source": "orcid",
+              "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+              "evidence": "ORCID works list contains this paper",
+              "agreeing_sources": [
+                "openalex"
+              ],
+              "status": "filled",
+              "verifier": {
+                "id": "c6",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID name Pascal Kerschke; works list contains this DOI."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 2,
+              "author_name": "Kerschke, Pascal",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Big Data Analytics in Transportation, TU Dresden & ScaDS.AI, Dresden, Germany"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4323643611",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c7",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Grimme, Christian",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 3,
+              "author_name": "Grimme, Christian",
+              "field": "orcid",
+              "level": "author",
+              "method": "api",
+              "value": "0000-0002-8608-8773",
+              "source": "orcid",
+              "source_url": "https://pub.orcid.org/v3.0/0000-0002-8608-8773/works",
+              "evidence": "ORCID works list contains this paper",
+              "agreeing_sources": [
+                "openalex"
+              ],
+              "status": "filled",
+              "verifier": {
+                "id": "c8",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID name Christian Grimme; works list contains this DOI."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 3,
+              "author_name": "Grimme, Christian",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4323643611",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c9",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "full_name": "Trautmann, Heike",
+          "fields": [
+            {
+              "field": "orcid",
+              "status": "present_in_ris",
+              "value": "0000-0002-9788-8282"
+            },
+            {
+              "target": "author",
+              "author_position": 4,
+              "author_name": "Trautmann, Heike",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4323643611",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c10",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "46299",
+      "ris_url": "https://ris.uni-paderborn.de/record/46299",
+      "title": "Pflacco: Feature-Based Landscape Analysis of Continuous and Constrained Optimization Problems in Python",
+      "canonical_link": "https://doi.org/10.1162/evco_a_00341",
+      "openalex_id": "https://openalex.org/W4385191582",
+      "paper_status": "found",
+      "completeness_before": 0.769,
+      "completeness_after": 1.0,
+      "fields": [
+        {
+          "field": "title",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Pflacco: Feature-Based Landscape Analysis of Continuous and Constrained Optimization Problems in Python"
+        },
+        {
+          "field": "year",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "2023"
+        },
+        {
+          "field": "authors",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            {
+              "first_name": "Raphael Patrick",
+              "last_name": "Prager",
+              "full_name": "Prager, Raphael Patrick"
+            },
+            {
+              "full_name": "Trautmann, Heike",
+              "orcid": "0000-0002-9788-8282",
+              "last_name": "Trautmann",
+              "first_name": "Heike",
+              "id": "100740"
+            }
+          ]
+        },
+        {
+          "field": "doi",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "10.1162/evco_a_00341"
+        },
+        {
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Evolutionary Computation"
+        },
+        {
+          "field": "issn",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            "1063-6560"
+          ]
+        },
+        {
+          "field": "first page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "1"
+        },
+        {
+          "field": "last page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "25"
+        },
+        {
+          "field": "language",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            "eng"
+          ]
+        },
+        {
+          "field": "abstract",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "The herein proposed Python package pflacco provides a set of numerical features to characterize single-objective continuous and constrained optimization problems. Thereby, pflacco addresses two major challenges in the area optimization. Firstly, it provides the means to develop an understanding of a given problem instance, which is crucial for designing, selecting, or configuring optimization algorithms in general. Secondly, these numerical features can be utilized in the research streams of automated algorithm selection and configuration. While the majority of these landscape features is already available in the R package flacco, our Python implementation offers these tools to an even wider audience and thereby promotes research interests and novel avenues in the area of optimization."
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "volume",
+          "level": "required",
+          "method": "api",
+          "value": "32",
+          "source": "crossref",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
+          "evidence": "volume = \"32\"",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "verdict": "skipped_api_agreement"
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "issue",
+          "level": "required",
+          "method": "api",
+          "value": "3",
+          "source": "crossref",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
+          "evidence": "issue = \"3\"",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "id": "c1",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          },
+          "spot_check": true
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "publisher",
+          "level": "optional",
+          "method": "api",
+          "value": "MIT Press",
+          "source": "crossref",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
+          "evidence": "publisher = \"MIT Press\"",
+          "agreeing_sources": [],
+          "status": "filled",
+          "verifier": {
+            "id": "c2",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "full-text / landing-page url",
+          "level": "optional",
+          "method": "api",
+          "value": "https://doi.org/10.1162/evco_a_00341",
+          "source": "doi",
+          "source_url": "https://doi.org/10.1162/evco_a_00341",
+          "evidence": "canonical DOI link",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "verdict": "skipped_api_agreement"
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "open-access status",
+          "level": "optional",
+          "method": "api",
+          "value": "closed",
+          "source": "openalex",
+          "source_url": "https://api.openalex.org/works/W4385191582",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None",
+          "agreeing_sources": [],
+          "status": "filled",
+          "verifier": {
+            "id": "c3",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "OpenAlex oa_status closed, no OA location; no contrary evidence found (publisher page blocked, 403)."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "keywords",
+          "level": "required",
+          "api_insufficient_reason": "unreliable_for_field",
+          "status": "filled",
+          "method": "web_search",
+          "value": [
+            "exploratory landscape analysis",
+            "Python",
+            "fitness landscape",
+            "problem understanding",
+            "continuous optimization",
+            "automated algorithm selection"
+          ],
+          "source_url": "https://www.wi.uni-muenster.de/publication/84508196",
+          "source_type": "repository",
+          "evidence": "exploratory landscape analysis; Python; fitness landscape; problem understanding; continuous optimization; automated algorithm selection",
+          "confidence": "medium",
+          "verifier": {
+            "id": "c7",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Uni Münster publication page (institutional) lists identical keywords for this paper; accepted as author keywords."
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "peer-reviewed flag",
+          "level": "optional",
+          "api_insufficient_reason": "unreliable_for_field",
+          "status": "not_found",
+          "method": "web_search",
+          "searched": [
+            "direct.mit.edu (403)"
+          ],
+          "note": "publisher page not accessible; no explicit statement found"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Prager, Raphael Patrick",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Prager, Raphael Patrick",
+              "field": "orcid",
+              "level": "author",
+              "method": "api",
+              "value": "0000-0003-1237-4248",
+              "source": "crossref",
+              "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
+              "evidence": "author[1].ORCID = https://orcid.org/0000-0003-1237-4248 (authenticated)",
+              "agreeing_sources": [
+                "openalex"
+              ],
+              "status": "filled",
+              "verifier": {
+                "id": "c4",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Crossref author ORCID matches; ORCID works list contains this DOI."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Prager, Raphael Patrick",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Department of Information Systems, University of Münster, Münster, 48149, Germany"
+              ],
+              "source": "crossref",
+              "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
+              "evidence": "author[].affiliation[].name",
+              "agreeing_sources": [
+                "openalex"
+              ],
+              "status": "filled",
+              "verifier": {
+                "id": "c5",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Trautmann, Heike",
+          "fields": [
+            {
+              "field": "orcid",
+              "status": "present_in_ris",
+              "value": "0000-0002-9788-8282"
+            },
+            {
+              "target": "author",
+              "author_position": 2,
+              "author_name": "Trautmann, Heike",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Department of Information Systems, University of Münster, Münster, 48149, Germany",
+                "Data Management and Biometrics, University of Twente, Enschede, 7522, Netherlands"
+              ],
+              "source": "crossref",
+              "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
+              "evidence": "author[].affiliation[].name",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c6",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "46300",
+      "ris_url": "https://ris.uni-paderborn.de/record/46300",
+      "title": "(Semi-)Automatische Kommentarmoderation zur Erhaltung Konstruktiver Diskurse",
+      "canonical_link": "https://doi.org/10.1007/978-3-658-35658-3_13",
+      "openalex_id": "https://openalex.org/W4285160552",
+      "paper_status": "found",
+      "completeness_before": 0.846,
+      "completeness_after": 0.923,
+      "fields": [
+        {
+          "field": "title",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "(Semi-)Automatische Kommentarmoderation zur Erhaltung Konstruktiver Diskurse"
+        },
+        {
+          "field": "year",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "2022"
+        },
+        {
+          "field": "authors",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            {
+              "full_name": "Niemann, Marco",
+              "first_name": "Marco",
+              "last_name": "Niemann"
+            },
+            {
+              "first_name": "Dennis",
+              "last_name": "Assenmacher",
+              "full_name": "Assenmacher, Dennis"
+            },
+            {
+              "first_name": "Jens",
+              "last_name": "Brunk",
+              "full_name": "Brunk, Jens"
+            },
+            {
+              "full_name": "Riehle, Dennis Maximilian",
+              "first_name": "Dennis Maximilian",
+              "last_name": "Riehle"
+            },
+            {
+              "first_name": "Jörg",
+              "last_name": "Becker",
+              "full_name": "Becker, Jörg"
+            },
+            {
+              "id": "100740",
+              "full_name": "Trautmann, Heike",
+              "orcid": "0000-0002-9788-8282",
+              "first_name": "Heike",
+              "last_name": "Trautmann"
+            }
+          ]
+        },
+        {
+          "field": "editors",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            {
+              "last_name": "Weitzel",
+              "first_name": "Gerrit",
+              "full_name": "Weitzel, Gerrit"
+            },
+            {
+              "last_name": "Mündges",
+              "first_name": "Stephan",
+              "full_name": "Mündges, Stephan"
+            }
+          ]
+        },
+        {
+          "field": "doi",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "10.1007/978-3-658-35658-3_13"
+        },
+        {
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Hate Speech — Definitionen, Ausprägungen, Lösungen"
+        },
+        {
+          "field": "isbn",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            "978-3-658-35658-3"
+          ]
+        },
+        {
+          "field": "first page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "249"
+        },
+        {
+          "field": "last page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "274"
+        },
+        {
+          "field": "publisher",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "VS Verlag für Sozialwissenschaften"
+        },
+        {
+          "field": "publisher place",
+          "level": "optional",
+          "status": "present_in_ris",
+          "value": "Wiesbaden"
+        },
+        {
+          "field": "language",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            "eng"
+          ]
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "full-text / landing-page url",
+          "level": "optional",
+          "method": "api",
+          "value": "https://doi.org/10.1007/978-3-658-35658-3_13",
+          "source": "doi",
+          "source_url": "https://doi.org/10.1007/978-3-658-35658-3_13",
+          "evidence": "canonical DOI link",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "id": "c1",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          },
+          "spot_check": true
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "open-access status",
+          "level": "optional",
+          "method": "api",
+          "value": "closed",
+          "source": "openalex",
+          "source_url": "https://api.openalex.org/works/W4285160552",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None",
+          "agreeing_sources": [],
+          "status": "filled",
+          "verifier": {
+            "id": "c2",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "abstract",
+          "level": "required",
+          "api_insufficient_reason": "empty",
+          "status": "not_found",
+          "method": "web_search",
+          "searched": [
+            "springer chapter page via WebFetch"
+          ],
+          "note": "fetch tool could only return short excerpts, not the complete verbatim abstract; not copied to avoid paraphrase"
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "keywords",
+          "level": "required",
+          "api_insufficient_reason": "unreliable_for_field",
+          "status": "filled",
+          "method": "web_search",
+          "value": [
+            "Kommentarmoderation",
+            "Automatisierung",
+            "Maschinelles Lernen",
+            "Automatisierte Erkennung von Hassrede",
+            "Kommentar-Annotation"
+          ],
+          "source_url": "https://link.springer.com/chapter/10.1007/978-3-658-35658-3_13",
+          "source_type": "publisher",
+          "evidence": "Keywords: Kommentarmoderation; Automatisierung; Maschinelles Lernen; Automatisierte Erkennung von Hassrede; Kommentar-Annotation",
+          "confidence": "high",
+          "verifier": {
+            "id": "c10",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "volume",
+          "level": "optional",
+          "api_insufficient_reason": "empty",
+          "status": "not_found",
+          "method": "web_search",
+          "searched": [
+            "springer chapter page"
+          ],
+          "note": "series 'Aktivismus- und Propagandaforschung ((AKPRO))' shown without volume number"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Niemann, Marco",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Niemann, Marco",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4285160552",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c3",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Matches printed affiliation on Springer page and OpenAlex."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Niemann, Marco",
+              "field": "orcid",
+              "level": "author",
+              "api_insufficient_reason": "orcid_unconfirmed",
+              "status": "filled",
+              "method": "web_search",
+              "value": "0000-0002-5691-0746",
+              "source_url": "https://pub.orcid.org/v3.0/expanded-search/?q=family-name:Niemann",
+              "source_type": "index",
+              "evidence": "ORCID iD: 0000-0002-5691-0746; Given names: Marco; Family name: Niemann",
+              "confidence": "low",
+              "verifier": {
+                "id": "c11",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID record is name-only, but its works list has comment-moderation papers by this author group (Niemann/Riehle/Brunk/Becker); judged same person."
+              }
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Assenmacher, Dennis",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 2,
+              "author_name": "Assenmacher, Dennis",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4285160552",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c4",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 2,
+              "author_name": "Assenmacher, Dennis",
+              "field": "orcid",
+              "level": "author",
+              "api_insufficient_reason": "orcid_unconfirmed",
+              "status": "filled",
+              "method": "web_search",
+              "value": "0000-0001-9219-1956",
+              "source_url": "https://pub.orcid.org/v3.0/expanded-search/?q=family-name:Assenmacher",
+              "source_type": "index",
+              "evidence": "ORCID iD: 0000-0001-9219-1956; Given names: Dennis; Family name: Assenmacher",
+              "confidence": "medium",
+              "verifier": {
+                "id": "c12",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID name Dennis Assenmacher; same iD is listed for him in a Springer chapter and its ORCID works list holds his Münster co-authored chapter with Trautmann."
+              }
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Brunk, Jens",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 3,
+              "author_name": "Brunk, Jens",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4285160552",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c5",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 3,
+              "author_name": "Brunk, Jens",
+              "field": "orcid",
+              "level": "author",
+              "api_insufficient_reason": "orcid_unconfirmed",
+              "status": "filled",
+              "method": "web_search",
+              "value": "0000-0001-6020-5540",
+              "source_url": "https://pub.orcid.org/v3.0/expanded-search/?q=family-name:Brunk",
+              "source_type": "index",
+              "evidence": "ORCID iD: 0000-0001-6020-5540; Given names: Jens; Family name: Brunk",
+              "confidence": "low",
+              "verifier": {
+                "id": "c13",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID name Jens Brunk; works list has comment-moderation papers matching this author group (record has no listed employment)."
+              }
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "full_name": "Riehle, Dennis Maximilian",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 4,
+              "author_name": "Riehle, Dennis Maximilian",
+              "field": "orcid",
+              "level": "author",
+              "method": "api",
+              "value": "0000-0002-5071-2589",
+              "source": "orcid",
+              "source_url": "https://pub.orcid.org/v3.0/0000-0002-5071-2589/works",
+              "evidence": "ORCID works list contains this paper",
+              "agreeing_sources": [
+                "openalex"
+              ],
+              "status": "filled",
+              "verifier": {
+                "id": "c6",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID name Dennis M. Riehle; works list contains this DOI."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 4,
+              "author_name": "Riehle, Dennis Maximilian",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Institut für Wirtschafts- und Verwaltungsinformatik, Universität Koblenz-Landau, Koblenz, Deutschland"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4285160552",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c7",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "full_name": "Becker, Jörg",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 5,
+              "author_name": "Becker, Jörg",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4285160552",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c8",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 5,
+              "author_name": "Becker, Jörg",
+              "field": "orcid",
+              "level": "author",
+              "api_insufficient_reason": "orcid_unconfirmed",
+              "status": "filled",
+              "method": "web_search",
+              "value": "0000-0001-5690-439X",
+              "source_url": "https://pub.orcid.org/v3.0/expanded-search/?q=family-name:Becker",
+              "source_type": "index",
+              "evidence": "ORCID iD: 0000-0001-5690-439X; Given names: Jörg; Family name: Becker; Institution name: Westfälische Wilhelms-Universität Münster",
+              "confidence": "medium",
+              "verifier": {
+                "id": "c14",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID name Jörg Becker; employed at WWU Münster (Information Systems), matching the paper affiliation."
+              }
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "full_name": "Trautmann, Heike",
+          "fields": [
+            {
+              "field": "orcid",
+              "status": "present_in_ris",
+              "value": "0000-0002-9788-8282"
+            },
+            {
+              "target": "author",
+              "author_position": 6,
+              "author_name": "Trautmann, Heike",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4285160552",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c9",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "46301",
+      "ris_url": "https://ris.uni-paderborn.de/record/46301",
+      "title": "Textual One-Pass Stream Clustering with Automated Distance Threshold Adaption",
+      "canonical_link": "https://doi.org/10.1007/978-3-031-21743-2_1",
+      "openalex_id": "https://openalex.org/W4312898104",
+      "paper_status": "found",
+      "completeness_before": 0.818,
+      "completeness_after": 1.0,
+      "fields": [
+        {
+          "field": "title",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Textual One-Pass Stream Clustering with Automated Distance Threshold Adaption"
+        },
+        {
+          "field": "year",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "2022"
+        },
+        {
+          "field": "authors",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            {
+              "first_name": "D",
+              "last_name": "Assenmacher",
+              "full_name": "Assenmacher, D"
+            },
+            {
+              "id": "100740",
+              "full_name": "Trautmann, Heike",
+              "first_name": "Heike",
+              "last_name": "Trautmann",
+              "orcid": "0000-0002-9788-8282"
+            }
+          ]
+        },
+        {
+          "field": "editors",
+          "level": "optional",
+          "status": "present_in_ris",
+          "value": [
+            {
+              "full_name": "et al. Tran, T",
+              "first_name": "T",
+              "last_name": "et al. Tran"
+            }
+          ]
+        },
+        {
+          "field": "doi",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "10.1007/978-3-031-21743-2_1"
+        },
+        {
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Intelligent Information and Database Systems"
+        },
+        {
+          "field": "first page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "3"
+        },
+        {
+          "field": "last page (or article number)",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "16"
+        },
+        {
+          "field": "publisher",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": "Springer International Publishing"
+        },
+        {
+          "field": "publisher place",
+          "level": "optional",
+          "status": "present_in_ris",
+          "value": "Cham"
+        },
+        {
+          "field": "language",
+          "level": "required",
+          "status": "present_in_ris",
+          "value": [
+            "eng"
+          ]
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "issn",
+          "level": "optional",
+          "method": "api",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source": "crossref",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "id": "c1",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Crossref ISSN; this is the LNCS series ISSN."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "isbn",
+          "level": "optional",
+          "method": "api",
+          "value": [
+            "9783031217425",
+            "9783031217432"
+          ],
+          "source": "crossref",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1",
+          "evidence": "ISBN = ['9783031217425', '9783031217432'], isbn-type = [{'value': '9783031217425', 'type': 'print'}, {'value': '9783031217432', 'type': 'electronic'}]",
+          "agreeing_sources": [],
+          "status": "filled",
+          "verifier": {
+            "id": "c2",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "full-text / landing-page url",
+          "level": "optional",
+          "method": "api",
+          "value": "https://doi.org/10.1007/978-3-031-21743-2_1",
+          "source": "doi",
+          "source_url": "https://doi.org/10.1007/978-3-031-21743-2_1",
+          "evidence": "canonical DOI link",
+          "agreeing_sources": [
+            "openalex"
+          ],
+          "status": "filled",
+          "verifier": {
+            "id": "c3",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          },
+          "spot_check": true
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "open-access status",
+          "level": "optional",
+          "method": "api",
+          "value": "closed",
+          "source": "openalex",
+          "source_url": "https://api.openalex.org/works/W4312898104",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None",
+          "agreeing_sources": [],
+          "status": "filled",
+          "verifier": {
+            "id": "c4",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "OpenAlex says closed; Springer shows subscription preview."
+          },
+          "spot_check": false
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "abstract",
+          "level": "required",
+          "api_insufficient_reason": "empty",
+          "status": "filled",
+          "method": "web_search",
+          "value": "Stream clustering is a technique capable of identifying homogeneous groups of observations that continuously arrive in a digital stream. In this work, we inherently refine a TF-IDF-based text stream clustering algorithm by the introduction of an automated distance threshold adaption technique for document insertion and cluster merging, improving the performance during distributional changes in the data stream. By conducting a thorough evaluation study, we show that our new fast approach outperforms state-of-the-art one-pass and batch-based stream clustering algorithms on various existing benchmarking datasets as well as a newly introduced dataset that poses additional challenges to the community. Moreover, we find that current evaluation approaches in the field of textual stream clustering are not adequate for a sound clustering performance assessment of evolving distributions. We thus demand the utilization of time-based evaluation.",
+          "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-21743-2_1",
+          "source_type": "publisher",
+          "evidence": "\"Stream clustering is a technique capable of identifying homogeneous groups of observations\" \"that continuously arrive in a digital stream.\" ... \"We thus demand the utilization of time-based evaluation.\"",
+          "confidence": "medium",
+          "verifier": {
+            "id": "c8",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Springer abstract checked sentence by sentence against the candidate; matches."
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "keywords",
+          "level": "required",
+          "api_insufficient_reason": "unreliable_for_field",
+          "status": "filled",
+          "method": "web_search",
+          "value": [
+            "Stream clustering",
+            "Text mining",
+            "Concept drift"
+          ],
+          "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-21743-2_1",
+          "source_type": "publisher",
+          "evidence": "Keywords: Stream clustering; Text mining; Concept drift",
+          "confidence": "high",
+          "verifier": {
+            "id": "c9",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "volume",
+          "level": "optional",
+          "api_insufficient_reason": "empty",
+          "status": "filled",
+          "method": "web_search",
+          "value": "13757",
+          "source_url": "https://link.springer.com/chapter/10.1007/978-3-031-21743-2_1",
+          "source_type": "publisher",
+          "evidence": "Part of the book series: Lecture Notes in Computer Science ((LNAI,volume 13757))",
+          "confidence": "high",
+          "verifier": {
+            "id": "c10",
+            "verdict": "verified",
+            "checks": {
+              "valid_source": true,
+              "same_paper": true,
+              "correct_value": true
+            },
+            "reason": "Springer page: LNCS/LNAI volume 13757."
+          }
+        },
+        {
+          "target": "paper",
+          "author_position": null,
+          "author_name": null,
+          "field": "peer-reviewed flag",
+          "level": "optional",
+          "api_insufficient_reason": "unreliable_for_field",
+          "status": "not_found",
+          "method": "web_search",
+          "searched": [
+            "springer chapter page"
+          ],
+          "note": "no explicit statement found"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Assenmacher, D",
+          "fields": [
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Assenmacher, D",
+              "field": "orcid",
+              "level": "author",
+              "method": "api",
+              "value": "0000-0001-9219-1956",
+              "source": "orcid",
+              "source_url": "https://pub.orcid.org/v3.0/0000-0001-9219-1956/works",
+              "evidence": "ORCID works list contains this paper",
+              "agreeing_sources": [
+                "openalex"
+              ],
+              "status": "filled",
+              "verifier": {
+                "id": "c5",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "ORCID name Dennis Assenmacher; works list contains this DOI; Springer page lists same iD."
+              },
+              "spot_check": false
+            },
+            {
+              "target": "author",
+              "author_position": 1,
+              "author_name": "Assenmacher, D",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "GESIS - Leibniz Institute for the Social Sciences, Cologne, Germany"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4312898104",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c6",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Trautmann, Heike",
+          "fields": [
+            {
+              "field": "orcid",
+              "status": "present_in_ris",
+              "value": "0000-0002-9788-8282"
+            },
+            {
+              "target": "author",
+              "author_position": 2,
+              "author_name": "Trautmann, Heike",
+              "field": "affiliation at time of publication",
+              "level": "author",
+              "method": "api",
+              "value": [
+                "University of Münster, Münster, Germany"
+              ],
+              "source": "openalex",
+              "source_url": "https://api.openalex.org/works/W4312898104",
+              "evidence": "authorships[].raw_affiliation_strings",
+              "agreeing_sources": [],
+              "status": "filled",
+              "verifier": {
+                "id": "c7",
+                "verdict": "verified",
+                "checks": {
+                  "valid_source": true,
+                  "same_paper": true,
+                  "correct_value": true
+                },
+                "reason": "Fetched the source: paper matches (title, authors, year) and the value is present."
+              },
+              "spot_check": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

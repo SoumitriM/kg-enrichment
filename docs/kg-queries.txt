@@ -1,0 +1,265 @@
+SPARQL QUERIES FOR THE UPB KNOWLEDGE GRAPH
+==========================================
+
+Endpoint : http://upbkg.data.dice-research.org/sparql
+Access   : only from the UPB network or over the UPB VPN
+Tested   : 2026-10-23. Every query below ran successfully. Result counts are from that day.
+KG size  : 35,182 papers
+
+How to use: copy one query at a time (from its PREFIX lines down to the last brace)
+and paste it into the endpoint's query form.
+
+Heike Trautmann's node in the KG:
+  <http://upbkg.data.dice-research.org/orcid/0000-0002-9788-8282>
+To use a query for another person, replace that IRI. Find a person's IRI with query B2.
+
+
+==========================================================================
+PART A · HEIKE TRAUTMANN
+==========================================================================
+
+--------------------------------------------------------------------------
+A1. All metadata of Heike Trautmann's 10 oldest papers
+--------------------------------------------------------------------------
+Returns one row per property of each paper. Linked nodes (authors, editors, venue,
+publisher, topics) come with their name in ?valueLabel.
+Duplicate "bib/" copies of papers are left out.
+Result: 301 rows for papers 46422, 46423 (2006), 46421 (2007), 46419, 46420 (2008),
+        46413, 46414, 46415, 46416, 46417 (2009).
+
+PREFIX schema: <https://schema.org/>
+SELECT ?paper ?year ?property ?value ?valueLabel WHERE {
+  { SELECT ?paper (MIN(STR(?d)) AS ?year) WHERE {
+      ?paper schema:author <http://upbkg.data.dice-research.org/orcid/0000-0002-9788-8282> ;
+             schema:datePublished ?d .
+      FILTER(!CONTAINS(STR(?paper), "/bib/"))
+    } GROUP BY ?paper ORDER BY ?year ?paper LIMIT 10 }
+  ?paper ?property ?value .
+  OPTIONAL { ?value schema:name ?valueLabel }
+} ORDER BY ?year ?paper ?property
+
+Tip: to also see each author's ORCID and affiliation for these papers, run A1b.
+
+PREFIX schema: <https://schema.org/>
+SELECT ?paper ?year ?author ?authorName ?orcidOrOpenAlex ?affiliation WHERE {
+  { SELECT ?paper (MIN(STR(?d)) AS ?year) WHERE {
+      ?paper schema:author <http://upbkg.data.dice-research.org/orcid/0000-0002-9788-8282> ;
+             schema:datePublished ?d .
+      FILTER(!CONTAINS(STR(?paper), "/bib/"))
+    } GROUP BY ?paper ORDER BY ?year ?paper LIMIT 10 }
+  ?paper schema:author ?author .
+  OPTIONAL { ?author schema:name ?authorName }
+  OPTIONAL { ?author schema:sameAs ?orcidOrOpenAlex }
+  OPTIONAL { ?author schema:affiliation/schema:name ?affiliation }
+} ORDER BY ?year ?paper ?author
+
+
+--------------------------------------------------------------------------
+A2. An author's own metadata (the person node), here Heike Trautmann
+--------------------------------------------------------------------------
+Shows everything the KG stores about the person: name variants, RIS person id
+(uniId), ORCID / OpenAlex links, affiliations.
+Result: 9 rows. Name "Trautmann, Heike", uniId 100740, ORCID, 2 OpenAlex ids,
+        affiliations Paderborn University and University of Münster.
+Note: affiliations are stored per person, not per paper, so the KG cannot say
+where she was when a paper appeared.
+
+PREFIX schema: <https://schema.org/>
+SELECT ?property ?value ?valueLabel WHERE {
+  <http://upbkg.data.dice-research.org/orcid/0000-0002-9788-8282> ?property ?value .
+  OPTIONAL { ?value schema:name ?valueLabel }
+} ORDER BY ?property
+
+A2b. How many papers the person is linked to, and the year range
+Result: author of 147 papers (2006–2025), editor of 7 (2019–2024).
+
+PREFIX schema: <https://schema.org/>
+SELECT ?role (COUNT(DISTINCT ?paper) AS ?papers) (MIN(STR(?d)) AS ?first) (MAX(STR(?d)) AS ?last) WHERE {
+  VALUES ?role { schema:author schema:editor }
+  ?paper ?role <http://upbkg.data.dice-research.org/orcid/0000-0002-9788-8282> .
+  OPTIONAL { ?paper schema:datePublished ?d }
+} GROUP BY ?role
+
+B2. Find a person's node by name (to use these queries for someone else)
+
+PREFIX schema: <https://schema.org/>
+SELECT ?person ?name (COUNT(?paper) AS ?papers) WHERE {
+  ?person a schema:Person ; schema:name ?name .
+  FILTER(CONTAINS(LCASE(STR(?name)), "trautmann"))
+  OPTIONAL { ?paper schema:author ?person }
+} GROUP BY ?person ?name ORDER BY DESC(?papers)
+
+
+--------------------------------------------------------------------------
+A3. Same person twice on a paper that has Heike Trautmann as author
+--------------------------------------------------------------------------
+Finds two different person nodes on one paper with the same surname and the
+same first initial. One row per duplicated pair.
+Result: 259 pairs on 57 papers. 253 are editors listed twice; 6 are authors split
+        into two nodes, e.g. on paper 46302 "Heins, J" + "Heins, Jonathan" and
+        "Rook, J" + "Rook, Jeroen".
+
+PREFIX schema: <https://schema.org/>
+SELECT ?paper (SAMPLE(?title) AS ?aTitle) ?role ?p1 (SAMPLE(?n1) AS ?name1) ?p2 (SAMPLE(?n2) AS ?name2) WHERE {
+  ?paper schema:author <http://upbkg.data.dice-research.org/orcid/0000-0002-9788-8282> .
+  OPTIONAL { ?paper schema:name ?title }
+  VALUES ?role { schema:author schema:editor }
+  ?paper ?role ?p1, ?p2 . FILTER(STR(?p1) < STR(?p2))
+  ?p1 schema:name ?n1 . ?p2 schema:name ?n2 .
+  BIND(LCASE(STRBEFORE(STR(?n1), ",")) AS ?l1) BIND(LCASE(STRBEFORE(STR(?n2), ",")) AS ?l2)
+  BIND(LCASE(SUBSTR(REPLACE(STRAFTER(STR(?n1), ","), "^\\s+", ""), 1, 1)) AS ?i1)
+  BIND(LCASE(SUBSTR(REPLACE(STRAFTER(STR(?n2), ","), "^\\s+", ""), 1, 1)) AS ?i2)
+  FILTER(?l1 != "" && ?l1 = ?l2 && ?i1 = ?i2)
+} GROUP BY ?paper ?role ?p1 ?p2 ORDER BY ?paper
+
+
+==========================================================================
+PART B · ERRORS ACROSS THE WHOLE KG (the 9 queries)
+==========================================================================
+To count instead of list, replace the first SELECT line with
+  SELECT (COUNT(DISTINCT ?paper) AS ?n)
+(use ?bib in query 8, ?person in query 5).
+
+--------------------------------------------------------------------------
+1. Invalid ISSN (wrong check digit or length)                 2,109 papers
+--------------------------------------------------------------------------
+Example: ris/46420  ISSN:54087700
+
+PREFIX schema: <https://schema.org/>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+SELECT ?paper ?id WHERE {
+  ?paper schema:identifier ?id .
+  FILTER(STRSTARTS(STR(?id), "ISSN:"))
+  BIND(REPLACE(UCASE(STRAFTER(STR(?id), "ISSN:")), "[^0-9X]", "") AS ?s)
+  BIND(xsd:integer(SUBSTR(?s,1,1))*8 + xsd:integer(SUBSTR(?s,2,1))*7 + xsd:integer(SUBSTR(?s,3,1))*6
+     + xsd:integer(SUBSTR(?s,4,1))*5 + xsd:integer(SUBSTR(?s,5,1))*4 + xsd:integer(SUBSTR(?s,6,1))*3
+     + xsd:integer(SUBSTR(?s,7,1))*2 AS ?sum)
+  BIND(xsd:integer(?sum - 11 * FLOOR(?sum / 11)) AS ?r)
+  BIND(IF(?r = 0, "0", IF(?r = 1, "X", STR(11 - ?r))) AS ?expected)
+  FILTER(STRLEN(?s) != 8 || !BOUND(?expected) || SUBSTR(?s, 8, 1) != ?expected)
+}
+
+--------------------------------------------------------------------------
+2. ISSN cut out of the paper's own ISBN                       2,239 papers
+--------------------------------------------------------------------------
+Example: ISBN 9783877073001 -> ISSN 87707300
+
+PREFIX schema: <https://schema.org/>
+SELECT ?paper ?issn ?isbn WHERE {
+  ?paper schema:identifier ?i ; schema:isbn ?isbn .
+  FILTER(STRSTARTS(STR(?i), "ISSN:"))
+  BIND(STRAFTER(STR(?i), "ISSN:") AS ?issn)
+  FILTER(CONTAINS(REPLACE(STR(?isbn), "-", ""), REPLACE(?issn, "-", "")))
+}
+
+Variant 2b: ISSN starting with an ISBN prefix (978/979)            751 papers
+
+PREFIX schema: <https://schema.org/>
+SELECT ?paper ?i WHERE {
+  ?paper schema:identifier ?i . FILTER(REGEX(STR(?i), "^ISSN:97[89]"))
+}
+
+--------------------------------------------------------------------------
+3. Conference paper typed as "other" (judged by venue name)   5,975 papers
+--------------------------------------------------------------------------
+"Sonstiger Publikationstyp" = other publication type. The KG has no conference type.
+
+PREFIX schema: <https://schema.org/>
+PREFIX upbv:   <http://upbkg.data.dice-research.org/vocab/>
+SELECT ?paper ?venue WHERE {
+  ?paper upbv:publicationType ?t ; schema:isPartOf/schema:name ?venue .
+  FILTER(STR(?t) = "Sonstiger Publikationstyp")
+  FILTER(REGEX(?venue, "proceedings|conference|congress|symposium|workshop", "i"))
+}
+
+--------------------------------------------------------------------------
+4. Implausible affiliation (hospital, council, company)    506 person-org rows
+--------------------------------------------------------------------------
+Example: Naujoks -> "Kreiskrankenhaus Gummersbach".
+Check by hand: medical co-authors at real hospitals also match.
+
+PREFIX schema: <https://schema.org/>
+SELECT ?person ?name ?org WHERE {
+  ?person schema:affiliation/schema:name ?org .
+  OPTIONAL { ?person schema:name ?name }
+  FILTER(REGEX(?org, "krankenhaus|klinik|hospital|council|gmbh|ltd", "i"))
+}
+
+--------------------------------------------------------------------------
+5. One person node with several ORCIDs (people merged)         207 persons
+--------------------------------------------------------------------------
+Example: "Wagner, Tobias" (2 ORCIDs), "Awais, Muhammad" (3)
+
+PREFIX schema: <https://schema.org/>
+SELECT ?person (SAMPLE(?name) AS ?aName) (COUNT(DISTINCT ?orcid) AS ?orcids) WHERE {
+  ?person a schema:Person ; schema:sameAs ?orcid .
+  FILTER(CONTAINS(STR(?orcid), "orcid.org/"))
+  OPTIONAL { ?person schema:name ?name }
+} GROUP BY ?person HAVING (COUNT(DISTINCT ?orcid) > 1)
+
+--------------------------------------------------------------------------
+6. Same person twice on one paper (surname + first initial)   5,902 papers
+--------------------------------------------------------------------------
+Editors twice: 5,498 papers. Authors split: 492 papers ("Köhler, D." + "Köhler, Daniel").
+
+PREFIX schema: <https://schema.org/>
+SELECT ?paper ?role ?n1 ?n2 WHERE {
+  VALUES ?role { schema:author schema:editor }
+  ?paper ?role ?p1, ?p2 . FILTER(STR(?p1) < STR(?p2))
+  ?p1 schema:name ?n1 . ?p2 schema:name ?n2 .
+  BIND(LCASE(STRBEFORE(STR(?n1), ",")) AS ?l1) BIND(LCASE(STRBEFORE(STR(?n2), ",")) AS ?l2)
+  BIND(LCASE(SUBSTR(REPLACE(STRAFTER(STR(?n1), ","), "^\\s+", ""), 1, 1)) AS ?i1)
+  BIND(LCASE(SUBSTR(REPLACE(STRAFTER(STR(?n2), ","), "^\\s+", ""), 1, 1)) AS ?i2)
+  FILTER(?l1 != "" && ?l1 = ?l2 && ?i1 = ?i2)
+}
+
+--------------------------------------------------------------------------
+7. Same DOI stored twice in different letter case              1,908 papers
+--------------------------------------------------------------------------
+Example: DOI:10.1109/P2P.2014.6934300 and DOI:10.1109/p2p.2014.6934300
+
+PREFIX schema: <https://schema.org/>
+SELECT ?paper ?d1 ?d2 WHERE {
+  ?paper schema:identifier ?d1, ?d2 .
+  FILTER(STRSTARTS(STR(?d1), "DOI:") && STR(?d1) < STR(?d2) && LCASE(STR(?d1)) = LCASE(STR(?d2)))
+}
+
+--------------------------------------------------------------------------
+8. Duplicate paper node: a bib/ node copying a RIS paper  3,986 bib nodes
+--------------------------------------------------------------------------
+Out of 7,869 bib/ nodes in total. Example: bib/Mehnen_Trautmann_2006 = ris/46422
+
+PREFIX schema: <https://schema.org/>
+SELECT ?bib ?ris ?t1 WHERE {
+  ?bib schema:name ?t1 ; schema:author ?a .
+  FILTER(CONTAINS(STR(?bib), "/publication/ris/bib/"))
+  ?ris schema:name ?t2 ; schema:author ?a .
+  FILTER(?ris != ?bib && !CONTAINS(STR(?ris), "/bib/"))
+  FILTER(LCASE(REPLACE(STR(?t1), "[^A-Za-z0-9]", "")) = LCASE(REPLACE(STR(?t2), "[^A-Za-z0-9]", "")))
+}
+
+--------------------------------------------------------------------------
+9. ISSN used by journal articles AND other paper types           326 ISSNs
+--------------------------------------------------------------------------
+Check by hand: top hits are book series shared legitimately (LNCS 0302-9743,
+1611-3349) or ISBN prefixes stored as ISSN (97814503...). Also finds 1941-0026
+(the journal IEEE TEVC) on IEEE CEC conference papers.
+
+PREFIX schema: <https://schema.org/>
+PREFIX upbv:   <http://upbkg.data.dice-research.org/vocab/>
+SELECT ?issn (COUNT(DISTINCT ?other) AS ?nonJournalPapers) WHERE {
+  ?j upbv:publicationType ?tj ; schema:identifier ?issn .
+  FILTER(STR(?tj) = "Journalartikel" && STRSTARTS(STR(?issn), "ISSN:"))
+  ?other upbv:publicationType ?to ; schema:identifier ?issn .
+  FILTER(STR(?to) != "Journalartikel")
+} GROUP BY ?issn ORDER BY DESC(?nonJournalPapers)
+
+
+==========================================================================
+WHAT THESE QUERIES CANNOT FIND
+==========================================================================
+Wrong affiliations for older papers (e.g. Trautmann shown at Paderborn on her
+2006–2009 TU Dortmund papers). The KG stores one affiliation list per person, so
+there is nothing inside the KG to compare against. This needs an outside source:
+the affiliation printed on the paper (publisher page, Crossref, OpenAlex) or the
+person's ORCID employment dates. The ris-kg-audit tool in this repo does that.

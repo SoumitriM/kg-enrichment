@@ -1,0 +1,116 @@
+# SPARQL queries that spot metadata errors in the UPB knowledge graph.
+# Endpoint: http://upbkg.data.dice-research.org/sparql (UPB network or VPN only)
+# Tested 2026-10-22. Counts are distinct papers (or nodes) out of 35,182 papers in the KG.
+# To count instead of list: replace the SELECT line with  SELECT (COUNT(DISTINCT ?paper) AS ?n)
+
+PREFIX schema: <https://schema.org/>
+PREFIX upbv:   <http://upbkg.data.dice-research.org/vocab/>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+
+# ---------------------------------------------------------------------------
+# 1. Invalid ISSN (wrong check digit or wrong length)                2,109 papers
+#    e.g. ris/46420  ISSN:54087700
+SELECT ?paper ?id WHERE {
+  ?paper schema:identifier ?id .
+  FILTER(STRSTARTS(STR(?id), "ISSN:"))
+  BIND(REPLACE(UCASE(STRAFTER(STR(?id), "ISSN:")), "[^0-9X]", "") AS ?s)
+  BIND(xsd:integer(SUBSTR(?s,1,1))*8 + xsd:integer(SUBSTR(?s,2,1))*7 + xsd:integer(SUBSTR(?s,3,1))*6
+     + xsd:integer(SUBSTR(?s,4,1))*5 + xsd:integer(SUBSTR(?s,5,1))*4 + xsd:integer(SUBSTR(?s,6,1))*3
+     + xsd:integer(SUBSTR(?s,7,1))*2 AS ?sum)
+  BIND(xsd:integer(?sum - 11 * FLOOR(?sum / 11)) AS ?r)
+  BIND(IF(?r = 0, "0", IF(?r = 1, "X", STR(11 - ?r))) AS ?expected)
+  FILTER(STRLEN(?s) != 8 || !BOUND(?expected) || SUBSTR(?s, 8, 1) != ?expected)
+}
+
+# ---------------------------------------------------------------------------
+# 2. ISSN that is a piece of the paper's own ISBN                    2,239 papers
+#    e.g. ISBN 9783877073001 -> ISSN 87707300
+SELECT ?paper ?issn ?isbn WHERE {
+  ?paper schema:identifier ?i ; schema:isbn ?isbn .
+  FILTER(STRSTARTS(STR(?i), "ISSN:"))
+  BIND(STRAFTER(STR(?i), "ISSN:") AS ?issn)
+  FILTER(CONTAINS(REPLACE(STR(?isbn), "-", ""), REPLACE(?issn, "-", "")))
+}
+
+# 2b. ISSN that starts with an ISBN prefix (978/979)                    751 papers
+SELECT ?paper ?i WHERE {
+  ?paper schema:identifier ?i . FILTER(REGEX(STR(?i), "^ISSN:97[89]"))
+}
+
+# ---------------------------------------------------------------------------
+# 3. Conference papers typed as "other" (by venue name)              5,975 papers
+SELECT ?paper ?venue WHERE {
+  ?paper upbv:publicationType ?t ; schema:isPartOf/schema:name ?venue .
+  FILTER(STR(?t) = "Sonstiger Publikationstyp")
+  FILTER(REGEX(?venue, "proceedings|conference|congress|symposium|workshop", "i"))
+}
+
+# ---------------------------------------------------------------------------
+# 4. Implausible affiliations (hospital, council, company)       506 person-org rows
+#    Noisy: medical co-authors at real hospitals also match. Review by hand.
+#    e.g. Naujoks -> "Kreiskrankenhaus Gummersbach"
+SELECT ?person ?name ?org WHERE {
+  ?person schema:affiliation/schema:name ?org .
+  OPTIONAL { ?person schema:name ?name }
+  FILTER(REGEX(?org, "krankenhaus|klinik|hospital|council|gmbh|ltd", "i"))
+}
+
+# ---------------------------------------------------------------------------
+# 5. One person node with several ORCIDs (people merged)               207 persons
+SELECT ?person (SAMPLE(?name) AS ?aName) (COUNT(DISTINCT ?orcid) AS ?orcids) WHERE {
+  ?person a schema:Person ; schema:sameAs ?orcid .
+  FILTER(CONTAINS(STR(?orcid), "orcid.org/"))
+  OPTIONAL { ?person schema:name ?name }
+} GROUP BY ?person HAVING (COUNT(DISTINCT ?orcid) > 1)
+
+# ---------------------------------------------------------------------------
+# 6. Same person twice on one paper (same surname + first initial)   5,902 papers
+#    editors: 5,498 papers · authors: 492 papers (e.g. "Köhler, D." + "Köhler, Daniel")
+SELECT ?paper ?role ?n1 ?n2 WHERE {
+  VALUES ?role { schema:author schema:editor }
+  ?paper ?role ?p1, ?p2 . FILTER(STR(?p1) < STR(?p2))
+  ?p1 schema:name ?n1 . ?p2 schema:name ?n2 .
+  BIND(LCASE(STRBEFORE(STR(?n1), ",")) AS ?l1) BIND(LCASE(STRBEFORE(STR(?n2), ",")) AS ?l2)
+  BIND(LCASE(SUBSTR(REPLACE(STRAFTER(STR(?n1), ","), "^\\s+", ""), 1, 1)) AS ?i1)
+  BIND(LCASE(SUBSTR(REPLACE(STRAFTER(STR(?n2), ","), "^\\s+", ""), 1, 1)) AS ?i2)
+  FILTER(?l1 != "" && ?l1 = ?l2 && ?i1 = ?i2)
+}
+
+# ---------------------------------------------------------------------------
+# 7. Same DOI stored twice in different letter case                 1,908 papers
+SELECT ?paper ?d1 ?d2 WHERE {
+  ?paper schema:identifier ?d1, ?d2 .
+  FILTER(STRSTARTS(STR(?d1), "DOI:") && STR(?d1) < STR(?d2) && LCASE(STR(?d1)) = LCASE(STR(?d2)))
+}
+
+# ---------------------------------------------------------------------------
+# 8. Duplicate paper nodes: a bib/ node that copies a RIS paper     3,986 bib nodes
+#    (of 7,869 bib/ nodes in total)
+SELECT ?bib ?ris ?t1 WHERE {
+  ?bib schema:name ?t1 ; schema:author ?a .
+  FILTER(CONTAINS(STR(?bib), "/publication/ris/bib/"))
+  ?ris schema:name ?t2 ; schema:author ?a .
+  FILTER(?ris != ?bib && !CONTAINS(STR(?ris), "/bib/"))
+  FILTER(LCASE(REPLACE(STR(?t1), "[^A-Za-z0-9]", "")) = LCASE(REPLACE(STR(?t2), "[^A-Za-z0-9]", "")))
+}
+
+# ---------------------------------------------------------------------------
+# 9. ISSNs used by journal articles AND other paper types              326 ISSNs
+#    Top hits are book series (LNCS 0302-9743, 1611-3349) or ISBN prefixes
+#    (97814503...); check by hand. Also catches 1941-0026 (IEEE TEVC) on CEC papers.
+SELECT ?issn (COUNT(DISTINCT ?other) AS ?nonJournalPapers) WHERE {
+  ?j upbv:publicationType ?tj ; schema:identifier ?issn .
+  FILTER(STR(?tj) = "Journalartikel" && STRSTARTS(STR(?issn), "ISSN:"))
+  ?other upbv:publicationType ?to ; schema:identifier ?issn .
+  FILTER(STR(?to) != "Journalartikel")
+} GROUP BY ?issn ORDER BY DESC(?nonJournalPapers)
+
+# ---------------------------------------------------------------------------
+# 10. A person's papers next to their (person-level) affiliations
+#     Cannot detect the error by itself: the KG has no per-paper affiliation.
+#     Compare the years with the person's ORCID employment dates, or use ris-kg-audit.
+SELECT ?year ?paper ?org WHERE {
+  ?paper schema:author <http://upbkg.data.dice-research.org/orcid/0000-0002-9788-8282> ;
+         schema:datePublished ?year .
+  <http://upbkg.data.dice-research.org/orcid/0000-0002-9788-8282> schema:affiliation/schema:name ?org .
+} ORDER BY ?year

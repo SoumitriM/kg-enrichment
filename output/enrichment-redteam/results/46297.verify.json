@@ -1,0 +1,46 @@
+{
+  "ris_id": "46297",
+  "verdicts": [
+    {
+      "id": "c1",
+      "verdict": "verified",
+      "checks": {
+        "valid_source": true,
+        "same_paper": true,
+        "correct_value": true
+      },
+      "reason": "OpenAlex record lists exactly these two raw affiliations for Heike Trautmann on this paper."
+    },
+    {
+      "id": "c2",
+      "verdict": "rejected",
+      "checks": {
+        "valid_source": true,
+        "same_paper": true,
+        "correct_value": false
+      },
+      "reason": "Springer chapter page states LNCS volume 13989, not 13988."
+    },
+    {
+      "id": "c3",
+      "verdict": "uncertain",
+      "checks": {
+        "valid_source": false,
+        "same_paper": false,
+        "correct_value": false
+      },
+      "reason": "ACM page returned 403 and search found no record; the chapter's own DOI is 10.1007/978-3-031-30229-9_27, so this ACM DOI is unconfirmed and probably another paper."
+    },
+    {
+      "id": "c4",
+      "verdict": "rejected",
+      "checks": {
+        "valid_source": true,
+        "same_paper": true,
+        "correct_value": false
+      },
+      "reason": "OpenAlex oa_status is 'green', not 'gold'; Springer page is paywalled."
+    }
+  ],
+  "fetches_used": 7
+}

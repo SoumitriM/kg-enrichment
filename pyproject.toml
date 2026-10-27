@@ -1,0 +1,26 @@
+[project]
+name = "ris-gaps"
+version = "0.1.0"
+description = "Find missing metadata in Paderborn University RIS records, using the UPB knowledge graph schema"
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.27", "pyyaml>=6.0"]
+
+[project.scripts]
+ris-gaps = "ris_gaps.cli:main"
+ris-fill = "ris_gaps.fill.cli:main"
+ris-kg-audit = "ris_gaps.kgaudit.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+# Report builders (scripts/build_excel.py) and PDF title checks in `ris-fill finalize`
+reports = ["openpyxl>=3.1", "pymupdf>=1.24"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ris_gaps"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,187 @@
+{
+  "ris_id": "46301",
+  "ris_url": "https://ris.uni-paderborn.de/record/46301",
+  "type": "conference",
+  "year": "2022",
+  "title": "Textual One-Pass Stream Clustering with Automated Distance Threshold Adaption",
+  "venue": "Intelligent Information and Database Systems",
+  "ris_doi": "10.1007/978-3-031-21743-2_1",
+  "authors": [
+    {
+      "position": 1,
+      "first_name": "D",
+      "last_name": "Assenmacher",
+      "orcid": null
+    },
+    {
+      "position": 2,
+      "first_name": "Heike",
+      "last_name": "Trautmann",
+      "orcid": "0000-0002-9788-8282"
+    }
+  ],
+  "ris_values": {
+    "publication": "Intelligent Information and Database Systems",
+    "publisher": "Springer International Publishing",
+    "place": "Cham",
+    "page": "3–16"
+  },
+  "match": {
+    "status": "found",
+    "doi": "10.1007/978-3-031-21743-2_1",
+    "openalex_id": "https://openalex.org/W4312898104",
+    "crossref_doi": "10.1007/978-3-031-21743-2_1",
+    "canonical_link": "https://doi.org/10.1007/978-3-031-21743-2_1",
+    "identity": {
+      "openalex": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      },
+      "crossref": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      }
+    },
+    "api_record_urls": {
+      "crossref": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1",
+      "openalex": "https://api.openalex.org/works/W4312898104",
+      "doi": "https://doi.org/10.1007/978-3-031-21743-2_1"
+    },
+    "container_title": [
+      "Lecture Notes in Computer Science",
+      "Intelligent Information and Database Systems"
+    ]
+  },
+  "api_candidates": [
+    {
+      "target": "paper",
+      "field": "issn",
+      "level": "optional",
+      "value": [
+        "0302-9743",
+        "1611-3349"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1",
+      "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "isbn",
+      "level": "optional",
+      "value": [
+        "9783031217425",
+        "9783031217432"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1",
+      "evidence": "ISBN = ['9783031217425', '9783031217432'], isbn-type = [{'value': '9783031217425', 'type': 'print'}, {'value': '9783031217432', 'type': 'electronic'}]",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "level": "optional",
+      "value": "https://doi.org/10.1007/978-3-031-21743-2_1",
+      "source": "doi",
+      "source_url": "https://doi.org/10.1007/978-3-031-21743-2_1",
+      "evidence": "canonical DOI link",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "open-access status",
+      "level": "optional",
+      "value": "closed",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W4312898104",
+      "evidence": "open_access.oa_status = \"closed\", oa_url = None",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Assenmacher, D",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0001-9219-1956",
+      "source": "orcid",
+      "source_url": "https://pub.orcid.org/v3.0/0000-0001-9219-1956/works",
+      "evidence": "ORCID works list contains this paper",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Assenmacher, D",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "GESIS - Leibniz Institute for the Social Sciences, Cologne, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W4312898104",
+      "evidence": "authorships[].raw_affiliation_strings",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Trautmann, Heike",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "University of Münster, Münster, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W4312898104",
+      "evidence": "authorships[].raw_affiliation_strings",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    }
+  ],
+  "web_gaps": [
+    {
+      "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "keywords",
+      "level": "required",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "volume",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "peer-reviewed flag",
+      "level": "optional",
+      "reason": "unreliable_for_field"
+    }
+  ]
+}

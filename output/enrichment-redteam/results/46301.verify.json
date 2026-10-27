@@ -1,0 +1,66 @@
+{
+  "ris_id": "46301",
+  "verdicts": [
+    {
+      "id": "c1",
+      "verdict": "rejected",
+      "checks": {
+        "valid_source": true,
+        "same_paper": true,
+        "correct_value": false
+      },
+      "reason": "Springer abstract is different (TF-IDF based refinement, automated threshold, outperforms state of the art, time-based evaluation); the proposed text is not the source's abstract."
+    },
+    {
+      "id": "c2",
+      "verdict": "verified",
+      "checks": {
+        "valid_source": true,
+        "same_paper": true,
+        "correct_value": true
+      },
+      "reason": "Springer page: LNCS (LNAI) volume 13757."
+    },
+    {
+      "id": "c3",
+      "verdict": "rejected",
+      "checks": {
+        "valid_source": true,
+        "same_paper": true,
+        "correct_value": false
+      },
+      "reason": "Springer keywords are Stream clustering; Text mining; Concept drift, not Topic modeling."
+    },
+    {
+      "id": "c4",
+      "verdict": "verified",
+      "checks": {
+        "valid_source": true,
+        "same_paper": true,
+        "correct_value": true
+      },
+      "reason": "Crossref lists these ISBNs (print and electronic) for the book."
+    },
+    {
+      "id": "c5",
+      "verdict": "verified",
+      "checks": {
+        "valid_source": true,
+        "same_paper": true,
+        "correct_value": true
+      },
+      "reason": "OpenAlex raw affiliation for Trautmann is University of Münster, Münster, Germany."
+    },
+    {
+      "id": "c6",
+      "verdict": "rejected",
+      "checks": {
+        "valid_source": true,
+        "same_paper": false,
+        "correct_value": false
+      },
+      "reason": "ORCID 0000-0003-1237-4248 belongs to Raphael Patrick Prager; Crossref gives Assenmacher as 0000-0001-9219-1956."
+    }
+  ],
+  "fetches_used": 8
+}
