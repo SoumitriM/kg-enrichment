@@ -280,7 +280,7 @@ def _api_author(match: dict, ris_author: dict, position: int) -> tuple[dict | No
 # ---------------------------------------------------------------- work file
 
 def build_work(api: ApiClient, report_rec: dict, raw: dict, contact: str | None,
-               include_authors: bool = True, verify_all: bool = False) -> dict:
+               include_authors: bool = True, verify_all: bool = False, required_only: bool = False) -> dict:
     match = match_paper(api, raw)
     urls = _source_urls(match, contact)
     doi_exists = lambda d: bool((api.get_json(f"https://doi.org/api/handles/{d}") or {}).get("responseCode") == 1)
@@ -392,7 +392,9 @@ def build_work(api: ApiClient, report_rec: dict, raw: dict, contact: str | None,
             "container_title": cr.get("container-title"),
         },
         "api_candidates": api_candidates,
-        "web_gaps": web_gaps,
+        "web_gaps": [g for g in web_gaps if not (required_only and g["level"] == "optional")],
+        # Optional fields the APIs could not fill, left out of the web search by --required-only.
+        "not_searched": [g for g in web_gaps if required_only and g["level"] == "optional"],
     }
 
 

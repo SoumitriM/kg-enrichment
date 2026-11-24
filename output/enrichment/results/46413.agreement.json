@@ -1,0 +1,507 @@
+{
+  "ris_id": "46413",
+  "decisions": {
+    "publisher": {
+      "status": "review_single_source",
+      "value": "IEEE",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966",
+          "evidence": "publisher = \"IEEE\""
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "publisher",
+      "author_position": null,
+      "author_name": null,
+      "level": "required"
+    },
+    "full-text / landing-page url": {
+      "status": "verified_agreement",
+      "value": "https://doi.org/10.1109/cec.2009.4982966",
+      "families": [
+        "crossref",
+        "openalex",
+        "ris"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/cec.2009.4982966",
+          "source_url": "https://doi.org/10.1109/cec.2009.4982966",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1109/cec.2009.4982966",
+          "source_url": "https://api.openalex.org/works/W1987870315",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1109/cec.2009.4982966\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/cec.2009.4982966",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "open-access status": {
+      "status": "review_single_source",
+      "value": "closed",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W1987870315",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "open-access status",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-8969-4795",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8969-4795",
+          "source_url": "https://api.openalex.org/works/W1987870315",
+          "evidence": "openalex author ORCID 0000-0002-8969-4795"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8969-4795",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8969-4795/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "orcid",
+      "author_position": 1,
+      "author_name": "Naujoks, Boris",
+      "level": "author"
+    },
+    "author1:affiliation at time of publication": {
+      "status": "review_single_source",
+      "value": [
+        "Faculty of Computer Science, Technical University Dortmund, Germany",
+        "Faculty of Computer Science, TU Dortmund University (Germany)"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Computer Science, Technical University Dortmund, Germany",
+            "Faculty of Computer Science, TU Dortmund University (Germany)"
+          ],
+          "source_url": "https://api.openalex.org/works/W1987870315",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "affiliation at time of publication",
+      "author_position": 1,
+      "author_name": "Naujoks, Boris",
+      "level": "author"
+    },
+    "author2:affiliation at time of publication": {
+      "status": "review_single_source",
+      "value": [
+        "Faculty of Computer Science, Technical University Dortmund, Germany",
+        "Faculty of Statistics, TU Dortmund University, Germany"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Computer Science, Technical University Dortmund, Germany",
+            "Faculty of Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1987870315",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "affiliation at time of publication",
+      "author_position": 2,
+      "author_name": "Trautmann, Heike",
+      "level": "author"
+    },
+    "keywords": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "keywords",
+      "author_position": null,
+      "author_name": null,
+      "level": "required"
+    },
+    "editors": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "editors",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "isbn": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "isbn",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "volume": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "volume",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "publisher place": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "publisher place",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "peer-reviewed flag": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "peer-reviewed flag",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Online convergence detection for multiobjective aerodynamic applications",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Online convergence detection for multiobjective aerodynamic applications",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Online convergence detection for multiobjective aerodynamic applications",
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2009",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2009,
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2009,
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Naujoks",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Naujoks",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Naujoks",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1109/CEC.2009.4982966",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/cec.2009.4982966",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/cec.2009.4982966",
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "2009 IEEE Congress on Evolutionary Computation",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2009 IEEE Congress on Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "IEEE Congress on Evolutionary Computation (CEC)",
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "review_missing",
+      "value": [
+        "1941-0026"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "332",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "332",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "332",
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "339",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "339",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "339",
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_single_source",
+      "value": "Industry applications of multiobjective optimization problems mostly are characterized by the demand for high quality solutions on the one hand. On the other hand an optimization result is desired which at any rate meets the time constraints for the evolutionary multiobjective algorithms (EMOA). The handling of this trade-off is a frequently discussed issue in multiobjective evolutionary optimization.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Industry applications of multiobjective optimization problems mostly are characterized by the demand for high quality solutions on the one hand. On the other hand an optimization result is desired which at any rate meets the time constraints for the evolutionary multiobjective algorithms (EMOA). The handling of this trade-off is a frequently discussed issue in multiobjective evolutionary optimization.",
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Naujoks, Boris",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Boris Naujoks",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Boris Naujoks",
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W1987870315"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

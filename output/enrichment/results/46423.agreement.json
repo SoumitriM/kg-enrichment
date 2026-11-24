@@ -1,0 +1,503 @@
+{
+  "ris_id": "46423",
+  "decisions": {
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0026-1335",
+        "1435-926X"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0026-1335",
+            "1435-926X"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0",
+          "evidence": "ISSN = ['0026-1335', '1435-926X'], issn-type = [{'value': '0026-1335', 'type': 'print'}, {'value': '1435-926X', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0026-1335",
+            "1435-926X"
+          ],
+          "source_url": "https://api.openalex.org/works/W2011305251",
+          "evidence": "primary_location.source.issn = ['0026-1335', '1435-926X']"
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "issn",
+      "author_position": null,
+      "author_name": null,
+      "level": "required"
+    },
+    "publisher": {
+      "status": "review_single_source",
+      "value": "Springer Science and Business Media LLC",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0",
+          "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "publisher",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "full-text / landing-page url": {
+      "status": "verified_agreement",
+      "value": "https://doi.org/10.1007/s00184-005-0012-0",
+      "families": [
+        "crossref",
+        "openalex",
+        "ris"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s00184-005-0012-0",
+          "source_url": "https://doi.org/10.1007/s00184-005-0012-0",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s00184-005-0012-0",
+          "source_url": "https://api.openalex.org/works/W2011305251",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s00184-005-0012-0\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/s00184-005-0012-0",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "open-access status": {
+      "status": "review_single_source",
+      "value": "closed",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2011305251",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "open-access status",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "author1:affiliation at time of publication": {
+      "status": "review_single_source",
+      "value": [
+        "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
+        "University of Dortmund"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
+            "University of Dortmund"
+          ],
+          "source_url": "https://api.openalex.org/works/W2011305251",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "affiliation at time of publication",
+      "author_position": 1,
+      "author_name": "Trautmann, Heike",
+      "level": "author"
+    },
+    "author2:affiliation at time of publication": {
+      "status": "review_single_source",
+      "value": [
+        "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
+        "University of Dortmund"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
+            "University of Dortmund"
+          ],
+          "source_url": "https://api.openalex.org/works/W2011305251",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "affiliation at time of publication",
+      "author_position": 2,
+      "author_name": "Weihs, C",
+      "level": "author"
+    },
+    "keywords": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "keywords",
+      "author_position": null,
+      "author_name": null,
+      "level": "required"
+    },
+    "author2:orcid": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "author",
+      "field": "orcid",
+      "author_position": 2,
+      "author_name": "Weihs, C",
+      "level": "author"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "On the Distribution of the Desirability Index using Harrington’s Desirability Function",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "On the distribution of the desirability index using Harrington’s desirability function",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "On the distribution of the desirability index using Harrington’s desirability function",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2006",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": 2005,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+          ]
+        },
+        {
+          "value": 2005,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2011305251"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Trautmann",
+        "Weihs"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Trautmann",
+            "Weihs"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Trautmann",
+            "Weihs"
+          ],
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/s00184-005-0012-0",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s00184-005-0012-0",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s00184-005-0012-0",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Metrika",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Metrika"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Metrika",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 63,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "63",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "63",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "2",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "2",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "207",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "207",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "207",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "213",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "213",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "213",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_missing",
+      "value": "The concept of desirability is a means for complexity reduction of multivariate quality optimization. This paper provides a theoretical breakthrough regarding desirability indices, which application fields were formerly limited primarily by the lack of its distribution. Focussed are the distributions of Harrington’s desirability functions and different types of the desirability index.",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Weihs, C",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Claus Weihs",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Claus Weihs",
+          "source_url": "https://api.openalex.org/works/W2011305251"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

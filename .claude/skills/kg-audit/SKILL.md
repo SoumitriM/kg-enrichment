@@ -62,6 +62,9 @@ uv run ris-kg-audit report
 uv run --group reports python scripts/build_excel.py
 ```
 
+The KG sheets compare the KG with the hand-checked workflow values, so a paper needs `/fill-gaps` too. KG values
+with no workflow value show as "not compared".
+
 ## 6. Tell the user
 
 Confirmed errors by type, values missing in the KG that were found, claims rejected or left uncertain,

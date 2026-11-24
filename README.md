@@ -63,7 +63,7 @@ KG data model: [docs/schema/](docs/schema/).
 
 | Run in Claude Code | What it does |
 |---|---|
-| `/fill-gaps 46297 46298 …` or `/fill-gaps --limit 5` | Fill missing RIS metadata: free databases (Crossref, OpenAlex, ORCID) → `metadata-researcher` agent → `metadata-verifier` agent → 2-source rule → `vor-checker` agent (publisher page / PDF only) → review PDFs → Excel |
+| `/fill-gaps 46297 46298 …` or `/fill-gaps --limit 5`, optional `--required-only` | Fill missing RIS metadata: free databases (Crossref, OpenAlex, ORCID) → `metadata-researcher` agent → `metadata-verifier` agent → 2-source rule → publisher PDF download (UPB VPN) → `vor-checker` agent (PDF / publisher page only) → review list → Excel |
 | `/kg-audit` (options `--orcid`, `--oldest N`) | Check the UPB KG against the published papers: KG (SPARQL, needs UPB VPN) → Crossref/OpenAlex → `kg-audit-researcher` → compare → `kg-audit-verifier` → report → Excel |
 
 The step-by-step recipes are in [.claude/skills/fill-gaps/SKILL.md](.claude/skills/fill-gaps/SKILL.md)
@@ -75,11 +75,12 @@ instructions in [.claude/agents/](.claude/agents/). Run headless with
 
 ```bash
 uv sync --group reports
-uv run ris-fill apis --ids 46297,46298        # databases → output/enrichment/work/
+uv run ris-fill apis --ids 46297,46298        # databases → output/enrichment/work/ (--required-only: web-search required fields only)
 uv run ris-fill check 46297 46298             # after the researcher agent
 uv run ris-fill validate-verify 46297 46298   # after the verifier agent
 uv run ris-fill report
 uv run ris-fill agree 46297 46298             # 2-source rule → tie-break tasks
+uv run --group reports ris-fill fetch-pdfs 46297 46298 # publisher PDFs; on the UPB VPN licensed ones work
 uv run --group reports ris-fill finalize 46297 46298   # after the vor-checker agent
 
 uv run ris-kg-audit extract --oldest 10 && uv run ris-kg-audit apis && uv run ris-kg-audit tasks
@@ -87,13 +88,25 @@ uv run ris-kg-audit claims                    # after the researcher agent
 uv run ris-kg-audit report                    # after the verifier agent
 ```
 
-**Outputs**: `heike-tested-papers.xlsx` (Papers + Authors: original vs corrected, review links),
-`output/enrichment/review_list.csv`, `output/enrichment/review_pdfs/` (not committed: publisher
+**Outputs**: `heike-tested-papers.xlsx` (one row per paper, each key one column. Sheets: KG, KG value plus a corrected column with
+`[source: …]`, red where the KG is missing or different, empty when it agrees; Workflow, value, sources
+`[openalex, crossref, …]` and a check column per key, a link to the paper, pink rows where the KG needed a correction;
+Stats, formulas over the checks; Re-check, a fixed 10% to check twice; Rules.
+Rebuilding keeps what you typed. The workflow results are frozen in
+`output/handcheck/frozen_final_metadata.json`; pass `--refreeze` to replace them),
+`output/enrichment/review_list.csv`, `output/enrichment/review_pdfs/` and `paper-pdfs/` (copy next to the Excel, which links to it: upload the Excel
+and this folder together, e.g. to SharePoint; not committed: publisher
 PDFs), `output/kg-audit/audit_report.csv`, [docs/kg-queries.txt](docs/kg-queries.txt) (SPARQL queries).
 
 **Reports**: `uv run --group reports python scripts/build_excel.py` (Excel);
 `cd scripts/deck && npm install && ./screenshots.sh && node build.js` (slide deck in
-`docs/presentation/`, PDF via LibreOffice).
+`docs/presentation/`, PDF via LibreOffice); `node build_brief.js` for the short brief
+`UPB-KG-and-source-checks` (how the KG gets its data, the plan, the source rule with Excel examples).
+
+**Publisher PDFs and the VPN**: `fetch-pdfs` runs locally, so on the UPB VPN publishers (Springer, IEEE, ACM,
+T&F, Wiley) recognise the university IP. No login is needed; do **not** put UPB credentials in `.env` or any
+file here. Publishers forbid bulk downloads, so it fetches at most 10 PDFs per run, 5 s apart, and only for
+papers with values still to settle. PDFs stay local (`.gitignore`).
 
 **Reproducibility**: the Python steps give the same result from the same inputs and cache.
 Agent steps are language-model runs on live web pages; re-runs can differ, so their outputs

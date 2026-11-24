@@ -75,6 +75,11 @@ def resolve_gaps(work: dict, research: dict | None, verify_input: dict | None, v
             n = not_found.get(k, {})
             e |= {"status": NOT_FOUND, "method": "web_search", "searched": n.get("searched"), "note": n.get("note")}
         entries.append(e)
+    for g in work.get("not_searched") or []:
+        e = {k: g.get(k) for k in ("target", "author_position", "author_name", "field", "level")}
+        e |= {"api_insufficient_reason": g["reason"], "status": NOT_FOUND, "method": None,
+              "note": "optional field, web search skipped (--required-only)"}
+        entries.append(e)
     return entries
 
 

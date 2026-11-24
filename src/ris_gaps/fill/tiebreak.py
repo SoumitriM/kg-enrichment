@@ -33,8 +33,19 @@ def _pdf_text(data: bytes) -> str | None:
         return None
 
 
-def fetch_pdf(url: str | None, title: str) -> tuple[bytes | None, str]:
-    """Download a PDF and check it is this paper. Returns (bytes or None, note)."""
+TRUSTED = ("title found", "identity from the DOI link")
+
+
+def trusted(note: str) -> bool:
+    return any(t in note for t in TRUSTED)
+
+
+def fetch_pdf(url: str | None, title: str, doi_link: bool = False) -> tuple[bytes | None, str]:
+    """Download a PDF and check it is this paper. Returns (bytes or None, note).
+
+    doi_link: the URL was built from the paper's DOI on the publisher's own site. Old scanned PDFs
+    have no text layer to find the title in; for those the DOI link is the identity check.
+    """
     if not url:
         return None, "no PDF URL"
     if blocked_source(url):
@@ -51,6 +62,8 @@ def fetch_pdf(url: str | None, title: str) -> tuple[bytes | None, str]:
     flat = " ".join(text.split())
     if _title_ratio(title, flat[: len(title) + 400]) >= 0.5 or title.lower()[:60] in flat.lower():
         return r.content, "downloaded; title found in the PDF"
+    if doi_link and len(flat) < 800:  # only the download stamp on its first 2 pages: a scanned paper
+        return r.content, "downloaded; scanned PDF without text, identity from the DOI link"
     return None, "PDF does not look like this paper (title not found on its first pages)"
 
 
@@ -62,7 +75,8 @@ def run_finalize(out_dir: Path, raw_records: list[dict], ids: list[str], contact
     review_rows, ledger = [], []
 
     for rid in ids:
-        agreement = json.loads((res / f"{rid}.agreement.json").read_text(encoding="utf-8"))["decisions"]
+        agreed = json.loads((res / f"{rid}.agreement.json").read_text(encoding="utf-8"))
+        agreement = agreed["decisions"]
         task_file = tbdir / f"{rid}.json"
         tb = json.loads(task_file.read_text(encoding="utf-8")) if task_file.exists() else {"tasks": [], "allowed_publisher_hosts": []}
         vor_path = res / f"{rid}.vor.json"
@@ -72,6 +86,9 @@ def run_finalize(out_dir: Path, raw_records: list[dict], ids: list[str], contact
 
         # PDFs are only trusted after download + title check. Cache by URL.
         fetched: dict[str, tuple[bytes | None, str]] = {}
+        local = Path(tb["local_pdf"]) if tb.get("local_pdf") else None
+        if local and local.exists():  # downloaded by `fetch-pdfs` (title already checked)
+            fetched[tb["local_pdf_source"]] = (local.read_bytes(), tb.get("local_pdf_check") or "downloaded; title found in the PDF")
 
         def pdf_ok(url: str | None) -> bool:
             if not url:
@@ -79,9 +96,9 @@ def run_finalize(out_dir: Path, raw_records: list[dict], ids: list[str], contact
             if url not in fetched:
                 fetched[url] = fetch_pdf(url, title)
             data, note = fetched[url]
-            return data is not None and "title found" in note
+            return data is not None and trusted(note)
 
-        pdf_url = vor.get("pdf_url")
+        pdf_url = vor.get("pdf_url") or tb.get("local_pdf_source")
         pdf_ok(pdf_url)
         pdf_bytes, pdf_note = fetched.get(pdf_url, (None, "no PDF URL found by the agent"))
 
@@ -124,7 +141,7 @@ def run_finalize(out_dir: Path, raw_records: list[dict], ids: list[str], contact
         if needs_review:
             if pdf_bytes is None:  # fall back to any PDF the agent used as a source
                 for url, (data, note) in fetched.items():
-                    if data is not None and "title found" in note:
+                    if data is not None and trusted(note):
                         pdf_bytes, pdf_note = data, note
                         break
             if pdf_bytes:
@@ -144,15 +161,22 @@ def run_finalize(out_dir: Path, raw_records: list[dict], ids: list[str], contact
                 "note": d.get("vor_rejected") or d.get("vor_note") or "",
             })
         ledger.append({"ris_id": rid, "landing_url": tb.get("landing_url"), "pdf": str(pdf_file) if pdf_file else None,
-                       "pdf_note": pdf_note, "decisions": final})
+                       "pdf_note": pdf_note, "decisions": final, "ris_checks": agreed.get("ris_checks") or {}})
         counts = {}
         for d in final.values():
             counts[d["status"]] = counts.get(d["status"], 0) + 1
         print(f"{rid}: {counts} · PDF: {pdf_note}")
 
-    (out_dir / "final_metadata.json").write_text(json.dumps(ledger, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
-    with (out_dir / "review_list.csv").open("w", newline="", encoding="utf-8") as fh:
-        w = csv.DictWriter(fh, fieldnames=list(review_rows[0]) if review_rows else ["ris_id"])
+    # Merge with earlier runs: replace only the papers processed now.
+    ledger_path, csv_path = out_dir / "final_metadata.json", out_dir / "review_list.csv"
+    if ledger_path.exists():
+        ledger = [p for p in json.loads(ledger_path.read_text(encoding="utf-8")) if p["ris_id"] not in ids] + ledger
+    if csv_path.exists():
+        with csv_path.open(newline="", encoding="utf-8") as fh:
+            review_rows = [r for r in csv.DictReader(fh) if r.get("ris_id") not in ids] + review_rows
+    ledger_path.write_text(json.dumps(ledger, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+    with csv_path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=list(review_rows[-1]) if review_rows else ["ris_id"])
         w.writeheader()
         w.writerows(review_rows)
     print(f"\n{len(review_rows)} values need human review → {out_dir}/review_list.csv, PDFs in {pdf_dir}")

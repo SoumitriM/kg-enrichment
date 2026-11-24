@@ -1,7 +1,9 @@
-"""Source agreement: a value counts only when 2+ independent source families agree.
+"""Source agreement: a value counts only when 2+ sources agree (user rule, 2026-10-29).
 
-Families (sources that copy each other count once):
-  registry    Crossref, OpenAlex, doi.org, Unpaywall (OpenAlex largely copies Crossref)
+Families (each counts once):
+  crossref    Crossref; doi.org too, which returns Crossref's own record for a Crossref DOI
+  openalex    OpenAlex (it copies many fields from Crossref, but counts on its own)
+  unpaywall   Unpaywall
   vor         version of record: the publisher's landing page or the paper PDF
   orcid       the person's ORCID record (works list contains the paper)
   index       DBLP, DNB, WorldCat, ISSN Portal …
@@ -12,6 +14,9 @@ Families (sources that copy each other count once):
 Without a 2-family majority, a gap goes to a restricted tie-break: only the publisher
 landing page or the paper PDF may be used. If that still gives no majority, the gap is
 marked for human review and the PDF is downloaded for the reviewer.
+
+Values RIS already has are the original: each one is checked against every API that has it, and
+needs 2 sources that confirm it. A disagreeing source or only one source sends it to human review.
 """
 
 from __future__ import annotations
@@ -24,11 +29,11 @@ from typing import Any
 from urllib.parse import urlparse
 
 from ..fill.formats import normalize_doi
-from .apis import (AFFILIATION, URL_FIELD, _api_author, _bare_orcid, _clean_affiliation, _norm, _title_ratio,
+from .apis import (AFFILIATION, PAGE_FIRST, PAGE_LAST, URL_FIELD, _api_author, _bare_orcid, _clean_affiliation, _norm, _title_ratio,
                    match_paper, orcid_lists_paper, paper_values)
 from .http import ApiClient
 
-FAMILY = {"crossref": "registry", "openalex": "registry", "doi": "registry", "unpaywall": "registry",
+FAMILY = {"crossref": "crossref", "openalex": "openalex", "doi": "crossref", "unpaywall": "unpaywall",
           "orcid": "orcid", "publisher": "vor", "paper_pdf": "vor", "index": "index",
           "repository": "repository", "ris": "ris"}
 
@@ -111,6 +116,8 @@ def decide(field: str, candidates: list[dict]) -> dict:
         # "weak" sources (e.g. an ORCID name search) are kept for review but never count as a family
         g["families"] = sorted({c["family"] for c in g["support"] if c["family"] != "weak"})
         g["has_vor"] = "vor" in g["families"]
+        if g["has_vor"]:  # show the value as printed on the paper / publisher page, not an API's wording
+            g["value"] = next(c["value"] for c in g["support"] if c["family"] == "vor")
     groups.sort(key=lambda g: (len(g["families"]), g["has_vor"]), reverse=True)
     best = groups[0]
     strong = [g for g in groups if len(g["families"]) >= 2]
@@ -130,13 +137,16 @@ def gap_key(target: str, field: str, pos: int | None) -> str:
     return f"author{pos}:{field}" if target == "author" else field
 
 
+def _urls(match: dict) -> dict[str, str | None]:
+    oa_id = ((match["openalex"] or {}).get("id") or "").rsplit("/", 1)[-1]
+    return {"crossref": f"https://api.crossref.org/works/{match['doi']}" if match["doi"] else None,
+            "openalex": f"https://api.openalex.org/works/{oa_id}" if oa_id else None,
+            "doi": f"https://doi.org/{match['doi']}" if match["doi"] else None}
+
+
 def api_candidates(api: ApiClient, raw: dict, gap: dict, match: dict) -> list[dict]:
     """Every source's value for one gap, re-derived from the cached API records."""
-    out = []
-    oa_id = ((match["openalex"] or {}).get("id") or "").rsplit("/", 1)[-1]
-    url_of = {"crossref": f"https://api.crossref.org/works/{match['doi']}" if match["doi"] else None,
-              "openalex": f"https://api.openalex.org/works/{oa_id}" if oa_id else None,
-              "doi": f"https://doi.org/{match['doi']}" if match["doi"] else None}
+    out, url_of = [], _urls(match)
     if gap["target"] == "paper":
         for src, (val, ev) in paper_values(gap["field"], match, None).items():
             out.append({"family": FAMILY[src], "source": src, "value": val, "source_url": url_of.get(src), "evidence": ev})
@@ -151,7 +161,7 @@ def api_candidates(api: ApiClient, raw: dict, gap: dict, match: dict) -> list[di
         for src, raw_id in (("crossref", (cr_a or {}).get("ORCID")), ("openalex", ((oa_a or {}).get("author") or {}).get("orcid"))):
             if raw_id:
                 oid = _bare_orcid(raw_id)
-                out.append({"family": "registry", "source": src, "value": oid, "source_url": url_of[src],
+                out.append({"family": FAMILY[src], "source": src, "value": oid, "source_url": url_of[src],
                             "evidence": f"{src} author ORCID {oid}"})
                 seen.add(oid)
         for oid in seen:  # the ORCID record itself is a second, independent family
@@ -163,10 +173,10 @@ def api_candidates(api: ApiClient, raw: dict, gap: dict, match: dict) -> list[di
     affs_oa = [_clean_affiliation(a) for a in (oa_a or {}).get("raw_affiliation_strings") or []]
     affs_cr = [_clean_affiliation(a["name"]) for a in (cr_a or {}).get("affiliation") or [] if a.get("name")]
     if affs_cr:
-        out.append({"family": "registry", "source": "crossref", "value": affs_cr, "source_url": url_of["crossref"],
+        out.append({"family": "crossref", "source": "crossref", "value": affs_cr, "source_url": url_of["crossref"],
                     "evidence": "author[].affiliation[].name"})
     if affs_oa:
-        out.append({"family": "registry", "source": "openalex", "value": affs_oa, "source_url": url_of["openalex"],
+        out.append({"family": "openalex", "source": "openalex", "value": affs_oa, "source_url": url_of["openalex"],
                     "evidence": "authorships[].raw_affiliation_strings"})
     return out
 
@@ -192,6 +202,89 @@ def web_candidates(research: dict | None, verify: dict | None, verify_input: dic
     return out
 
 
+# ------------------------------------------------------------------ checking values RIS already has
+
+RIS_CHECKED = ("title", "year", "authors", "venue (journal / proceedings / book title)", "doi", "issn", "isbn",
+               "volume", "issue", PAGE_FIRST, PAGE_LAST, "publisher", "abstract")
+
+
+def _check_values(field: str, match: dict) -> dict[str, Any]:
+    """{source: value} for one paper field. Title, year, authors and venue are not in paper_values()."""
+    oa, cr = match["openalex"] or {}, match["crossref"] or {}
+    if field == "title":
+        return {"crossref": (cr.get("title") or [None])[0], "openalex": oa.get("title")}
+    if field == "year":
+        parts = ((cr.get("issued") or {}).get("date-parts") or [[None]])[0]
+        return {"crossref": parts[0] if parts else None, "openalex": oa.get("publication_year")}
+    if field == "authors":  # surnames in printed order
+        return {"crossref": [a["family"] for a in cr.get("author") or [] if a.get("family")],
+                "openalex": [((a.get("author") or {}).get("display_name") or "").split()[-1]
+                             for a in oa.get("authorships") or [] if (a.get("author") or {}).get("display_name")]}
+    if field == "venue (journal / proceedings / book title)":
+        src = (oa.get("primary_location") or {}).get("source") or {}
+        # For LNCS-type chapters OpenAlex names the book series, not the proceedings: neither confirms nor contradicts.
+        return {"crossref": cr.get("container-title"),
+                "openalex": src.get("display_name") if src.get("type") != "book series" else None}
+    return {src: val for src, (val, _) in paper_values(field, match, None).items()}
+
+
+def _same_surname(a: str | None, b: str | None) -> bool:
+    na, nb = _norm(a).replace(" ", ""), _norm(b).replace(" ", "")
+    return bool(na and nb) and (na == nb or na.endswith(nb) or nb.endswith(na))
+
+
+def _ris_agrees(field: str, ris_val: Any, api_val: Any) -> bool:
+    if field == "title":
+        return _title_ratio(str(ris_val), str(api_val)) >= 0.95
+    if field == "year":
+        return str(ris_val).strip()[:4] == str(api_val).strip()[:4]
+    if field == "authors":
+        return len(ris_val) == len(api_val) and all(_same_surname(r, a) for r, a in zip(ris_val, api_val))
+    return agrees(field, ris_val, api_val)
+
+
+def _check(field: str, ris_val: Any, api_vals: dict[str, Any], url_of: dict, same=_ris_agrees) -> dict:
+    confirm, differ = [], []
+    for src, val in api_vals.items():
+        if val in (None, "", []):
+            continue
+        c = {"family": FAMILY[src], "source": src, "value": val, "source_url": url_of.get(src)}
+        (confirm if same(field, ris_val, val) else differ).append(c)
+    fams = sorted({c["family"] for c in confirm})
+    status = (REVIEW_DISAGREE if differ else AGREED if len(fams) >= 2 else REVIEW_SINGLE if fams else REVIEW_MISSING)
+    return {"status": status, "value": ris_val, "families": fams, "support": confirm,
+            "alternatives": [{"value": c["value"], "families": [c["family"]], "sources": [c["source_url"]]} for c in differ]}
+
+
+def ris_checks(api: ApiClient, raw: dict, ris_fields: dict[str, Any], match: dict) -> dict[str, dict]:
+    """Check each value RIS already has against every API that has it (RIS is the original)."""
+    url_of, out = _urls(match), {}
+    for field, ris_val in ris_fields.items():
+        if field == "authors":
+            ris_val = [a.get("last_name") for a in raw.get("author") or []]
+        out[field] = _check(field, ris_val, _check_values(field, match), url_of)
+    for pos, a in enumerate(raw.get("author") or [], start=1):
+        cr_a, oa_a = _api_author(match, a, pos)
+        names = {"crossref": " ".join(x for x in ((cr_a or {}).get("given"), (cr_a or {}).get("family")) if x),
+                 "openalex": ((oa_a or {}).get("author") or {}).get("display_name")}
+        # Same surname and same first initial; RIS often has the full first name, APIs the initial.
+        same_name = lambda _f, r, v: _same_surname(r.get("last_name"), v.split()[-1]) and \
+            _norm(r.get("first_name"))[:1] == _norm(v)[:1]
+        out[f"author{pos}:name"] = _check("name", a, names, url_of, same_name) | {"value": a.get("full_name")}
+        if a.get("orcid"):
+            oid = _bare_orcid(a["orcid"])
+            ids = {"crossref": (cr_a or {}).get("ORCID"), "openalex": ((oa_a or {}).get("author") or {}).get("orcid")}
+            d = _check("orcid", oid, {k: _bare_orcid(v) for k, v in ids.items() if v}, url_of, lambda f, x, y: agrees(f, x, y))
+            if orcid_lists_paper(api, oid, match["doi"], raw.get("title") or ""):  # the person's own works list
+                d["support"].append({"family": "orcid", "source": "orcid", "value": oid,
+                                     "source_url": f"https://pub.orcid.org/v3.0/{oid}/works"})
+                d["families"] = sorted({c["family"] for c in d["support"]})
+                if not d["alternatives"]:
+                    d["status"] = AGREED if len(d["families"]) >= 2 else REVIEW_SINGLE
+            out[f"author{pos}:orcid"] = d
+    return out
+
+
 def landing_hosts(api: ApiClient, doi: str | None) -> list[str]:
     if not doi:
         return []
@@ -210,6 +303,9 @@ def landing_hosts(api: ApiClient, doi: str | None) -> list[str]:
 def run_agree(out_dir: Path, report: dict, raw_records: list[dict], ids: list[str], contact: str | None = None) -> None:
     """Decide every gap from the existing results; write tie-break tasks for gaps without a majority."""
     raw_by_id = {str(r.get("_id")): r for r in raw_records}
+    enriched = out_dir / "enriched_metadata.json"
+    in_ris = {r["ris_id"]: {f["field"]: f["value"] for f in r["fields"] if f["status"] == "present_in_ris" and f["field"] in RIS_CHECKED}
+              for r in json.loads(enriched.read_text(encoding="utf-8"))["records"]} if enriched.exists() else {}
     res, tb = out_dir / "results", out_dir / "tiebreak"
     tb.mkdir(parents=True, exist_ok=True)
     with ApiClient(out_dir / "cache" / "api", contact=contact) as api:
@@ -236,10 +332,12 @@ def run_agree(out_dir: Path, report: dict, raw_records: list[dict], ids: list[st
                                   "why": d["status"],
                                   "values_so_far": [{"value": d["value"], "families": d["families"]}] + d["alternatives"]
                                   if d["value"] is not None else []})
+            checks = ris_checks(api, raw, in_ris.get(rid, {}), match)
             (res / f"{rid}.agreement.json").write_text(json.dumps(
-                {"ris_id": rid, "decisions": decisions}, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+                {"ris_id": rid, "decisions": decisions, "ris_checks": checks}, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
             if tasks:
-                (tb / f"{rid}.json").write_text(json.dumps({
+                old = json.loads((tb / f"{rid}.json").read_text(encoding="utf-8")) if (tb / f"{rid}.json").exists() else {}
+                (tb / f"{rid}.json").write_text(json.dumps({k: v for k, v in old.items() if k.startswith("local_pdf")} | {
                     "ris_id": rid, "title": raw.get("title"), "year": raw.get("year"),
                     "authors": [a.get("full_name") for a in raw.get("author") or []],
                     "doi": match["doi"], "landing_url": f"https://doi.org/{match['doi']}" if match["doi"] else None,

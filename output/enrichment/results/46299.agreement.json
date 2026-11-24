@@ -2,21 +2,22 @@
   "ris_id": "46299",
   "decisions": {
     "volume": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "32",
       "families": [
-        "registry"
+        "crossref",
+        "openalex"
       ],
       "support": [
         {
-          "family": "registry",
+          "family": "crossref",
           "source": "crossref",
           "value": "32",
           "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
           "evidence": "volume = \"32\""
         },
         {
-          "family": "registry",
+          "family": "openalex",
           "source": "openalex",
           "value": "32",
           "source_url": "https://api.openalex.org/works/W4385191582",
@@ -31,21 +32,22 @@
       "level": "required"
     },
     "issue": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "3",
       "families": [
-        "registry"
+        "crossref",
+        "openalex"
       ],
       "support": [
         {
-          "family": "registry",
+          "family": "crossref",
           "source": "crossref",
           "value": "3",
           "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
           "evidence": "issue = \"3\""
         },
         {
-          "family": "registry",
+          "family": "openalex",
           "source": "openalex",
           "value": "3",
           "source_url": "https://api.openalex.org/works/W4385191582",
@@ -63,11 +65,11 @@
       "status": "review_single_source",
       "value": "MIT Press",
       "families": [
-        "registry"
+        "crossref"
       ],
       "support": [
         {
-          "family": "registry",
+          "family": "crossref",
           "source": "crossref",
           "value": "MIT Press",
           "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
@@ -85,19 +87,20 @@
       "status": "verified_agreement",
       "value": "https://doi.org/10.1162/evco_a_00341",
       "families": [
-        "registry",
+        "crossref",
+        "openalex",
         "ris"
       ],
       "support": [
         {
-          "family": "registry",
+          "family": "crossref",
           "source": "doi",
           "value": "https://doi.org/10.1162/evco_a_00341",
           "source_url": "https://doi.org/10.1162/evco_a_00341",
           "evidence": "canonical DOI link"
         },
         {
-          "family": "registry",
+          "family": "openalex",
           "source": "openalex",
           "value": "https://doi.org/10.1162/evco_a_00341",
           "source_url": "https://api.openalex.org/works/W4385191582",
@@ -122,11 +125,11 @@
       "status": "review_single_source",
       "value": "closed",
       "families": [
-        "registry"
+        "openalex"
       ],
       "support": [
         {
-          "family": "registry",
+          "family": "openalex",
           "source": "openalex",
           "value": "closed",
           "source_url": "https://api.openalex.org/works/W4385191582",
@@ -144,19 +147,20 @@
       "status": "verified_agreement",
       "value": "0000-0003-1237-4248",
       "families": [
-        "orcid",
-        "registry"
+        "crossref",
+        "openalex",
+        "orcid"
       ],
       "support": [
         {
-          "family": "registry",
+          "family": "crossref",
           "source": "crossref",
           "value": "0000-0003-1237-4248",
           "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341",
           "evidence": "crossref author ORCID 0000-0003-1237-4248"
         },
         {
-          "family": "registry",
+          "family": "openalex",
           "source": "openalex",
           "value": "0000-0003-1237-4248",
           "source_url": "https://api.openalex.org/works/W4385191582",
@@ -178,16 +182,17 @@
       "level": "author"
     },
     "author1:affiliation at time of publication": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": [
         "Department of Information Systems, University of Münster, Münster, 48149, Germany"
       ],
       "families": [
-        "registry"
+        "crossref",
+        "openalex"
       ],
       "support": [
         {
-          "family": "registry",
+          "family": "crossref",
           "source": "crossref",
           "value": [
             "Department of Information Systems, University of Münster, Münster, 48149, Germany"
@@ -196,7 +201,7 @@
           "evidence": "author[].affiliation[].name"
         },
         {
-          "family": "registry",
+          "family": "openalex",
           "source": "openalex",
           "value": [
             "Department of Information Systems, University of Münster, Münster, 48149, Germany"
@@ -213,17 +218,18 @@
       "level": "author"
     },
     "author2:affiliation at time of publication": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": [
         "Department of Information Systems, University of Münster, Münster, 48149, Germany",
         "Data Management and Biometrics, University of Twente, Enschede, 7522, Netherlands"
       ],
       "families": [
-        "registry"
+        "crossref",
+        "openalex"
       ],
       "support": [
         {
-          "family": "registry",
+          "family": "crossref",
           "source": "crossref",
           "value": [
             "Department of Information Systems, University of Münster, Münster, 48149, Germany",
@@ -233,7 +239,7 @@
           "evidence": "author[].affiliation[].name"
         },
         {
-          "family": "registry",
+          "family": "openalex",
           "source": "openalex",
           "value": [
             "Data Management and Biometrics, University of Twente, Enschede, 7522, Netherlands",
@@ -297,6 +303,321 @@
       "author_position": null,
       "author_name": null,
       "level": "optional"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Pflacco: Feature-Based Landscape Analysis of Continuous and Constrained Optimization Problems in Python",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pflacco: Feature-Based Landscape Analysis of Continuous and Constrained Optimization Problems in Python",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pflacco: Feature-Based Landscape Analysis of Continuous and Constrained Optimization Problems in Python",
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2023",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2023,
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": 2024,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Prager",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Prager",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Prager",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1162/evco_a_00341",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1162/evco_a_00341",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1162/evco_a_00341",
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Evolutionary Computation",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Evolutionary Computation",
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "review_disagreement",
+      "value": [
+        "1063-6560"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "1530-9304"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": "1",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "211",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
+        },
+        {
+          "value": "211",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4385191582"
+          ]
+        }
+      ]
+    },
+    "last page (or article number)": {
+      "status": "review_disagreement",
+      "value": "25",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "216",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
+        },
+        {
+          "value": "216",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4385191582"
+          ]
+        }
+      ]
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "The herein proposed Python package pflacco provides a set of numerical features to characterize single-objective continuous and constrained optimization problems. Thereby, pflacco addresses two major challenges in the area optimization. Firstly, it provides the means to develop an understanding of a given problem instance, which is crucial for designing, selecting, or configuring optimization algorithms in general. Secondly, these numerical features can be utilized in the research streams of automated algorithm selection and configuration. While the majority of these landscape features is already available in the R package flacco, our Python implementation offers these tools to an even wider audience and thereby promotes research interests and novel avenues in the area of optimization.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "The herein proposed Python package pflacco provides a set of numerical features to characterize single-objective continuous and constrained optimization problems. Thereby, pflacco addresses two major challenges in the area of optimization. Firstly, it provides the means to develop an understanding of a given problem instance, which is crucial for designing, selecting, or configuring optimization algorithms in general. Secondly, these numerical features can be utilized in the research streams of automated algorithm selection and configuration. While the majority of these landscape features are already available in the R package flacco, our Python implementation offers these tools to an even wider audience and thereby promotes research interests and novel avenues in the area of optimization.",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The herein proposed Python package pflacco provides a set of numerical features to characterize single-objective continuous and constrained optimization problems. Thereby, pflacco addresses two major challenges in the area of optimization. Firstly, it provides the means to develop an understanding of a given problem instance, which is crucial for designing, selecting, or configuring optimization algorithms in general. Secondly, these numerical features can be utilized in the research streams of automated algorithm selection and configuration. While the majority of these landscape features are already available in the R package flacco, our Python implementation offers these tools to an even wider audience and thereby promotes research interests and novel avenues in the area of optimization.",
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Prager, Raphael Patrick",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4385191582"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
     }
   }
 }

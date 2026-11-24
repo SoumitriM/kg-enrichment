@@ -23,6 +23,11 @@ value, report it as not found. That is a valid outcome and sends it to a human.
 For each id, read `output/enrichment/tiebreak/<id>.json`:
 - `title`, `year`, `authors`, `doi`: use these to make sure you have the right paper.
 - `landing_url`, `allowed_publisher_hosts`: where you may read.
+- `local_pdf` (if present): the paper's PDF, already downloaded on the UPB network by
+  `ris-fill fetch-pdfs` and checked to contain the title. **Read this file first** with the Read tool
+  (the first page has the author block and affiliations). For values taken from it use
+  `source_type: "paper_pdf"` and `source_url` = `local_pdf_source` (the URL it was downloaded from),
+  and set `pdf_url` to the same URL. Go to the web only for values the PDF does not show.
 - `tasks`: one per field. `key` identifies it; `why` is `review_single_source`,
   `review_disagreement` or `review_missing`; `values_so_far` lists what other sources said.
   **Do not assume any of them is right**. Report what the page or PDF actually shows, even if it

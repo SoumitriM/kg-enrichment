@@ -7,6 +7,8 @@ description: Run the full gap-filling pipeline for RIS papers (free databases �
 
 Arguments: RIS ids (e.g. `46297 46298`) or `--limit N` (first N records of `output/missing_metadata.json`).
 Optional `--force` re-runs agent steps even if their output files already exist.
+Optional `--required-only` web-searches only required fields; optional ones keep API values only and are
+reported as "not searched".
 
 Run the steps **in this order**. Every step reads and writes files under `output/enrichment/`, so the
 run can be resumed. Agents run **one after another**, never in parallel. Do not edit any output file by
@@ -24,7 +26,7 @@ Resolve `--limit N` to the first N `ris_id`s of `output/missing_metadata.json` a
 ## 1. Free databases (Python)
 
 ```bash
-uv run ris-fill apis --ids <comma-separated ids>
+uv run ris-fill apis --ids <comma-separated ids> [--required-only]
 ```
 
 ## 2. Researcher agent
@@ -68,29 +70,46 @@ uv run ris-fill report
 uv run ris-fill agree <ids…>
 ```
 
-`agree` writes `output/enrichment/tiebreak/<id>.json` for every paper with values lacking a 2-family majority.
+`agree` writes `output/enrichment/tiebreak/<id>.json` for every paper with values lacking a 2-source majority (each source counts once; doi.org counts as Crossref). It also checks the values RIS already has against Crossref and OpenAlex (`ris_checks`); those differences go to the Excel for review, not to the tie-break.
 
-## 6. Publisher/PDF tie-break agent
+## 6. Publisher PDFs (Python)
+
+```bash
+uv run --group reports ris-fill fetch-pdfs <ids…>
+```
+
+Downloads the publisher's PDF for papers with a `tiebreak/<id>.json`. If it prints "UPB network / VPN: NO",
+tell the user that only open-access PDFs will download and that turning on the UPB VPN gets the licensed ones
+(no credentials needed; never ask for them). Continue either way.
+
+## 7. Publisher/PDF tie-break agent
 
 For ids that have a `tiebreak/<id>.json` and no `results/<id>.vor.json` (or all with `--force`), launch
 **`vor-checker`** (batches of ≤ 5):
 
-> Process these RIS ids one after another: <ids>. Follow .claude/agents/vor-checker.md exactly: use only
-> the hosts in allowed_publisher_hosts or the paper's own PDF. Write output/enrichment/results/<id>.vor.json.
+> Process these RIS ids one after another: <ids>. Follow .claude/agents/vor-checker.md exactly: if the
+> tiebreak file has `local_pdf`, read that PDF first; otherwise use only the hosts in allowed_publisher_hosts
+> or the paper's own PDF. Write output/enrichment/results/<id>.vor.json.
 
-## 7. Finalize (Python): checks the tie-break, downloads PDFs for review
+If `fetch-pdfs` saved a new PDF for a paper that already has a `vor.json`, re-run the agent for that paper.
+
+## 8. Finalize (Python): checks the tie-break, downloads PDFs for review
 
 ```bash
 uv run --group reports ris-fill finalize <ids…>
 ```
 
-## 8. Excel
+## 9. Excel
 
 ```bash
 uv run --group reports python scripts/build_excel.py
 ```
 
-## 9. Tell the user
+The workbook reads the frozen results in `output/handcheck/frozen_final_metadata.json`, so new papers appear only with
+`--refreeze`. Refreeze only when the user asks for those papers to be added, because it changes what is being hand checked.
+Rows with hand-check entries are kept, and the build stops rather than drop any.
+
+## 10. Tell the user
 
 - How many values were verified, settled by the publisher page / PDF, and need review (from the
   `finalize` output), and which papers have a downloaded PDF.

@@ -1,0 +1,53 @@
+A. /fill-gaps: fill missing metadata in RIS
+Find the gaps. ris-gaps pulls the papers from RIS and checks each one against the required and optional properties for its publication type (config/field_spec.yaml). It lists what is missing for the paper and for each author.
+
+Free databases first. ris-fill apis asks Crossref, OpenAlex and ORCID for every missing value. Format checks then reject bad values: wrong ISSN, ISBN or ORCID check digits, or a DOI that doesn't resolve. Anything still unfilled becomes a "web gap".
+
+Researcher agent. It searches the web, but only for the web gaps. It records each value with its source URL and a quote showing where the value appears. Nothing is invented: if it can't find a value, it says so.
+
+Check. Python checks the agent's output for structure, valid formats and blocked domains. If the output is invalid, the agent gets one retry.
+
+Verifier agent. A second agent opens each cited source on its own and accepts or rejects the value. It is skipped when the databases already agree, apart from a 10% spot check.
+
+Two-source rule (agree). Each source counts once on its own:
+
+Crossref (doi.org returns Crossref's record, so it counts as Crossref, not twice)
+OpenAlex
+Unpaywall
+vor: the publisher page or the paper PDF ("version of record")
+orcid: the author's ORCID works list
+index and repository: e.g. dblp, arXiv
+An ORCID found only by name search is "weak" and never counts.
+A missing value needs two agreeing sources. Values RIS already has are checked too: two sources must confirm them, otherwise they go to human review. If no two sources agree, the value goes to the tie-break.
+
+Publisher PDFs (fetch-pdfs). On the UPB VPN the publisher's PDF downloads to review_pdfs/ (no credentials, at most 10 per run, 5 s apart).
+
+Tie-break agent (vor-checker). It may look only at the publisher's own page (the host is worked out from the DOI) or the paper's actual PDF. It may not use search snippets or other websites.
+
+Finalize. Python accepts a PDF only if it downloads and the paper's title is found inside it.
+
+Publisher page or PDF confirms the value: verified by version of record.
+Publisher and other sources disagree: review_disagreement.
+Only one source: review_single_source.
+Nothing found: review_missing.
+For papers with values to review, the PDF is saved to review_pdfs/ and the values are listed in review_list.csv.
+
+Excel (heike-tested-papers.xlsx). One row per paper, each key one column.
+
+KG sheet: the KG value and a corrected column with [source: …]. Red: missing or different in the KG. Corrected empty: the KG agrees.
+Workflow sheet: the workflow value, its sources ([openalex, crossref, publisher site]) and a check column per key for the hand check. Each row links to the PDF (paper-pdfs/) or publisher page. Pink row: the KG needed a correction.
+Stats, Re-check (a fixed 10% to check twice) and Rules sheets.
+The workflow results are frozen in output/handcheck/frozen_final_metadata.json; rebuilding keeps what you typed.
+B. /kg-audit: check that the UPB knowledge graph is correct
+VPN check. The knowledge graph's SPARQL endpoint only answers inside the UPB network.
+Extract. Pull the person's N oldest papers from the knowledge graph (default: Heike Trautmann, 10), including the linked authors, venue and publisher, and the matching RIS records.
+Databases. Look up each paper in Crossref and OpenAlex.
+Researcher agent. It reads the publisher page or the paper itself and records the true values, including the affiliations printed on the paper.
+Compare. The knowledge graph's values are checked against the truth, in this order of trust: publisher page or PDF, then Crossref, then index or repository, then OpenAlex. Every difference becomes a claimed error.
+Verifier agent. It rechecks each claimed error on its own: confirmed, rejected or uncertain.
+Report and Excel. audit_report.csv holds confirmed errors and values missing from the knowledge graph, and the same Excel file is updated.
+Rules that apply everywhere
+Nothing is ever written to RIS or the knowledge graph. The output is suggestions for a person to review.
+Every value keeps its source URL.
+Agents run one after another. That keeps usage within Claude Pro limits, and if a limit stops a run, rerunning the command resumes it.
+Python steps give the same result on every run. Agent steps can differ because the web pages they read change, so their outputs are kept in git.

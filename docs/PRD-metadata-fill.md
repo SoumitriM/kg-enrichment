@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Status | **Pilot done** on 5 papers. Fixes pending before the 100-paper run (§10). |
+| Status | Pilot (5 papers), run 2 (5 oldest papers) and RIS 46413–46417 done (15 papers). Two-source rule, publisher PDF download on the UPB VPN, `/fill-gaps` and the hand-check Excel built. |
 | Owner | Soumitri |
-| Last updated | 2026-10-19 |
+| Last updated | 2026-11-24 |
 | Builds on | `ris-gaps` (finds the gaps → `output/missing_metadata.json`) |
 | Code | `src/ris_gaps/fill/`, `.claude/agents/` |
 
@@ -67,7 +67,26 @@ missing_metadata.json + raw_records.json
         │                  → results/<ris_id>.verify.json
         ▼
  7. Ledger + stats     ── Python: uv run ris-fill report
+        │
+        ▼
+ 8. Two-source rule    ── Python: uv run ris-fill agree <ris_id> …          (§5.9)
+        │                  → results/<ris_id>.agreement.json, tiebreak/<ris_id>.json
+        ▼
+ 9. Publisher PDFs     ── Python, on the UPB VPN: uv run ris-fill fetch-pdfs <ris_id> …   (§5.10)
+        │                  → review_pdfs/<ris_id>.pdf
+        ▼
+10. Tie-break          ── Claude Code subagent "vor-checker": downloaded PDF, publisher page
+        │                  → results/<ris_id>.vor.json
+        ▼
+11. Finalize           ── Python: uv run --group reports ris-fill finalize <ris_id> …
+        │                  → final_metadata.json, review_list.csv
+        ▼
+12. Excel              ── Python: uv run --group reports python scripts/build_excel.py
+                           → heike-tested-papers.xlsx
 ```
+
+All steps in order, with agents one after another, run with `/fill-gaps <ids> [--required-only]`
+in Claude Code (`.claude/skills/fill-gaps/SKILL.md`).
 
 ### 5.1 Match the paper (`apis.py: match_paper`)
 
@@ -111,6 +130,13 @@ A gap goes to web search for one of these reasons (`api_insufficient_reason`):
 | `incomplete` | The abstract is under 300 characters or ends mid-sentence, and no other API has a complete one. |
 | `unreliable_for_field` | Keywords (OpenAlex keywords are generated and Crossref `subject` is per journal) and peer-reviewed flag (no API has it). |
 | `orcid_unconfirmed` | The ORCID could not be confirmed through Crossref authentication or the ORCID works list. |
+
+**`--required-only`** (added 2026-10-28): only gaps in fields that are *required* for the paper's
+type go to web search. Optional fields (peer-reviewed flag, publisher place, ISBN or ISSN where
+optional, editors of proceedings papers, volume of chapters …) keep a free-API value if there is
+one; otherwise they are listed under `not_searched` in the work file and reported as
+"optional, web search skipped". Author ORCID and affiliation count as required. On Heike
+Trautmann's 20 oldest papers this cut web gaps from 119 to 63.
 
 ### 5.4 Web search: `metadata-researcher`
 
@@ -167,6 +193,70 @@ A DOI landing link also skips when RIS already had the DOI or the APIs agreed on
 
 In the pilot nothing was rejected, so no retry was needed.
 
+### 5.9 Two-source rule (`agreement.py`, `tiebreak.py`)
+
+A value is accepted only when **two sources** agree. Since 2026-10-29 **each source counts once on
+its own** (user rule): Crossref and OpenAlex agreeing are two sources. The trade-off: OpenAlex copies
+many fields from Crossref, so a wrong publisher deposit can pass with two agreeing sources.
+
+| Family | Sources |
+|---|---|
+| crossref | Crossref; doi.org too (for a Crossref DOI it returns Crossref's own record, so it is not counted twice) |
+| openalex | OpenAlex |
+| unpaywall | Unpaywall |
+| vor | the publisher's landing page (host from the DOI), the paper's PDF |
+| orcid | the person's ORCID works list |
+| index / repository | dblp, arXiv, university repositories |
+| weak (never counted) | an ORCID found by name search only (shown in the Excel as "name search, not counted") |
+
+**Values RIS already has** are the original and are checked too (`ris_checks` in
+`<id>.agreement.json` and `final_metadata.json`). Title, year, authors (surnames in order), venue,
+DOI, ISSN, ISBN, volume, issue, pages, publisher and abstract are compared with Crossref and
+OpenAlex; on the Authors sheet the name (surname + first initial) and an ORCID from RIS (also
+against the ORCID works list). Same statuses as below: 2 confirming sources → confirmed; one
+source, a disagreeing source or no source → human review. For LNCS-type chapters OpenAlex names
+the book series as venue; that neither confirms nor contradicts. First run (10 papers): real
+differences found, e.g. 46300's author order, 46423's and 46299's year (online vs print), 46299's pages.
+
+The KG sheets of the Excel compare the KG with the hand-checked workflow values (§ outputs, `heike-tested-papers.xlsx`).
+Until a value is hand checked, an accepted workflow value is used and labelled "not yet hand checked".
+
+| Status | Meaning |
+|---|---|
+| `verified_agreement` | 2+ sources agree |
+| `verified_with_vor` | 2+ sources agree, one of them the publisher page or PDF |
+| `verified_by_vor` | no majority, but the publisher page / PDF shows the value and nothing contradicts it |
+| `review_single_source` | only one source has it; the publisher page / PDF did not confirm it |
+| `review_disagreement` | sources disagree (the publisher / PDF value is listed first) |
+| `review_missing` | nowhere, not even on the publisher page / PDF |
+
+Without a majority, the `vor-checker` agent may read **only** the publisher's page (hosts allowed
+by the DOI prefix map and the doi.org handle) or the paper's PDF. Code checks its answers: the
+page must be on an allowed host, a PDF must download and contain the title (or be a scanned PDF
+from the DOI link, §5.10), and the quoted evidence must contain the value (except for the
+judgement fields peer-reviewed, open access, URL). When the publisher page or PDF is among the
+agreeing sources, the value is shown **as printed there**, not in an API's wording (OpenAlex had
+"Dortmund University, UK" where the paper prints "Dortmund University"). Every `review_*` value goes to
+`review_list.csv` with the PDF or publisher link for a human.
+
+### 5.10 Publisher PDFs on the UPB VPN (`vpnpdf.py`, added 2026-10-28)
+
+`ris-fill fetch-pdfs <ids>` runs **on this machine**, so on the UPB VPN publishers see a
+university IP and licensed PDFs download. No login or credentials are used or stored: the VPN
+login is done in the VPN app. Off the VPN only open-access PDFs download (the command says which).
+
+- **PDF link** from the DOI, on the publisher's own site: Springer `link.springer.com/content/pdf/<doi>.pdf`,
+  IEEE `stampPDF/getPDF.jsp?arnumber=<n>` (number from the doi.org handle), ACM, Taylor & Francis,
+  Wiley patterns, then Crossref's full-text PDF links.
+- **Identity check:** the paper's title must be on the first 2 pages. Old scanned PDFs (e.g. IEEE
+  CEC 2007) have no text layer; these are accepted only from the DOI-derived publisher link,
+  marked "scanned PDF, identity from the DOI link".
+- **Licence limits:** publishers forbid bulk downloading. Only papers with unsettled values,
+  at most 10 downloads per run (`--max-downloads`), 5 s apart.
+- The PDF is saved to `review_pdfs/<id>.pdf` (not committed) and recorded in
+  `tiebreak/<id>.json` (`local_pdf`, `local_pdf_source`). The `vor-checker` reads it first (the first
+  page has the author block and affiliations) and `finalize` reuses it.
+
 ### 5.8 Concurrency and Pro usage
 
 - **Per paper:** at most 2 agents, in order (researcher, then verifier).
@@ -190,6 +280,15 @@ All outputs go in `output/enrichment/`. RIS inputs are never modified.
 | `enrichment_stats.json` | **Stats** (§6.1). Also printed as a per-field table. |
 | `*_apis_only.*` | The same three files from `ris-fill report --apis-only`, as if web search and the verifier never ran |
 | `api_calls.json` | Free-API call and back-off counts per host |
+| `results/<id>.agreement.json` | Two-source decision per gap (§5.9) |
+| `tiebreak/<id>.json` | Tasks for the `vor-checker`: allowed hosts, values so far, downloaded PDF |
+| `results/<id>.vor.json` | Publisher page / PDF values |
+| `final_metadata.json` | **Final ledger** after the tie-break; merged across runs (a run replaces only its own papers) |
+| `review_list.csv` | Every value a human must check, with the PDF or publisher link |
+| `review_pdfs/<id>.pdf` | Publisher PDFs for review (local only, not committed) |
+| `paper-pdfs/<id>.pdf` (project root) | Copy of those PDFs next to the Excel; the Excel's review links point here, so they work when the Excel and this folder are uploaded together (not committed) |
+| `../../heike-tested-papers.xlsx` | Excel, one row per paper, each key one column. **KG**: KG value plus corrected column with `[source: …]`, red if missing or different, empty if it agrees, grey if not compared; author keys hold one line per author. **Workflow**: value, sources as `[openalex, crossref, publisher site]` and a check column per key (`ok`, `absent`, `can't check` or the right value; for authors `2: value \| 3: absent`), paper link; pink rows needed a KG correction. **Stats**: formulas over the checks (accuracy of accepted values with Wilson interval, coverage, unnecessary review, miss rate; by route, case, key, source combination, publisher, paper), through a hidden per-value **Stats data** sheet. **Re-check**: a fixed 10% to check twice. **Rules**: how to fill it, matching rules. A source is listed only if it supports the value; the publisher site is listed whenever the value used it |
+| `../handcheck/frozen_final_metadata.json` | The workflow results the hand check is based on. Written on first build; replaced only with `build_excel.py --refreeze` |
 
 Field statuses:
 
@@ -226,15 +325,22 @@ uv run ris-fill check 46297 46298 46299 46300 46301
 # → run the metadata-verifier agent on the verify-input files
 uv run ris-fill validate-verify 46297 46298 46299 46300 46301
 uv run ris-fill report [--apis-only]
+uv run ris-fill agree 46297 46298 …
+uv run ris-fill fetch-pdfs 46297 46298 … [--max-downloads 10]     # on the UPB VPN
+# → run the vor-checker agent on the tiebreak files
+uv run --group reports ris-fill finalize 46297 46298 …
+uv run --group reports python scripts/build_excel.py
 ```
+
+`ris-fill apis` also takes `--required-only` (§5.3).
 
 Global options: `--out-dir` (default `output/enrichment`), `--report`, `--raw`, `--spec`.
 
-**Planned:**
+In Claude Code: `/fill-gaps <ids> [--required-only] [--force]` runs everything in order.
+Headless: `claude -p "/fill-gaps …" --allowedTools …` (see README).
 
-- a `/fill-gaps` project skill that runs the agent steps, parallelism, retries and resume;
-- `.claude/settings.json` permissions, so a run doesn't stop for approvals;
-- `--fields` and `--dry-run` options.
+**Planned:** `.claude/settings.json` permissions (must be added by the user; Claude Code does not
+let the agent change its own permissions), `--fields` and `--dry-run` options.
 
 ## 8. Pilot results (5 papers, 2026-10-12)
 
@@ -266,6 +372,29 @@ and affiliation, and 7 of 11 ORCIDs. Web search filled all 5 keyword sets, 3 LNC
 
 **Possible errors in existing RIS data (not acted on):** for 46299, the APIs give volume 32,
 issue 3 (2024), while RIS has year 2023 and pages 1–25.
+
+## 8b. Run 2: Heike Trautmann's 5 oldest papers (2026-10-28)
+
+Papers: RIS 46422, 46423 (2006), 46421 (2007), 46419, 46420 (2008), with `--required-only`
+(19 web gaps instead of 43). Agents: 1 researcher, 1 verifier, 2 `vor-checker` runs (before and
+after the PDF download).
+
+| RIS | Verified | Needs review | What settled it |
+|---|---|---|---|
+| 46423 | 5 | 3 | Springer PDF (VPN) |
+| 46420 | 8 | 4 | Springer PDF (VPN) + chapter page |
+| 46421 | 7 | 3 | IEEE PDF (VPN), a 2007 scan without text: affiliations read from the page image |
+| 46422 | 0 | 8 | no DOI, no publisher page, no full text anywhere |
+| 46419 | 0 | 10 | no DOI, no publisher page, no full text anywhere |
+
+- **The VPN PDF download made the difference.** Without it (same day, publisher pages only),
+  46421 had 3 verified values and Tiwari's affiliation rested on OpenAlex alone. With the IEEE PDF,
+  all three 46421 affiliations are confirmed by the paper.
+- The verifier rejected a wrong volume ("21") for 46421.
+- Several co-author ORCIDs (Mehnen, Tiwari, Ligges) match by name only and stay for review.
+- Springer pages for 46420 list machine-generated keywords; the PDF prints none, so none were accepted.
+- Papers without a DOI (46419, 46422; workshop and conference papers from 2006/2008) cannot be
+  settled automatically.
 
 ## 9. Verifier test (planted errors, 2026-10-12)
 

@@ -1,0 +1,585 @@
+{
+  "ris_id": "46415",
+  "decisions": {
+    "publisher": {
+      "status": "review_single_source",
+      "value": "IEEE",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338",
+          "evidence": "publisher = \"IEEE\""
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "publisher",
+      "author_position": null,
+      "author_name": null,
+      "level": "required"
+    },
+    "full-text / landing-page url": {
+      "status": "verified_agreement",
+      "value": "https://doi.org/10.1109/cec.2009.4983338",
+      "families": [
+        "crossref",
+        "openalex",
+        "ris"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/cec.2009.4983338",
+          "source_url": "https://doi.org/10.1109/cec.2009.4983338",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1109/cec.2009.4983338",
+          "source_url": "https://api.openalex.org/works/W2163700319",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1109/cec.2009.4983338\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/cec.2009.4983338",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "open-access status": {
+      "status": "review_single_source",
+      "value": "closed",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2163700319",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "alternatives": [],
+      "target": "paper",
+      "field": "open-access status",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "author1:affiliation at time of publication": {
+      "status": "review_single_source",
+      "value": [
+        "Faculty of Statistics, Technical University Dortmund, Germany"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Statistics, Technical University Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2163700319",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "affiliation at time of publication",
+      "author_position": 1,
+      "author_name": "Trautmann, Heike",
+      "level": "author"
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0001-6625-436X",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6625-436X",
+          "source_url": "https://api.openalex.org/works/W2163700319",
+          "evidence": "openalex author ORCID 0000-0001-6625-436X"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6625-436X",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6625-436X/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "orcid",
+      "author_position": 2,
+      "author_name": "Mehnen, Jorn",
+      "level": "author"
+    },
+    "author2:affiliation at time of publication": {
+      "status": "review_single_source",
+      "value": [
+        "Decision Engineering Centre, Cranfield University, UK"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Decision Engineering Centre, Cranfield University, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2163700319",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "affiliation at time of publication",
+      "author_position": 2,
+      "author_name": "Mehnen, Jorn",
+      "level": "author"
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-8969-4795",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8969-4795",
+          "source_url": "https://api.openalex.org/works/W2163700319",
+          "evidence": "openalex author ORCID 0000-0002-8969-4795"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8969-4795",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8969-4795/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "orcid",
+      "author_position": 3,
+      "author_name": "Naujoks, Boris",
+      "level": "author"
+    },
+    "author3:affiliation at time of publication": {
+      "status": "review_single_source",
+      "value": [
+        "Chair of Algorithm Engineering, Technical University Dortmund, Germany"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Algorithm Engineering, Technical University Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2163700319",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "alternatives": [],
+      "target": "author",
+      "field": "affiliation at time of publication",
+      "author_position": 3,
+      "author_name": "Naujoks, Boris",
+      "level": "author"
+    },
+    "keywords": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "keywords",
+      "author_position": null,
+      "author_name": null,
+      "level": "required"
+    },
+    "editors": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "editors",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "isbn": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "isbn",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "volume": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "volume",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "publisher place": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "publisher place",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    },
+    "peer-reviewed flag": {
+      "status": "review_missing",
+      "value": null,
+      "families": [],
+      "alternatives": [],
+      "target": "paper",
+      "field": "peer-reviewed flag",
+      "author_position": null,
+      "author_name": null,
+      "level": "optional"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Pareto-dominance in noisy environments",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pareto-dominance in noisy environments",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pareto-dominance in noisy environments",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2009",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2009,
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2009,
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Trautmann",
+        "Mehnen",
+        "Naujoks"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Trautmann",
+            "Mehnen",
+            "Naujoks"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Trautmann",
+            "Mehnen",
+            "Naujoks"
+          ],
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1109/CEC.2009.4983338",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/cec.2009.4983338",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/cec.2009.4983338",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "2009 IEEE Congress on Evolutionary Computation",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2009 IEEE Congress on Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "IEEE Congress on Evolutionary Computation (CEC)",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "review_missing",
+      "value": [
+        "1941-0026"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "3119",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3119",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3119",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "3126",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3126",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3126",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_single_source",
+      "value": "Noisy environments are a challenging task for multiobjective evolutionary algorithms. The algorithms may be trapped in local optima or even become a random search in the decision and objective space. In the course of the paper the classical definition of Pareto-dominance is enhanced subject to noisy objective functions in order to make the evolutionary search process more robust and to generate a reliable Pareto front. At each point in the decision space the objective functions are evaluated a fixed number of times and the convex hull of the objective function vectors is computed. Expectation is associated with the median of the objective function values while uncertainty is reflected by the average distance of the median in each dimension to the points defining the convex hull. By combining these two indicators a new concept of Pareto-dominance is set up. An implementation in NSGA-II and application to test problems show a gain in robustness and search quality.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Noisy environments are a challenging task for multiobjective evolutionary algorithms. The algorithms may be trapped in local optima or even become a random search in the decision and objective space. In the course of the paper the classical definition of Pareto-dominance is enhanced subject to noisy objective functions in order to make the evolutionary search process more robust and to generate a reliable Pareto front. At each point in the decision space the objective functions are evaluated a fixed number of times and the convex hull of the objective function vectors is computed. Expectation is associated with the median of the objective function values while uncertainty is reflected by the average distance of the median in each dimension to the points defining the convex hull. By combining these two indicators a new concept of Pareto-dominance is set up. An implementation in NSGA-II and application to test problems show a gain in robustness and search quality.",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Mehnen, Jorn",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jorn Mehnen",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jörn Mehnen",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Naujoks, Boris",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Boris Naujoks",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Boris Naujoks",
+          "source_url": "https://api.openalex.org/works/W2163700319"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

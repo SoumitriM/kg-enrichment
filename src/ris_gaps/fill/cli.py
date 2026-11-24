@@ -28,6 +28,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     a.add_argument("--contact", help="email for API polite pools; enables Unpaywall")
     a.add_argument("--skip-authors", action="store_true")
     a.add_argument("--verify-all", action="store_true", help="never skip the verifier")
+    a.add_argument("--required-only", action="store_true",
+                   help="web-search only required fields; optional ones get API values only")
 
     c = sub.add_parser("check", help="step 5: validate research output, build verifier input")
     c.add_argument("ids", nargs="+")
@@ -38,6 +40,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     g = sub.add_parser("agree", help="2-source rule: decide each gap, write tie-break tasks")
     g.add_argument("ids", nargs="+")
     g.add_argument("--contact")
+
+    d = sub.add_parser("fetch-pdfs", help="download publisher PDFs for papers with values to settle (use the UPB VPN)")
+    d.add_argument("ids", nargs="+")
+    d.add_argument("--max-downloads", type=int, default=10, help="per run; publishers forbid bulk downloads")
+    d.add_argument("--contact")
 
     f = sub.add_parser("finalize", help="apply publisher/PDF tie-break, download review PDFs, write final ledger")
     f.add_argument("ids", nargs="+")
@@ -68,13 +75,15 @@ def main(argv: list[str] | None = None) -> int:
         with ApiClient(out_dir / "cache" / "api", contact=args.contact) as api:
             for rec in _selected(report, args.limit, args.ids):
                 work = build_work(api, rec, raw_by_id[str(rec["ris_id"])], args.contact,
-                                  include_authors=not args.skip_authors, verify_all=args.verify_all)
+                                  include_authors=not args.skip_authors, verify_all=args.verify_all,
+                                  required_only=args.required_only)
                 (out_dir / "work" / f"{rec['ris_id']}.json").write_text(
                     json.dumps(work, ensure_ascii=False, indent=2), encoding="utf-8")
                 skipped = sum(c["skip_verifier"] and not c.get("spot_check") for c in work["api_candidates"])
                 print(f"{rec['ris_id']}: {work['match']['status']}, doi={work['match']['doi']}, "
                       f"{len(work['api_candidates'])} API values ({skipped} accepted on agreement), "
-                      f"{len(work['web_gaps'])} gaps for web search")
+                      f"{len(work['web_gaps'])} gaps for web search"
+                      + (f", {len(work['not_searched'])} optional not searched" if work["not_searched"] else ""))
             # Accumulate across runs: a rerun served from the cache makes few or no calls.
             log_path = out_dir / "api_calls.json"
             log = json.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else {}
@@ -89,6 +98,10 @@ def main(argv: list[str] | None = None) -> int:
         from .agreement import run_agree
         run_agree(out_dir, report, raw, args.ids, args.contact)
         return 0
+
+    if args.cmd == "fetch-pdfs":
+        from .vpnpdf import run_fetch_pdfs
+        return run_fetch_pdfs(out_dir, raw, args.ids, args.max_downloads, contact=args.contact)
 
     if args.cmd == "finalize":
         from .tiebreak import run_finalize

@@ -1,126 +1,163 @@
 {
-  "generated_at": "2026-10-12T12:33:11+00:00",
+  "generated_at": "2026-11-09T11:01:46+00:00",
   "mode": "full",
-  "records": 5,
-  "papers_matched_by_api": 5,
+  "records": 15,
+  "papers_matched_by_api": 15,
   "papers_not_found": 0,
   "unfinished_records": [],
-  "gaps_before": 61,
+  "gaps_before": 180,
   "gaps_by_status": {
-    "filled": 55,
-    "not_found": 6
+    "filled": 104,
+    "not_found": 61,
+    "needs_review": 14,
+    "rejected": 1
   },
-  "still_missing": 6,
-  "fill_rate": 0.902,
+  "still_missing": 62,
+  "fill_rate": 0.578,
   "filled_by_method": {
-    "api": 42,
+    "api": 91,
     "web_search": 13
   },
   "filled_by_source": {
-    "crossref": 12,
-    "doi": 5,
-    "openalex": 19,
+    "crossref": 24,
+    "doi": 13,
+    "openalex": 48,
     "orcid": 6,
     "publisher": 8,
     "repository": 1,
     "index": 4
   },
   "sent_to_web_search_by_reason": {
-    "unreliable_for_field": 9,
-    "empty": 6,
-    "orcid_unconfirmed": 4
+    "unreliable_for_field": 29,
+    "empty": 39,
+    "orcid_unconfirmed": 9,
+    "conflict": 2
   },
   "verification": {
     "api": {
-      "skipped_api_agreement": 4,
-      "verified": 38
+      "skipped_api_agreement": 7,
+      "verified": 84,
+      "uncertain": 9,
+      "rejected": 1
     },
     "web_search": {
-      "verified": 13
+      "verified": 13,
+      "uncertain": 5
     },
     "spot_check_of_skipped": {
-      "verified": 5
+      "verified": 13
     },
-    "top_rejection_reasons": {}
+    "top_rejection_reasons": {
+      "Crossref has no volume for this conference paper; OpenAlex biblio volume 21 is implausible for a CEC": 1
+    }
   },
   "completeness": {
-    "average_before": 0.814,
-    "average_after": 0.985,
+    "average_before": 0.794,
+    "average_after": 0.885,
     "complete_before": 0,
     "complete_after": 4
   },
   "per_field": {
     "abstract": {
-      "missing": 2,
-      "not_found": 1,
+      "missing": 5,
+      "not_found": 4,
       "filled_by_web_search": 1
     },
     "author: affiliation at time of publication": {
-      "missing": 16,
-      "filled_by_api": 16
+      "missing": 41,
+      "filled_by_api": 35,
+      "not_found": 6
     },
     "author: orcid": {
-      "missing": 11,
+      "missing": 26,
       "filled_by_api": 7,
-      "filled_by_web_search": 4
+      "filled_by_web_search": 4,
+      "needs_review": 11,
+      "not_found": 4
     },
     "doi": {
-      "missing": 2,
-      "filled_by_api": 2
+      "missing": 6,
+      "filled_by_api": 4,
+      "not_found": 2
+    },
+    "editors": {
+      "missing": 3,
+      "not_found": 3
+    },
+    "first page (or article number)": {
+      "missing": 1,
+      "not_found": 1
     },
     "full-text / landing-page url": {
-      "missing": 5,
-      "filled_by_api": 5
+      "missing": 15,
+      "filled_by_api": 15
     },
     "isbn": {
-      "missing": 1,
-      "filled_by_api": 1
+      "missing": 6,
+      "filled_by_api": 1,
+      "not_found": 5
     },
     "issn": {
-      "missing": 3,
-      "filled_by_api": 3
+      "missing": 10,
+      "filled_by_api": 6,
+      "not_found": 4
     },
     "issue": {
       "missing": 1,
       "filled_by_api": 1
     },
     "keywords": {
-      "missing": 5,
-      "filled_by_web_search": 5
+      "missing": 15,
+      "filled_by_web_search": 5,
+      "not_found": 9,
+      "needs_review": 1
+    },
+    "last page (or article number)": {
+      "missing": 1,
+      "not_found": 1
     },
     "open-access status": {
-      "missing": 5,
-      "filled_by_api": 5
+      "missing": 15,
+      "filled_by_api": 15
     },
     "peer-reviewed flag": {
-      "missing": 4,
-      "not_found": 4
+      "missing": 14,
+      "not_found": 13,
+      "needs_review": 1
     },
     "publisher": {
-      "missing": 1,
-      "filled_by_api": 1
+      "missing": 6,
+      "filled_by_api": 6
+    },
+    "publisher place": {
+      "missing": 3,
+      "not_found": 3
     },
     "volume": {
-      "missing": 5,
+      "missing": 12,
       "filled_by_web_search": 3,
       "filled_by_api": 1,
-      "not_found": 1
+      "not_found": 6,
+      "needs_review": 1,
+      "rejected": 1
     }
   },
   "effort": {
-    "researcher_runs": 5,
-    "verifier_runs": 5,
-    "web_searches": 6,
-    "researcher_fetches": 23,
-    "verifier_fetches": 58,
+    "researcher_runs": 15,
+    "verifier_runs": 15,
+    "web_searches": 19,
+    "researcher_fetches": 56,
+    "verifier_fetches": 97,
     "free_api_calls": {
       "calls": {
-        "api.openalex.org": 5,
-        "api.crossref.org": 5,
-        "doi.org": 2,
-        "pub.orcid.org": 9
+        "api.openalex.org": 25,
+        "api.crossref.org": 26,
+        "doi.org": 6,
+        "pub.orcid.org": 20
       },
-      "backoffs": {}
+      "backoffs": {
+        "api.crossref.org": 1
+      }
     }
   }
 }
