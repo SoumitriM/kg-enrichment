@@ -1,0 +1,760 @@
+{
+  "ris_id": "67161",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/3844954",
+          "source_url": "https://doi.org/10.1145/3844954",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/3844954",
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/3844954\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/3844954",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Schede, Elias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0002-5040-2115",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954",
+          "evidence": "crossref author ORCID 0009-0002-5040-2115"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0002-5040-2115",
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "openalex author ORCID 0009-0002-5040-2115"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0002-5040-2115",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0002-5040-2115/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Schede, Elias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Decision and Operation Technologies Group, Bielefeld University, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3844954",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Decision and Operation Technologies Group, Bielefeld University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Seiler, Moritz Vinzent",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3844954",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Mensendiek, Carolin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0003-9211-7301",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954",
+          "evidence": "crossref author ORCID 0009-0003-9211-7301"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0003-9211-7301",
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "openalex author ORCID 0009-0003-9211-7301"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0003-9211-7301",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0003-9211-7301/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Mensendiek, Carolin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3844954",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Tierney, Kevin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-5931-4907",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954",
+          "evidence": "crossref author ORCID 0000-0002-5931-4907"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5931-4907",
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "openalex author ORCID 0000-0002-5931-4907"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-5931-4907",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-5931-4907/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Tierney, Kevin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Business Decisions and Analytics, University of Vienna, Austria"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3844954",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Business Decisions and Analytics, University of Vienna, Austria"
+          ],
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3844954",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Seiler, Moritz Vinzent",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954",
+          "evidence": "crossref author ORCID 0000-0002-1750-9060"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.openalex.org/works/W7212109645",
+          "evidence": "openalex author ORCID 0000-0002-1750-9060"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "OPTICAT: A Deep Reinforcement Learning Framework for Instance-Specific Algorithm Configuration",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "OPTICAT: A Deep Reinforcement Learning Framework for Instance-Specific Algorithm Configuration",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "OPTICAT: A Deep Reinforcement Learning Framework for Instance-Specific Algorithm Configuration",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2026",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2026,
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2026,
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Schede",
+        "Seiler",
+        "Mensendiek",
+        "Tierney",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Schede",
+            "Seiler",
+            "Mensendiek",
+            "Tierney",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Schede",
+            "Seiler",
+            "Mensendiek",
+            "Tierney",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/3844954",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/3844954",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/3844954",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "ACM Transactions on Evolutionary Learning and Optimization",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "ACM Transactions on Evolutionary Learning and Optimization"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "ACM Transactions on Evolutionary Learning and Optimization",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "2688-299X",
+        "2688-3007"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2688-299X",
+            "2688-3007"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2688-299X",
+            "2688-3007"
+          ],
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": {
+        "article_number": "3844954"
+      },
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "3844954",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3844954"
+          ]
+        }
+      ]
+    },
+    "last page (or article number)": {
+      "status": "review_disagreement",
+      "value": {
+        "article_number": "3844954"
+      },
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "3844954",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3844954"
+          ]
+        }
+      ]
+    },
+    "publisher": {
+      "status": "review_single_source",
+      "value": "Association for Computing Machinery (ACM)",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Association for Computing Machinery (ACM)",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "<jats:p>Optimization algorithms contain parameters that greatly influence their behavior. Finding the right settings for parameters through automated algorithm configuration has become a critical component of designing competitive algorithms. While traditional offline configurators tackle this problem by finding one configuration that works well for a set of instances, instance-specific algorithm configuration utilizes features of the instances to provide configurations that are tailored to each instance to maximize performance. We propose the first instance-specific algorithm configurator based on deep reinforcement learning that can be used in general algorithm configuration settings. Our method is able to handle large, mixed, discrete and continuous search spaces and only requires a small number of instances for training. Not only does it select an individual configuration for every instance, it also selects configurations from a much broader range. We show that our configurator provides improvements over the state-of-the-art instance-specific configurators ISAC++ and Hydra on a wide range of problem domains.</jats:p>",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Optimization algorithms contain parameters that greatly influence their behavior. Finding the right settings for parameters through automated algorithm configuration has become a critical component of designing competitive algorithms. While traditional offline configurators tackle this problem by finding one configuration that works well for a set of instances, instance-specific algorithm configuration utilizes features of the instances to provide configurations that are tailored to each instance to maximize performance. We propose the first instance-specific algorithm configurator based on deep reinforcement learning that can be used in general algorithm configuration settings. Our method is able to handle large, mixed, discrete and continuous search spaces and only requires a small number of instances for training. Not only does it select an individual configuration for every instance, it also selects configurations from a much broader range. We show that our configurator provides improvements over the state-of-the-art instance-specific configurators ISAC++ and Hydra on a wide range of problem domains.",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Optimization algorithms contain parameters that greatly influence their behavior. Finding the right settings for parameters through automated algorithm configuration has become a critical component of designing competitive algorithms. While traditional offline configurators tackle this problem by finding one configuration that works well for a set of instances, instance-specific algorithm configuration utilizes features of the instances to provide configurations that are tailored to each instance to maximize performance. We propose the first instance-specific algorithm configurator based on deep reinforcement learning that can be used in general algorithm configuration settings. Our method is able to handle large, mixed, discrete and continuous search spaces and only requires a small number of instances for training. Not only does it select an individual configuration for every instance, it also selects configurations from a much broader range. We show that our configurator provides improvements over the state-of-the-art instance-specific configurators ISAC++ and Hydra on a wide range of problem domains.",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Schede, Elias",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elias Schede",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Elias Schede",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Seiler, Moritz Vinzent",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Mensendiek, Carolin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Carolin Mensendiek",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Carolin Mensendiek",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Tierney, Kevin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Kevin Tierney",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Kevin Tierney",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1145/3844954"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W7212109645"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

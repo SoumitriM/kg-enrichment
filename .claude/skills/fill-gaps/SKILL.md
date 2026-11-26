@@ -1,18 +1,16 @@
 ---
 name: fill-gaps
-description: Run the full gap-filling pipeline for RIS papers (free databases → researcher agent → verifier agent → 2-source rule → publisher/PDF tie-break → review PDFs → Excel). Use when the user says /fill-gaps, or asks to fill / re-run missing RIS metadata for given RIS ids or the first N papers.
+description: Fill and check RIS metadata for given papers (free databases → PDF → code checks the PDF → one vor-checker agent read per paper → decide → Excel, with the UPB KG compared in the Excel). Use when the user says /fill-gaps, or asks to fill, check or re-run RIS metadata for given RIS ids or the first N papers.
 ---
 
-# /fill-gaps: fill missing RIS metadata, reproducibly
+# /fill-gaps: fill and check RIS metadata against the paper
 
 Arguments: RIS ids (e.g. `46297 46298`) or `--limit N` (first N records of `output/missing_metadata.json`).
-Optional `--force` re-runs agent steps even if their output files already exist.
-Optional `--required-only` web-searches only required fields; optional ones keep API values only and are
-reported as "not searched".
+Optional `--force` re-runs the agent even if its output exists. Optional `--required-only` leaves optional
+fields the databases can't fill.
 
-Run the steps **in this order**. Every step reads and writes files under `output/enrichment/`, so the
-run can be resumed. Agents run **one after another**, never in parallel. Do not edit any output file by
-hand, and do not skip a step.
+Run the steps **in this order**. Every step reads and writes files, so a run can be resumed. Never edit
+output files by hand. The rules for ambiguous values are in `docs/decisions.md`.
 
 ## 0. Setup
 
@@ -21,100 +19,69 @@ uv sync --group reports
 ```
 
 If `output/missing_metadata.json` does not exist, stop and tell the user to run `uv run ris-gaps …` first.
-Resolve `--limit N` to the first N `ris_id`s of `output/missing_metadata.json` and use that id list below.
+Resolve `--limit N` to the first N `ris_id`s of `output/missing_metadata.json`.
 
-## 1. Free databases (Python)
+## 1. Databases (Python, free)
 
 ```bash
 uv run ris-fill apis --ids <comma-separated ids> [--required-only]
 ```
 
-## 2. Researcher agent
-
-Collect the ids whose `output/enrichment/work/<id>.json` has a non-empty `web_gaps` list and that have no
-`results/<id>.research.json` yet (or all of them with `--force`). For those ids, in batches of at most 5,
-launch the **`metadata-researcher`** agent (Agent tool, `subagent_type: "metadata-researcher"`):
-
-> Process these RIS ids one after another: <ids>. Follow your instructions in
-> .claude/agents/metadata-researcher.md exactly. Write only output/enrichment/results/<id>.research.json.
-
-## 3. Check (Python)
-
-```bash
-uv run ris-fill check <ids…>
-```
-
-Exit code 2 means a research file is invalid. Re-launch the researcher **once** for those ids, quoting the
-error lines printed by `check`, then run `check` again. If it is still invalid, stop and report it.
-
-## 4. Verifier agent
-
-For ids with `results/<id>.verify-input.json` and no valid `verify.json`, launch **`metadata-verifier`**
-(batches of ≤ 5):
-
-> Process these RIS ids one after another: <ids>. Follow .claude/agents/metadata-verifier.md exactly.
-> Read only output/enrichment/results/<id>.verify-input.json; write output/enrichment/results/<id>.verify.json.
-
-Then:
-
-```bash
-uv run ris-fill validate-verify <ids…>
-```
-
-Re-launch the verifier once for any id that is not `ok`.
-
-## 5. Report and 2-source rule (Python)
-
-```bash
-uv run ris-fill report
-uv run ris-fill agree <ids…>
-```
-
-`agree` writes `output/enrichment/tiebreak/<id>.json` for every paper with values lacking a 2-source majority (each source counts once; doi.org counts as Crossref). It also checks the values RIS already has against Crossref and OpenAlex (`ris_checks`); those differences go to the Excel for review, not to the tie-break.
-
-## 6. Publisher PDFs (Python)
+## 2. PDFs (Python, free)
 
 ```bash
 uv run --group reports ris-fill fetch-pdfs <ids…>
 ```
 
-Downloads the publisher's PDF for papers with a `tiebreak/<id>.json`. If it prints "UPB network / VPN: NO",
-tell the user that only open-access PDFs will download and that turning on the UPB VPN gets the licensed ones
-(no credentials needed; never ask for them). Continue either way.
+If it prints "UPB network / VPN: NO", tell the user that only free copies will download and that turning on
+the UPB VPN gets the publishers' PDFs (no credentials; never ask for them). Continue either way. A PDF the user
+saved by hand as `output/enrichment-v2/review_pdfs/<id>.pdf` is used too (its title is checked).
 
-## 7. Publisher/PDF tie-break agent
+## 3. Code checks the PDF, writes the agent's tasks (Python, free)
 
-For ids that have a `tiebreak/<id>.json` and no `results/<id>.vor.json` (or all with `--force`), launch
-**`vor-checker`** (batches of ≤ 5):
+```bash
+uv run --group reports ris-fill prepare <ids…>
+```
 
-> Process these RIS ids one after another: <ids>. Follow .claude/agents/vor-checker.md exactly: if the
-> tiebreak file has `local_pdf`, read that PDF first; otherwise use only the hosts in allowed_publisher_hosts
-> or the paper's own PDF. Write output/enrichment/results/<id>.vor.json.
+## 4. vor-checker agent (one read per paper)
 
-If `fetch-pdfs` saved a new PDF for a paper that already has a `vor.json`, re-run the agent for that paper.
+For ids with `output/enrichment-v2/tiebreak/<id>.json` and no `output/enrichment-v2/results/<id>.vor.json`
+(or all with `--force`), in batches of at most 5, one batch after another, launch **`vor-checker`**
+(Agent tool, `subagent_type: "vor-checker"`):
 
-## 8. Finalize (Python): checks the tie-break, downloads PDFs for review
+> Process these RIS ids one after another: <ids>. Follow .claude/agents/vor-checker.md exactly.
+
+Then check that every task key of each tiebreak file appears once in the vor.json (`values` or `not_found`).
+Re-launch once for a paper whose file is missing or incomplete.
+
+## 5. Decide (Python)
 
 ```bash
 uv run --group reports ris-fill finalize <ids…>
 ```
 
-## 9. Excel
+## 6. KG values (Python, UPB VPN only)
 
 ```bash
-uv run --group reports python scripts/build_excel.py
+curl -s -m 15 -o /dev/null -w "%{http_code}\n" -G http://upbkg.data.dice-research.org/sparql --data-urlencode 'query=ASK {}'
+uv run ris-kg-audit extract --ids <comma-separated ids>     # only if it printed 200
 ```
 
-The workbook reads the frozen results in `output/handcheck/frozen_final_metadata.json`, so new papers appear only with
-`--refreeze`. Refreeze only when the user asks for those papers to be added, because it changes what is being hand checked.
-Rows with hand-check entries are kept, and the build stops rather than drop any.
+If the KG doesn't answer, skip this step: the Excel's KG sheet then shows only papers extracted earlier.
 
-## 10. Tell the user
+## 7. Excel
 
-- How many values were verified, settled by the publisher page / PDF, and need review (from the
-  `finalize` output), and which papers have a downloaded PDF.
-- Paths: `heike-tested-papers.xlsx`, `output/enrichment/review_list.csv`, `output/enrichment/review_pdfs/`.
-- Any step that failed or was retried.
+```bash
+uv run --group reports python scripts/build_excel.py --final output/enrichment-v2/final_metadata.json --out heike-tested-papers-v2.xlsx
+```
 
-If the Claude Pro usage limit stops an agent, report which step stopped and that `/fill-gaps <same ids>`
-resumes: finished steps are skipped because their output files exist.
+Never write to `heike-tested-papers.xlsx` (the hand-check workbook of the earlier method); `--final` refuses to.
+
+## 8. Tell the user
+
+- From the `finalize` output: values accepted, settled by the paper, and in review; which papers had a PDF.
+- The paths `heike-tested-papers-v2.xlsx` and `output/enrichment-v2/final_metadata.json`.
+- Any step that failed or was retried, and papers without a PDF (they need the VPN or a PDF saved by hand).
+
+If the Claude Pro usage limit stops the agent, report which batch stopped and that `/fill-gaps <same ids>`
+resumes: papers that already have a vor.json are skipped.

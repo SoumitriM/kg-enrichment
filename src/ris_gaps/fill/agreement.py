@@ -11,9 +11,8 @@ Families (each counts once):
   ris         the value is derived from data already in RIS (e.g. the DOI link)
   weak        kept for the reviewer but never counted (e.g. an ORCID found by name search)
 
-Without a 2-family majority, a gap goes to a restricted tie-break: only the publisher
-landing page or the paper PDF may be used. If that still gives no majority, the gap is
-marked for human review and the PDF is downloaded for the reviewer.
+decide() turns the candidates for one value into a decision; v2.py adds the paper (PDF / publisher page)
+and the stricter rule that any disagreeing source means review.
 
 Values RIS already has are the original: each one is checked against every API that has it, and
 needs 2 sources that confirm it. A disagreeing source or only one source sends it to human review.
@@ -21,21 +20,18 @@ needs 2 sources that confirm it. A disagreeing source or only one source sends i
 
 from __future__ import annotations
 
-import html
-import json
 import re
-from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
 from ..fill.formats import normalize_doi
-from .apis import (AFFILIATION, PAGE_FIRST, PAGE_LAST, URL_FIELD, _api_author, _bare_orcid, _clean_affiliation, _norm, _title_ratio,
-                   match_paper, orcid_lists_paper, paper_values)
+from .apis import (AFFILIATION, _cr_year, PAGE_FIRST, PAGE_LAST, URL_FIELD, _api_author, _bare_orcid, _clean_affiliation, _norm, _title_ratio,
+                   orcid_lists_paper, paper_values, semantic_scholar)
 from .http import ApiClient
 
 FAMILY = {"crossref": "crossref", "openalex": "openalex", "doi": "crossref", "unpaywall": "unpaywall",
           "orcid": "orcid", "publisher": "vor", "paper_pdf": "vor", "index": "index",
-          "repository": "repository", "ris": "ris"}
+          "repository": "repository", "ris": "ris", "semanticscholar": "semanticscholar"}
 
 # Known landing hosts per DOI prefix, in addition to the host the DOI actually resolves to.
 PUBLISHER_HOSTS = {
@@ -88,7 +84,8 @@ def agrees(field: str, a: Any, b: Any) -> bool:
         ka, kb = {_norm(x) for x in _as_list(a)}, {_norm(x) for x in _as_list(b)}
         return bool(ka and kb) and len(ka & kb) / len(ka | kb) >= 0.6
     if field == "abstract":
-        return _title_ratio(" ".join(_as_list(a))[:1500], " ".join(_as_list(b))[:1500]) >= 0.9
+        # similarity >= 0.8: the same abstract (typos, hyphenation); below: a different text (decisions.md D24)
+        return _title_ratio(" ".join(_as_list(a))[:1500], " ".join(_as_list(b))[:1500]) >= 0.8
     if field in ("publisher", "venue (journal / proceedings / book title)"):
         na, nb = _norm(" ".join(_as_list(a))), _norm(" ".join(_as_list(b)))
         return na == nb or (na and nb and (na in nb or nb in na)) or bool(_org_tokens(na) & _org_tokens(nb))
@@ -100,14 +97,15 @@ def agrees(field: str, a: Any, b: Any) -> bool:
     return _norm(" ".join(_as_list(a))) == _norm(" ".join(_as_list(b)))
 
 
-def decide(field: str, candidates: list[dict]) -> dict:
-    """candidates: [{family, source, value, source_url, evidence}]. Returns the decision for one gap."""
+def decide(field: str, candidates: list[dict], same=agrees) -> dict:
+    """candidates: [{family, source, value, source_url, evidence}]. Returns the decision for one gap.
+    same(field, a, b): when two values count as one (method 2 passes ROR-based matching)."""
     if not candidates:
         return {"status": REVIEW_MISSING, "value": None, "families": [], "alternatives": []}
     groups: list[dict] = []
     for c in candidates:
         for g in groups:
-            if agrees(field, g["value"], c["value"]):
+            if same(field, g["value"], c["value"]):
                 g["support"].append(c)
                 break
         else:
@@ -153,6 +151,9 @@ def api_candidates(api: ApiClient, raw: dict, gap: dict, match: dict) -> list[di
         if gap["field"] == URL_FIELD and raw.get("doi"):
             out.append({"family": "ris", "source": "ris", "value": f"https://doi.org/{normalize_doi(raw['doi'])}",
                         "source_url": None, "evidence": "DOI already in RIS"})
+        if gap["field"] == "abstract" and not out and (ab := semantic_scholar(api, match["doi"]).get("abstract")):
+            out.append({"family": "semanticscholar", "source": "semanticscholar", "value": ab, "evidence": "abstract",
+                        "source_url": f"https://api.semanticscholar.org/graph/v1/paper/DOI:{match['doi']}"})  # D38: last resort
         return out
     pos = gap["author_position"]
     cr_a, oa_a = _api_author(match, (raw.get("author") or [])[pos - 1], pos)
@@ -181,27 +182,6 @@ def api_candidates(api: ApiClient, raw: dict, gap: dict, match: dict) -> list[di
     return out
 
 
-def web_candidates(research: dict | None, verify: dict | None, verify_input: dict | None) -> dict[str, list[dict]]:
-    """Verified web values from the researcher agent, keyed like gap_key()."""
-    verdicts = {v["id"]: v["verdict"] for v in (verify or {}).get("verdicts") or []}
-    vin = {(c["target"], c.get("author_position"), c["field"]): c["id"]
-           for c in (verify_input or {}).get("candidates") or [] if c["origin"] == "web"}
-    out: dict[str, list[dict]] = {}
-    for c in (research or {}).get("candidates") or []:
-        cid = vin.get((c["target"], c.get("author_position"), c["field"]))
-        if cid and verdicts.get(cid) == "verified":
-            family = FAMILY.get(c.get("source_type"), "other")
-            # An ORCID only counts if something ties the person to this paper: printed on the paper /
-            # publisher page (vor) or listed in the ORCID works list (checked in api_candidates).
-            # A name search on orcid.org does not.
-            if c["field"] == "orcid" and family != "vor":
-                family = "weak"
-            out.setdefault(gap_key(c["target"], c["field"], c.get("author_position")), []).append({
-                "family": family, "source": c.get("source_type"),
-                "value": c["value"], "source_url": c["source_url"], "evidence": c.get("evidence")})
-    return out
-
-
 # ------------------------------------------------------------------ checking values RIS already has
 
 RIS_CHECKED = ("title", "year", "authors", "venue (journal / proceedings / book title)", "doi", "issn", "isbn",
@@ -213,9 +193,11 @@ def _check_values(field: str, match: dict) -> dict[str, Any]:
     oa, cr = match["openalex"] or {}, match["crossref"] or {}
     if field == "title":
         return {"crossref": (cr.get("title") or [None])[0], "openalex": oa.get("title")}
-    if field == "year":
-        parts = ((cr.get("issued") or {}).get("date-parts") or [[None]])[0]
-        return {"crossref": parts[0] if parts else None, "openalex": oa.get("publication_year")}
+    if field == "year":  # the print / issue year (decisions.md D19); OpenAlex always gives the earliest date
+        year = lambda k: (((cr.get(k) or {}).get("date-parts") or [[None]])[0] or [None])[0]
+        first = year("published-online") or year("issued")  # some records have no published-online, only issued
+        online_first = bool(year("published-print") and first and year("published-print") != first)
+        return {"crossref": _cr_year(cr), "openalex": None if online_first else oa.get("publication_year")}
     if field == "authors":  # surnames in printed order
         return {"crossref": [a["family"] for a in cr.get("author") or [] if a.get("family")],
                 "openalex": [((a.get("author") or {}).get("display_name") or "").split()[-1]
@@ -296,54 +278,3 @@ def landing_hosts(api: ApiClient, doi: str | None) -> list[str]:
             if h:
                 hosts.append(h)
     return sorted(set(h.removeprefix("www.") for h in hosts))
-
-
-# ------------------------------------------------------------------ steps
-
-def run_agree(out_dir: Path, report: dict, raw_records: list[dict], ids: list[str], contact: str | None = None) -> None:
-    """Decide every gap from the existing results; write tie-break tasks for gaps without a majority."""
-    raw_by_id = {str(r.get("_id")): r for r in raw_records}
-    enriched = out_dir / "enriched_metadata.json"
-    in_ris = {r["ris_id"]: {f["field"]: f["value"] for f in r["fields"] if f["status"] == "present_in_ris" and f["field"] in RIS_CHECKED}
-              for r in json.loads(enriched.read_text(encoding="utf-8"))["records"]} if enriched.exists() else {}
-    res, tb = out_dir / "results", out_dir / "tiebreak"
-    tb.mkdir(parents=True, exist_ok=True)
-    with ApiClient(out_dir / "cache" / "api", contact=contact) as api:
-        for rid in ids:
-            work = json.loads((out_dir / "work" / f"{rid}.json").read_text(encoding="utf-8"))
-            raw = raw_by_id[rid]
-            match = match_paper(api, raw)
-            load = lambda n: json.loads((res / n).read_text(encoding="utf-8")) if (res / n).exists() else None
-            web = web_candidates(load(f"{rid}.research.json"), load(f"{rid}.verify.json"), load(f"{rid}.verify-input.json"))
-            gaps = work["api_candidates"] + work["web_gaps"]
-            decisions, tasks = {}, []
-            for g in gaps:
-                key = gap_key(g["target"], g["field"], g.get("author_position"))
-                if key in decisions:
-                    continue
-                cands = api_candidates(api, raw, g, match) + web.get(key, [])
-                d = decide(g["field"], cands)
-                d |= {"target": g["target"], "field": g["field"], "author_position": g.get("author_position"),
-                      "author_name": g.get("author_name"), "level": g.get("level")}
-                decisions[key] = d
-                if d["status"] not in (AGREED, AGREED_VOR):
-                    tasks.append({"key": key, "field": g["field"], "target": g["target"],
-                                  "author_position": g.get("author_position"), "author_name": g.get("author_name"),
-                                  "why": d["status"],
-                                  "values_so_far": [{"value": d["value"], "families": d["families"]}] + d["alternatives"]
-                                  if d["value"] is not None else []})
-            checks = ris_checks(api, raw, in_ris.get(rid, {}), match)
-            (res / f"{rid}.agreement.json").write_text(json.dumps(
-                {"ris_id": rid, "decisions": decisions, "ris_checks": checks}, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
-            if tasks:
-                old = json.loads((tb / f"{rid}.json").read_text(encoding="utf-8")) if (tb / f"{rid}.json").exists() else {}
-                (tb / f"{rid}.json").write_text(json.dumps({k: v for k, v in old.items() if k.startswith("local_pdf")} | {
-                    "ris_id": rid, "title": raw.get("title"), "year": raw.get("year"),
-                    "authors": [a.get("full_name") for a in raw.get("author") or []],
-                    "doi": match["doi"], "landing_url": f"https://doi.org/{match['doi']}" if match["doi"] else None,
-                    "allowed_publisher_hosts": landing_hosts(api, match["doi"]),
-                    "tasks": tasks}, ensure_ascii=False, indent=2), encoding="utf-8")
-            counts = {}
-            for d in decisions.values():
-                counts[d["status"]] = counts.get(d["status"], 0) + 1
-            print(f"{rid}: {counts} · {len(tasks)} tie-break tasks")

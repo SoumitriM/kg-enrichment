@@ -1,0 +1,837 @@
+{
+  "ris_id": "66711",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "To revitalise rural transit, the MONOCAB project develops small, autonomous monorails that operate on a single rail, enabling bidirectional traffic on a conventional track and thereby aims to increase service flexibility and capacity. A key prerequisite for the practical deployment of MONOCABs is systematic trajectory planning and simulation. Trajectories must be optimised under multiple, partially conflicting objectives, e.g., energy consumption and travel time. While some objectives can be expressed analytically, others are best assessed via simulation due to complex vehicle dynamics and track-dependent effects. In this work, we propose an end-to-end pipeline to systematically optimise planning and configure parameters for MONOCAB trajectories on representative track layouts. We formulate it as a multi-objective optimisation problem and apply state-of-the-art algorithms to approximate an efficient set of configurations along the Pareto front. Our results indicate that the proposed pipeline yields substantially improved trade-offs compared to a manually selected parameterisation.",
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/3795101.3805368",
+          "source_url": "https://doi.org/10.1145/3795101.3805368",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/3795101.3805368",
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/3795101.3805368\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/3795101.3805368",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://doi.org/10.1145/3795101.3805368"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Mensendiek, Carolin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0003-9211-7301",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "crossref author ORCID 0009-0003-9211-7301"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0003-9211-7301",
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "openalex author ORCID 0009-0003-9211-7301"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0003-9211-7301",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0003-9211-7301/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Mensendiek, Carolin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Zeipel, Henrik",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0009-4098-8774",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "crossref author ORCID 0009-0009-4098-8774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0009-4098-8774",
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "openalex author ORCID 0009-0009-4098-8774"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0009-4098-8774",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0009-4098-8774/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Zeipel, Henrik",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Preuß, Oliver Ludger",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Sextro, Walter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany",
+            "University of Twente, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany",
+            "University of Twente, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "crossref author ORCID 0000-0002-1750-9060"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "openalex author ORCID 0000-0002-1750-9060"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Sextro, Walter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0009-3286-0412",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368",
+          "evidence": "crossref author ORCID 0009-0009-3286-0412"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0009-3286-0412",
+          "source_url": "https://api.openalex.org/works/W7202410413",
+          "evidence": "openalex author ORCID 0009-0009-3286-0412"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Multi-Objective Pipeline Optimisation and Configuration of Automatic Train Operation Trajectories",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Multi-Objective Pipeline Optimisation and Configuration of Automatic Train Operation Trajectories",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Multi-Objective Pipeline Optimisation and Configuration of Automatic Train Operation Trajectories",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2026",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2026,
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2026,
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Mensendiek",
+        "Zeipel",
+        "Preuß",
+        "Seiler",
+        "Sextro",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Mensendiek",
+            "Zeipel",
+            "Preuß",
+            "Seiler",
+            "Sextro",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Mensendiek",
+            "Zeipel",
+            "Preuß",
+            "Seiler",
+            "Sextro",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/3795101.3805368",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/3795101.3805368",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/3795101.3805368",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the Genetic and Evolutionary Computation Conference Companion",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Proceedings of the Genetic and Evolutionary Computation Conference Companion"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Genetic and Evolutionary Computation Conference Companion (GECCO Companion)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7202410413"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "review_missing",
+      "value": [
+        "9798400724886"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "641",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "641",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "641",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "644",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "644",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "644",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "review_disagreement",
+      "value": "Association for Computing Machinery",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "ACM",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3795101.3805368"
+          ]
+        }
+      ]
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Mensendiek, Carolin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Carolin Mensendiek",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Carolin Mensendiek",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Zeipel, Henrik",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Henrik Zeipel",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Henrik Zeipel",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Preuß, Oliver Ludger",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver Ludger Preuß",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Ludger Preuß",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0009-0008-9308-2418",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0008-9308-2418/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Seiler, Moritz",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Sextro, Walter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Walter Sextro",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Walter Sextro",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1145/3795101.3805368"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W7202410413"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

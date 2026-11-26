@@ -1,0 +1,736 @@
+{
+  "ris_id": "46298",
+  "pdf": "output/enrichment/review_pdfs/46298.pdf",
+  "pdf_source": "output/enrichment/review_pdfs/46298.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-031-27250-9_21",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21",
+          "evidence": "DOI = \"10.1007/978-3-031-27250-9_21\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-031-27250-9_21",
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "doi = \"https://doi.org/10.1007/978-3-031-27250-9_21\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/978-3-031-27250-9_21",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-031-27250-9_21",
+          "source_url": "https://doi.org/10.1007/978-3-031-27250-9_21",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-031-27250-9_21",
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-031-27250-9_21\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21",
+          "evidence": "crossref author ORCID 0000-0003-3929-7465"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "openalex author ORCID 0000-0003-3929-7465"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3929-7465/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Big Data Analytics in Transportation, TU Dresden & ScaDS.AI, Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21",
+          "evidence": "crossref author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Big Data Analytics in Transportation, TU Dresden & ScaDS.AI, Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21",
+          "evidence": "crossref author ORCID 0000-0002-8608-8773"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "openalex author ORCID 0000-0002-8608-8773"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8608-8773/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4323643611",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "peer-reviewed flag": {
+      "gap": {
+        "target": "paper",
+        "field": "peer-reviewed flag",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Peak-A-Boo! Generating Multi-objective Multiple Peaks Benchmark Problems with Precise Pareto Sets",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Peak-A-Boo! Generating Multi-objective Multiple Peaks Benchmark Problems with Precise Pareto Sets",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Peak-A-Boo! Generating Multi-objective Multiple Peaks Benchmark Problems with Precise Pareto Sets",
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Peak-A-Boo! Generating Multi-objective Multiple Peaks Benchmark Problems with Precise Pareto Sets",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2023",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2023,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2023,
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2023",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Schäpermeier",
+        "Kerschke",
+        "Grimme",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Schäpermeier",
+            "Kerschke",
+            "Grimme",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Schäpermeier",
+            "Kerschke",
+            "Grimme",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_single_source",
+      "value": "Evolutionary Multi-Criterion Optimization",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Evolutionary Multi-Criterion Optimization"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_with_vor",
+      "value": [
+        "978-3-031-27250-9"
+      ],
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783031272493",
+            "9783031272509"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "978-3-031-27250-9"
+          ],
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "291",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "291",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "291",
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "291",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "304",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "304",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "304",
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "304",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer Nature Switzerland",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Nature Switzerland",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer Nature Switzerland",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_single_source",
+      "value": "The design and choice of benchmark suites are ongoing topics of discussion in the multi-objective optimization community. Some suites provide a good understanding of their Pareto sets and fronts, such as the well-known DTLZ and ZDT problems. However, they lack diversity in their landscape properties and do not provide a mechanism for creating multiple distinct problem instances. Other suites, like bi-objective BBOB, possess diverse and challenging landscape properties, but their optima are not well understood and can only be approximated empirically without any guarantees.",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The design and choice of benchmark suites are ongoing topics of discussion in the multi-objective optimization community. Some suites provide a good understanding of their Pareto sets and fronts, such as the well-known DTLZ and ZDT problems. However, they lack diversity in their landscape properties and do not provide a mechanism for creating multiple distinct problem instances. Other suites, like bi-objective BBOB, possess diverse and challenging landscape properties, but their optima are not well understood and can only be approximated empirically without any guarantees.",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Schäpermeier, Lennart",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lennart Schäpermeier",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lennart Schäpermeier",
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kerschke, Pascal",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Grimme, Christian",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Grimme",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Grimme",
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Grimme, Christian",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "output/enrichment/review_pdfs/46298.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4323643611"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

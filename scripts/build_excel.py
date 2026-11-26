@@ -14,7 +14,7 @@ The KG sheet is computed at build time, so re-run this script after hand checkin
 The workflow results are frozen in output/handcheck/frozen_final_metadata.json the first time this runs;
 --refreeze replaces that copy (only do this deliberately, checks may no longer fit the values).
 
-Inputs: output/enrichment/final_metadata.json, output/enrichment/work/*.json, output/kg-audit/{audit_report.json,kg/*.json}
+Inputs: a final_metadata.json (--final, or the frozen copy), output/enrichment/work/*.json, output/kg-audit/kg/*.json (KG values)
 Run:    uv run --group reports python scripts/build_excel.py [--refreeze] [--out FILE]
 """
 import argparse
@@ -36,6 +36,8 @@ REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "src"))
 from ris_gaps.fill.agreement import _ris_agrees, _same_surname, agrees  # noqa: E402
 from ris_gaps.fill.apis import _norm  # noqa: E402
+from ris_gaps.fill.formats import issn_ok  # noqa: E402
+from ris_gaps.kgaudit.kg import kg_values  # noqa: E402
 
 PDF_DIR = REPO / "paper-pdfs"  # next to the Excel, so relative links work when both are uploaded together
 HANDCHECK = REPO / "output/handcheck"
@@ -74,14 +76,18 @@ LABELS = [k[2] for k in PAPER_KEYS] + [k[2] for k in AUTHOR_KEYS]
 LIST_KEYS = {"authors", "editors", "issn", "isbn", "keywords", AFF}
 # KG accessRights copies RIS's own flag ("Metadata", "Open Access" …), which is not an open-access status.
 NEVER_COMPARED = {"open-access status": "KG stores RIS's access flag, not an open-access status"}
+# Provisional until the supervisor confirms them (docs/ambiguities-for-review.md): D29, D30, D32.
+# D29: a paper may print none. Not editors / publisher place: those are in the book's front matter, not the chapter.
+EMPTY_OK_KEYS = {"keywords", "volume", "issue", "abstract"}
+INITIALS_ONLY = re.compile(r"^(?:[A-ZÄÖÜ]\.?[\s-]*)+$")
 
 ROUTE = {"verified_agreement": "Two sources agreed", "verified_with_vor": "Publisher/PDF + another source",
-         "verified_by_vor": "Publisher/PDF alone", "review_single_source": "Review: one source",
+         "verified_by_vor": "Publisher/PDF alone", "verified_by_rule": "One source, by rule (D26)", "verified_paper_veto": "Paper decides (D36)", "review_single_source": "Review: one source",
          "review_missing": "Review: no source", "review_disagreement": "Review: disagreement"}
 SOURCE = {"openalex": "openalex", "crossref": "crossref", "doi": "doi.org", "unpaywall": "unpaywall", "orcid": "orcid",
           "publisher": "publisher site", "paper_pdf": "paper pdf", "index": "index", "repository": "repository",
-          "ris": "ris", "other": "other"}
-SOURCE_ORDER = ["openalex", "crossref", "doi.org", "publisher site", "paper pdf", "orcid", "index", "repository", "unpaywall", "ris", "other"]
+          "ris": "ris", "semanticscholar": "semantic scholar", "copy": "free copy (preprint)", "other": "other"}
+SOURCE_ORDER = ["openalex", "crossref", "doi.org", "publisher site", "paper pdf", "free copy (preprint)", "orcid", "index", "repository", "unpaywall", "semantic scholar", "ris", "other"]
 PUBLISHER_BY_PREFIX = {"10.1007": "Springer", "10.1109": "IEEE", "10.1162": "MIT Press", "10.1145": "ACM", "10.1016": "Elsevier",
                        "10.1080": "Taylor & Francis", "10.1002": "Wiley", "10.3390": "MDPI"}
 
@@ -157,6 +163,8 @@ def make_rows(final, works):
                 "Workflow value": text(d.get("value")), "Sources": source_list(d),
                 "Outcome": "Accepted" if d["status"].startswith("verified") else "Needs review", "Route": ROUTE[d["status"]],
                 "_key": key, "_value": d.get("value"), "_pos": pos, "_others": others,
+                # D29: the paper was read (PDF on disk) and prints no value: an empty KG value is correct
+                "_absent_on_paper": d["status"] == "review_missing" and bool(rec.get("pdf")) and key in EMPTY_OK_KEYS,
             })
     return rows
 
@@ -237,6 +245,8 @@ def truth_for(row, hand):
         return "value", value, "hand check"
     if verdict == "Truly absent":
         return "absent", None, "hand check"
+    if not verdict and row.get("_absent_on_paper"):
+        return "absent", None, "paper read, value not printed (D29)"
     if verdict == "Can't check" or row["Outcome"] != "Accepted":
         return "pending", None, ""
     return "value", row["_value"], f"{workflow_src}; not yet hand checked"
@@ -260,7 +270,12 @@ def kg_agrees(key, truth, kg):
     if key in ("authors", "editors"):
         return same_people(truth, kg)
     if key == "name":
-        return same_people(truth, kg if not isinstance(kg, list) else kg[:1], with_initial=True)
+        k = kg if not isinstance(kg, list) else (kg[:1] or [""])[0]
+        kg_given = text(k).split(",", 1)[1].strip() if "," in text(k) else ""
+        truth_given = text(truth).split(",", 1)[1].strip() if "," in text(truth) else " ".join(text(truth).split()[:-1])
+        if INITIALS_ONLY.match(kg_given or "x") and not INITIALS_ONLY.match(truth_given or "X."):
+            return False  # D32: "Weihs, C" is incomplete; the correction is the full name
+        return same_people(truth, k, with_initial=True)
     if key == "orcid":
         return any(agrees("orcid", t, k) for t in (truth if isinstance(truth, list) else [truth]) for k in (kg if isinstance(kg, list) else [kg]))
     if isinstance(kg, list) and key not in LIST_KEYS:  # the KG sometimes stores several spellings: any one may match
@@ -279,6 +294,8 @@ def kg_compare(row, kg_value, hand):
     if state == "pending" or (state == "value" and value in (None, "", [])):
         return "", "pending"
     if state == "absent":
+        if has_kg and src.startswith("paper read"):  # D29 only says an empty KG value is right, not that a KG value is wrong
+            return "", "pending"
         return ("", "ok") if not has_kg else ("not on the paper  [source: hand check]", "differs")
     if has_kg and kg_agrees(row["_key"], value, kg_value):
         return "", "ok"
@@ -321,7 +338,17 @@ def link(cell, label, url):
         cell.font = F(color="0563C1", underline="single")
 
 
-def build_kg(wb, by_id, hand, audit, kg_records, finals, works, n_checked, n_rows):
+KG_LOG = []  # one entry per KG value compared, written next to the run's results (for scripts/kg_report.py)
+
+
+def _log(rid, key, pos, kg_val, corr, state, row):
+    return {"ris_id": rid, "key": key, "author": pos, "kg_value": text(kg_val), "kg_has_value": text(kg_val) != "",
+            "state": state, "corrected": corr, "workflow_value": (row or {}).get("Workflow value", ""),
+            "sources": (row or {}).get("Sources", ""), "route": (row or {}).get("Route", ""),
+            "outcome": (row or {}).get("Outcome", "")}
+
+
+def build_kg(wb, by_id, hand, kg_records, finals, works, n_checked, n_rows):
     ws = wb.active
     ws.title = "KG"
     keys = [k for k in PAPER_KEYS if k[3]]
@@ -340,23 +367,30 @@ def build_kg(wb, by_id, hand, audit, kg_records, finals, works, n_checked, n_row
         if state == "pending" and not corr:
             corr_cell.value = "pending hand check"
 
-    for p in sorted(audit, key=lambda x: int(x["ris_id"])):
-        rid = p["ris_id"]
+    for rid in sorted(kg_records, key=int):
         ws.append([rid])
         r = ws.max_row
         link(ws.cell(r, 2), *paper_link(rid, finals[rid], works[rid]))
-        fields = {f["field"]: f for f in p["fields"]}
+        values = kg_values(kg_records[rid])
         col = 3
-        for key, slug, _, kg_field in keys:
+        for key, slug, label, kg_field in keys:
             row_id = f"{rid}|{slug}"
-            kg_val = unique((fields.get(kg_field) or {}).get("kg_value"))
+            kg_val = unique(values.get(kg_field))
             if key in NEVER_COMPARED:
                 put(r, col, text(kg_val), f"not compared: {NEVER_COMPARED[key]}", "not_compared")
+                state, corr = "not_compared", ""
+            elif kg_field == "issn" and kg_val and [x for x in (kg_val if isinstance(kg_val, list) else [kg_val]) if not issn_ok(x)]:
+                bad = [x for x in (kg_val if isinstance(kg_val, list) else [kg_val]) if not issn_ok(x)]
+                corr, state = f"delete {', '.join(bad)} (not a valid ISSN)  [source: ISSN check digit, D30]", "differs"
+                put(r, col, text(kg_val), corr, state)
             else:
                 corr, state = kg_compare(by_id.get(row_id), kg_val, hand.get(row_id, {}))
                 put(r, col, text(kg_val), corr, state)
-                if state == "differs":
-                    corrected.add(rid)
+            if state == "differs":
+                corrected.add(rid)
+            KG_LOG.append(_log(rid, label, None, kg_val, corr, state, by_id.get(row_id)))
+            if corr.startswith("delete"):  # D30: the evidence is the check digit, not a database
+                KG_LOG[-1]["sources"] = "[ISSN check digit]"
             col += 2
 
         # Authors: one cell per key, one line per author.
@@ -367,7 +401,7 @@ def build_kg(wb, by_id, hand, audit, kg_records, finals, works, n_checked, n_row
             if person:
                 people.remove(person)
             matched.append((ra["position"], " ".join(x for x in (ra.get("first_name"), ra.get("last_name")) if x), person))
-        for _, slug in author_labels:
+        for author_label, slug in author_labels:
             shown_lines, corr_lines, states = [], [], []
             for pos, name, person in matched:
                 person = person or {}
@@ -376,6 +410,7 @@ def build_kg(wb, by_id, hand, audit, kg_records, finals, works, n_checked, n_row
                 row_id = f"{rid}|author{pos}|{slug}"
                 corr, state = kg_compare(by_id.get(row_id), kg_val, hand.get(row_id, {}))
                 states.append(state)
+                KG_LOG.append(_log(rid, author_label, pos, kg_val, corr, state, by_id.get(row_id)))
                 if text(kg_val):
                     shown_lines.append(text(kg_val) if slug == "name" else f"{name}: {text(kg_val)}")
                 if state == "differs":
@@ -640,20 +675,27 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--refreeze", action="store_true", help="replace the frozen workflow results with the current ones")
     ap.add_argument("--out", default=str(REPO / "heike-tested-papers.xlsx"))
+    ap.add_argument("--final", help="build from this final_metadata.json (e.g. method 2) instead of the frozen copy")
     args = ap.parse_args()
     out = Path(args.out)
+    if args.final and out.resolve() == (REPO / "heike-tested-papers.xlsx").resolve():
+        raise SystemExit("--final needs its own --out, so the hand-check workbook is not replaced")
 
     HANDCHECK.mkdir(parents=True, exist_ok=True)
-    if args.refreeze or not FROZEN.exists():
+    if not args.final and (args.refreeze or not FROZEN.exists()):
         shutil.copyfile(REPO / "output/enrichment/final_metadata.json", FROZEN)
-    final = json.load(open(FROZEN))
+    final = json.load(open(args.final or FROZEN))
     finals = {r["ris_id"]: r for r in final}
-    works = {i: json.load(open(REPO / f"output/enrichment/work/{i}.json")) for i in finals}
-    audit = [p for p in json.load(open(REPO / "output/kg-audit/audit_report.json"))["papers"] if p["ris_id"] in finals]
-    kg_records = {p["ris_id"]: json.load(open(REPO / f"output/kg-audit/kg/{p['ris_id']}.json")) for p in audit}
+    base = Path(args.final).parent if args.final else REPO / "output/enrichment"  # the run's work files and PDFs
+    works = {i: json.load(open(base / "work" / f"{i}.json")) for i in finals}
+    kg_records = {i: json.load(open(REPO / f"output/kg-audit/kg/{i}.json")) for i in finals
+                  if (REPO / f"output/kg-audit/kg/{i}.json").exists()}  # papers `ris-kg-audit extract` fetched
 
+    global PDF_DIR
+    if args.final:  # its own copy: the hand-check workbook links to paper-pdfs/
+        PDF_DIR = REPO / "paper-pdfs-v2"
     PDF_DIR.mkdir(exist_ok=True)
-    for src in sorted((REPO / "output/enrichment/review_pdfs").glob("*.pdf")):
+    for src in sorted((base / "review_pdfs").glob("*.pdf")):
         dst = PDF_DIR / src.name
         if not dst.exists() or dst.read_bytes() != src.read_bytes():
             dst.write_bytes(src.read_bytes())
@@ -675,7 +717,7 @@ def main():
 
     wb = Workbook()
     n_checked = sum(1 for h in hand.values() if h)
-    corrected, tally = build_kg(wb, by_id, hand, audit, kg_records, finals, works, n_checked, len(rows))
+    corrected, tally = build_kg(wb, by_id, hand, kg_records, finals, works, n_checked, len(rows))
     refs = build_workflow(wb, rows, checks, finals, works, corrected)
     sample = recheck_rows(rows)
     recheck_row = build_recheck(wb, sample, rechecks, finals, works)
@@ -684,6 +726,8 @@ def main():
     build_rules(wb)
     wb.calculation.fullCalcOnLoad = True
     wb.save(out)
+    if args.final:
+        (base / "kg_comparison.json").write_text(json.dumps(KG_LOG, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"wrote {out} | papers: {len(finals)} | values: {len(rows)} ({n_checked} checked, {len(checks)} check cells kept) | "
           f"pink papers: {len(corrected)} | KG cells: {tally}")
 

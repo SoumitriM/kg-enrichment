@@ -1,0 +1,608 @@
+{
+  "ris_id": "46414",
+  "pdf": "output/enrichment-v2/review_pdfs/46414.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W1824975671",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-642-01020-0_19",
+          "source_url": "https://doi.org/10.1007/978-3-642-01020-0_19",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-642-01020-0_19",
+          "source_url": "https://api.openalex.org/works/W1824975671",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-642-01020-0_19\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-642-01020-0_19",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W1824975671",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Wagner, Tobias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Machining Technology (ISF), TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1824975671",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1824975671",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Naujoks, Boris",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8969-4795",
+          "source_url": "https://api.openalex.org/works/W1824975671",
+          "evidence": "openalex author ORCID 0000-0002-8969-4795"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8969-4795",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8969-4795/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Naujoks, Boris",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Algorithm Engineering, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1824975671",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Wagner, Tobias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5064-0960",
+          "source_url": "https://api.openalex.org/works/W1824975671",
+          "evidence": "openalex author ORCID 0000-0001-5064-0960"
+        }
+      ],
+      "after_code": "review_single_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "OCD: Online Convergence Detection for Evolutionary Multi-Objective Algorithms Based on Statistical Testing",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "OCD: Online Convergence Detection for Evolutionary Multi-Objective Algorithms Based on Statistical Testing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "OCD: Online Convergence Detection for Evolutionary Multi-Objective Algorithms Based on Statistical Testing",
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "OCD: Online Convergence Detection for Evolutionary Multi-Objective Algorithms Based on Statistical Testing",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2009",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2009,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2009,
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2009",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Wagner",
+        "Trautmann",
+        "Naujoks"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Wagner",
+            "Trautmann",
+            "Naujoks"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Wagner",
+            "Trautmann",
+            "Naujoks"
+          ],
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Wagner",
+            "Trautmann",
+            "Naujoks"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "https://doi.org/10.1007/978-3-642-01020-0_19",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-642-01020-0_19",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-642-01020-0_19",
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_single_source",
+      "value": "Evolutionary Multi-Criterion Optimization",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Evolutionary Multi-Criterion Optimization"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "review_single_source",
+      "value": [
+        "978-3-642-01020-0"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783642010194",
+            "9783642010200"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "198",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "198",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "198",
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "198",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "215",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "215",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "215",
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "215",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "review_single_source",
+      "value": "Springer Berlin Heidelberg",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_single_source",
+      "value": "Over the last decades, evolutionary algorithms (EA) have proven their applicability to hard and complex industrial optimization problems in many cases. However, especially in cases with high computational demands for fitness evaluations (FE), the number of required FE is often seen as a drawback of these techniques. This is partly due to lacking robust and reliable methods to determine convergence, which would stop the algorithm before useless evaluations are carried out. To overcome this drawback, we define a method for online convergence detection (OCD) based on statistical tests, which invokes a number of performance indicators and which can be applied on a stand-alone basis (no predefined Pareto fronts, ideal and reference points). Our experiments show the general applicability of OCD by analyzing its performance for different algorithmic setups and on different classes of test functions. Furthermore, we show that the number of FE can be reduced considerably – compared to common suggestions from literature – without significantly deteriorating approximation accuracy.",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Over the last decades, evolutionary algorithms (EA) have proven their applicability to hard and complex industrial optimization problems in many cases. However, especially in cases with high computational demands for fitness evaluations (FE), the number of required FE is often seen as a drawback of these techniques. This is partly due to lacking robust and reliable methods to determine convergence, which would stop the algorithm before useless evaluations are carried out. To overcome this drawback, we define a method for online convergence detection (OCD) based on statistical tests, which invokes a number of performance indicators and which can be applied on a stand-alone basis (no predefined Pareto fronts, ideal and reference points). Our experiments show the general applicability of OCD by analyzing its performance for different algorithmic setups and on different classes of test functions. Furthermore, we show that the number of FE can be reduced considerably – compared to common suggestions from literature – without significantly deteriorating approximation accuracy.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Wagner, Tobias",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Tobias Wagner",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Tobias Wagner",
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Wagner, Tobias",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Naujoks, Boris",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Boris Naujoks",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Boris Naujoks",
+          "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Naujoks, Boris",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

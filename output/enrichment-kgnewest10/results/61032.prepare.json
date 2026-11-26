@@ -1,0 +1,847 @@
+{
+  "ris_id": "61032",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Here we briefly summarize the main findings of the above mentioned paper by Rodriguez-Fernandez et al., 2024 [4]. In this work, the authors address the problem of computing all locally optimal solutions of a given multi-objective problem whose images are sufficiently close to the Pareto front. Such ϵ-locally optimal solutions are particularly interesting in the context of multi-objective multimodal optimization (MMO). To this end, first a new set of interest, LQ,ϵ, is defined. Second, a new unbounded archiver, ArchiveUpdateLQ,ϵ, is proposed that aims to capture this set in the limit. Third, several MOEAs are equipped with ArchiveUpdateLQ,ϵ as external archiver and compared to their archive-free counterparts on selected benchmark problems. Finally, in order to make a fair comparison of the outcomes in particular for MOPs with a larger number of decision variables, a new performance indicator, IEDR, is proposed and used.",
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "New York, NY, USA",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "publisher-location = \"New York, NY, USA\""
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/3712255.3734260",
+          "source_url": "https://doi.org/10.1145/3712255.3734260",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/3712255.3734260",
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/3712255.3734260\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/3712255.3734260",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Rodriguez-Fernandez, Angel E.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-2157-8077",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "crossref author ORCID 0000-0002-2157-8077"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2157-8077",
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "openalex author ORCID 0000-0002-2157-8077"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-2157-8077",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-2157-8077/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Rodriguez-Fernandez, Angel E.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Cinvestav, Mexico City, Mexico"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Cinvestav, Mexico City, Mexico"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "crossref author ORCID 0000-0003-3929-7465"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "openalex author ORCID 0000-0003-3929-7465"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3929-7465/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dresden, Dresden, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dresden, Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Castellanos, Carlos Hernandez",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-4303-6866",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "crossref author ORCID 0000-0003-4303-6866"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4303-6866",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4303-6866/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Castellanos, Carlos Hernandez",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "IIMAS-UNAM, Mexico City, Mexico"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "author[].affiliation[].name"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dresden, Dresden, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dresden, Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Paderborn, Paderborn, Germany",
+            "University of Twente, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn, Paderborn, Germany",
+            "University of Twente, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Schütze, Oliver",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "crossref author ORCID 0000-0003-4970-9574"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "openalex author ORCID 0000-0003-4970-9574"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4970-9574/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Schütze, Oliver",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Cinvestav, Mexico City, Mexico"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Cinvestav, Mexico City, Mexico"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
+          "evidence": "crossref author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Hot off the Press: Finding ϵ-Locally Optimal Solutions for Multi-Objective Multimodal Optimization",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Hot off the Press: Finding ϵ-Locally Optimal Solutions for Multi-Objective Multimodal Optimization",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Hot off the Press: Finding ϵ-Locally Optimal Solutions for Multi-Objective Multimodal Optimization",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2025",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2025,
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2025,
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "review_disagreement",
+      "value": [
+        "Rodriguez-Fernandez",
+        "Schäpermeier",
+        "Castellanos",
+        "Kerschke",
+        "Trautmann",
+        "Schütze"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Rodriguez-Fernandez",
+            "Schäpermeier",
+            "Hernández Castellanos",
+            "Kerschke",
+            "Trautmann",
+            "Schütze"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "Rodríguez-Fernandez",
+            "Schäpermeier",
+            "Hernández",
+            "Kerschke",
+            "Trautmann",
+            "Schütze"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4413209154"
+          ]
+        }
+      ]
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "/10.1145/3712255.3734260",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/3712255.3734260",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/3712255.3734260",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2025, NH Malaga Hotel, Malaga, Spain, July 14-18, 2025",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Proceedings of the Genetic and Evolutionary Computation Conference Companion"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3712255.3734260"
+          ]
+        },
+        {
+          "value": "Genetic and Evolutionary Computation Conference Companion (GECCO Companion)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4413209154"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "61",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "61",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "61",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "62",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "62",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "62",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "review_single_source",
+      "value": "ACM",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "ACM",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Rodriguez-Fernandez, Angel E.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Angel E. Rodriguez-Fernandez",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Angel E. Rodríguez-Fernandez",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Schäpermeier, Lennart",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lennart Schäpermeier",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lennart Schäpermeier",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "review_single_source",
+      "value": "Castellanos, Carlos Hernandez",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Carlos Hernández Castellanos",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Schütze, Oliver",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.openalex.org/works/W4413209154"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

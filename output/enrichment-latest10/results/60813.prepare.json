@@ -1,0 +1,586 @@
+{
+  "ris_id": "60813",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "We propose a versatile problem generator, called RandOptGen, for creating diverse and complex mixed-variable optimization problems, including single- and multi-objective problems. The generator implements a tree-based structure where decision variables from continuous, integer, and categorical domains are transformed into complex objectives using arbitrary mathematical operators. It ensures the feasibility of the generated problems through a validation process by, e.g., verifying that the objective spaces lie within predefined bounds and that multi-objective problems exhibit meaningful trade-offs, characterized by a well-formed Pareto front of the generated multi-objective problems. In our experiments, we demonstrate that our generator meaningfully extends existing benchmark sets. It allows for generating a desired number of instances that are largely diverse in existing feature spaces, including so far uncovered regions. Further, we can demonstrate that our generated instances reveal broader diversity within the performance space. We thus provide an efficient and scalable framework for generating complex and diverse optimization problems, thereby extending benchmark sets and advancing research in optimization and algorithm design.",
+          "source_url": "https://api.openalex.org/works/W4412106673",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "New York, NY, USA",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478",
+          "evidence": "publisher-location = \"New York, NY, USA\""
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/3712256.3726478",
+          "source_url": "https://doi.org/10.1145/3712256.3726478",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/3712256.3726478",
+          "source_url": "https://api.openalex.org/works/W4412106673",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/3712256.3726478\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/3712256.3726478",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W4412106673",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://doi.org/10.1145/3712256.3726478"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4412106673",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Preuß, Oliver Ludger",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4412106673",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany",
+            "University of Twente, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany",
+            "University of Twente, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4412106673",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478",
+          "evidence": "crossref author ORCID 0000-0002-1750-9060"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.openalex.org/works/W4412106673",
+          "evidence": "openalex author ORCID 0000-0002-1750-9060"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "RandOptGen: A Unified Random Problem Generator for Single- and Multi-Objective Optimization Problems with Mixed-Variable Input Spaces",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "RandOptGen: A Unified Random Problem Generator for Single- and Multi-Objective Optimization Problems with Mixed-Variable Input Spaces",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "RandOptGen: A Unified Random Problem Generator for Single- and Multi-Objective Optimization Problems with Mixed-Variable Input Spaces",
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2025",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2025,
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2025,
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Seiler",
+        "Preuß",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Seiler",
+            "Preuß",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Seiler",
+            "Preuß",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/3712256.3726478",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/3712256.3726478",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/3712256.3726478",
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2025, NH Malaga Hotel, Malaga, Spain, July 14-18, 2025",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Proceedings of the Genetic and Evolutionary Computation Conference"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3712256.3726478"
+          ]
+        },
+        {
+          "value": "Genetic and Evolutionary Computation Conference (GECCO)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4412106673"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "76",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "76",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "76",
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "84",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "84",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "84",
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "review_single_source",
+      "value": "ACM",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "ACM",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Seiler, Moritz",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Preuß, Oliver Ludger",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver Ludger Preuß",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Ludger Preuß",
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0009-0008-9308-2418",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0008-9308-2418/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4412106673"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

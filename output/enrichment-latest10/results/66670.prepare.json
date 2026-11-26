@@ -1,0 +1,853 @@
+{
+  "ris_id": "66670",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "MNK landscapes are multi-objective combinatorial optimization problems. For MNK landscapes, computing the entire set of Pareto local optima and the Pareto front by full enumeration quickly becomes infeasible within a reasonable amount of time. Approximation methods are faster, but cannot guarantee that all Pareto local optima or Pareto non-dominated solutions are found. To address this, we propose a multi-objective gray-box optimization algorithm based on hyperplane elimination. By exploiting gray-box information, the number of evaluations is reduced by maintaining and updating changes in subfunction values of the objectives instead of re-evaluating the entire bitstring after each bit flip. In addition, hyperplanes of bitstrings can be eliminated from the search space by knowing all dependencies between the bits and the delta values. Since this algorithm identifies all Pareto local optima, the Pareto front can be obtained with very low additional cost. We provide theoretical proofs of correctness and experimental results on adjacent, random and p-correlated MNK landscapes showing speed-ups of several orders of magnitude. Further improvements on runtime are obtained by using a bit reordering heuristic and a prefix mechanism. Altogether, our proposed method enables the computation of exact Pareto sets of MNK landscapes even for large bit lengths.",
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "New York, NY, USA",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "publisher-location = \"New York, NY, USA\""
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/3795095.3805136",
+          "source_url": "https://doi.org/10.1145/3795095.3805136",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/3795095.3805136",
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/3795095.3805136\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/3795095.3805136",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://doi.org/10.1145/3795095.3805136"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Mensendiek, Carolin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0003-9211-7301",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "crossref author ORCID 0009-0003-9211-7301"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0003-9211-7301",
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "openalex author ORCID 0009-0003-9211-7301"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0003-9211-7301",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0003-9211-7301/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Mensendiek, Carolin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Preuß, Oliver Ludger",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Rook, Jeroen",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-3921-0107",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "crossref author ORCID 0000-0002-3921-0107"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3921-0107",
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "openalex author ORCID 0000-0002-3921-0107"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-3921-0107",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-3921-0107/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Rook, Jeroen",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Chicano, Francisco",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-1259-2990",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "crossref author ORCID 0000-0003-1259-2990"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1259-2990",
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "openalex author ORCID 0000-0003-1259-2990"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1259-2990",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1259-2990/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Chicano, Francisco",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "ITIS Software, University of Malaga, Malaga, Spain"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "ITIS Software, University of Malaga, Malaga, Spain"
+          ],
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Whitley, Darrell",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Colorado State University, Fort Collins, CO, USA"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Colorado State University, Fort Collins, CO, USA"
+          ],
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University, Paderborn, Germany",
+            "University of Twente, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany",
+            "University of Twente, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Whitley, Darrell",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-2752-6534",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136",
+          "evidence": "crossref author ORCID 0000-0002-2752-6534"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2752-6534",
+          "source_url": "https://api.openalex.org/works/W7167904778",
+          "evidence": "openalex author ORCID 0000-0002-2752-6534"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Digging to the Ground Truth: Solving Multi-objective Gray-Box Optimization Problems through Hyperplane Elimination",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Digging to the Ground Truth: Solving Multi-objective Gray-Box Optimization Problems through Hyperplane Elimination",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Digging to the Ground Truth: Solving Multi-objective Gray-Box Optimization Problems through Hyperplane Elimination",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2026",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2026,
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2026,
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Mensendiek",
+        "Preuß",
+        "Rook",
+        "Chicano",
+        "Whitley",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Mensendiek",
+            "Preuß",
+            "Rook",
+            "Chicano",
+            "Whitley",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Mensendiek",
+            "Preuß",
+            "Rook",
+            "Chicano",
+            "Whitley",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/3795095.3805136",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/3795095.3805136",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/3795095.3805136",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2026, Centro Internacional de Convenciones CIC-ANDE, San Jose, Costa Rica, July 13-17, 2026",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Proceedings of the Genetic and Evolutionary Computation Conference"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3795095.3805136"
+          ]
+        },
+        {
+          "value": "Genetic and Evolutionary Computation Conference (GECCO)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7167904778"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "134",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "134",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "134",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "142",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "142",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "142",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "review_single_source",
+      "value": "ACM",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "ACM",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Mensendiek, Carolin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Carolin Mensendiek",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Carolin Mensendiek",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Preuß, Oliver Ludger",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver Ludger Preuß",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Ludger Preuß",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0009-0008-9308-2418",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0008-9308-2418/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Rook, Jeroen",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jeroen Rook",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jeroen Rook",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Chicano, Francisco",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Francisco Chicano",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Francisco Chicano",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Whitley, Darrell",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Darrell Whitley",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Darrell Whitley",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1145/3795095.3805136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W7167904778"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

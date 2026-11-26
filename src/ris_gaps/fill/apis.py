@@ -266,11 +266,16 @@ def _api_author(match: dict, ris_author: dict, position: int) -> tuple[dict | No
     oa_authors = (match["openalex"] or {}).get("authorships") or []
 
     def pick(entries, surname_of):
-        for e in entries:
-            s = surname_of(e)
-            if last and s and (s == last or last in s or s in last):
-                return e
-        return entries[position - 1] if 0 < position <= len(entries) and not last else None
+        if not last:
+            return entries[position - 1] if 0 < position <= len(entries) else None
+        key = last.replace(" ", "")
+        names = [(surname_of(e) or "").replace(" ", "") for e in entries]
+        hits = [i for i, n in enumerate(names) if n == key]
+        if not hits:  # spelling variants ("garciaperez" / "perez"): only if exactly one entry fits; "li" ≠ "ligges"
+            hits = [i for i, n in enumerate(names) if min(len(n), len(key)) >= 4 and (key in n or n in key)]
+            if len(hits) != 1:
+                return None
+        return entries[min(hits, key=lambda i: abs(i + 1 - position))]  # two "Wang"s: the nearest position
 
     cr = pick(cr_authors, lambda a: _norm(a.get("family")))
     oa = pick(oa_authors, lambda a: _norm((a.get("author") or {}).get("display_name", "").split(" ")[-1]))
@@ -431,6 +436,12 @@ def _author_values(api: ApiClient, match: dict, raw: dict, gap: dict):
     if cr_affs:
         out["crossref"] = (cr_affs, "author[].affiliation[].name")
     return out
+
+
+def semantic_scholar(api: ApiClient, doi: str | None) -> dict:
+    """Semantic Scholar's record (abstract, free PDF link). Used only when no other source has the value (D38)."""
+    return (api.get_json(f"https://api.semanticscholar.org/graph/v1/paper/DOI:{doi}",
+                         {"fields": "abstract,openAccessPdf"}) or {}) if doi else {}
 
 
 def _clean_affiliation(text: str) -> str:

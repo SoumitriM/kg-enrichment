@@ -54,63 +54,62 @@ Options: `--limit` (default 100), `--sort` (default `id.asc`, i.e. oldest RIS id
 }
 ```
 
-## Filling gaps and auditing the knowledge graph
+## Filling gaps and checking values against the paper
 
-Two more tools build on `ris-gaps`. Both mix plain Python steps (deterministic, API responses
-cached under `output/*/cache/`) with Claude Code agents, which hand work to each other
-through JSON files. Design and results: [docs/PRD-metadata-fill.md](docs/PRD-metadata-fill.md);
+`/fill-gaps 46297 46298 …` (or `/fill-gaps --limit 5`) in Claude Code runs the whole workflow. Python does
+everything deterministic (API responses cached under `output/*/cache/`); one Claude Code agent reads each
+paper's PDF for what code can't settle. Design and results: [docs/PRD-metadata-fill.md](docs/PRD-metadata-fill.md);
+rules for ambiguous values (year, venue, ISSN, publisher …): [docs/decisions.md](docs/decisions.md);
 KG data model: [docs/schema/](docs/schema/).
 
-| Run in Claude Code | What it does |
-|---|---|
-| `/fill-gaps 46297 46298 …` or `/fill-gaps --limit 5`, optional `--required-only` | Fill missing RIS metadata: free databases (Crossref, OpenAlex, ORCID) → `metadata-researcher` agent → `metadata-verifier` agent → 2-source rule → publisher PDF download (UPB VPN) → `vor-checker` agent (PDF / publisher page only) → review list → Excel |
-| `/kg-audit` (options `--orcid`, `--oldest N`) | Check the UPB KG against the published papers: KG (SPARQL, needs UPB VPN) → Crossref/OpenAlex → `kg-audit-researcher` → compare → `kg-audit-verifier` → report → Excel |
+| Step | What | Who |
+|---|---|---|
+| 1 `apis` | Crossref, OpenAlex, ORCID for each paper | Python, free |
+| 2 `fetch-pdfs` | the publisher's PDF from the DOI (UPB VPN), else a free copy OpenAlex (or, failing that, Semantic Scholar) knows; a free copy counts only next to Crossref or OpenAlex (D39) | Python, free |
+| 3 `prepare` | code looks each value up in the PDF text; writes the agent's tasks | Python, free |
+| 4 `vor-checker` | reads PDF pages 1–2 for what is left (always affiliations, keywords, editors, peer-reviewed) | 1 agent per paper |
+| 5 `finalize` | accepted = 2 sources agree and none disagrees, otherwise review | Python |
+| 6 `ris-kg-audit extract` | the KG's values for each paper (SPARQL, UPB VPN) | Python |
+| 7 `build_excel.py` | Excel: workflow values, sources, hand-check columns, KG vs. checked values | Python |
 
-The step-by-step recipes are in [.claude/skills/fill-gaps/SKILL.md](.claude/skills/fill-gaps/SKILL.md)
-and [.claude/skills/kg-audit/SKILL.md](.claude/skills/kg-audit/SKILL.md); the agents'
-instructions in [.claude/agents/](.claude/agents/). Run headless with
-`claude -p "/fill-gaps --limit 5"` (allow the tools first, see below).
-
-**Python steps** (each also runnable by hand):
+The recipe is [.claude/skills/fill-gaps/SKILL.md](.claude/skills/fill-gaps/SKILL.md), the agent's instructions
+[.claude/agents/vor-checker.md](.claude/agents/vor-checker.md). Run headless with `claude -p "/fill-gaps --limit 5"`
+(allow the tools first, see below).
 
 ```bash
 uv sync --group reports
-uv run ris-fill apis --ids 46297,46298        # databases → output/enrichment/work/ (--required-only: web-search required fields only)
-uv run ris-fill check 46297 46298             # after the researcher agent
-uv run ris-fill validate-verify 46297 46298   # after the verifier agent
-uv run ris-fill report
-uv run ris-fill agree 46297 46298             # 2-source rule → tie-break tasks
-uv run --group reports ris-fill fetch-pdfs 46297 46298 # publisher PDFs; on the UPB VPN licensed ones work
-uv run --group reports ris-fill finalize 46297 46298   # after the vor-checker agent
-
-uv run ris-kg-audit extract --oldest 10 && uv run ris-kg-audit apis && uv run ris-kg-audit tasks
-uv run ris-kg-audit claims                    # after the researcher agent
-uv run ris-kg-audit report                    # after the verifier agent
+uv run ris-fill apis --ids 46297,46298                 # → output/enrichment/work/
+uv run --group reports ris-fill fetch-pdfs 46297 46298 # → output/enrichment-v2/review_pdfs/ (UPB VPN for licensed PDFs)
+uv run --group reports ris-fill prepare 46297 46298    # → output/enrichment-v2/tiebreak/, then the vor-checker agent
+uv run --group reports ris-fill finalize 46297 46298   # → output/enrichment-v2/final_metadata.json
+uv run ris-kg-audit extract --ids 46297,46298            # → output/kg-audit/kg/ (UPB VPN; or --oldest 10)
+uv run --group reports python scripts/build_excel.py --final output/enrichment-v2/final_metadata.json --out heike-tested-papers-v2.xlsx
+uv run --group reports python scripts/compare_methods.py   # earlier method vs this one → method-v1-vs-v2.xlsx
 ```
 
-**Outputs**: `heike-tested-papers.xlsx` (one row per paper, each key one column. Sheets: KG, KG value plus a corrected column with
-`[source: …]`, red where the KG is missing or different, empty when it agrees; Workflow, value, sources
-`[openalex, crossref, …]` and a check column per key, a link to the paper, pink rows where the KG needed a correction;
-Stats, formulas over the checks; Re-check, a fixed 10% to check twice; Rules.
-Rebuilding keeps what you typed. The workflow results are frozen in
-`output/handcheck/frozen_final_metadata.json`; pass `--refreeze` to replace them),
-`output/enrichment/review_list.csv`, `output/enrichment/review_pdfs/` and `paper-pdfs/` (copy next to the Excel, which links to it: upload the Excel
-and this folder together, e.g. to SharePoint; not committed: publisher
-PDFs), `output/kg-audit/audit_report.csv`, [docs/kg-queries.txt](docs/kg-queries.txt) (SPARQL queries).
+**Outputs**: `heike-tested-papers-v2.xlsx` (one row per paper, each key one column. Sheets: KG, the KG value plus a
+corrected column with `[source: …]`, red where the KG is missing or different, empty when it agrees; Workflow,
+value, sources and a check column per key, a link to the paper; Stats, formulas over the checks; Re-check, a fixed
+10% to check twice; Rules. Rebuilding keeps what you typed), `output/enrichment-v2/final_metadata.json`,
+`paper-pdfs/` (PDF copies next to the Excel, which links to them; not committed), [docs/kg-queries.txt](docs/kg-queries.txt).
 
-**Reports**: `uv run --group reports python scripts/build_excel.py` (Excel);
-`cd scripts/deck && npm install && ./screenshots.sh && node build.js` (slide deck in
-`docs/presentation/`, PDF via LibreOffice); `node build_brief.js` for the short brief
-`UPB-KG-and-source-checks` (how the KG gets its data, the plan, the source rule with Excel examples).
+**The earlier method** (researcher → verifier → 2-source majority → publisher tie-break, plus a separate KG audit
+with its own two agents) was replaced on 2026-11-24. Its code is at git tag `method-v1-two-source`; its results stay
+in `output/enrichment/results/`, `output/kg-audit/` and the hand-check workbook `heike-tested-papers.xlsx`
+(frozen results: `output/handcheck/frozen_final_metadata.json`), which `build_excel.py` without `--final` still builds.
+
+**Reports**: `cd scripts/deck && npm install && ./screenshots.sh && node build.js` (slide deck in
+`docs/presentation/`, PDF via LibreOffice); `node build_brief.js` for the short brief. Both still describe the
+earlier method.
 
 **Publisher PDFs and the VPN**: `fetch-pdfs` runs locally, so on the UPB VPN publishers (Springer, IEEE, ACM,
 T&F, Wiley) recognise the university IP. No login is needed; do **not** put UPB credentials in `.env` or any
-file here. Publishers forbid bulk downloads, so it fetches at most 10 PDFs per run, 5 s apart, and only for
-papers with values still to settle. PDFs stay local (`.gitignore`).
+file here. Publishers forbid bulk downloads, so it fetches at most 10 PDFs per run, 5 s apart. MIT Press and
+Taylor & Francis refuse scripted downloads even on the VPN: save those PDFs by hand as
+`output/enrichment-v2/review_pdfs/<id>.pdf`. PDFs stay local (`.gitignore`).
 
-**Reproducibility**: the Python steps give the same result from the same inputs and cache.
-Agent steps are language-model runs on live web pages; re-runs can differ, so their outputs
-(`results/`, `truth_web/`, `verdicts/`) are committed as the record of each run.
+**Reproducibility**: the Python steps give the same result from the same inputs and cache. The agent reads live
+files and pages, so re-runs can differ; its outputs (`output/enrichment-v2/results/`) are committed as the record.
 
 **Permissions for unattended runs**: add `.claude/settings.json` with an allow list for
 `Bash(uv run ris-fill *)`, `Bash(uv run ris-kg-audit *)`, `Bash(uv run --group reports *)`,

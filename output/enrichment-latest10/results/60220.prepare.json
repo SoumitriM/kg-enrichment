@@ -1,0 +1,671 @@
+{
+  "ris_id": "60220",
+  "pdf": "output/enrichment-latest10/review_pdfs/60220.pdf",
+  "pdf_source": "https://arxiv.org/pdf/2401.01192",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "ISSN = ['1063-6560', '1530-9304'], issn-type = [{'value': '1063-6560', 'type': 'print'}, {'value': '1530-9304', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "primary_location.source.issn = ['1063-6560', '1530-9304']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "33",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "volume = \"33\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "33",
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "biblio.volume = \"33\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "issue = \"4\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4",
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "biblio.issue = \"4\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "In many recent works, the potential of Exploratory Landscape Analysis (ELA) features to numerically characterize single-objective continuous optimization problems has been demonstrated. These numerical features provide the input for all kinds of machine learning tasks in the domain of continuous optimization problems, ranging, for example, from High-level Property Prediction to Automated Algorithm Selection and Automated Algorithm Configuration. Without ELA features, analyzing and understanding the characteristics of single-objective continuous optimization problems is—to the best of our knowledge—very limited. Yet, despite their usefulness, as demonstrated in several past works, ELA features suffer from several drawbacks. These include, in particular, (1) a strong correlation between multiple features, as well as (2) its very limited applicability to multiobjective continuous optimization problems. As a remedy, recent works proposed deep learning-based approaches as alternatives to ELA. In these works, among others, point-cloud transformers were used to characterize an optimization problem’s fitness landscape. However, these approaches require a large amount of labeled training data. Within this work, we propose a hybrid approach, Deep-ELA, which combines (the benefits of) deep learning and ELA features. We pre-trained four transformers on millions of randomly generated optimization problems to learn deep representations of the landscapes of continuous single- and multiobjective optimization problems. Our proposed framework can either be used out of the box for analyzing single- and multiobjective continuous optimization problems, or subsequently fine-tuned to various tasks focusing on algorithm behavior and problem understanding.",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "abstract (JATS)"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "In many recent works, the potential of Exploratory Landscape Analysis (ELA) features to numerically characterize single-objective continuous optimization problems has been demonstrated. These numerical features provide the input for all kinds of machine learning tasks in the domain of continuous optimization problems, ranging, for example, from High-level Property Prediction to Automated Algorithm Selection and Automated Algorithm Configuration. Without ELA features, analyzing and understanding the characteristics of single-objective continuous optimization problems is-to the best of our knowledge-very limited. Yet, despite their usefulness, as demonstrated in several past works, ELA features suffer from several drawbacks. These include, in particular, (1) a strong correlation between multiple features, as well as (2) its very limited applicability to multiobjective continuous optimization problems. As a remedy, recent works proposed deep learning-based approaches as alternatives to ELA. In these works, among others, point-cloud transformers were used to characterize an optimization problem's fitness landscape. However, these approaches require a large amount of labeled training data. Within this work, we propose a hybrid approach, Deep-ELA, which combines (the benefits of) deep learning and ELA features. We pre-trained four transformers on millions of randomly generated optimization problems to learn deep representations of the landscapes of continuous single- and multiobjective optimization problems. Our proposed framework can either be used out of the box for analyzing single- and multiobjective continuous optimization problems, or subsequently fine-tuned to various tasks focusing on algorithm behavior and problem understanding.",
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "MIT Press",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "publisher = \"MIT Press\""
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1162/evco_a_00367",
+          "source_url": "https://doi.org/10.1162/evco_a_00367",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1162/evco_a_00367",
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1162/evco_a_00367\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1162/evco_a_00367",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/2401.01192"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "crossref author ORCID 0000-0002-1750-9060"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "openalex author ORCID 0000-0002-1750-9060"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "crossref author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Big Data Analytics in Transportation, TU Dresden, Germany; ScaDS.AI Dresden/Leipzig, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Big Data Analytics in Transportation, TU Dresden, Germany; ScaDS.AI Dresden/Leipzig, Germany",
+            "Big Data Analytics in Transportation, TU Dresden, Germany",
+            "ScaDS.AI Dresden/Leipzig, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Germany",
+            "Data Management and Biometrics Group, University of Twente, Netherlands"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Data Management and Biometrics Group, University of Twente, Netherlands",
+            "Machine Learning and Optimisation, Paderborn University, Germany",
+            "Data Management and Biometrics Group, University of Twente, Netherlands",
+            "Machine Learning and Optimisation, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407128374",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Deep-ELA: Deep Exploratory Landscape Analysis with Self-Supervised Pretrained Transformers for Single- and Multi-Objective Continuous Optimization Problems ",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Deep-ELA: Deep Exploratory Landscape Analysis with Self-Supervised Pretrained Transformers for Single- and Multiobjective Continuous Optimization Problems",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Deep-ELA: Deep Exploratory Landscape Analysis with Self-Supervised Pretrained Transformers for Single- and Multiobjective Continuous Optimization Problems",
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Deep-ELA: Deep Exploratory Landscape Analysis with Self-Supervised Pretrained Transformers for Single- and Multi-Objective Continuous Optimization Problems ",
+          "source_url": "https://arxiv.org/pdf/2401.01192",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2025",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2025,
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2025,
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Seiler",
+        "Kerschke",
+        "Trautmann"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Seiler",
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Seiler",
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Seiler",
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://arxiv.org/pdf/2401.01192",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "https://doi.org/10.1162/evco_a_00367",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1162/evco_a_00367",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1162/evco_a_00367",
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Evolutionary Computation",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Evolutionary Computation",
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "513",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "513",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "513",
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        }
+      ],
+      "alternatives": [],
+      "ris_value": "1"
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "540",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "540",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "540",
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        }
+      ],
+      "alternatives": [],
+      "ris_value": "27"
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Seiler, Moritz",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Seiler, Moritz",
+          "source_url": "https://arxiv.org/pdf/2401.01192",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Kerschke, Pascal",
+          "source_url": "https://arxiv.org/pdf/2401.01192",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Trautmann, Heike",
+          "source_url": "https://arxiv.org/pdf/2401.01192",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00367"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4407128374"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

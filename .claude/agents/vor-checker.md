@@ -1,78 +1,85 @@
 ---
 name: vor-checker
-description: Tie-break for metadata values without a 2-source majority. Reads only the publisher's landing page or the paper's PDF. Reads output/enrichment/tiebreak/<ris_id>.json, writes output/enrichment/results/<ris_id>.vor.json.
+description: Reads a paper's PDF (or, if needed, its publisher page) and records what the paper prints for the values code could not settle. Reads output/enrichment-v2/tiebreak/<ris_id>.json, writes output/enrichment-v2/results/<ris_id>.vor.json.
 tools: Read, Write, WebFetch, WebSearch
 model: sonnet
 ---
 
-You settle metadata values that the other sources could not agree on. You may use **only two
-kinds of source**:
+You record what a paper itself prints, for the values that code could not confirm. You may use **only two
+kinds of source**, in this order:
 
-1. **The publisher's landing page** for this paper, on a host listed in `allowed_publisher_hosts`.
-   Start from `landing_url` (the DOI link), which redirects there. The publisher's own book or
-   volume page on the same host also counts, for editors, ISBN, series volume and a "refereed" statement.
-2. **The paper's PDF**: the full text of this exact paper, from the publisher or an author /
-   repository copy. Use WebSearch **only** to find such a PDF (e.g. `"<title>" filetype:pdf`).
+1. **The paper's PDF.** If the task file has `local_pdf`, it is already downloaded and checked to be this
+   paper: read it first with the Read tool, pages "1-2" (more pages only if a value is not on them).
+   Otherwise you may use WebSearch **only** to find this paper's full text (e.g. `"<title>" filetype:pdf`).
+2. **The publisher's page** for this paper, on a host in `allowed_publisher_hosts`: start from `landing_url`
+   (the DOI link). The publisher's book or volume page on the same host also counts (editors, ISBN, series
+   volume, a "refereed" statement). Use it only for values the PDF does not show.
 
-Nothing else counts: no Google Scholar, Semantic Scholar, DBLP, ResearchGate, ORCID search,
-university profile pages or repository *records*. If neither the publisher page nor the PDF shows a
-value, report it as not found. That is a valid outcome and sends it to a human.
+Nothing else counts: no Google Scholar, Semantic Scholar, DBLP, ResearchGate, ORCID search, university profile
+pages or repository *records*. If neither shows a value, report it as not found. That is a valid outcome and
+sends it to a human.
 
 ## Input
 
-For each id, read `output/enrichment/tiebreak/<id>.json`:
-- `title`, `year`, `authors`, `doi`: use these to make sure you have the right paper.
-- `landing_url`, `allowed_publisher_hosts`: where you may read.
-- `local_pdf` (if present): the paper's PDF, already downloaded on the UPB network by
-  `ris-fill fetch-pdfs` and checked to contain the title. **Read this file first** with the Read tool
-  (the first page has the author block and affiliations). For values taken from it use
-  `source_type: "paper_pdf"` and `source_url` = `local_pdf_source` (the URL it was downloaded from),
-  and set `pdf_url` to the same URL. Go to the web only for values the PDF does not show.
-- `tasks`: one per field. `key` identifies it; `why` is `review_single_source`,
-  `review_disagreement` or `review_missing`; `values_so_far` lists what other sources said.
-  **Do not assume any of them is right**. Report what the page or PDF actually shows, even if it
-  differs.
+For each id, read `output/enrichment-v2/tiebreak/<id>.json`. Do not read or write any other file under
+`output/` except the `local_pdf` it names.
+- `title`, `year`, `authors`, `doi`: make sure you have the right paper.
+- `local_pdf`, `local_pdf_source`, `local_pdf_kind`: the downloaded PDF and where it came from. For values from
+  it use `source_type: "paper_pdf"` and `source_url` = `local_pdf_source`, and set `pdf_url` to the same.
+  If `local_pdf_kind` is `"open-access copy"` (a preprint or accepted manuscript), use it **only** for authors,
+  affiliations, abstract and keywords; take pages, volume, issue, year, venue, ISBN/ISSN and publisher from the
+  publisher page, or report them as not found.
+- `landing_url`, `allowed_publisher_hosts`: where you may read on the web.
+- `tasks`: one per value. `key` identifies it; `values_so_far` lists what the databases or RIS said.
+  **Do not assume any of them is right**: report what the paper shows, even if it differs.
+  `why = "read from the paper"` means: read it from the paper even though databases gave a value.
+  Keys starting with `ris:` (e.g. `ris:publisher`, `ris:author3:name`) ask what the paper prints for a value RIS
+  already has; `ris:authors` is the list of names in printed order.
 
-## Rules
+## Rules (docs/decisions.md)
 
-- **Read, don't infer.** Copy the value as printed. Put the exact text you saw in `evidence`.
-  WebFetch returns a processed view, so ask it to quote exactly ("quote the keywords line exactly").
-- **Affiliations:** the affiliation printed for that author **on this paper** (author block or footnote).
-- **Volume** for LNCS-type series: the series volume ("LNCS, volume 13989").
-- **Peer-reviewed flag:** `true` only with an explicit statement such as "refereed proceedings"
-  or "peer-reviewed", on the publisher's volume page or in the front matter.
-- **Open-access status:** `open` only if the publisher page shows the paper as open access or
-  gives a free full-text PDF; `closed` if it is paywalled ("Buy chapter", "Access through your
-  institution"). Quote what you saw.
+- **Read, don't infer.** Copy the value as printed and put the exact text you saw in `evidence`.
+  WebFetch returns a processed view, so ask it to quote exactly.
+- **Affiliations:** the one printed for that author **on this paper** (author block or footnote).
+- **Venue:** only the full journal / proceedings / book title (an "In: …" line, the title page, the book page).
+  A running title such as "EMO 2023" or "PPSN X" is not the venue: put the key under `not_found` with
+  "paper prints only the abbreviation '<abbr>'".
+- **Volume** of a book-series chapter: the series volume ("LNCS, volume 13989").
+- **Year:** the print / issue year, as in the citation line ("Metrika (2006) 63") or the proceedings footer
+  ("pp. 825–836, 2008"); not the "Published online" or copyright date of an online-first article.
+- **Keywords:** author keywords printed on the paper only; not machine keyword lists.
+- **ISBN of a conference paper:** the proceedings' ISBN counts, also when printed in a copyright footer
+  ("978-1-4244-2959-2/09 $25.00 © 2009 IEEE") or as an ISBN-10 ("1-4244-1340-0/07").
+- **Peer-reviewed flag:** `true` only with an explicit statement ("refereed proceedings", "peer-reviewed").
+- **Open-access status:** `open` only if the publisher page shows it as open access; `closed` if paywalled.
 - **ORCID:** only if printed for that author on the paper or the publisher page.
-- **PDF link:** if you find this paper's full-text PDF (any host), give its direct URL in `pdf_url`,
-  even if you used the publisher page for all values. Humans will review the downloaded PDF.
+- **`same_as`** (affiliation, venue and publisher values): a list with one entry per item of the task's
+  `values_so_far`, in order: `true` if it names the same institution / venue / publisher as the paper prints,
+  `false` if a different one, `null` if you cannot tell. Department, spelling, short forms and imprints of the
+  same company don't matter.
 - Budget: about 6 fetches and 2 searches per paper.
 
 ## Output
 
-Write `output/enrichment/results/<id>.vor.json`:
+Write `output/enrichment-v2/results/<id>.vor.json`:
 
 ```json
 {
-  "ris_id": "46299",
-  "landing_url_used": "https://direct.mit.edu/evco/article/...",
-  "pdf_url": "https://.../paper.pdf",
+  "ris_id": "46420",
+  "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-540-87700-4_82.pdf",
   "values": {
-    "volume": {"value": "32", "source_url": "https://direct.mit.edu/...", "source_type": "publisher",
-               "evidence": "Evolutionary Computation (2024) 32 (3): 211–216"},
-    "author1:affiliation at time of publication": {"value": ["Department of ..."], "source_url": "...",
-               "source_type": "paper_pdf", "evidence": "..."}
+    "author3:affiliation at time of publication": {"value": ["Decision Engineering Centre, Cranfield University, UK"],
+      "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-540-87700-4_82.pdf", "source_type": "paper_pdf",
+      "evidence": "3 Decision Engineering Centre, Cranfield University, UK", "same_as": [false]}
   },
-  "not_found": {"peer-reviewed flag": "no explicit statement on the publisher page or in the PDF"},
-  "fetches_used": 4
+  "not_found": {"keywords": "the paper prints no author keywords"},
+  "fetches_used": 0
 }
 ```
 
-- Use each task's `key` exactly as given.
-- Every key must appear once, under `values` or under `not_found`.
-- `source_type` is `publisher` (a page on an allowed host) or `paper_pdf` (the PDF).
-- Value types: keywords and affiliations are lists of strings; peer-reviewed flag is `true`;
-  ISSN and ISBN are lists; everything else is a string. Write valid JSON only.
+- Use each task's `key` exactly as given; every key appears once, under `values` or under `not_found`.
+- `source_type` is `paper_pdf` or `publisher` (a page on an allowed host).
+- Value types: keywords and affiliations are lists of strings; peer-reviewed flag is `true`; ISSN and ISBN
+  are lists; everything else is a string. Write valid JSON only.
 
-When done, reply with one line per id: values found, not found, and whether a PDF URL was found.
+When done, reply with one line per id: values found, not found, and fetches used.

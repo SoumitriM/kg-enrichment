@@ -16,6 +16,7 @@ HOST_INTERVAL = {
     "api.crossref.org": 0.5,
     "api.unpaywall.org": 0.2,
     "pub.orcid.org": 0.2,
+    "api.semanticscholar.org": 3.0,  # no key: shared, strict rate limit
     "doi.org": 0.3,
 }
 

@@ -1,0 +1,1038 @@
+{
+  "ris_id": "60219",
+  "pdf": "output/enrichment-latest10/review_pdfs/60219.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9789819635054",
+            "9789819635061"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17",
+          "evidence": "ISBN = ['9789819635054', '9789819635061'], isbn-type = [{'value': '9789819635054', 'type': 'print'}, {'value': '9789819635061', 'type': 'electronic'}]"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "9789819635054",
+            "9789819635061"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Singapore",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17",
+          "evidence": "publisher-location = \"Singapore\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Singapore",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-981-96-3506-1_17",
+          "source_url": "https://doi.org/10.1007/978-981-96-3506-1_17",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-981-96-3506-1_17",
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-981-96-3506-1_17\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-981-96-3506-1_17",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/2412.07444"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Vermetten, Diederick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LIACS Leiden University, Leiden, The Netherlands",
+            "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Rook, Jeroen",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Twente, Enschede, The Netherlands",
+            "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)",
+            "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Netherlands)"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Preuß, Oliver Ludger",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany",
+            "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "de Nobel, Jacob",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LIACS Leiden University, Leiden, The Netherlands",
+            "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Doerr, Carola",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LIP6 CNRS Sorbonne Université, Paris, France",
+            "CNRS - Centre National de la Recherche Scientifique (France)",
+            "RO - Recherche Opérationnelle (France)"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "López-Ibáñez, Manuel",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Alliance Manchester Business School, University of Manchester, Manchester, UK",
+            "University of Manchester [Manchester] (Oxford Rd, Manchester M13 9PL - United Kingdom)"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Paderborn, Germany",
+            "University of Twente, Enschede, The Netherlands",
+            "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)",
+            "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Netherlands)"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Bäck, Thomas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LIACS Leiden University, Leiden, The Netherlands",
+            "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Vermetten, Diederick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3040-7162",
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "openalex author ORCID 0000-0003-3040-7162"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Rook, Jeroen",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3921-0107",
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "openalex author ORCID 0000-0002-3921-0107"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "de Nobel, Jacob",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1169-1962",
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "openalex author ORCID 0000-0003-1169-1962"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Doerr, Carola",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4981-3227",
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "openalex author ORCID 0000-0002-4981-3227"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "López-Ibáñez, Manuel",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9974-1295",
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "openalex author ORCID 0000-0001-9974-1295"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Bäck, Thomas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6768-1478",
+          "source_url": "https://api.openalex.org/works/W4408061959",
+          "evidence": "openalex author ORCID 0000-0001-6768-1478"
+        }
+      ],
+      "after_code": "review_single_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "MO-IOHinspector: Anytime Benchmarking of Multi-objective Algorithms Using IOHprofiler",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "MO-IOHinspector: Anytime Benchmarking of Multi-objective Algorithms Using IOHprofiler",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "MO-IOHinspector: Anytime Benchmarking of Multi-objective Algorithms Using IOHprofiler",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "MO-IOHinspector: Anytime Benchmarking of Multi-objective Algorithms Using IOHprofiler",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2025",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2025,
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2025,
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2025",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Vermetten",
+        "Rook",
+        "Preuß",
+        "de Nobel",
+        "Doerr",
+        "López-Ibáñez",
+        "Trautmann",
+        "Bäck"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Vermetten",
+            "Rook",
+            "Preuß",
+            "de Nobel",
+            "Doerr",
+            "López-Ibañez",
+            "Trautmann",
+            "Bäck"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Vermetten",
+            "Rook",
+            "Preuß",
+            "Nobel",
+            "Doerr",
+            "López‐Ibáñez",
+            "Trautmann",
+            "Bäck"
+          ],
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Vermetten",
+            "Rook",
+            "Preuß",
+            "de Nobel",
+            "Doerr",
+            "López-Ibáñez",
+            "Trautmann",
+            "Bäck"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/978-981-96-3506-1_17",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-981-96-3506-1_17",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-981-96-3506-1_17",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/978-981-96-3506-1_17",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Evolutionary Multi-Criterion Optimization - 13th International Conference, EMO 2025, Canberra, ACT, Australia, March 4-7, 2025, Proceedings, Part I",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Evolutionary Multi-Criterion Optimization"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "verified_with_vor",
+      "value": 15512,
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "15512",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": 15512,
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "242",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "242",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "242",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "242",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "256",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "256",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "256",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "256",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Nature Singapore",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Vermetten, Diederick",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Diederick Vermetten",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Diederick Vermetten",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Vermetten, Diederick",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Rook, Jeroen",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jeroen Rook",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jeroen Rook",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Rook, Jeroen",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Preuß, Oliver Ludger",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver L. Preuß",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Ludger Preuß",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "review_single_source",
+      "value": "0009-0008-9308-2418",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0008-9308-2418",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "de Nobel, Jacob",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jacob de Nobel",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jacob de Nobel",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "de Nobel, Jacob",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Doerr, Carola",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Carola Doerr",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Carola Doerr",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Doerr, Carola",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "López-Ibáñez, Manuel",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Manuel López-Ibañez",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Manuel López‐Ibáñez",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "López-Ibáñez, Manuel",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_with_vor",
+      "value": "Bäck, Thomas",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Thomas Bäck",
+          "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Thomas Bäck",
+          "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Bäck, Thomas",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

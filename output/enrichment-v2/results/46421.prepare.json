@@ -1,0 +1,561 @@
+{
+  "ris_id": "46421",
+  "pdf": "output/enrichment-v2/review_pdfs/46421.pdf",
+  "pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=4424810",
+  "pdf_note": "scanned PDF, identity from the DOI link",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810",
+          "evidence": "publisher = \"IEEE\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "IEEE",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=4424810",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/cec.2007.4424810",
+          "source_url": "https://doi.org/10.1109/cec.2007.4424810",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1109/cec.2007.4424810",
+          "source_url": "https://api.openalex.org/works/W2073804397",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1109/cec.2007.4424810\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/cec.2007.4424810",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2073804397",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Mehnen, Jorn",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6625-436X",
+          "source_url": "https://api.openalex.org/works/W2073804397",
+          "evidence": "openalex author ORCID 0000-0001-6625-436X"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6625-436X",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6625-436X/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Mehnen, Jorn",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Cranfield University, UK",
+            "Cranfield University Cranfield"
+          ],
+          "source_url": "https://api.openalex.org/works/W2073804397",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Dortmund University, Germany",
+            "Dortmund University, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2073804397",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Tiwari, Ashutosh",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6197-1519",
+          "source_url": "https://api.openalex.org/works/W2073804397",
+          "evidence": "openalex author ORCID 0000-0002-6197-1519"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-6197-1519",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-6197-1519/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Tiwari, Ashutosh",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Cranfield University, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2073804397",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Introducing user preference using Desirability Functions in Multi-Objective Evolutionary Optimisation of noisy processes",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Introducing user preference using Desirability Functions in Multi-Objective Evolutionary Optimisation of noisy processes",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Introducing user preference using Desirability Functions in Multi-Objective Evolutionary Optimisation of noisy processes",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2007",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2007,
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2007,
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Mehnen",
+        "Trautmann",
+        "Tiwari"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Mehnen",
+            "Trautmann",
+            "Tiwari"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Mehnen",
+            "Trautmann",
+            "Tiwari"
+          ],
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1109/CEC.2007.4424810",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/cec.2007.4424810",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/cec.2007.4424810",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "2007 IEEE Congress on Evolutionary Computation",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2007 IEEE Congress on Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "IEEE Congress on Evolutionary Computation (CEC)",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2007 IEEE Congress on Evolutionary Computation",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=4424810",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "review_missing",
+      "value": [
+        "1941-0026"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "2687",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2687",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "2687",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "2694",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2694",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "2694",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_single_source",
+      "value": "Multi-objective evolutionary algorithms (MOEAs) are generally designed to find a well spread Pareto-front approximation. Often, only a small section of this front may be of practical interest. Desirability functions (DFs) are able to describe user preferences intuitively. Furthermore, DFs can be attached to any fitness function easily. This way, desirability functions can help in guiding MOEAs without introducing additional restrictions or changes to the algorithm. The application of noisy fitness functions is not straight forward but relevant to many real-world problems. Therefore, a variant of Harrington’s one-sided desirability function using expectations is introduced which takes noise into account. A deterministic strategy as well as the XSGA-II are used in combination with DF to solve a noisy Binh problem and a noisy cost estimation problem for turning processes.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Multi-objective evolutionary algorithms (MOEAs) are generally designed to find a well spread Pareto-front approximation. Often, only a small section of this front may be of practical interest. Desirability functions (DFs) are able to describe user preferences intuitively. Furthermore, DFs can be attached to any fitness function easily. This way, desirability functions can help in guiding MOEAs without introducing additional restrictions or changes to the algorithm. The application of noisy fitness functions is not straight forward but relevant to many real-world problems. Therefore, a variant of Harrington's one-sided desirability function using expectations is introduced which takes noise into account. A deterministic strategy as well as the XSGA-II are used in combination with DF to solve a noisy Binh problem and a noisy cost estimation problem for turning processes.",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Mehnen, Jorn",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jorn Mehnen",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jörn Mehnen",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Tiwari, Ashutosh",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ashutosh Tiwari",
+          "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ashutosh Tiwari",
+          "source_url": "https://api.openalex.org/works/W2073804397"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

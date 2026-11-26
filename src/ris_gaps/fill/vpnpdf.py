@@ -17,6 +17,7 @@ from urllib.parse import urlparse
 
 import httpx
 
+from .apis import semantic_scholar
 from .http import ApiClient
 from .tiebreak import fetch_pdf, trusted
 
@@ -32,8 +33,12 @@ def on_upb_network() -> bool:
         return False
 
 
-def pdf_candidates(api: ApiClient, doi: str | None) -> list[str]:
-    """PDF URLs for a DOI on the publisher's own site: its PDF link pattern, then Crossref's full-text links."""
+PUBLISHER, OA_COPY = "publisher", "open-access copy"
+
+
+def pdf_candidates(api: ApiClient, doi: str | None) -> list[tuple[str, str]]:
+    """(url, kind) for a DOI: the publisher's PDF link pattern, Crossref's full-text links, then free copies
+    OpenAlex knows (arXiv, repositories, author pages; no email needed). Publisher links come first."""
     if not doi:
         return []
     prefix, urls = doi.split("/")[0], []
@@ -55,13 +60,22 @@ def pdf_candidates(api: ApiClient, doi: str | None) -> list[str]:
         urls.append(f"https://onlinelibrary.wiley.com/doi/pdfdirect/{doi}")
     work = (api.get_json(f"https://api.crossref.org/works/{doi}") or {}).get("message") or {}
     urls += [l["URL"].replace("http://", "https://", 1) for l in work.get("link") or [] if l.get("content-type") == "application/pdf" and l.get("URL")]
-    return list(dict.fromkeys(urls))
+    oa = api.get_json(f"https://api.openalex.org/works/doi:{doi}") or {}
+    copies = [loc.get("pdf_url") for loc in [oa.get("best_oa_location")] + (oa.get("locations") or [])
+              if loc and loc.get("pdf_url")]
+    out = [(u, PUBLISHER) for u in dict.fromkeys(urls)] + [(u, OA_COPY) for u in dict.fromkeys(copies) if u not in urls]
+    if not copies:  # D38: Semantic Scholar's free copy only when OpenAlex knows none
+        s2 = (semantic_scholar(api, doi).get("openAccessPdf") or {}).get("url")
+        out += [(s2, OA_COPY)] if s2 and s2 not in urls else []
+    return out
 
 
 def run_fetch_pdfs(out_dir: Path, raw_records: list[dict], ids: list[str], max_downloads: int = 10,
                    pause: float = 5.0, contact: str | None = None) -> int:
+    """Download each paper's PDF to review_pdfs/<id>.pdf, with review_pdfs/<id>.json saying where it came from.
+    Reads the DOI from the database step's work file, so it runs before `prepare`."""
     raw_by_id = {str(r.get("_id")): r for r in raw_records}
-    tbdir, pdf_dir = out_dir / "tiebreak", out_dir / "review_pdfs"
+    pdf_dir = out_dir / "review_pdfs"
     pdf_dir.mkdir(parents=True, exist_ok=True)
     vpn = on_upb_network()
     print("UPB network / VPN: " + ("yes, licensed PDFs should download" if vpn
@@ -69,35 +83,30 @@ def run_fetch_pdfs(out_dir: Path, raw_records: list[dict], ids: list[str], max_d
     downloads = 0
     with ApiClient(out_dir / "cache" / "api", contact=contact) as api:
         for rid in ids:
-            task_file = tbdir / f"{rid}.json"
-            if not task_file.exists():
-                print(f"{rid}: nothing to settle, skipped")
+            target, info_file = pdf_dir / f"{rid}.pdf", pdf_dir / f"{rid}.json"
+            if target.exists():
+                print(f"{rid}: already downloaded")
                 continue
-            tb = json.loads(task_file.read_text(encoding="utf-8"))
-            target = pdf_dir / f"{rid}.pdf"
-            if tb.get("local_pdf") and target.exists():
-                print(f"{rid}: already downloaded ({tb['local_pdf_source']})")
-                continue
-            urls = pdf_candidates(api, tb.get("doi"))
-            if not urls:
-                tb["local_pdf_note"] = "no DOI or no known PDF link for this publisher"
-            notes = []
-            for url in urls:
+            work = json.loads((out_dir / "work" / f"{rid}.json").read_text(encoding="utf-8"))
+            title = work.get("title") or raw_by_id.get(rid, {}).get("title") or ""
+            urls = pdf_candidates(api, work["match"].get("doi"))
+            info, notes = {}, [] if urls else ["no DOI or no known PDF link for this publisher"]
+            for url, kind in urls:
                 if downloads >= max_downloads:
-                    notes.append("download limit for this run reached")
+                    notes.append("download limit for this run reached: run again")
                     break
                 if downloads:
                     time.sleep(pause)  # publishers' licences forbid bulk downloading; stay slow
                 downloads += 1
-                data, note = fetch_pdf(url, tb.get("title") or raw_by_id.get(rid, {}).get("title") or "", doi_link=True)
+                # a scan without text is only trusted from the publisher's DOI link, never from a copy elsewhere
+                data, note = fetch_pdf(url, title, doi_link=kind == PUBLISHER)
                 notes.append(f"{url}: {note}")
                 if data is not None and trusted(note):
                     target.write_bytes(data)
-                    tb |= {"local_pdf": str(target), "local_pdf_source": url, "local_pdf_check": note}
+                    info = {"local_pdf_source": url, "local_pdf_check": note, "local_pdf_kind": kind}
                     break
-            if notes:
-                tb["local_pdf_note"] = "; ".join(notes)
-            task_file.write_text(json.dumps(tb, ensure_ascii=False, indent=2), encoding="utf-8")
-            print(f"{rid}: " + (f"saved {target.name} from {tb['local_pdf_source']}" if tb.get("local_pdf")
-                                else "no PDF — " + (tb.get("local_pdf_note") or "")))
+            info_file.write_text(json.dumps(info | {"local_pdf_note": "; ".join(notes)}, ensure_ascii=False, indent=2),
+                                 encoding="utf-8")
+            print(f"{rid}: " + (f"saved {target.name} ({info['local_pdf_kind']}) from {info['local_pdf_source']}"
+                                if info else "no PDF — " + "; ".join(notes)))
     return 0

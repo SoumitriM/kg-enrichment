@@ -2,11 +2,15 @@
 
 | | |
 |---|---|
-| Status | Pilot (5 papers), run 2 (5 oldest papers) and RIS 46413–46417 done (15 papers). Two-source rule, publisher PDF download on the UPB VPN, `/fill-gaps` and the hand-check Excel built. |
+| Status | Simplified on 2026-11-24 to one workflow (§8c): databases → PDF → code checks the PDF → one agent read per paper → decide → Excel. Run on 15 papers. |
 | Owner | Soumitri |
 | Last updated | 2026-11-24 |
 | Builds on | `ris-gaps` (finds the gaps → `output/missing_metadata.json`) |
-| Code | `src/ris_gaps/fill/`, `.claude/agents/` |
+| Code | `src/ris_gaps/fill/` (`v2.py` decides), `.claude/agents/vor-checker.md`, `.claude/skills/fill-gaps/` |
+
+> **Note (2026-11-24).** Sections 5–7 and 8–9 describe the **earlier method** (researcher → verifier → 2-source
+> majority → publisher tie-break, and a separate KG audit). It was replaced by the simpler workflow in §8c; its code
+> is at git tag `method-v1-two-source`. The rules for ambiguous values are in [decisions.md](decisions.md).
 
 ## 1. Problem
 
@@ -396,6 +400,38 @@ after the PDF download).
 - Papers without a DOI (46419, 46422; workshop and conference papers from 2006/2008) cannot be
   settled automatically.
 
+## 8c. Current workflow: databases + PDF checked by code + one agent read (2026-11-24)
+
+Code: `src/ris_gaps/fill/v2.py`; agent: `vor-checker`; outputs under `output/enrichment-v2/`; commands in the README.
+PDFs come from the publisher's DOI link (UPB VPN), else a free copy OpenAlex knows, or Semantic Scholar when OpenAlex has none (D38) (which counts only for authors,
+affiliations, abstract and keywords, and only when Crossref or OpenAlex agrees: it never fills a value alone or vetoes, D39). The KG's values come from `ris-kg-audit extract` and are compared in the Excel.
+
+1. **Databases** (Crossref, OpenAlex, ORCID works list; Semantic Scholar only for an abstract none of them has, D38) for every gap *and* every value RIS already has.
+2. **Code checks the PDF text** (first 2 pages): DOI, title, authors in order, names, ISSN/ISBN, volume,
+   issue, the full page range, publisher, abstract (opening and closing words), year next to a copyright line.
+   An exact text match is the paper as a source (`vor`) and beats the agent's transcription.
+3. **One `vor-checker` read per paper** for what is left, and always for affiliation, keywords, editors and the
+   peer-reviewed flag. No researcher or verifier agent.
+4. **Matching:** affiliations by ROR id (ROR's free affiliation matching; 35 of 37 strings matched, old names such
+   as "University of Dortmund" included), venues by ISBN (ISSN for journals) or near-identical titles, authors by
+   exact surname and position. Pairs neither settles: the agent's `same_as` verdict.
+5. **Rule:** any counted source with another value → review, and the paper's value is shown first. A value
+   RIS already has needs 2 confirming sources (the paper alone is one). A missing value may be settled by the
+   paper alone if nothing contradicts it (as in method 1).
+
+**Result on the 15 papers** (`method-v1-vs-v2.xlsx`; VPN off, so only the 10 PDFs already on disk were used):
+
+| | Method 1 | Method 2 |
+|---|---|---|
+| Values accepted (of 352) | 229 | 233 |
+| … of which the paper is one of the sources | 54 | 125 |
+| Accepted in both with a different value | 0 | |
+| Agent result files / fetches / searches | 45 (3 agents × 15) / 204 / 19 | 15 (1 agent × 15) / 21 / 0 |
+
+Gained: 11 values (publisher and ISBN confirmed by the PDF text, abstracts found word for word). Lost: 7
+(peer-reviewed flag ×3, open-access status ×3, keywords of 46300), all from Springer pages that method 1 read on
+the VPN and method 2 could not open. Values RIS already has confirmed by the paper itself: 0 → 76.
+
 ## 9. Verifier test (planted errors, 2026-10-12)
 
 Test set: the same input format as the real run. It held 10 planted wrong values and 10
@@ -461,6 +497,8 @@ check in §5.5 already catches the ResearchGate case before the verifier.
 | Agent writes malformed JSON | `check` and `validate-verify` validate it, and an invalid file is rerun. |
 
 ## 13. Open questions
+
+The current list of open questions and decisions is kept in [decisions.md](decisions.md); the items below are the original ones from the pilot.
 
 1. **Import format:** do the RIS maintainers want CSV, or JSON keyed by RIS field names (`publication_identifier.issn`, …)?
 2. **Series ISSNs:** should LNCS chapters get the series ISSN in RIS, or should we leave ISSN empty for them?

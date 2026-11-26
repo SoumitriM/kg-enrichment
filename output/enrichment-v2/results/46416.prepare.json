@@ -1,0 +1,420 @@
+{
+  "ris_id": "46416",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.5019/j.ijcir.2009.172",
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172",
+          "evidence": "DOI = \"10.5019/j.ijcir.2009.172\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.5019/j.ijcir.2009.172",
+          "source_url": "https://api.openalex.org/works/W2078292759",
+          "evidence": "doi = \"https://doi.org/10.5019/j.ijcir.2009.172\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Research India Publications",
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172",
+          "evidence": "publisher = \"Research India Publications\""
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.5019/j.ijcir.2009.172",
+          "source_url": "https://doi.org/10.5019/j.ijcir.2009.172",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.5019/j.ijcir.2009.172",
+          "source_url": "https://api.openalex.org/works/W2078292759",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.5019/j.ijcir.2009.172\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2078292759",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0974-1259"
+          ],
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172",
+          "evidence": "ISSN = ['0974-1259'], issn-type = [{'value': '0974-1259', 'type': 'print'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0973-1873",
+            "0974-1259"
+          ],
+          "source_url": "https://api.openalex.org/works/W2078292759",
+          "evidence": "primary_location.source.issn = ['0973-1873', '0974-1259']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Mehnen, J",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6625-436X",
+          "source_url": "https://api.openalex.org/works/W2078292759",
+          "evidence": "openalex author ORCID 0000-0001-6625-436X"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Mehnen, J",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Statistical Methods for Improving Multi-objective Evolutionary Optimisation",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Statistical Methods for Improving Multi-objective Evolutionary Optimisation",
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Statistical Methods for Improving Multi-objective Evolutionary Optimisation",
+          "source_url": "https://api.openalex.org/works/W2078292759"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2009",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2009,
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2009,
+          "source_url": "https://api.openalex.org/works/W2078292759"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Trautmann",
+        "Mehnen"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Trautmann",
+            "Mehnen"
+          ],
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Trautmann",
+            "Mehnen"
+          ],
+          "source_url": "https://api.openalex.org/works/W2078292759"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "International Journal of Computational Intelligence Research",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "International Journal of Computational Intelligence Research"
+          ],
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "International Journal of Computational Intelligence Research",
+          "source_url": "https://api.openalex.org/works/W2078292759"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 5,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "5",
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "5",
+          "source_url": "https://api.openalex.org/works/W2078292759"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "2",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2",
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "2",
+          "source_url": "https://api.openalex.org/works/W2078292759"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_missing",
+      "value": "72",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "review_missing",
+      "value": "78",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2078292759"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "review_single_source",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2078292759"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Mehnen, J",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jörn Mehnen",
+          "source_url": "https://api.crossref.org/works/10.5019/j.ijcir.2009.172"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jörn Mehnen",
+          "source_url": "https://api.openalex.org/works/W2078292759"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

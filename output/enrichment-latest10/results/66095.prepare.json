@@ -1,0 +1,924 @@
+{
+  "ris_id": "66095",
+  "pdf": "output/enrichment-latest10/review_pdfs/66095.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783032236067",
+            "9783032236074"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12",
+          "evidence": "ISBN = ['9783032236067', '9783032236074'], isbn-type = [{'value': '9783032236067', 'type': 'print'}, {'value': '9783032236074', 'type': 'electronic'}]"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "9783032236067",
+            "9783032236074"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Cham",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12",
+          "evidence": "publisher-location = \"Cham\""
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-032-23607-4_12",
+          "source_url": "https://doi.org/10.1007/978-3-032-23607-4_12",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-032-23607-4_12",
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-032-23607-4_12\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-032-23607-4_12",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/2601.18846"
+        }
+      ],
+      "after_code": "verified_by_rule"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Skvorc, Urban",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-7032-1489",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12",
+          "evidence": "crossref author ORCID 0000-0002-7032-1489"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7032-1489",
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "openalex author ORCID 0000-0002-7032-1489"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7032-1489",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7032-1489/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Skvorc, Urban",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Machine Learning and Optimization, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "van Stein, Niki",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-0013-7969",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12",
+          "evidence": "crossref author ORCID 0000-0002-0013-7969"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0013-7969",
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "openalex author ORCID 0000-0002-0013-7969"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-0013-7969",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-0013-7969/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "van Stein, Niki",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Machine Learning and Optimization, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Grimme, Britta",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0008-2282-5130",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12",
+          "evidence": "crossref author ORCID 0009-0008-2282-5130"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0008-2282-5130",
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "openalex author ORCID 0009-0008-2282-5130"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0008-2282-5130",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0008-2282-5130/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Grimme, Britta",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Machine Learning and Optimization, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Bäck, Thomas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-6768-1478",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12",
+          "evidence": "crossref author ORCID 0000-0001-6768-1478"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6768-1478",
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "openalex author ORCID 0000-0001-6768-1478"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6768-1478",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6768-1478/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Bäck, Thomas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Data Management and Biometrics, University of Twente, Enschede, The Netherlands",
+            "Machine Learning and Optimization, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12",
+          "evidence": "crossref author ORCID 0000-0002-1750-9060"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.openalex.org/works/W7157021424",
+          "evidence": "openalex author ORCID 0000-0002-1750-9060"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "LLM Driven Design of Continuous Optimization Problems with Controllable High-Level Properties",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "LLM Driven Design of Continuous Optimization Problems with Controllable High-Level Properties",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "LLM Driven Design of Continuous Optimization Problems with Controllable High-Level Properties",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "LLM Driven Design of Continuous Optimization Problems with Controllable High-Level Properties",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2026",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2026,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2026,
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2026",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Skvorc",
+        "van Stein",
+        "Seiler",
+        "Grimme",
+        "Bäck",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Skvorc",
+            "van Stein",
+            "Seiler",
+            "Grimme",
+            "Bäck",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Škvorc",
+            "Stein",
+            "Seiler",
+            "Grimme",
+            "Bäck",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/978-3-032-23607-4_12",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-032-23607-4_12",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-032-23607-4_12",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/978-3-032-23607-4_12",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Applications of Evolutionary Computation - 29th European Conference, EvoApplications 2026, Held as Part of EvoStar 2026, Toulouse, France, April 8-10, 2026, Proceedings, Part II",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Applications of Evolutionary Computation"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "review_single_source",
+      "value": 16525,
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": 16525,
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "183",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "183",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "183",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "183",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "199",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "199",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "199",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "199",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Nature Switzerland",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Skvorc, Urban",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Urban Skvorc",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Urban Škvorc",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Skvorc, Urban",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_paper_veto",
+      "value": "van Stein, Niki",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Niki van Stein",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "van Stein, Niki",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Bas van Stein",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7157021424"
+          ]
+        }
+      ]
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Seiler, Moritz",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Moritz Seiler",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Seiler, Moritz",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Grimme, Britta",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Britta Grimme",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Britta Grimme",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Grimme, Britta",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Bäck, Thomas",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Thomas Bäck",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Thomas Bäck",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-23607-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W7157021424"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

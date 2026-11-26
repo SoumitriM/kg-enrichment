@@ -1,0 +1,205 @@
+{
+  "ris_id": "60813",
+  "ris_url": "https://ris.uni-paderborn.de/record/60813",
+  "type": "conference",
+  "year": "2025",
+  "title": "RandOptGen: A Unified Random Problem Generator for Single- and Multi-Objective Optimization Problems with Mixed-Variable Input Spaces",
+  "venue": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2025, NH Malaga Hotel, Malaga, Spain, July 14-18, 2025",
+  "ris_doi": "10.1145/3712256.3726478",
+  "authors": [
+    {
+      "position": 1,
+      "first_name": "Moritz",
+      "last_name": "Seiler",
+      "orcid": null
+    },
+    {
+      "position": 2,
+      "first_name": "Oliver Ludger",
+      "last_name": "Preuß",
+      "orcid": "0009-0008-9308-2418"
+    },
+    {
+      "position": 3,
+      "first_name": "Heike",
+      "last_name": "Trautmann",
+      "orcid": "0000-0002-9788-8282"
+    }
+  ],
+  "ris_values": {
+    "publication": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2025, NH Malaga Hotel, Malaga, Spain, July 14-18, 2025",
+    "publisher": "ACM",
+    "page": "76–84"
+  },
+  "match": {
+    "status": "found",
+    "doi": "10.1145/3712256.3726478",
+    "openalex_id": "https://openalex.org/W4412106673",
+    "crossref_doi": "10.1145/3712256.3726478",
+    "canonical_link": "https://doi.org/10.1145/3712256.3726478",
+    "identity": {
+      "openalex": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      },
+      "crossref": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      }
+    },
+    "api_record_urls": {
+      "crossref": "https://api.crossref.org/works/10.1145/3712256.3726478",
+      "openalex": "https://api.openalex.org/works/W4412106673",
+      "doi": "https://doi.org/10.1145/3712256.3726478"
+    },
+    "container_title": [
+      "Proceedings of the Genetic and Evolutionary Computation Conference"
+    ]
+  },
+  "api_candidates": [
+    {
+      "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "We propose a versatile problem generator, called RandOptGen, for creating diverse and complex mixed-variable optimization problems, including single- and multi-objective problems. The generator implements a tree-based structure where decision variables from continuous, integer, and categorical domains are transformed into complex objectives using arbitrary mathematical operators. It ensures the feasibility of the generated problems through a validation process by, e.g., verifying that the objective spaces lie within predefined bounds and that multi-objective problems exhibit meaningful trade-offs, characterized by a well-formed Pareto front of the generated multi-objective problems. In our experiments, we demonstrate that our generator meaningfully extends existing benchmark sets. It allows for generating a desired number of instances that are largely diverse in existing feature spaces, including so far uncovered regions. Further, we can demonstrate that our generated instances reveal broader diversity within the performance space. We thus provide an efficient and scalable framework for generating complex and diverse optimization problems, thereby extending benchmark sets and advancing research in optimization and algorithm design.",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W4412106673",
+      "evidence": "abstract_inverted_index (rebuilt)",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "publisher place",
+      "level": "optional",
+      "value": "New York, NY, USA",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478",
+      "evidence": "publisher-location = \"New York, NY, USA\"",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "level": "optional",
+      "value": "https://doi.org/10.1145/3712256.3726478",
+      "source": "doi",
+      "source_url": "https://doi.org/10.1145/3712256.3726478",
+      "evidence": "canonical DOI link",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "open-access status",
+      "level": "optional",
+      "value": "hybrid",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W4412106673",
+      "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://doi.org/10.1145/3712256.3726478",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Seiler, Moritz",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Paderborn University, Paderborn, Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Preuß, Oliver Ludger",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Paderborn University, Paderborn, Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Trautmann, Heike",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Paderborn University, Paderborn, Germany",
+        "University of Twente, Paderborn, Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1145/3712256.3726478",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    }
+  ],
+  "web_gaps": [
+    {
+      "target": "paper",
+      "field": "keywords",
+      "level": "required",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "issn",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "isbn",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "volume",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "peer-reviewed flag",
+      "level": "optional",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Seiler, Moritz",
+      "field": "orcid",
+      "level": "author",
+      "reason": "orcid_unconfirmed"
+    }
+  ],
+  "not_searched": []
+}

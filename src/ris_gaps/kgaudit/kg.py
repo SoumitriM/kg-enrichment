@@ -46,11 +46,20 @@ class KG:
                 out[r["s"]][r["p"]].append(r["o"])
         return out
 
-    def oldest_works(self, person_iri: str, n: int) -> list[dict]:
-        rows = self.select(
-            f"SELECT ?w (MIN(STR(?d)) AS ?year) (SAMPLE(STR(?t)) AS ?title) WHERE {{ ?w schema:author <{person_iri}> ; "
-            f"schema:datePublished ?d . OPTIONAL {{ ?w schema:name ?t }} }} GROUP BY ?w ORDER BY ?year ?w LIMIT {n * 3}")
-        return rows
+    def oldest_works(self, person_iri: str, n: int, newest: bool = False) -> list[dict]:
+        """The person's n oldest (or newest) papers by schema:datePublished; 3n rows, so duplicates can be dropped."""
+        year, order = ("MAX", "DESC(?year)") if newest else ("MIN", "?year")
+        return self.select(
+            f"SELECT ?w ({year}(STR(?d)) AS ?year) (SAMPLE(STR(?t)) AS ?title) WHERE {{ ?w schema:author <{person_iri}> ; "
+            f"schema:datePublished ?d . OPTIONAL {{ ?w schema:name ?t }} }} GROUP BY ?w ORDER BY {order} ?w LIMIT {n * 3}")
+
+    def find_by_doi(self, doi: str) -> list[str]:
+        """Paper nodes carrying this DOI (some papers are stored under …/publication/doi/…, not their RIS id)."""
+        d = doi.strip().lower().replace('"', "")
+        return [r["w"] for r in self.select(
+            f'SELECT DISTINCT ?w WHERE {{ {{ ?w schema:identifier ?i . FILTER(LCASE(STR(?i)) = "doi:{d}") }} UNION '
+            f'{{ ?w schema:sameAs ?s . FILTER(LCASE(STR(?s)) = "https://doi.org/{d}") }} '
+            f'?w a schema:CreativeWork }} LIMIT 5')]  # BibTeX-imported nodes have no publicationType
 
     def paper(self, iri: str) -> dict:
         props = self._props([iri])[iri]
@@ -93,3 +102,32 @@ class KG:
         rec["publisher"] = [{"iri": i, "names": nodes.get(i, {}).get(S + "name", []),
                              "locations": nodes.get(i, {}).get(S + "location", [])} for i in linked["publisher"]]
         return rec
+
+
+def kg_values(rec: dict) -> dict:
+    """The KG's value per field (as the Excel compares them), from a record written by `ris-kg-audit extract`."""
+    def one(values):
+        u = list(dict.fromkeys(v for v in values if v not in (None, "")))
+        return None if not u else u[0] if len(u) == 1 else u
+
+    def norm_doi(d):
+        return re.sub(r"^(https?://(dx\.)?doi\.org/|doi:)", "", d.strip(), flags=re.I).lower()
+
+    ids = rec["identifiers"]
+    digits = lambda v: re.sub(r"[^0-9X]", "", str(v).upper())
+    return {
+        "title": one(rec["title"]), "year": one(rec["year"]),
+        "doi": one(sorted({norm_doi(d) for d in ids.get("doi", [])})),
+        "venue": one([n for v in rec["venue"] for n in v["names"]]),
+        "volume": one(rec["volume"]), "issue": one(rec["issue"]),
+        "page_start": one(rec["page_start"]), "page_end": one(rec["page_end"]),
+        "issn": sorted({digits(v) for v in ids.get("issn", []) + [i for v in rec["venue"] for i in v["issn"]]}) or None,
+        "isbn": sorted({digits(v) for v in ids.get("isbn", []) + rec["isbn"]}) or None,
+        "publisher": one([n for p in rec["publisher"] for n in p["names"]]),
+        "publisher_place": one([loc for p in rec["publisher"] for loc in p["locations"]]),
+        "language": one(rec["language"]), "abstract": one(rec["abstract"]),
+        "keywords": list(dict.fromkeys(rec["keywords"])) or None,
+        "open_access": one(rec["access_rights"]), "publication_type": one(rec["publication_type"]),
+        "authors": [p["names"][0] for p in rec["authors"] if p["names"]] or None,
+        "editors": sorted({p["names"][0] for p in rec["editors"] if p["names"]}) or None,
+    }

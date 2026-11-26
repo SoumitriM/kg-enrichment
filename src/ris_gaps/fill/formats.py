@@ -20,7 +20,7 @@ def normalize_doi(doi: str | None) -> str | None:
     if not doi:
         return None
     doi = doi.strip()
-    doi = re.sub(r"^(https?://(dx\.)?doi\.org/|doi:)", "", doi, flags=re.I)
+    doi = re.sub(r"^(https?://(dx\.)?doi\.org/|doi:)", "", doi, flags=re.I).lstrip("/ ")  # RIS 61032 has "/10.1145/…"
     return doi.lower() or None
 
 
@@ -113,11 +113,12 @@ def evidence_mentions(value: Any, evidence: str | None) -> bool:
     """Weak check that the quoted evidence contains the value (flags paraphrased quotes)."""
     if not evidence:
         return False
-    ev = re.sub(r"\s+", " ", evidence).casefold()
+    flat = lambda t: re.sub(r"[^\w]+", " ", t).casefold().strip()  # punctuation and line breaks don't matter
+    ev = flat(evidence)
     items = _as_list(value)
     hits = 0
     for item in items:
-        needle = re.sub(r"\s+", " ", item).casefold().strip()
+        needle = flat(item)
         if len(needle) > 120:  # long text such as an abstract: compare the opening words
             needle = needle[:60]
         if needle and (needle in ev or needle.replace("-", "") in ev.replace("-", "")):
