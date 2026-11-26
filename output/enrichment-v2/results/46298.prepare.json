@@ -113,7 +113,7 @@
           "evidence": "open_access.oa_status = \"closed\", oa_url = None"
         }
       ],
-      "after_code": "verified_by_rule"
+      "after_code": "verified_one_source"
     },
     "author1:orcid": {
       "gap": {
@@ -167,7 +167,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author2:orcid": {
       "gap": {
@@ -221,7 +221,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author3:orcid": {
       "gap": {
@@ -275,7 +275,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author4:affiliation at time of publication": {
       "gap": {
@@ -296,7 +296,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "keywords": {
       "gap": {
@@ -423,7 +423,7 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "Evolutionary Multi-Criterion Optimization",
       "families": [
         "crossref"
@@ -442,13 +442,12 @@
       "alternatives": []
     },
     "isbn": {
-      "status": "verified_with_vor",
+      "status": "verified_agreement",
       "value": [
         "978-3-031-27250-9"
       ],
       "families": [
-        "crossref",
-        "vor"
+        "crossref"
       ],
       "support": [
         {
@@ -459,15 +458,6 @@
             "9783031272509"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
-        },
-        {
-          "family": "vor",
-          "source": "paper_pdf",
-          "value": [
-            "978-3-031-27250-9"
-          ],
-          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-27250-9_21.pdf",
-          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -559,7 +549,7 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "review_single_source",
+      "status": "verified_with_vor",
       "value": "The design and choice of benchmark suites are ongoing topics of discussion in the multi-objective optimization community. Some suites provide a good understanding of their Pareto sets and fronts, such as the well-known DTLZ and ZDT problems. However, they lack diversity in their landscape properties and do not provide a mechanism for creating multiple distinct problem instances. Other suites, like bi-objective BBOB, possess diverse and challenging landscape properties, but their optima are not well understood and can only be approximated empirically without any guarantees.",
       "families": [
         "vor"

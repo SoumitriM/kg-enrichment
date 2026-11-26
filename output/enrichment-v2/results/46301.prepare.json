@@ -55,19 +55,9 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1",
           "evidence": "ISBN = ['9783031217425', '9783031217432'], isbn-type = [{'value': '9783031217425', 'type': 'print'}, {'value': '9783031217432', 'type': 'electronic'}]"
-        },
-        {
-          "family": "vor",
-          "source": "paper_pdf",
-          "value": [
-            "9783031217425",
-            "9783031217432"
-          ],
-          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-21743-2_1.pdf",
-          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_with_vor"
+      "after_code": "verified_one_source"
     },
     "full-text / landing-page url": {
       "gap": {
@@ -119,7 +109,7 @@
           "evidence": "open_access.oa_status = \"closed\", oa_url = None"
         }
       ],
-      "after_code": "verified_by_rule"
+      "after_code": "verified_one_source"
     },
     "author1:orcid": {
       "gap": {
@@ -173,7 +163,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -194,7 +184,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "abstract": {
       "gap": {
@@ -368,7 +358,7 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "Intelligent Information and Database Systems",
       "families": [
         "crossref"
@@ -449,7 +439,7 @@
       "alternatives": []
     },
     "publisher": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "Springer International Publishing",
       "families": [
         "crossref"

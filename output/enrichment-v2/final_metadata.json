@@ -113,7 +113,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "green",
         "families": [
           "openalex"
@@ -408,7 +408,7 @@
         "alternatives": []
       },
       "venue (journal / proceedings / book title)": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Applications of Evolutionary Computation",
         "families": [
           "crossref"
@@ -428,13 +428,12 @@
         "vor_note": "paper prints only the abbreviation 'EvoApplications 2023'"
       },
       "isbn": {
-        "status": "verified_with_vor",
+        "status": "verified_agreement",
         "value": [
           "978-3-031-30229-9"
         ],
         "families": [
-          "crossref",
-          "vor"
+          "crossref"
         ],
         "support": [
           {
@@ -445,15 +444,6 @@
               "9783031302299"
             ],
             "source_url": "https://api.crossref.org/works/10.1007/978-3-031-30229-9_27"
-          },
-          {
-            "family": "vor",
-            "source": "paper_pdf",
-            "value": [
-              "978-3-031-30229-9"
-            ],
-            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-30229-9_27.pdf",
-            "evidence": "printed in the PDF (found by code)"
           }
         ],
         "alternatives": []
@@ -545,7 +535,7 @@
         "alternatives": []
       },
       "abstract": {
-        "status": "verified_by_vor",
+        "status": "verified_with_vor",
         "value": "Exploratory landscape analysis (ELA) in single-objective black-box optimization relies on a comprehensive and large set of numerical features characterizing problem instances. Those foster problem understanding and serve as basis for constructing automated algorithm selection models choosing the best suited algorithm for a problem at hand based on the aforementioned features computed prior to optimization. This work specifically points to the sensitivity of a substantial proportion of these features to absolute objective values, i.e., we observe a lack of shift and scale invariance. We show that this unfortunately induces bias within automated algorithm selection models, an overfitting to specific benchmark problem sets used for training and thereby hinders generalization capabilities to unseen problems. We tackle these issues by presenting an appropriate objective normalization to be used prior to ELA feature computation and empirically illustrate the respective effectiveness focusing on the BBOB benchmark set.",
         "families": [
           "vor"
@@ -776,7 +766,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -1215,7 +1205,7 @@
         "alternatives": []
       },
       "venue (journal / proceedings / book title)": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Evolutionary Multi-Criterion Optimization",
         "families": [
           "crossref"
@@ -1235,13 +1225,12 @@
         "vor_note": "paper prints only the abbreviation 'EMO 2023'"
       },
       "isbn": {
-        "status": "verified_with_vor",
+        "status": "verified_agreement",
         "value": [
           "978-3-031-27250-9"
         ],
         "families": [
-          "crossref",
-          "vor"
+          "crossref"
         ],
         "support": [
           {
@@ -1252,15 +1241,6 @@
               "9783031272509"
             ],
             "source_url": "https://api.crossref.org/works/10.1007/978-3-031-27250-9_21"
-          },
-          {
-            "family": "vor",
-            "source": "paper_pdf",
-            "value": [
-              "978-3-031-27250-9"
-            ],
-            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-27250-9_21.pdf",
-            "evidence": "printed in the PDF (found by code)"
           }
         ],
         "alternatives": []
@@ -1585,7 +1565,7 @@
         "level": "required"
       },
       "publisher": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "MIT Press",
         "families": [
           "crossref"
@@ -1646,7 +1626,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -1822,28 +1802,30 @@
         "alternatives": []
       },
       "year": {
-        "status": "verified_agreement",
-        "value": 2024,
-        "families": [
-          "crossref",
-          "openalex"
-        ],
-        "support": [
+        "status": "review_disagreement",
+        "value": "2023",
+        "families": [],
+        "support": [],
+        "alternatives": [
           {
-            "family": "crossref",
-            "source": "crossref",
             "value": 2024,
-            "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+            "families": [
+              "crossref"
+            ],
+            "sources": [
+              "https://api.crossref.org/works/10.1162/evco_a_00341"
+            ]
           },
           {
-            "family": "openalex",
-            "source": "openalex",
             "value": 2024,
-            "source_url": "https://api.openalex.org/works/W4385191582"
+            "families": [
+              "openalex"
+            ],
+            "sources": [
+              "https://api.openalex.org/works/W4385191582"
+            ]
           }
         ],
-        "alternatives": [],
-        "ris_value": "2023",
         "vor_note": "no PDF available; publisher page returned HTTP 403"
       },
       "authors": {
@@ -1961,53 +1943,57 @@
         "vor_note": "no PDF available; publisher page returned HTTP 403"
       },
       "first page (or article number)": {
-        "status": "verified_agreement",
-        "value": "211",
-        "families": [
-          "crossref",
-          "openalex"
-        ],
-        "support": [
+        "status": "review_disagreement",
+        "value": "1",
+        "families": [],
+        "support": [],
+        "alternatives": [
           {
-            "family": "crossref",
-            "source": "crossref",
             "value": "211",
-            "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+            "families": [
+              "crossref"
+            ],
+            "sources": [
+              "https://api.crossref.org/works/10.1162/evco_a_00341"
+            ]
           },
           {
-            "family": "openalex",
-            "source": "openalex",
             "value": "211",
-            "source_url": "https://api.openalex.org/works/W4385191582"
+            "families": [
+              "openalex"
+            ],
+            "sources": [
+              "https://api.openalex.org/works/W4385191582"
+            ]
           }
         ],
-        "alternatives": [],
-        "ris_value": "1",
         "vor_note": "no PDF available; publisher page returned HTTP 403"
       },
       "last page (or article number)": {
-        "status": "verified_agreement",
-        "value": "216",
-        "families": [
-          "crossref",
-          "openalex"
-        ],
-        "support": [
+        "status": "review_disagreement",
+        "value": "25",
+        "families": [],
+        "support": [],
+        "alternatives": [
           {
-            "family": "crossref",
-            "source": "crossref",
             "value": "216",
-            "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+            "families": [
+              "crossref"
+            ],
+            "sources": [
+              "https://api.crossref.org/works/10.1162/evco_a_00341"
+            ]
           },
           {
-            "family": "openalex",
-            "source": "openalex",
             "value": "216",
-            "source_url": "https://api.openalex.org/works/W4385191582"
+            "families": [
+              "openalex"
+            ],
+            "sources": [
+              "https://api.openalex.org/works/W4385191582"
+            ]
           }
         ],
-        "alternatives": [],
-        "ris_value": "25",
         "vor_note": "no PDF available; publisher page returned HTTP 403"
       },
       "abstract": {
@@ -2156,7 +2142,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -2461,7 +2447,7 @@
         "vor_note": "paper prints no series volume (no series given on the title pages read)"
       },
       "author1:orcid": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "0000-0002-5691-0746",
         "families": [
           "openalex"
@@ -2484,7 +2470,7 @@
         "vor_note": "no ORCID printed on the paper"
       },
       "author2:orcid": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "0000-0001-9219-1956",
         "families": [
           "openalex"
@@ -2507,7 +2493,7 @@
         "vor_note": "no ORCID printed on the paper"
       },
       "author3:orcid": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "0000-0001-6020-5540",
         "families": [
           "openalex"
@@ -2530,7 +2516,7 @@
         "vor_note": "no ORCID printed on the paper"
       },
       "author5:orcid": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "0000-0001-5690-439X",
         "families": [
           "openalex"
@@ -2611,12 +2597,12 @@
       "authors": {
         "status": "verified_with_vor",
         "value": [
-          "Niemann",
-          "Assenmacher",
-          "Brunk",
-          "Riehle",
-          "Trautmann",
-          "Becker"
+          "Marco Niemann",
+          "Dennis Assenmacher",
+          "Jens Brunk",
+          "Dennis M. Riehle",
+          "Heike Trautmann",
+          "Jörg Becker"
         ],
         "families": [
           "crossref",
@@ -2624,6 +2610,20 @@
           "vor"
         ],
         "support": [
+          {
+            "family": "vor",
+            "source": "paper_pdf",
+            "value": [
+              "Marco Niemann",
+              "Dennis Assenmacher",
+              "Jens Brunk",
+              "Dennis M. Riehle",
+              "Heike Trautmann",
+              "Jörg Becker"
+            ],
+            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
+            "evidence": "Marco Niemann, Dennis Assenmacher, Jens Brunk, Dennis M. Riehle, Heike Trautmann und Jörg Becker"
+          },
           {
             "family": "crossref",
             "source": "crossref",
@@ -2649,20 +2649,6 @@
               "Becker"
             ],
             "source_url": "https://api.openalex.org/works/W4285160552"
-          },
-          {
-            "family": "vor",
-            "source": "paper_pdf",
-            "value": [
-              "Marco Niemann",
-              "Dennis Assenmacher",
-              "Jens Brunk",
-              "Dennis M. Riehle",
-              "Heike Trautmann",
-              "Jörg Becker"
-            ],
-            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
-            "evidence": "Marco Niemann, Dennis Assenmacher, Jens Brunk, Dennis M. Riehle, Heike Trautmann und Jörg Becker"
           }
         ],
         "alternatives": [],
@@ -2673,7 +2659,8 @@
           "Riehle",
           "Becker",
           "Trautmann"
-        ]
+        ],
+        "replaces_ris": true
       },
       "doi": {
         "status": "verified_with_vor",
@@ -2707,7 +2694,7 @@
         "alternatives": []
       },
       "venue (journal / proceedings / book title)": {
-        "status": "verified_paper_veto",
+        "status": "verified_by_vor",
         "value": "Hate Speech, Aktivismus- und Propagandaforschung",
         "families": [
           "vor"
@@ -2724,13 +2711,12 @@
         "ris_value": "Hate Speech — Definitionen, Ausprägungen, Lösungen"
       },
       "isbn": {
-        "status": "verified_with_vor",
+        "status": "verified_agreement",
         "value": [
           "978-3-658-35658-3"
         ],
         "families": [
-          "crossref",
-          "vor"
+          "crossref"
         ],
         "support": [
           {
@@ -2741,15 +2727,6 @@
               "9783658356583"
             ],
             "source_url": "https://api.crossref.org/works/10.1007/978-3-658-35658-3_13"
-          },
-          {
-            "family": "vor",
-            "source": "paper_pdf",
-            "value": [
-              "978-3-658-35658-3"
-            ],
-            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
-            "evidence": "printed in the PDF (found by code)"
           }
         ],
         "alternatives": []
@@ -2802,7 +2779,7 @@
       },
       "publisher": {
         "status": "verified_with_vor",
-        "value": "Springer Fachmedien Wiesbaden GmbH",
+        "value": "VS Verlag für Sozialwissenschaften",
         "families": [
           "crossref",
           "vor"
@@ -2818,11 +2795,11 @@
             "family": "vor",
             "source": "paper_pdf",
             "value": "Springer Fachmedien Wiesbaden GmbH",
-            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf"
+            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
+            "evidence": "© Der/die Autor(en), exklusiv lizenziert durch Springer Fachmedien Wiesbaden GmbH, ein Teil von Springer Nature 2022"
           }
         ],
-        "alternatives": [],
-        "ris_value": "VS Verlag für Sozialwissenschaften"
+        "alternatives": []
       },
       "author1:name": {
         "status": "verified_with_vor",
@@ -3003,7 +2980,7 @@
         "alternatives": []
       },
       "author6:orcid": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "0000-0002-9788-8282",
         "families": [
           "openalex"
@@ -3067,14 +3044,13 @@
         "level": "optional"
       },
       "isbn": {
-        "status": "verified_with_vor",
+        "status": "verified_one_source",
         "value": [
           "9783031217425",
           "9783031217432"
         ],
         "families": [
-          "crossref",
-          "vor"
+          "crossref"
         ],
         "support": [
           {
@@ -3086,16 +3062,6 @@
             ],
             "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1",
             "evidence": "ISBN = ['9783031217425', '9783031217432'], isbn-type = [{'value': '9783031217425', 'type': 'print'}, {'value': '9783031217432', 'type': 'electronic'}]"
-          },
-          {
-            "family": "vor",
-            "source": "paper_pdf",
-            "value": [
-              "9783031217425",
-              "9783031217432"
-            ],
-            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-21743-2_1.pdf",
-            "evidence": "printed in the PDF (found by code)"
           }
         ],
         "alternatives": [],
@@ -3144,7 +3110,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -3489,7 +3455,7 @@
         "alternatives": []
       },
       "venue (journal / proceedings / book title)": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Intelligent Information and Database Systems",
         "families": [
           "crossref"
@@ -3571,28 +3537,21 @@
         "alternatives": []
       },
       "publisher": {
-        "status": "verified_with_vor",
-        "value": "Springer International Publishing",
+        "status": "verified_by_vor",
+        "value": "Springer Nature Switzerland AG",
         "families": [
-          "crossref",
           "vor"
         ],
         "support": [
           {
-            "family": "crossref",
-            "source": "crossref",
-            "value": "Springer International Publishing",
-            "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1"
-          },
-          {
             "family": "vor",
             "source": "paper_pdf",
             "value": "Springer Nature Switzerland AG",
-            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-21743-2_1.pdf",
-            "evidence": "© The Author(s), under exclusive license to Springer Nature Switzerland AG 2022"
+            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-21743-2_1.pdf"
           }
         ],
-        "alternatives": []
+        "alternatives": [],
+        "ris_value": "Springer International Publishing"
       },
       "author1:name": {
         "status": "verified_with_vor",
@@ -3763,7 +3722,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -4086,11 +4045,10 @@
         "alternatives": []
       },
       "venue (journal / proceedings / book title)": {
-        "status": "verified_with_vor",
+        "status": "verified_paper_veto",
         "value": "2009 IEEE Congress on Evolutionary Computation",
         "families": [
           "crossref",
-          "openalex",
           "vor"
         ],
         "support": [
@@ -4103,12 +4061,6 @@
             "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4982966"
           },
           {
-            "family": "openalex",
-            "source": "openalex",
-            "value": "IEEE Congress on Evolutionary Computation (CEC)",
-            "source_url": "https://api.openalex.org/works/W1987870315"
-          },
-          {
             "family": "vor",
             "source": "paper_pdf",
             "value": "2009 IEEE Congress on Evolutionary Computation",
@@ -4116,10 +4068,20 @@
             "evidence": "printed in the PDF (found by code)"
           }
         ],
-        "alternatives": []
+        "alternatives": [
+          {
+            "value": "IEEE Congress on Evolutionary Computation (CEC)",
+            "families": [
+              "openalex"
+            ],
+            "sources": [
+              "https://api.openalex.org/works/W1987870315"
+            ]
+          }
+        ]
       },
       "issn": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": [
           "1941-0026"
         ],
@@ -4369,7 +4331,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -4564,7 +4526,7 @@
         "level": "optional"
       },
       "author1:orcid": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "0000-0001-5064-0960",
         "families": [
           "openalex"
@@ -4721,7 +4683,7 @@
         "alternatives": []
       },
       "venue (journal / proceedings / book title)": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Evolutionary Multi-Criterion Optimization",
         "families": [
           "crossref"
@@ -4741,7 +4703,7 @@
         "vor_note": "paper prints only the abbreviation 'EMO 2009' (with LNCS 5467)"
       },
       "isbn": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": [
           "978-3-642-01020-0"
         ],
@@ -4825,31 +4787,24 @@
         "alternatives": []
       },
       "publisher": {
-        "status": "verified_with_vor",
-        "value": "Springer Berlin Heidelberg",
+        "status": "verified_by_vor",
+        "value": "Springer-Verlag Berlin Heidelberg",
         "families": [
-          "crossref",
           "vor"
         ],
         "support": [
           {
-            "family": "crossref",
-            "source": "crossref",
-            "value": "Springer Berlin Heidelberg",
-            "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
-          },
-          {
             "family": "vor",
             "source": "paper_pdf",
             "value": "Springer-Verlag Berlin Heidelberg",
-            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
-            "evidence": "(c) Springer-Verlag Berlin Heidelberg 2009"
+            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf"
           }
         ],
-        "alternatives": []
+        "alternatives": [],
+        "ris_value": "Springer Berlin Heidelberg"
       },
       "abstract": {
-        "status": "verified_by_vor",
+        "status": "verified_with_vor",
         "value": "Over the last decades, evolutionary algorithms (EA) have proven their applicability to hard and complex industrial optimization problems in many cases. However, especially in cases with high computational demands for fitness evaluations (FE), the number of required FE is often seen as a drawback of these techniques. This is partly due to lacking robust and reliable methods to determine convergence, which would stop the algorithm before useless evaluations are carried out. To overcome this drawback, we define a method for online convergence detection (OCD) based on statistical tests, which invokes a number of performance indicators and which can be applied on a stand-alone basis (no predefined Pareto fronts, ideal and reference points). Our experiments show the general applicability of OCD by analyzing its performance for different algorithmic setups and on different classes of test functions. Furthermore, we show that the number of FE can be reduced considerably – compared to common suggestions from literature – without significantly deteriorating approximation accuracy.",
         "families": [
           "vor"
@@ -5065,7 +5020,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -5456,11 +5411,10 @@
         "alternatives": []
       },
       "venue (journal / proceedings / book title)": {
-        "status": "verified_with_vor",
+        "status": "verified_paper_veto",
         "value": "2009 IEEE Congress on Evolutionary Computation",
         "families": [
           "crossref",
-          "openalex",
           "vor"
         ],
         "support": [
@@ -5473,12 +5427,6 @@
             "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
           },
           {
-            "family": "openalex",
-            "source": "openalex",
-            "value": "IEEE Congress on Evolutionary Computation (CEC)",
-            "source_url": "https://api.openalex.org/works/W2163700319"
-          },
-          {
             "family": "vor",
             "source": "paper_pdf",
             "value": "2009 IEEE Congress on Evolutionary Computation",
@@ -5486,10 +5434,20 @@
             "evidence": "printed in the PDF (found by code)"
           }
         ],
-        "alternatives": []
+        "alternatives": [
+          {
+            "value": "IEEE Congress on Evolutionary Computation (CEC)",
+            "families": [
+              "openalex"
+            ],
+            "sources": [
+              "https://api.openalex.org/works/W2163700319"
+            ]
+          }
+        ]
       },
       "issn": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": [
           "1941-0026"
         ],
@@ -5723,7 +5681,7 @@
         "level": "required"
       },
       "publisher": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "Research India Publications",
         "families": [
           "crossref"
@@ -5776,7 +5734,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -5872,7 +5830,7 @@
         "vor_note": "not retrieved"
       },
       "author2:orcid": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "0000-0001-6625-436X",
         "families": [
           "openalex"
@@ -6058,7 +6016,7 @@
         "alternatives": []
       },
       "first page (or article number)": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": "72",
         "families": [],
         "support": [],
@@ -6066,7 +6024,7 @@
         "vor_note": "not retrieved"
       },
       "last page (or article number)": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": "78",
         "families": [],
         "support": [],
@@ -6097,7 +6055,7 @@
         "alternatives": []
       },
       "author1:orcid": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "0000-0002-9788-8282",
         "families": [
           "openalex"
@@ -6183,7 +6141,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -6389,7 +6347,7 @@
         "alternatives": []
       },
       "year": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "2009",
         "families": [
           "crossref"
@@ -6578,25 +6536,24 @@
         "alternatives": []
       },
       "publisher": {
-        "status": "review_disagreement",
+        "status": "verified_agreement",
         "value": "Taylor & Francis",
-        "families": [],
-        "support": [],
-        "alternatives": [
+        "families": [
+          "crossref"
+        ],
+        "support": [
           {
+            "family": "crossref",
+            "source": "crossref",
             "value": "Informa UK Limited",
-            "families": [
-              "crossref"
-            ],
-            "sources": [
-              "https://api.crossref.org/works/10.1080/03052150802347926"
-            ]
+            "source_url": "https://api.crossref.org/works/10.1080/03052150802347926"
           }
         ],
+        "alternatives": [],
         "vor_note": "tandfonline.com returned HTTP 403"
       },
       "abstract": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": " In this article a method for including a priori preferences of decision makers into multicriteria optimization problems is presented. A set of Pareto-optimal solutions is determined via desirability functions of the objectives which reveal experts’ preferences regarding different objective regions. An application to noisy objective functions is not straightforward but very relevant for practical applications. Two approaches are introduced in order to handle the respective uncertainties by means of the proposed preference-based Pareto optimization. By applying the methods to the original and uncertain Binh problem and a noisy single cut turning cost optimization problem, these approaches prove to be very effective in focusing on different parts of the Pareto front of the ori-ginal problem in both certain and noisy environments. ",
         "families": [
           "openalex"
@@ -6690,7 +6647,7 @@
     "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
     "decisions": {
       "full-text / landing-page url": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "https://www.wi.uni-muenster.de/de/forschung/publikationen/83978",
         "families": [
           "openalex"
@@ -6713,7 +6670,7 @@
         "vor_note": "no PDF or publisher page available (no DOI, no allowed publisher host); search found only bibliographic records"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -6832,7 +6789,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "author1:orcid": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "0000-0001-6625-436X",
         "families": [
           "openalex"
@@ -6881,7 +6838,7 @@
     },
     "ris_checks": {
       "title": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Robust Multi-objective Optimisation of Weld Bead Geometry for Additive Manufacturing",
         "families": [
           "openalex"
@@ -6898,7 +6855,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "year": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "2008",
         "families": [
           "openalex"
@@ -6915,7 +6872,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "authors": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": [
           "Mehnen",
           "Trautmann"
@@ -6938,7 +6895,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "venue (journal / proceedings / book title)": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": "Proceedings of the 6$^th$ CIRP International Seminar on Intelligent Computation in Manufacturing Engineering (CIRP ICME ’08)",
         "families": [],
         "support": [],
@@ -6946,7 +6903,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "publisher": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": "Copyright C.O.C. Com. org. Conv.",
         "families": [],
         "support": [],
@@ -6954,7 +6911,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "author1:name": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Mehnen, J",
         "families": [
           "openalex"
@@ -6971,7 +6928,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "author2:name": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Trautmann, Heike",
         "families": [
           "openalex"
@@ -6988,7 +6945,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "author2:orcid": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "0000-0002-9788-8282",
         "families": [
           "openalex"
@@ -7112,7 +7069,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -7377,7 +7334,7 @@
         "level": "optional"
       },
       "author4:orcid": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "0000-0003-4681-1346",
         "families": [
           "openalex"
@@ -7515,7 +7472,7 @@
         "alternatives": []
       },
       "venue (journal / proceedings / book title)": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Parallel Problem Solving from Nature – PPSN X",
         "families": [
           "crossref"
@@ -7535,7 +7492,7 @@
         "vor_note": "paper prints only the abbreviation 'PPSN X'"
       },
       "isbn": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": [
           "978-3-540-87700-4"
         ],
@@ -7619,31 +7576,24 @@
         "alternatives": []
       },
       "publisher": {
-        "status": "verified_with_vor",
-        "value": "Springer Berlin Heidelberg",
+        "status": "verified_by_vor",
+        "value": "Springer-Verlag Berlin Heidelberg",
         "families": [
-          "crossref",
           "vor"
         ],
         "support": [
           {
-            "family": "crossref",
-            "source": "crossref",
-            "value": "Springer Berlin Heidelberg",
-            "source_url": "https://api.crossref.org/works/10.1007/978-3-540-87700-4_82"
-          },
-          {
             "family": "vor",
             "source": "paper_pdf",
             "value": "Springer-Verlag Berlin Heidelberg",
-            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-540-87700-4_82.pdf",
-            "evidence": "© Springer-Verlag Berlin Heidelberg 2008"
+            "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-540-87700-4_82.pdf"
           }
         ],
-        "alternatives": []
+        "alternatives": [],
+        "ris_value": "Springer Berlin Heidelberg"
       },
       "abstract": {
-        "status": "verified_by_vor",
+        "status": "verified_with_vor",
         "value": "A systematic approach for determining the generation number at which a specific Multi-Objective Evolutionary Algorithm (MOEA) has converged for a given optimization problem is introduced. Convergence is measured by the performance indicators Generational Distance, Spread and Hypervolume. The stochastic nature of the MOEA is taken into account by repeated runs per generation number which results in a highly robust procedure. For each generation number the MOEA is repeated a fixed number of times, and the Kolmogorow-Smirnov-Test is used in order to decide if a significant change in performance is gained in comparison to preceding generations. A comparison of different MOEAs on a problem with respect to necessary generation numbers becomes possible, and the understanding of the algorithm’s behaviour is supported by analysing the development of the indicator values. The procedure is illustrated by means of standard test problems.",
         "families": [
           "vor"
@@ -7890,7 +7840,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -8263,11 +8213,10 @@
         "alternatives": []
       },
       "venue (journal / proceedings / book title)": {
-        "status": "verified_with_vor",
+        "status": "verified_paper_veto",
         "value": "2007 IEEE Congress on Evolutionary Computation",
         "families": [
           "crossref",
-          "openalex",
           "vor"
         ],
         "support": [
@@ -8280,12 +8229,6 @@
             "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
           },
           {
-            "family": "openalex",
-            "source": "openalex",
-            "value": "IEEE Congress on Evolutionary Computation (CEC)",
-            "source_url": "https://api.openalex.org/works/W2073804397"
-          },
-          {
             "family": "vor",
             "source": "paper_pdf",
             "value": "2007 IEEE Congress on Evolutionary Computation",
@@ -8293,10 +8236,20 @@
             "evidence": "printed in the PDF (found by code)"
           }
         ],
-        "alternatives": []
+        "alternatives": [
+          {
+            "value": "IEEE Congress on Evolutionary Computation (CEC)",
+            "families": [
+              "openalex"
+            ],
+            "sources": [
+              "https://api.openalex.org/works/W2073804397"
+            ]
+          }
+        ]
       },
       "issn": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": [
           "1941-0026"
         ],
@@ -8476,7 +8429,7 @@
     "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
     "decisions": {
       "full-text / landing-page url": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "https://www.wi.uni-muenster.de/de/forschung/publikationen/83984",
         "families": [
           "openalex"
@@ -8499,7 +8452,7 @@
         "vor_note": "no PDF or publisher page available (no DOI, no allowed publisher host); search found only bibliographic records"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -8594,7 +8547,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "author1:orcid": {
-        "status": "review_single_source",
+        "status": "verified_one_source",
         "value": "0000-0001-6625-436X",
         "families": [
           "openalex"
@@ -8643,7 +8596,7 @@
     },
     "ris_checks": {
       "title": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Integration of Expert’s Preferences in Pareto Optimization by Desirability Function Techniques",
         "families": [
           "openalex"
@@ -8660,7 +8613,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "year": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "2006",
         "families": [
           "openalex"
@@ -8677,7 +8630,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "authors": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": [
           "Mehnen",
           "Trautmann"
@@ -8700,7 +8653,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "venue (journal / proceedings / book title)": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": "CIRP ICME ’06) — Proceedings of the 5$^th$ CIRP International Seminar on Intelligent Computation in Manufacturing Engineering",
         "families": [],
         "support": [],
@@ -8708,7 +8661,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "first page (or article number)": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": "293",
         "families": [],
         "support": [],
@@ -8716,7 +8669,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "last page (or article number)": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": "298",
         "families": [],
         "support": [],
@@ -8724,7 +8677,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "publisher": {
-        "status": "review_missing",
+        "status": "verified_one_source",
         "value": "C.O.C. Com. org. Conv. CIRP ICME ’06",
         "families": [],
         "support": [],
@@ -8732,7 +8685,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "author1:name": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Mehnen, J",
         "families": [
           "openalex"
@@ -8749,7 +8702,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "author2:name": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "Trautmann, Heike",
         "families": [
           "openalex"
@@ -8766,7 +8719,7 @@
         "vor_note": "no PDF or publisher page available"
       },
       "author2:orcid": {
-        "status": "review_single_source",
+        "status": "verified_agreement",
         "value": "0000-0002-9788-8282",
         "families": [
           "openalex"
@@ -8898,7 +8851,7 @@
         "level": "optional"
       },
       "open-access status": {
-        "status": "verified_by_rule",
+        "status": "verified_one_source",
         "value": "closed",
         "families": [
           "openalex"
@@ -9313,7 +9266,7 @@
         "alternatives": []
       },
       "abstract": {
-        "status": "verified_by_vor",
+        "status": "verified_with_vor",
         "value": "The concept of desirability is a means for complexity reduction of multivariate quality optimization. This paper provides a theoretical breakthrough regarding desirability indices, which application fields were formerly limited primarily by the lack of its distribution. Focussed are the distributions of Harrington’s desirability functions and different types of the desirability index.",
         "families": [
           "vor"

@@ -2,8 +2,12 @@
 
 **Context.** We check the metadata of Heike Trautmann's papers in RIS and in the UPB knowledge graph (KG) against
 the papers themselves. For each value the workflow uses Crossref, OpenAlex, the ORCID works list and the paper's PDF
-(code checks the PDF text, then one agent reads it). A value is accepted when two sources agree and none disagrees;
-otherwise it goes to human review. The KG is only read, never changed.
+(code checks the PDF text, then one agent reads it). The KG is only read, never changed.
+
+> **Update 2026-11-26.** The rules below were refined: the target is the KG, and RIS is just a source (D45); if the
+> paper shows a value it is always right, otherwise one source or several agreeing sources are enough and a
+> disagreement goes to review (D44, replaces the 2-source rule); unmatched names go to two judge agents (D40). See
+> [decisions.md](decisions.md) D40–D45. The numbers in this file are from the 2026-11-24 run.
 
 Many values are ambiguous: a paper can have two correct-looking years, two ISSNs or two names for its publisher.
 This document lists each case we met in the test run on 15 papers (2026-11-24), with a real example and how we
@@ -46,7 +50,7 @@ Values are workflow results and not yet hand checked.
 |---|---|---|---|---|
 | O2 | Should the paper's abstract replace the one in RIS? | 46298: RIS has only the first part of the printed abstract. 46421: RIS has the typo "XSGA-II" for "NSGA-II". 46420: "Kolmogorow" vs. "Kolmogorov" | Similarity ≥ 0.8: the same abstract, RIS's stays. Below 0.8: the paper's abstract replaces RIS's. The paper alone confirms an abstract (databases often have none) | User (the last point: Claude's reading) |
 | O6 | Peer-reviewed flag: no paper states it, and the publisher pages that do need a login | All 15 papers | The flag is optional for every publication type, so it is not looked up | User |
-| O7 | Open-access status: only OpenAlex has it (Unpaywall would need a contact email) | All papers | OpenAlex alone is accepted for now | User |
+| O7 | Open-access status: only OpenAlex has it (Unpaywall would need a contact email) | All papers | OpenAlex alone is accepted (now part of the general one-source rule, D44) | User |
 | O9 | Papers without a DOI | 46419, 46422 (2006/2008 workshop and conference papers) | The DOI stays empty; an empty DOI counts as correct | User |
 | O10 | Papers whose PDF can't be downloaded | 46299 (MIT Press) and 46417 (Taylor & Francis) refuse scripted downloads even on the UPB VPN; 46416 has no known PDF link; 46419, 46422 have no DOI | **Open.** Suggested: save these 5 PDFs by hand; they cause most of the values still in review | Open |
 

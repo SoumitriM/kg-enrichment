@@ -81,7 +81,7 @@
           "evidence": "open_access.oa_status = \"closed\", oa_url = None"
         }
       ],
-      "after_code": "verified_by_rule"
+      "after_code": "verified_one_source"
     },
     "author1:orcid": {
       "gap": {
@@ -129,7 +129,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -151,7 +151,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author3:orcid": {
       "gap": {
@@ -198,7 +198,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "keywords": {
       "gap": {
@@ -362,11 +362,10 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_with_vor",
+      "status": "verified_paper_veto",
       "value": "2007 IEEE Congress on Evolutionary Computation",
       "families": [
         "crossref",
-        "openalex",
         "vor"
       ],
       "support": [
@@ -379,12 +378,6 @@
           "source_url": "https://api.crossref.org/works/10.1109/cec.2007.4424810"
         },
         {
-          "family": "openalex",
-          "source": "openalex",
-          "value": "IEEE Congress on Evolutionary Computation (CEC)",
-          "source_url": "https://api.openalex.org/works/W2073804397"
-        },
-        {
           "family": "vor",
           "source": "paper_pdf",
           "value": "2007 IEEE Congress on Evolutionary Computation",
@@ -392,10 +385,20 @@
           "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "alternatives": []
+      "alternatives": [
+        {
+          "value": "IEEE Congress on Evolutionary Computation (CEC)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2073804397"
+          ]
+        }
+      ]
     },
     "issn": {
-      "status": "review_missing",
+      "status": "verified_one_source",
       "value": [
         "1941-0026"
       ],
@@ -450,7 +453,7 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "Multi-objective evolutionary algorithms (MOEAs) are generally designed to find a well spread Pareto-front approximation. Often, only a small section of this front may be of practical interest. Desirability functions (DFs) are able to describe user preferences intuitively. Furthermore, DFs can be attached to any fitness function easily. This way, desirability functions can help in guiding MOEAs without introducing additional restrictions or changes to the algorithm. The application of noisy fitness functions is not straight forward but relevant to many real-world problems. Therefore, a variant of Harrington’s one-sided desirability function using expectations is introduced which takes noise into account. A deterministic strategy as well as the XSGA-II are used in combination with DF to solve a noisy Binh problem and a noisy cost estimation problem for turning processes.",
       "families": [
         "openalex"

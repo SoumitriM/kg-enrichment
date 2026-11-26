@@ -45,11 +45,18 @@ def test_paper_alone_and_paper_plus_database():
     assert decide_strict("volume", [c("crossref", "5199"), c("vor", "5199")])["status"] == AGREED_VOR
 
 
-def test_ris_value_confirmed_by_the_paper_alone_goes_to_review():
-    from ris_gaps.fill.agreement import REVIEW_SINGLE
-    from ris_gaps.fill.v2 import _status_from
-    assert _status_from([c("vor", "Springer")], []) == REVIEW_SINGLE
-    assert _status_from([c("vor", "Springer"), c("crossref", "Springer")], []) == AGREED_VOR
+def test_d44_which_sources_settle_a_value():
+    from ris_gaps.fill.agreement import AGREED, REVIEW_SINGLE
+    from ris_gaps.fill.v2 import ONE_SOURCE, _status_from
+    assert decide_strict("volume", [c("vor", "5199")])["status"] == BY_VOR  # the paper alone
+    assert _status_from([c("vor", "Springer")], []) == AGREED_VOR  # RIS's value + the paper
+    assert _status_from([c("vor", "Springer")], [], ris=False) == BY_VOR  # the paper's value replaced RIS's
+    assert _status_from([], []) == ONE_SOURCE  # RIS alone counts as one source
+    assert _status_from([c("crossref", "5")], []) == AGREED  # RIS + Crossref
+    assert decide_strict("volume", [c("crossref", "5")])["status"] == ONE_SOURCE  # a gap one database fills
+    assert decide_strict("volume", [c("crossref", "5"), c("openalex", "5")])["status"] == AGREED
+    assert decide_strict("volume", [c("crossref", "5"), c("openalex", "6")])["status"] == REVIEW_DISAGREE
+    assert decide_strict("volume", [c("unpaywall", "5")])["status"] == REVIEW_SINGLE  # Unpaywall doesn't count
 
 
 def test_author_matching_uses_exact_surnames_and_position():
@@ -114,12 +121,13 @@ def test_pdf_candidates_publisher_first_then_open_access_copies():
 
 def test_abstract_same_at_0_8_and_open_access_from_openalex_alone():
     from ris_gaps.fill.agreement import agrees
-    from ris_gaps.fill.v2 import BY_RULE
+    from ris_gaps.fill.agreement import REVIEW_SINGLE
     text = "Multi-objective evolutionary algorithms such as NSGA-II are compared on noisy benchmark problems. " * 3
     assert agrees("abstract", text, text.replace("NSGA-II", "XSGA-II"))  # a typo: same abstract, RIS's stays
     assert not agrees("abstract", text, "A completely different abstract about hate speech moderation online. " * 3)
-    assert decide_strict("open-access status", [c("openalex", "closed")])["status"] == BY_RULE
-    assert decide_strict("volume", [c("openalex", "5")])["status"] != BY_RULE  # the rule is only for open access
+    from ris_gaps.fill.v2 import ONE_SOURCE
+    assert decide_strict("open-access status", [c("openalex", "closed")])["status"] == ONE_SOURCE
+    assert decide_strict("open-access status", [c("openalex", "closed"), c("unpaywall", "green")])["status"] == ONE_SOURCE
 
 
 def test_a_shortened_abstract_is_not_confirmed_by_the_full_one():
@@ -173,11 +181,11 @@ def test_the_paper_vetoes_a_disagreement():
     assert d["value"] == "2026" and d["ris_value"] == "2025" and d["status"] in (AGREED_VOR, PAPER_VETO)
     no_paper = {"status": REVIEW_DISAGREE, "value": "1", "families": [], "support": [],
                 "alternatives": [{"value": "211", "families": ["crossref"], "sources": ["cr"]}]}
-    assert paper_veto(no_paper, "first page (or article number)")["status"] == REVIEW_DISAGREE  # one source against: review
+    assert paper_veto(no_paper, "first page (or article number)")["status"] == REVIEW_DISAGREE  # Crossref alone: review
     two_against = no_paper | {"alternatives": [{"value": "211", "families": ["crossref"], "sources": ["cr"]},
                                                {"value": "211", "families": ["openalex"], "sources": ["oa"]}]}
-    d = paper_veto(two_against, "first page (or article number)")  # D37: 2 agreeing sources correct RIS
-    assert d["value"] == "211" and d["ris_value"] == "1" and d["status"] == AGREED
+    d = paper_veto(two_against, "first page (or article number)")  # D44: no paper, a disagreement stays in review
+    assert d["value"] == "1" and "ris_value" not in d and d["status"] == REVIEW_DISAGREE
 
 
 def test_no_paper_crossref_and_openalex_settle_an_affiliation():
@@ -204,13 +212,87 @@ def test_semantic_scholar_only_when_nothing_else():
     assert ("https://arxiv.org/pdf/1.pdf", "open-access copy") in pdf_candidates(FakeApi(s2), "10.1145/1.2")
 
 
-def test_free_copy_needs_a_database_and_never_vetoes():
+def test_free_copy_does_not_count():
     from ris_gaps.fill.agreement import REVIEW_SINGLE
-    from ris_gaps.fill.v2 import COPY, PAPER_VETO, _status_from
+    from ris_gaps.fill.v2 import COPY, PAPER_VETO
     aff = ["TU Dortmund"]
-    assert decide_strict(AFFILIATION, [c(COPY, aff)])["status"] == REVIEW_SINGLE  # alone: review
-    assert decide_strict(AFFILIATION, [c(COPY, aff), c("crossref", aff)])["status"] == AGREED
-    assert decide_strict("orcid", [c(COPY, "0000-0002-9788-8282"), c("orcid", "0000-0002-9788-8282")])["status"] == REVIEW_SINGLE
-    d = decide_strict(AFFILIATION, [c(COPY, aff), c("crossref", ["Paderborn University"])])
-    assert d["status"] == REVIEW_DISAGREE and d["status"] != PAPER_VETO  # no veto
-    assert _status_from([c(COPY, aff)], []) == REVIEW_SINGLE and _status_from([c(COPY, aff), c("orcid", aff)], []) == REVIEW_SINGLE
+    assert decide_strict(AFFILIATION, [c(COPY, aff)])["status"] == REVIEW_SINGLE
+    from ris_gaps.fill.v2 import ONE_SOURCE
+    assert decide_strict(AFFILIATION, [c(COPY, aff), c("crossref", aff)])["status"] == ONE_SOURCE  # the copy adds nothing
+    assert decide_strict(AFFILIATION, [c(COPY, aff), c("crossref", ["Paderborn University"])])["status"] != PAPER_VETO
+
+
+def test_one_shared_word_is_not_the_same_publisher():
+    from ris_gaps.fill.agreement import agrees
+    assert agrees("publisher", "Springer", "Springer International Publishing")  # whole-word short form
+    assert not agrees("publisher", "Cambridge University Press", "Oxford University Press")
+    assert not agrees("publisher", "Association for Computing Machinery", "Association for Information Systems")
+    assert not agrees("publisher", "ACM", "DACM Press")  # not a whole word
+
+
+def test_different_editions_are_not_the_same_venue_and_go_to_the_judges():
+    from ris_gaps.fill.v2 import VENUE, Matcher, judge_key
+    m = Matcher(api=None)
+    assert m(VENUE, "Parallel Problem Solving from Nature – PPSN X", "Parallel Problem Solving from Nature, PPSN X")
+    assert not m(VENUE, "Parallel Problem Solving from Nature – PPSN X", "Parallel Problem Solving from Nature – PPSN XI")
+    assert not m(VENUE, "GECCO 2019 Proceedings", "GECCO 2020 Proceedings")
+    assert set(m.unsettled) == {judge_key(VENUE, "Parallel Problem Solving from Nature – PPSN X",
+                                          "Parallel Problem Solving from Nature – PPSN XI"),
+                                judge_key(VENUE, "GECCO 2019 Proceedings", "GECCO 2020 Proceedings")}
+
+
+def test_stored_judge_verdicts_decide_and_unsure_pairs_are_not_asked_again():
+    from ris_gaps.fill.v2 import Matcher, judge_key
+    yes, unsure = judge_key("publisher", "ACM", "Association for Computing Machinery"), judge_key("publisher", "X", "Y")
+    m = Matcher(api=None, judged={yes: True, unsure: None})
+    assert m("publisher", "Association for Computing Machinery", "ACM")  # order doesn't matter
+    assert not m("publisher", "X", "Y")  # unsure: exact text, stays with a human
+    assert m.unsettled == {}
+
+
+def test_judge_merge_needs_both_judges_and_passes_calibration(tmp_path):
+    import json
+    from ris_gaps.fill.v2 import judge_key, load_judged, run_judge_merge, write_pending
+    cal = tmp_path / "cal.json"
+    cal.write_text(json.dumps([{"field": "publisher", "a": "Cambridge University Press", "b": "Oxford University Press",
+                                "same": False}]))
+    pairs = {judge_key("publisher", a, b): {"field": "publisher", "a": a, "b": b}
+             for a, b in (("ACM", "Association for Computing Machinery"), ("Foo GmbH", "Bar Ltd"))}
+    write_pending(pairs, tmp_path, cal)
+    ids = {(p["a"], p["b"]): p["id"] for p in json.loads((tmp_path / "pending.json").read_text())["pairs"]}
+    acm, foo, cup = ids[("ACM", "Association for Computing Machinery")], ids[("Foo GmbH", "Bar Ltd")], \
+        ids[("Cambridge University Press", "Oxford University Press")]
+    write = lambda x, v: (tmp_path / f"judge-{x}.json").write_text(json.dumps({"verdicts": v}))
+    write("a", {acm: {"verdict": "same"}, foo: {"verdict": "different"}, cup: {"verdict": "same"}})  # wrong on calibration
+    write("b", {acm: {"verdict": "same"}, foo: {"verdict": "unsure"}, cup: {"verdict": "different"}})
+    assert run_judge_merge(tmp_path, cal) == 1 and load_judged(tmp_path) == {}  # gate: nothing stored
+    write("a", {acm: {"verdict": "same"}, foo: {"verdict": "different"}, cup: {"verdict": "different"}})
+    assert run_judge_merge(tmp_path, cal) == 0
+    judged = load_judged(tmp_path)
+    assert judged[judge_key("publisher", "ACM", "Association for Computing Machinery")] is True
+    assert judged[judge_key("publisher", "Foo GmbH", "Bar Ltd")] is None  # the judges disagree: a human decides
+    assert len(judged) == 2  # calibration pairs are never stored
+
+
+def test_regroup_moves_same_publisher_from_disagreement_to_support():
+    from ris_gaps.fill.v2 import Matcher, judge_key, regroup
+    m = Matcher(api=None, judged={judge_key("publisher", "Taylor & Francis", "Informa UK Limited"): True})
+    d = {"value": "Taylor & Francis", "support": [], "families": [],
+         "alternatives": [{"value": "Informa UK Limited", "families": ["crossref"], "sources": ["cr"]},
+                          {"value": "Elsevier", "families": ["openalex"], "sources": ["oa"]}]}
+    regroup(d, "publisher", m)
+    assert d["families"] == ["crossref"] and [a["value"] for a in d["alternatives"]] == ["Elsevier"]
+
+
+def test_open_access_disagreement_goes_to_review():
+    from ris_gaps.fill.v2 import COUNTED
+    assert "unpaywall" not in COUNTED
+    d = decide_strict("open-access status", [c("openalex", "closed"), c("crossref", "green")])
+    assert d["status"] == REVIEW_DISAGREE
+
+
+def test_a_chapter_doi_is_not_a_printed_isbn():
+    text = "LNAI 13757, pp. 3–16, 2022. https://doi.org/10.1007/978-3-031-21743-2_1"
+    assert not pdf_confirms("isbn", ["9783031217432"], text)  # the DOI holds the ISBN's digits, the paper prints none
+    assert pdf_confirms("isbn", ["9783031217432"], text + " ISBN 978-3-031-21743-2")
+    assert pdf_confirms("isbn", ["9781424429592"], "978-1-4244-2959-2/09 $25.00 © 2009 IEEE")  # IEEE footer still counts

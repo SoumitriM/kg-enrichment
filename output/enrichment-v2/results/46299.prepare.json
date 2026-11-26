@@ -74,7 +74,7 @@
           "evidence": "publisher = \"MIT Press\""
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "full-text / landing-page url": {
       "gap": {
@@ -126,7 +126,7 @@
           "evidence": "open_access.oa_status = \"closed\", oa_url = None"
         }
       ],
-      "after_code": "verified_by_rule"
+      "after_code": "verified_one_source"
     },
     "author1:orcid": {
       "gap": {
@@ -261,28 +261,30 @@
       "alternatives": []
     },
     "year": {
-      "status": "verified_agreement",
-      "value": 2024,
-      "families": [
-        "crossref",
-        "openalex"
-      ],
-      "support": [
+      "status": "review_disagreement",
+      "value": "2023",
+      "families": [],
+      "support": [],
+      "alternatives": [
         {
-          "family": "crossref",
-          "source": "crossref",
           "value": 2024,
-          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
         },
         {
-          "family": "openalex",
-          "source": "openalex",
           "value": 2024,
-          "source_url": "https://api.openalex.org/works/W4385191582"
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4385191582"
+          ]
         }
-      ],
-      "alternatives": [],
-      "ris_value": "2023"
+      ]
     },
     "authors": {
       "status": "verified_agreement",
@@ -398,52 +400,56 @@
       ]
     },
     "first page (or article number)": {
-      "status": "verified_agreement",
-      "value": "211",
-      "families": [
-        "crossref",
-        "openalex"
-      ],
-      "support": [
+      "status": "review_disagreement",
+      "value": "1",
+      "families": [],
+      "support": [],
+      "alternatives": [
         {
-          "family": "crossref",
-          "source": "crossref",
           "value": "211",
-          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
         },
         {
-          "family": "openalex",
-          "source": "openalex",
           "value": "211",
-          "source_url": "https://api.openalex.org/works/W4385191582"
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4385191582"
+          ]
         }
-      ],
-      "alternatives": [],
-      "ris_value": "1"
+      ]
     },
     "last page (or article number)": {
-      "status": "verified_agreement",
-      "value": "216",
-      "families": [
-        "crossref",
-        "openalex"
-      ],
-      "support": [
+      "status": "review_disagreement",
+      "value": "25",
+      "families": [],
+      "support": [],
+      "alternatives": [
         {
-          "family": "crossref",
-          "source": "crossref",
           "value": "216",
-          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00341"
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
         },
         {
-          "family": "openalex",
-          "source": "openalex",
           "value": "216",
-          "source_url": "https://api.openalex.org/works/W4385191582"
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4385191582"
+          ]
         }
-      ],
-      "alternatives": [],
-      "ris_value": "25"
+      ]
     },
     "abstract": {
       "status": "verified_agreement",

@@ -65,12 +65,14 @@ KG data model: [docs/schema/](docs/schema/).
 | Step | What | Who |
 |---|---|---|
 | 1 `apis` | Crossref, OpenAlex, ORCID for each paper | Python, free |
-| 2 `fetch-pdfs` | the publisher's PDF from the DOI (UPB VPN), else a free copy OpenAlex (or, failing that, Semantic Scholar) knows; a free copy counts only next to Crossref or OpenAlex (D39) | Python, free |
+| 2 `fetch-pdfs` | the publisher's PDF from the DOI (UPB VPN), else a free copy OpenAlex (or, failing that, Semantic Scholar) knows; a free copy is shown but doesn't count (D44) | Python, free |
 | 3 `prepare` | code looks each value up in the PDF text; writes the agent's tasks | Python, free |
 | 4 `vor-checker` | reads PDF pages 1–2 for what is left (always affiliations, keywords, editors, peer-reviewed) | 1 agent per paper |
-| 5 `finalize` | accepted = 2 sources agree and none disagrees, otherwise review | Python |
+| 5 `finalize` | the paper is always right when it shows the value; otherwise accepted when one source (RIS, Crossref, OpenAlex, ORCID works list) has it or several agree, review when they disagree (D44) | Python |
+| 5b `equivalence-judge` ×2, `judge-merge` | name pairs code can't match (publisher, venue, affiliation): two agents say same / different / unsure, a verdict counts only when both give it and both pass 24 known-answer pairs; stored for all runs in `output/equivalence/verdicts.json` (D40) | 2 agents per run, Python |
 | 6 `ris-kg-audit extract` | the KG's values for each paper (SPARQL, UPB VPN) | Python |
 | 7 `build_excel.py` | Excel: workflow values, sources, hand-check columns, KG vs. checked values | Python |
+| 7b `kg_corrections_excel.py`, `kg-correction-reviewer` | sheets of the wrong and the missing KG values (before, after, sources), re-checked row by row by a reviewer agent against the PDF and live Crossref / OpenAlex / RIS (Verdict yes / no) | Python, 1 agent per few papers |
 
 The recipe is [.claude/skills/fill-gaps/SKILL.md](.claude/skills/fill-gaps/SKILL.md), the agent's instructions
 [.claude/agents/vor-checker.md](.claude/agents/vor-checker.md). Run headless with `claude -p "/fill-gaps --limit 5"`
@@ -81,10 +83,13 @@ uv sync --group reports
 uv run ris-fill apis --ids 46297,46298                 # → output/enrichment/work/
 uv run --group reports ris-fill fetch-pdfs 46297 46298 # → output/enrichment-v2/review_pdfs/ (UPB VPN for licensed PDFs)
 uv run --group reports ris-fill prepare 46297 46298    # → output/enrichment-v2/tiebreak/, then the vor-checker agent
-uv run --group reports ris-fill finalize 46297 46298   # → output/enrichment-v2/final_metadata.json
+uv run --group reports ris-fill finalize 46297 46298   # → output/enrichment-v2/final_metadata.json (+ output/equivalence/pending.json)
+uv run ris-fill judge-merge                             # after the two equivalence-judge agents; then finalize again
 uv run ris-kg-audit extract --ids 46297,46298            # → output/kg-audit/kg/ (UPB VPN; or --oldest 10)
 uv run --group reports python scripts/build_excel.py --final output/enrichment-v2/final_metadata.json --out heike-tested-papers-v2.xlsx
 uv run --group reports python scripts/compare_methods.py   # earlier method vs this one → method-v1-vs-v2.xlsx
+uv run --group reports python scripts/kg_corrections_excel.py [--fills]   # wrong (or, --fills, missing) KG values: before, after, sources, reviewer verdict → kg-corrections-v2.xlsx / kg-fills-v2.xlsx
+#   reviewer: kg-correction-reviewer agent per paper on output/kg-review[-fills]/<id>.input.json, then re-run the script
 ```
 
 **Outputs**: `heike-tested-papers-v2.xlsx` (one row per paper, each key one column. Sheets: KG, the KG value plus a

@@ -60,6 +60,21 @@ Re-launch once for a paper whose file is missing or incomplete.
 uv run --group reports ris-fill finalize <ids…>
 ```
 
+## 5b. Equivalence judges (only if finalize printed "name pairs code could not settle")
+
+Launch **two** `equivalence-judge` agents at the same time (Agent tool, `subagent_type: "equivalence-judge"`), one
+with the prompt "You are judge a. Follow .claude/agents/equivalence-judge.md exactly." and one with "judge b".
+(If the agent type isn't registered yet, use `general-purpose` with `model: "sonnet"` and the same instruction file,
+Read/Write only.) Then:
+
+```bash
+uv run ris-fill judge-merge                          # stores the verdicts both judges give (D40)
+uv run --group reports ris-fill finalize <ids…>      # decide again with the verdicts
+```
+
+If `judge-merge` prints "gate failed", a judge was wrong on a known-answer pair: nothing is stored, the pairs stay
+with a human. Report the failing pairs to the user; don't re-run the judges until the user decides.
+
 ## 6. KG values (Python, UPB VPN only)
 
 ```bash
@@ -77,8 +92,26 @@ uv run --group reports python scripts/build_excel.py --final output/enrichment-v
 
 Never write to `heike-tested-papers.xlsx` (the hand-check workbook of the earlier method); `--final` refuses to.
 
+## 7b. KG review sheets and reviewer
+
+```bash
+uv run --group reports python scripts/kg_corrections_excel.py           # kg-corrections-v2.xlsx + output/kg-review/<id>.input.json
+uv run --group reports python scripts/kg_corrections_excel.py --fills   # kg-fills-v2.xlsx + output/kg-review-fills/<id>.input.json
+```
+
+For the papers with an input file and no `<id>.review.json`, launch `kg-correction-reviewer` agents (Agent tool,
+`subagent_type: "kg-correction-reviewer"`), at most 5 papers each, in parallel:
+
+> Working directory: <repo>. <dir> is output/kg-review (or output/kg-review-fills). Follow your instructions
+> exactly. Process these RIS ids one after another: <ids>.
+
+Then run both commands again: they fill the Verdict and Reviewer note columns. Check every "no" yourself before
+reporting it: it can be a reviewer slip (a source it didn't check) or a real workflow error.
+
 ## 8. Tell the user
 
+- From the review sheets: yes / no counts, and each "no" with its cause.
+- From `judge-merge`: calibration result, and pairs judged same / different / left to a human.
 - From the `finalize` output: values accepted, settled by the paper, and in review; which papers had a PDF.
 - The paths `heike-tested-papers-v2.xlsx` and `output/enrichment-v2/final_metadata.json`.
 - Any step that failed or was retried, and papers without a PDF (they need the VPN or a PDF saved by hand).

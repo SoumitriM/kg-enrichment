@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| Status | Simplified on 2026-11-24 to one workflow (§8c): databases → PDF → code checks the PDF → one agent read per paper → decide → Excel. Run on 15 papers. |
+| Status | Simplified on 2026-11-24 to one workflow (§8c). Since 2026-11-26 the target is the KG's data and the rule is D44 (§8d); corrections and fills are re-checked by a reviewer agent. Run on 15 papers. |
 | Owner | Soumitri |
-| Last updated | 2026-11-24 |
+| Last updated | 2026-11-26 |
 | Builds on | `ris-gaps` (finds the gaps → `output/missing_metadata.json`) |
 | Code | `src/ris_gaps/fill/` (`v2.py` decides), `.claude/agents/vor-checker.md`, `.claude/skills/fill-gaps/` |
 
@@ -41,7 +41,7 @@ how, and what is still missing, plus summary stats.
 - **Writing to RIS.** The tool is read-only. Output is files for a human to review and import.
 - **Generating content.** No step may write an abstract, invent keywords or guess a number. Values are copied from a source, or the field stays missing.
 - Changing which fields are required. That stays in `config/field_spec.yaml`.
-- Fixing values RIS already has. Conflicts we notice are reported, not acted on.
+- Writing to the KG or RIS. The KG is only read (SPARQL SELECT/ASK); corrections and fills go into the Excel files for DICE and the RIS team to act on.
 - Paid APIs, the Anthropic API, and scraping sites that forbid it.
 
 ## 4. Constraints
@@ -403,10 +403,10 @@ after the PDF download).
 ## 8c. Current workflow: databases + PDF checked by code + one agent read (2026-11-24)
 
 Code: `src/ris_gaps/fill/v2.py`; agent: `vor-checker`; outputs under `output/enrichment-v2/`; commands in the README.
-PDFs come from the publisher's DOI link (UPB VPN), else a free copy OpenAlex knows, or Semantic Scholar when OpenAlex has none (D38) (which counts only for authors,
-affiliations, abstract and keywords, and only when Crossref or OpenAlex agrees: it never fills a value alone or vetoes, D39). The KG's values come from `ris-kg-audit extract` and are compared in the Excel.
+PDFs come from the publisher's DOI link (UPB VPN), else a free copy OpenAlex knows, or Semantic Scholar when OpenAlex has none (D38).
+A free copy is shown but doesn't count as a source (D44, replaces D39). The KG's values come from `ris-kg-audit extract` and are compared in the Excel.
 
-1. **Databases** (Crossref, OpenAlex, ORCID works list; Semantic Scholar only for an abstract none of them has, D38) for every gap *and* every value RIS already has.
+1. **Databases** (Crossref, OpenAlex, ORCID works list; Semantic Scholar's abstract is shown but doesn't count, D44) for every gap *and* every value RIS already has.
 2. **Code checks the PDF text** (first 2 pages): DOI, title, authors in order, names, ISSN/ISBN, volume,
    issue, the full page range, publisher, abstract (opening and closing words), year next to a copyright line.
    An exact text match is the paper as a source (`vor`) and beats the agent's transcription.
@@ -414,10 +414,13 @@ affiliations, abstract and keywords, and only when Crossref or OpenAlex agrees: 
    peer-reviewed flag. No researcher or verifier agent.
 4. **Matching:** affiliations by ROR id (ROR's free affiliation matching; 35 of 37 strings matched, old names such
    as "University of Dortmund" included), venues by ISBN (ISSN for journals) or near-identical titles, authors by
-   exact surname and position. Pairs neither settles: the agent's `same_as` verdict.
-5. **Rule:** any counted source with another value → review, and the paper's value is shown first. A value
-   RIS already has needs 2 confirming sources (the paper alone is one). A missing value may be settled by the
-   paper alone if nothing contradicts it (as in method 1).
+   exact surname and position. Pairs neither settles: the agent's `same_as` verdict, else two independent
+   `equivalence-judge` agents (a verdict counts only when both give it and both pass known-answer calibration
+   pairs; stored once for all runs, D40).
+5. **Rule (D44, 2026-11-26):** the KG's values are what we check. If the paper shows a value, the paper is always
+   right, also against the databases (D36). If it doesn't, the value is accepted when one counted source has it or
+   several agree, and goes to review when they disagree. Counted: RIS, Crossref, OpenAlex, the ORCID works list (for
+   ORCIDs); not free copies, Semantic Scholar or Unpaywall.
 
 **Result on the 15 papers** (`method-v1-vs-v2.xlsx`; VPN off, so only the 10 PDFs already on disk were used):
 
@@ -431,6 +434,38 @@ affiliations, abstract and keywords, and only when Crossref or OpenAlex agrees: 
 Gained: 11 values (publisher and ISBN confirmed by the PDF text, abstracts found word for word). Lost: 7
 (peer-reviewed flag ×3, open-access status ×3, keywords of 46300), all from Springer pages that method 1 read on
 the VPN and method 2 could not open. Values RIS already has confirmed by the paper itself: 0 → 76.
+
+## 8d. KG audit: the KG is the target (2026-11-26)
+
+**Framing (user, 2026-11-26).** What we check is the KG's data; RIS is just one more source. The KG is only read
+(SPARQL SELECT/ASK over GET), never written, and so is RIS. Corrections and fills go into Excel files for now: compare
+once, then analyse. Scope: wrong and missing KG values, per-paper affiliations, duplicate / merged nodes, publication
+type. Findings on the 15 papers: the KG copies RIS (140 of 147 values RIS has are the same); the 7 differences are KG
+build issues (46299 holds a second record's year, pages and venue next to RIS's; a shared publisher node collects the
+places of many papers, 46301, 46419; 46422's venue was lost). The KG nodes carry no modification dates.
+
+**Rule (D44).** The paper is always right when it shows the value (alone, with the databases, or against them).
+Otherwise a value is accepted when one counted source has it or several agree; a disagreement goes to review.
+Counted: RIS, Crossref, OpenAlex, the ORCID works list (ORCIDs). On the 15 papers: 307 of 353 accepted; in review
+42 with no value anywhere and 4 disagreements (all 46299: year, pages, ISSN).
+
+**Name matching (D40).** Publisher, venue and affiliation pairs code can't match go to two `equivalence-judge`
+agents, mixed with 24 known-answer pairs; a verdict counts only when both give it and neither is wrong on a
+known-answer pair. Verdicts are stored for all runs in `output/equivalence/verdicts.json`. First run: 46 of 48
+calibration answers right, 0 wrong; 3 real pairs settled (Taylor & Francis = Informa UK Limited, VS Verlag =
+Springer Fachmedien ×2), 2 left to a human.
+
+**Code fixes found on the way.** A shared word no longer makes two publishers the same ("Cambridge University
+Press" ≠ "Oxford University Press"); venues with different numbers aren't near-identical ("PPSN X" ≠ "PPSN XI");
+RIS article numbers are compared unwrapped; ISBN / ISSN / ORCID aren't looked up inside a DOI (a Springer chapter
+DOI 10.1007/978-3-031-21743-2_1 holds the book's ISBN digits: 4 ISBNs had been wrongly credited to the paper).
+
+**Review sheets.** `scripts/kg_corrections_excel.py` writes `kg-corrections-v2.xlsx` (wrong KG values: before,
+after, sources) and, with `--fills`, `kg-fills-v2.xlsx` (missing KG values that were filled). The
+`kg-correction-reviewer` agent re-checks every row against the PDF and live Crossref / OpenAlex / RIS and gives a
+yes/no Verdict. Result: corrections 36 of 36 yes (3 Springer publisher rows noted as the same publisher written
+differently, i.e. probably not KG errors); fills 26 of 27 yes (46423 publisher no: the paper prints "Springer-Verlag",
+Crossref "Springer Science and Business Media LLC", the same company under D22). Not yet hand-checked.
 
 ## 9. Verifier test (planted errors, 2026-10-12)
 

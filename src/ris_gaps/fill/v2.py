@@ -16,6 +16,7 @@ Reads the method-1 work files (which gaps exist, the API match) and API cache; w
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -38,11 +39,10 @@ SKIP_IF_OPTIONAL = {"peer-reviewed flag"}  # not looked up unless required (deci
 PAPER_ONLY = {AFFILIATION, "keywords", "editors", "peer-reviewed flag"}
 # Judgement fields: the evidence describes the page, it cannot quote the value (as in method 1).
 JUDGED = {"peer-reviewed flag", "open-access status", "full-text / landing-page url"}
-BY_RULE = "verified_by_rule"  # accepted from one source because a decision says so (D26: OpenAlex for open access)
 PAPER_VETO = "verified_paper_veto"  # sources disagree and the paper decides (D36)
-ACCEPTED = (AGREED, AGREED_VOR, BY_RULE, PAPER_VETO)
-# A free copy (preprint / accepted manuscript) is its own source, not the paper: it never fills a value alone and never
-# vetoes, it only counts when Crossref or OpenAlex agrees (D39).
+ONE_SOURCE = "verified_one_source"  # D44: no paper, one counted source has the value and none disagrees
+ACCEPTED = (AGREED, AGREED_VOR, ONE_SOURCE, PAPER_VETO)
+# A free copy (preprint / accepted manuscript) is not the paper: it is shown but doesn't count (D42, replaces D39).
 COPY = "copy"
 # An open-access copy (preprint / accepted manuscript) may differ from the published paper in pages, volume,
 # venue wording or year, so it only counts for these.
@@ -102,7 +102,9 @@ def pdf_confirms(field: str, value: Any, text: str | None, pages: list[tuple] = 
     if field == "issue":
         return bool(re.search(rf"\b(no\.?|issue|nr\.?|heft)\s*{n(value)}\b|\d\s*\(\s*{n(value)}\s*\)", flat, re.I))
     if field in ("issn", "isbn", "orcid"):
-        digits = re.sub(r"[^0-9X]", "", flat.upper())
+        # drop DOIs first: a Springer chapter DOI (10.1007/978-3-031-21743-2_1) holds the book's ISBN digits
+        no_doi = re.sub(r"(https?://(dx\.)?doi\.org/|doi:?\s*)?10\.\d{4,9}/\S+", " ", flat, flags=re.I)
+        digits = re.sub(r"[^0-9X]", "", no_doi.upper())
         ids = [re.sub(r"[^0-9X]", "", str(v).upper()) for v in vals]
         if field == "isbn":  # D31 (provisional): an ISBN-13 also counts when the paper prints its ISBN-10
             ids += [isbn10(x) for x in ids if len(x) == 13 and x.startswith("978")]
@@ -145,16 +147,96 @@ def pair_key(a: Any, b: Any) -> frozenset:
     return frozenset((key(a), key(b)))
 
 
+# ------------------------------------------------------------------ equivalence judge (D40)
+
+# Shared by every run and author: a pair of names is judged once, and re-runs read the stored verdict.
+JUDGE_DIR = Path("output/equivalence")
+CALIBRATION = Path(__file__).resolve().parents[3] / "tests" / "fixtures" / "equivalence_calibration.json"
+VERDICT = {"same": True, "different": False}
+
+
+def judge_key(field: str, a: Any, b: Any) -> str:
+    return "\n".join([field, *sorted(pair_key(a, b))])
+
+
+def load_judged(d: Path = JUDGE_DIR) -> dict[str, bool | None]:
+    """{judge_key: True / False / None (the judges disagreed or were unsure: stays with a human)}."""
+    p = d / "verdicts.json"
+    return {r["key"]: r["verdict"] for r in json.loads(p.read_text(encoding="utf-8"))} if p.exists() else {}
+
+
+def write_pending(pairs: dict[str, dict], d: Path = JUDGE_DIR, calibration: Path = CALIBRATION) -> int:
+    """Write the pairs code could not settle for the two judges, shuffled with known-answer pairs from
+    the calibration file. The judges see no paper and no labels, so they can't tell the two apart."""
+    if not pairs:
+        return 0
+    cal = json.loads(calibration.read_text(encoding="utf-8"))
+    rows = {k: {"field": v["field"], "a": v["a"], "b": v["b"]} for k, v in pairs.items()}
+    rows |= {judge_key(c["field"], c["a"], c["b"]): {"field": c["field"], "a": c["a"], "b": c["b"]} for c in cal}
+    order = sorted(rows, key=lambda k: hashlib.sha1(k.encode()).hexdigest())  # deterministic shuffle
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "pending.json").write_text(json.dumps({"pairs": [{"id": f"p{i:03d}", "key": k} | rows[k] for i, k in
+                                                         enumerate(order, 1)]}, ensure_ascii=False, indent=2),
+                                    encoding="utf-8")
+    return len(pairs)
+
+
+def run_judge_merge(d: Path = JUDGE_DIR, calibration: Path = CALIBRATION) -> int:
+    """Merge judge-a.json and judge-b.json into verdicts.json. A verdict counts only if both judges give it.
+    Gate: if either judge is confidently wrong on a calibration pair, nothing is stored."""
+    pend = json.loads((d / "pending.json").read_text(encoding="utf-8"))["pairs"]
+    ja, jb = (json.loads((d / f"judge-{x}.json").read_text(encoding="utf-8")).get("verdicts") or {} for x in "ab")
+    truth = {judge_key(c["field"], c["a"], c["b"]): c["same"] for c in json.loads(calibration.read_text(encoding="utf-8"))}
+    stored = {r["key"]: r for r in json.loads((d / "verdicts.json").read_text(encoding="utf-8"))} \
+        if (d / "verdicts.json").exists() else {}
+    wrong, cal_ok, cal_unsure, new = [], 0, 0, {}
+    for p in pend:
+        va, vb = ((j.get(p["id"]) or {}).get("verdict") for j in (ja, jb))
+        if p["key"] in truth:
+            for name, v in (("a", va), ("b", vb)):
+                if v not in VERDICT:
+                    cal_unsure += 1
+                elif VERDICT[v] == truth[p["key"]]:
+                    cal_ok += 1
+                else:
+                    wrong.append(f"judge {name}: {v} for {p['field']}: {p['a']!r} / {p['b']!r}")
+            continue
+        new[p["key"]] = {"key": p["key"], "field": p["field"], "a": p["a"], "b": p["b"],
+                         "verdict": VERDICT.get(va) if va == vb else None, "judge_a": va, "judge_b": vb,
+                         "reason_a": (ja.get(p["id"]) or {}).get("reason"), "reason_b": (jb.get(p["id"]) or {}).get("reason")}
+    print(f"calibration: {cal_ok} right, {len(wrong)} wrong, {cal_unsure} unsure (2 judges × {len(truth)} pairs)")
+    if wrong:
+        print("gate failed, no verdict stored:\n  " + "\n  ".join(wrong))
+        return 1
+    stored |= new
+    (d / "verdicts.json").write_text(json.dumps(sorted(stored.values(), key=lambda r: r["key"]), ensure_ascii=False,
+                                                indent=2), encoding="utf-8")
+    vs = [r["verdict"] for r in new.values()]
+    print(f"{len(new)} pairs: {vs.count(True)} same, {vs.count(False)} different, {vs.count(None)} to a human "
+          f"(judges disagreed or unsure) -> {d / 'verdicts.json'}")
+    return 0
+
+
+_ROMAN = re.compile(r"m{0,3}(cm|cd|d?c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})")
+
+
+def _numbers(s: str) -> set[str]:
+    """Years, edition and volume numbers in a title ("PPSN X", "GECCO 2019"): different numbers, different venue."""
+    return {t for t in _norm(s).split() if t.isdigit() or _ROMAN.fullmatch(t)}
+
+
 class Matcher:
     """When two values name the same thing (passed to decide() as `same`).
 
-    Affiliations: same ROR id (ROR's affiliation matching, free and cached). Venues: near-identical titles.
-    Publishers: the same name or a short form. Pairs code can't settle: the vor-checker's same/different verdict
-    (`same_as`) if it gave one, else exact text (decisions.md D15, D20, D22).
+    Affiliations: same ROR id (ROR's affiliation matching, free and cached). Venues: near-identical titles with the
+    same numbers. Publishers: the same name or a whole-word short form. Pairs code can't settle: the vor-checker's
+    same/different verdict (`same_as`), else the two judges' stored verdict (D40), else exact text; unsettled pairs
+    are collected in `unsettled` for the judges (decisions.md D15, D20, D22, D40).
     """
 
-    def __init__(self, api: ApiClient, verdicts: dict | None = None):
+    def __init__(self, api: ApiClient, verdicts: dict | None = None, judged: dict | None = None):
         self.api, self.verdicts, self._ror = api, verdicts or {}, {}
+        self.judged, self.unsettled = judged or {}, {}
 
     def ror(self, s: str) -> str | None:
         if s not in self._ror:
@@ -171,7 +253,7 @@ class Matcher:
             if len(ra) == len(la) and len(rb) == len(lb) and ra and rb:
                 return False  # every string resolved, to different institutions
         elif field == VENUE:
-            if any(_title_ratio(x, y) >= 0.9 for x in _as_list(a) for y in _as_list(b)):
+            if any(_title_ratio(x, y) >= 0.9 and _numbers(x) == _numbers(y) for x in _as_list(a) for y in _as_list(b)):
                 return True
         elif field == "publisher":
             if agrees(field, a, b):  # same company name, or a short form of it
@@ -179,6 +261,11 @@ class Matcher:
         else:
             return agrees(field, a, b)
         verdict = self.verdicts.get(pair_key(a, b))
+        key = judge_key(field, a, b)
+        if verdict is None:
+            verdict = self.judged.get(key)
+        if verdict is None and key not in self.judged and len(pair_key(a, b)) == 2:
+            self.unsettled[key] = {"field": field, "a": a, "b": b}
         return verdict if verdict is not None else _norm(" ".join(_as_list(a))) == _norm(" ".join(_as_list(b)))
 
 
@@ -204,82 +291,89 @@ def venue_check(d: dict, raw: dict, match: dict, same) -> dict:
 
 # ------------------------------------------------------------------ deciding
 
+# D44: the sources that count. RIS counts like any source; free copies, Semantic Scholar, Unpaywall don't.
+COUNTED = {"vor", "crossref", "openalex", "orcid", "ris"}
+
+
+def settles(field: str, fams) -> str | None:
+    """D44: the status one group of agreeing sources earns when no counted source disagrees, or None (review).
+    The paper is always right (alone or with others). Without it: one source, or several that agree."""
+    f = set(fams) & COUNTED
+    if "vor" in f:
+        return AGREED_VOR if f - {"vor"} else BY_VOR
+    return AGREED if len(f) >= 2 else ONE_SOURCE if f else None
+
+
 def decide_strict(field: str, cands: list[dict], same=agrees) -> dict:
-    """decide(), but any counted source with another value means review, and the paper's value is shown first."""
+    """decide(), with D44's rule: the paper's value wins, also a disagreement (D36). Without the paper the value is
+    accepted only if the counted sources don't disagree; a disagreement goes to review."""
     d = decide(field, cands, same)
-    if d["status"] == AGREED and len(_counted(set(d["families"]))) < 2:
-        d["status"] = REVIEW_SINGLE  # D39: a free copy + ORCID is not enough
-    if d["status"] in ACCEPTED and any(a["families"] for a in d["alternatives"]):
-        d["status"] = REVIEW_DISAGREE
-    if d["status"] == REVIEW_DISAGREE and "vor" not in d["families"]:
-        alt = next((a for a in d["alternatives"] if "vor" in a["families"]), None)
-        if alt:  # the paper / publisher page is the truth: show its value, keep the rest as alternatives
-            old = {"value": d["value"], "families": d["families"], "sources": [c["source_url"] for c in d["support"]]}
-            d["alternatives"] = [a for a in d["alternatives"] if a is not alt] + [old]
-            d["value"], d["families"] = alt["value"], alt["families"]
-            d["support"] = [c for c in cands if same(field, c["value"], alt["value"])]
-    if d["status"] == REVIEW_DISAGREE and "vor" in d["families"]:
+    if d["value"] is None:
+        return d
+    groups = [{"value": d["value"], "families": d["families"], "sources": [c["source_url"] for c in d["support"]]}] \
+        + d["alternatives"]
+    counted = [g for g in groups if set(g["families"]) & COUNTED]
+    pick = next((g for g in groups if "vor" in g["families"]), None) or (counted[0] if len(counted) == 1 else None)
+    if pick is None:
+        d["status"] = REVIEW_DISAGREE if len(counted) > 1 else REVIEW_SINGLE
+        return d
+    if pick is not groups[0]:
+        d["alternatives"] = [g for g in groups if g is not pick]
+        d["value"], d["families"] = pick["value"], pick["families"]
+        d["support"] = [c for c in cands if same(field, c["value"], pick["value"])]
+    d["status"] = settles(field, pick["families"])
+    if "vor" in pick["families"] and any(set(a["families"]) & COUNTED for a in d["alternatives"]):
         d["status"] = PAPER_VETO  # D36: the paper decides a disagreement
-    elif d["status"] in (REVIEW_SINGLE,) and "vor" in d["families"]:
-        d["status"] = BY_VOR  # only the paper has it and nothing contradicts it
-    elif d["status"] == REVIEW_SINGLE and field == "open-access status" and d["families"] == ["openalex"]:
-        d["status"] = BY_RULE
     return d
 
 
-def _counted(fams: set) -> set:
-    """D39: a free copy counts only next to Crossref or OpenAlex."""
-    return fams if COPY not in fams or len(fams) == 1 or fams & {"crossref", "openalex"} else fams - {COPY}
-
-
-def _status_from(support: list[dict], differ: list[dict]) -> str:
-    """Status of a value RIS already has: it needs 2 confirming sources (the paper alone is one: review)."""
-    fams = _counted({c["family"] for c in support if c["family"] != "weak"})
-    if differ:
+def _status_from(support: list[dict], differ: list[dict], field: str = "", ris: bool = True) -> str:
+    """D44 status of a value the KG / RIS already has. ris: the value is still RIS's own, so RIS is one of its sources."""
+    if any(set(a.get("families") or [a.get("family")]) & COUNTED for a in differ):
         return REVIEW_DISAGREE
-    if len(fams) >= 2:
-        return AGREED_VOR if "vor" in fams else AGREED
-    return REVIEW_SINGLE if fams else REVIEW_MISSING
+    fams = {c["family"] for c in support} | ({"ris"} if ris else set())
+    return settles(field, fams) or (REVIEW_SINGLE if fams - {"weak"} else REVIEW_MISSING)
 
 
 def paper_veto(d: dict, field: str, same=agrees) -> dict:
-    """D36 / D37 for a value RIS already has, when sources disagree. D36: the paper decides.
-    The paper confirms RIS's value -> accepted despite the disagreeing database. The paper prints another value ->
-    that value replaces RIS's (RIS's is kept as ris_value), with the sources that agree with the paper.
-    D37, when the paper says nothing: 2+ sources agreeing on another value, against fewer confirming RIS, replace it."""
+    """D36 for a value the KG / RIS already has, when sources disagree: the paper decides. It confirms the value
+    (accepted despite the disagreeing database) or prints another one, which replaces it (the old one is kept as
+    ris_value). No paper: the disagreement stays in review (D44)."""
     if d["status"] != REVIEW_DISAGREE:
         return d
     if "vor" in d["families"]:
         d["status"] = PAPER_VETO
         return d
     paper = next((a for a in d["alternatives"] if "vor" in a["families"]), None)
-    if paper is None:  # D37: no paper; 2+ agreeing sources against fewer confirming RIS -> their value replaces RIS's
-        groups = []
-        for a in d["alternatives"]:
-            g = next((g for g in groups if _ris_same(field, g[0]["value"], a["value"], same)), None)
-            (g.append(a) if g is not None else groups.append([a]))
-        best = max(groups, key=lambda g: len({f for a in g for f in a["families"]}), default=[])
-        fams = {f for a in best for f in a["families"]}
-        if len(fams) < 2 or len(fams) <= len(set(d["families"])):
-            return d  # not enough agreement against RIS: stays in review
-        paper = best[0]
+    if paper is None:
+        return d
     agree = [a for a in d["alternatives"] if a is paper or _ris_same(field, a["value"], paper["value"], same)]
     d["ris_value"], d["value"] = d["value"], paper["value"]
     d["support"] = [{"family": f, "source": "paper_pdf" if f == "vor" else f, "value": a["value"], "source_url": u}
                     for a in agree for f, u in zip(a["families"], a["sources"])]
     d["alternatives"] = [a for a in d["alternatives"] if not any(a is x for x in agree)]
     d["families"] = sorted({c["family"] for c in d["support"]})
-    st = _status_from(d["support"], d["alternatives"])
-    if "vor" in d["families"]:
-        d["status"] = PAPER_VETO if st in (REVIEW_DISAGREE, REVIEW_SINGLE) else st
-    else:  # D37: corrected by agreeing sources; a remaining disagreement still means review
-        d["status"] = st
+    st = _status_from(d["support"], d["alternatives"], field, ris=False)
+    d["status"] = PAPER_VETO if st == REVIEW_DISAGREE else st
+    return d
+
+
+def regroup(d: dict, field: str, same) -> dict:
+    """A value RIS already has: database values that name the same venue / publisher (matcher, agent or judge
+    verdict) move from the alternatives to the confirming sources."""
+    if field not in (VENUE, "publisher"):
+        return d
+    moved = [a for a in d["alternatives"] if same(field, d["value"], a["value"])]
+    d["support"] += [{"family": f, "source": "paper_pdf" if f == "vor" else f, "value": a["value"], "source_url": u}
+                     for a in moved for f, u in zip(a["families"], a["sources"])]
+    d["alternatives"] = [a for a in d["alternatives"] if not any(a is m for m in moved)]
+    d["families"] = sorted({c["family"] for c in d["support"]})
     return d
 
 
 def _ris_same(field: str, ris_val: Any, v: Any, same=agrees) -> bool:
-    if field == VENUE:
-        return same(VENUE, ris_val, v)
+    if field in (VENUE, "publisher"):
+        return same(field, ris_val, v)
     if field == "authors":
         names = v if isinstance(v, list) else [v]
         return _ris_agrees("authors", ris_val, [str(x).split(",")[0] if "," in str(x) else str(x).split()[-1] for x in names])
@@ -299,16 +393,19 @@ def run_prepare(v1_dir: Path, to: Path, report: dict, raw_records: list[dict], i
     spec = load_spec(DEFAULT_SPEC)
 
     def in_ris(raw: dict) -> dict:  # the values RIS already has, for the fields we check (as ris-gaps reads them)
-        return {f.label: v for f in spec.fields if f.label in RIS_CHECKED and f.level_for(raw.get("type", "")) is not None
+        vals = {f.label: v for f in spec.fields if f.label in RIS_CHECKED and f.level_for(raw.get("type", "")) is not None
                 and (v := _field_value(raw, f)) is not None}
+        # ris-gaps wraps an article number as {"article_number": …}; the databases give the bare number
+        return {k: v["article_number"] if isinstance(v, dict) and "article_number" in v else v for k, v in vals.items()}
     (to / "results").mkdir(parents=True, exist_ok=True)
     (to / "tiebreak").mkdir(parents=True, exist_ok=True)
+    judged = load_judged()
     with ApiClient(v1_dir / "cache" / "api", contact=contact) as api:
         for rid in ids:
             raw = raw_by_id[rid]
             work = json.loads((v1_dir / "work" / f"{rid}.json").read_text(encoding="utf-8"))
             match = match_paper(api, raw)
-            same = Matcher(api)
+            same = Matcher(api, judged=judged)
             pdf, pdf_src, pdf_note, pdf_kind = local_pdf(list(dict.fromkeys([to, v1_dir])), rid, raw.get("title") or "")
             text = _pdf_text(Path(pdf).read_bytes()) if pdf else None
             usable = lambda f: pdf_kind == "publisher" or f in COPY_FIELDS
@@ -331,7 +428,7 @@ def run_prepare(v1_dir: Path, to: Path, report: dict, raw_records: list[dict], i
                 d = decide_strict(g["field"], cands, same)
                 gaps[key] = {"gap": {k: g.get(k) for k in ("target", "field", "author_position", "author_name", "level")},
                              "candidates": cands, "after_code": d["status"]}
-                if g["field"] in PAPER_ONLY or d["status"] not in ACCEPTED:
+                if g["field"] in PAPER_ONLY or d["status"] not in ACCEPTED or (pdf and d["status"] == ONE_SOURCE):
                     tasks.append(_task(key, g, d))
 
             checks = ris_checks(api, raw, in_ris(raw), match)
@@ -339,12 +436,13 @@ def run_prepare(v1_dir: Path, to: Path, report: dict, raw_records: list[dict], i
                 field = key.split(":", 1)[1] if re.match(r"author\d+:", key) else key
                 if field == VENUE:
                     venue_check(d, raw, match, same)
+                regroup(d, field, same)
                 if usable(field) and pdf_confirms(field, d["value"], text, pages):
                     d["support"].append(pdf_cand(d["value"]))
                     d["families"] = sorted({c["family"] for c in d["support"]})
-                d["status"] = _status_from(d["support"], d["alternatives"])
+                d["status"] = _status_from(d["support"], d["alternatives"], field)
                 paper_veto(d, field, same)  # the code already found RIS's value printed in the paper
-                if d["status"] not in ACCEPTED:
+                if d["status"] not in ACCEPTED or (pdf and d["status"] == ONE_SOURCE):  # the paper may say otherwise
                     tasks.append({"key": f"ris:{key}", "field": field, "target": "ris value", "why": d["status"],
                                   "author_position": int(key[6:key.index(":")]) if re.match(r"author\d+:", key) else None,
                                   "values_so_far": [{"value": d["value"], "families": ["ris"] + d["families"]}]
@@ -405,7 +503,7 @@ def agent_verdicts(tasks: list[dict], vor: dict) -> dict:
 
 
 def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
-    ledger = []
+    ledger, judged, unsettled = [], load_judged(), {}
     with ApiClient(v1_dir / "cache" / "api") as api:
         for rid in ids:
             prep = json.loads((to / "results" / f"{rid}.prepare.json").read_text(encoding="utf-8"))
@@ -416,7 +514,7 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
                 print(f"{rid}: no vor.json yet: run the vor-checker agent first")
                 return 1
             hosts = tb.get("allowed_publisher_hosts") or []
-            same = Matcher(api, agent_verdicts(tb.get("tasks") or [], vor))
+            same = Matcher(api, agent_verdicts(tb.get("tasks") or [], vor), judged)
             pdf_ok_cache: dict = {}
 
             def pdf_ok(url):
@@ -480,12 +578,10 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
                     else:
                         d["alternatives"].append({"value": c["value"], "families": [c["family"]], "sources": [c["source_url"]]})
                     d["families"] = sorted({s["family"] for s in d["support"]})
-                d["status"] = _status_from(d["support"], d["alternatives"])
-                if replaced and d["status"] == REVIEW_SINGLE:
-                    d["status"] = BY_VOR  # the paper decides these, so it alone is enough
+                regroup(d, field, same)
+                d["status"] = _status_from(d["support"], d["alternatives"], field,
+                                           ris=not replaced and "ris_value" not in d)  # D44
                 paper_veto(d, field, same)
-                if field == "abstract" and d["status"] == REVIEW_SINGLE and d["families"] == ["vor"]:
-                    d["status"] = BY_VOR  # D24: the paper decides the abstract, so it alone confirms RIS's
                 if replaced:
                     d["replaces_ris"] = True
                 if note:
@@ -497,7 +593,11 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
             count = lambda ds: {s: sum(1 for d in ds.values() if d["status"] == s) for s in
                                 sorted({d["status"] for d in ds.values()})}
             print(f"{rid}: gaps {count(decisions)} · RIS values {count(checks)}")
+            unsettled |= same.unsettled
 
+    if write_pending(unsettled):
+        print(f"{len(unsettled)} name pairs code could not settle -> {JUDGE_DIR / 'pending.json'}: run the two "
+              "equivalence-judge agents, then `ris-fill judge-merge`, then finalize again")
     path = to / "final_metadata.json"
     if path.exists():
         ledger = [p for p in json.loads(path.read_text(encoding="utf-8")) if p["ris_id"] not in ids] + ledger

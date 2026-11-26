@@ -6,6 +6,9 @@ Everything goes to --out-dir (default output/enrichment-v2):
   prepare      code checks the values against the PDF, writes agent tasks   -> tiebreak/<id>.json
   (agent)      vor-checker reads the PDF for what is left                    -> results/<id>.vor.json
   finalize     decides every value (2 sources, none disagreeing)            -> final_metadata.json
+               (+ output/equivalence/pending.json: name pairs code could not settle)
+  (agents)     two equivalence-judge agents judge those pairs              -> output/equivalence/judge-a|b.json
+  judge-merge  keeps the verdicts both judges give, if they pass calibration -> output/equivalence/verdicts.json
 """
 
 from __future__ import annotations
@@ -44,6 +47,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         m = sub.add_parser(name, help=text)
         m.add_argument("ids", nargs="+")
         m.add_argument("--contact")
+    sub.add_parser("judge-merge", help="store the verdicts both equivalence judges agree on (D40)")
     return p.parse_args(argv)
 
 
@@ -86,7 +90,9 @@ def main(argv: list[str] | None = None) -> int:
         from .vpnpdf import run_fetch_pdfs
         return run_fetch_pdfs(out_dir, raw, args.ids, args.max_downloads, contact=args.contact)
 
-    from .v2 import run_finalize, run_prepare
+    from .v2 import run_finalize, run_judge_merge, run_prepare
+    if args.cmd == "judge-merge":
+        return run_judge_merge()
     if args.cmd == "prepare":
         return run_prepare(out_dir, out_dir, report, raw, args.ids, args.contact)
     return run_finalize(out_dir, out_dir, args.ids)

@@ -55,7 +55,7 @@
           "evidence": "open_access.oa_status = \"closed\", oa_url = None"
         }
       ],
-      "after_code": "verified_by_rule"
+      "after_code": "verified_one_source"
     },
     "author1:affiliation at time of publication": {
       "gap": {
@@ -215,7 +215,7 @@
       "alternatives": []
     },
     "year": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "2009",
       "families": [
         "crossref"
@@ -403,24 +403,23 @@
       "alternatives": []
     },
     "publisher": {
-      "status": "review_disagreement",
+      "status": "verified_agreement",
       "value": "Taylor & Francis",
-      "families": [],
-      "support": [],
-      "alternatives": [
+      "families": [
+        "crossref"
+      ],
+      "support": [
         {
+          "family": "crossref",
+          "source": "crossref",
           "value": "Informa UK Limited",
-          "families": [
-            "crossref"
-          ],
-          "sources": [
-            "https://api.crossref.org/works/10.1080/03052150802347926"
-          ]
+          "source_url": "https://api.crossref.org/works/10.1080/03052150802347926"
         }
-      ]
+      ],
+      "alternatives": []
     },
     "abstract": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": " In this article a method for including a priori preferences of decision makers into multicriteria optimization problems is presented. A set of Pareto-optimal solutions is determined via desirability functions of the objectives which reveal experts’ preferences regarding different objective regions. An application to noisy objective functions is not straightforward but very relevant for practical applications. Two approaches are introduced in order to handle the respective uncertainties by means of the proposed preference-based Pareto optimization. By applying the methods to the original and uncertain Binh problem and a noisy single cut turning cost optimization problem, these approaches prove to be very effective in focusing on different parts of the Pareto front of the ori-ginal problem in both certain and noisy environments. ",
       "families": [
         "openalex"

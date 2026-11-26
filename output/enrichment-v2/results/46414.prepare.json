@@ -87,7 +87,7 @@
           "evidence": "open_access.oa_status = \"closed\", oa_url = None"
         }
       ],
-      "after_code": "verified_by_rule"
+      "after_code": "verified_one_source"
     },
     "author1:affiliation at time of publication": {
       "gap": {
@@ -108,7 +108,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -129,7 +129,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author3:orcid": {
       "gap": {
@@ -176,7 +176,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "keywords": {
       "gap": {
@@ -217,7 +217,7 @@
           "evidence": "openalex author ORCID 0000-0001-5064-0960"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     }
   },
   "ris_checks": {
@@ -354,7 +354,7 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "Evolutionary Multi-Criterion Optimization",
       "families": [
         "crossref"
@@ -373,7 +373,7 @@
       "alternatives": []
     },
     "isbn": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": [
         "978-3-642-01020-0"
       ],
@@ -456,7 +456,7 @@
       "alternatives": []
     },
     "publisher": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "Springer Berlin Heidelberg",
       "families": [
         "crossref"
@@ -472,7 +472,7 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "review_single_source",
+      "status": "verified_with_vor",
       "value": "Over the last decades, evolutionary algorithms (EA) have proven their applicability to hard and complex industrial optimization problems in many cases. However, especially in cases with high computational demands for fitness evaluations (FE), the number of required FE is often seen as a drawback of these techniques. This is partly due to lacking robust and reliable methods to determine convergence, which would stop the algorithm before useless evaluations are carried out. To overcome this drawback, we define a method for online convergence detection (OCD) based on statistical tests, which invokes a number of performance indicators and which can be applied on a stand-alone basis (no predefined Pareto fronts, ideal and reference points). Our experiments show the general applicability of OCD by analyzing its performance for different algorithmic setups and on different classes of test functions. Furthermore, we show that the number of FE can be reduced considerably – compared to common suggestions from literature – without significantly deteriorating approximation accuracy.",
       "families": [
         "vor"

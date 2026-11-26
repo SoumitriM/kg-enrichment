@@ -17,22 +17,6 @@
   "local_pdf_kind": null,
   "tasks": [
     {
-      "key": "publisher",
-      "field": "publisher",
-      "target": "paper",
-      "author_position": null,
-      "author_name": null,
-      "why": "review_single_source",
-      "values_so_far": [
-        {
-          "value": "MIT Press",
-          "families": [
-            "crossref"
-          ]
-        }
-      ]
-    },
-    {
       "key": "author1:affiliation at time of publication",
       "field": "affiliation at time of publication",
       "target": "author",
@@ -81,6 +65,39 @@
       "values_so_far": []
     },
     {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2023",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": 2024,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
+        },
+        {
+          "value": 2024,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4385191582"
+          ]
+        }
+      ]
+    },
+    {
       "key": "ris:issn",
       "field": "issn",
       "target": "ris value",
@@ -105,6 +122,72 @@
           ],
           "sources": [
             "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "1",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "211",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
+        },
+        {
+          "value": "211",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4385191582"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "25",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "216",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00341"
+          ]
+        },
+        {
+          "value": "216",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4385191582"
           ]
         }
       ]

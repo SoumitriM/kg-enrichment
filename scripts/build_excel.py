@@ -82,7 +82,7 @@ EMPTY_OK_KEYS = {"keywords", "volume", "issue", "abstract"}
 INITIALS_ONLY = re.compile(r"^(?:[A-ZÄÖÜ]\.?[\s-]*)+$")
 
 ROUTE = {"verified_agreement": "Two sources agreed", "verified_with_vor": "Publisher/PDF + another source",
-         "verified_by_vor": "Publisher/PDF alone", "verified_by_rule": "One source, by rule (D26)", "verified_paper_veto": "Paper decides (D36)", "review_single_source": "Review: one source",
+         "verified_by_vor": "Publisher/PDF alone", "verified_by_rule": "One source, by rule (D26/D43)", "verified_one_source": "One source, none disagreeing (D44)", "verified_paper_veto": "Paper decides (D36)", "review_single_source": "Review: one source",
          "review_missing": "Review: no source", "review_disagreement": "Review: disagreement"}
 SOURCE = {"openalex": "openalex", "crossref": "crossref", "doi": "doi.org", "unpaywall": "unpaywall", "orcid": "orcid",
           "publisher": "publisher site", "paper_pdf": "paper pdf", "index": "index", "repository": "repository",

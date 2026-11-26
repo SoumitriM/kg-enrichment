@@ -20,9 +20,9 @@ from ris_gaps.fill.agreement import agrees  # noqa: E402
 V1 = REPO / "output/handcheck/frozen_final_metadata.json"
 V2 = REPO / "output/enrichment-v2/final_metadata.json"
 OUT = REPO / "method-v1-vs-v2.xlsx"
-ACCEPTED = {"verified_agreement", "verified_with_vor", "verified_by_vor", "verified_by_rule", "verified_paper_veto"}
+ACCEPTED = {"verified_agreement", "verified_with_vor", "verified_by_vor", "verified_by_rule", "verified_paper_veto", "verified_one_source"}
 LABEL = {"verified_agreement": "accepted: 2 databases", "verified_with_vor": "accepted: paper + database",
-         "verified_by_vor": "accepted: paper only", "verified_by_rule": "accepted: one source by rule", "verified_paper_veto": "accepted: paper decides", "review_single_source": "review: one source",
+         "verified_by_vor": "accepted: paper only", "verified_by_rule": "accepted: one source by rule", "verified_paper_veto": "accepted: paper decides", "verified_one_source": "accepted: one source", "review_single_source": "review: one source",
          "review_disagreement": "review: sources disagree", "review_missing": "review: no source"}
 SAME_DIFF, LESS_REVIEW, MORE_REVIEW = "accepted in both, DIFFERENT value", "review → accepted", "accepted → review"
 FILL = {SAME_DIFF: "FFC7CE", MORE_REVIEW: "FCE4D6", LESS_REVIEW: "E2EFDA"}

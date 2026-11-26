@@ -81,7 +81,7 @@
           "evidence": "open_access.oa_status = \"closed\", oa_url = None"
         }
       ],
-      "after_code": "verified_by_rule"
+      "after_code": "verified_one_source"
     },
     "author1:affiliation at time of publication": {
       "gap": {
@@ -102,7 +102,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author2:orcid": {
       "gap": {
@@ -149,7 +149,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author3:orcid": {
       "gap": {
@@ -196,7 +196,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "keywords": {
       "gap": {
@@ -380,11 +380,10 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_with_vor",
+      "status": "verified_paper_veto",
       "value": "2009 IEEE Congress on Evolutionary Computation",
       "families": [
         "crossref",
-        "openalex",
         "vor"
       ],
       "support": [
@@ -397,12 +396,6 @@
           "source_url": "https://api.crossref.org/works/10.1109/cec.2009.4983338"
         },
         {
-          "family": "openalex",
-          "source": "openalex",
-          "value": "IEEE Congress on Evolutionary Computation (CEC)",
-          "source_url": "https://api.openalex.org/works/W2163700319"
-        },
-        {
           "family": "vor",
           "source": "paper_pdf",
           "value": "2009 IEEE Congress on Evolutionary Computation",
@@ -410,10 +403,20 @@
           "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "alternatives": []
+      "alternatives": [
+        {
+          "value": "IEEE Congress on Evolutionary Computation (CEC)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2163700319"
+          ]
+        }
+      ]
     },
     "issn": {
-      "status": "review_missing",
+      "status": "verified_one_source",
       "value": [
         "1941-0026"
       ],

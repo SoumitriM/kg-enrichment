@@ -55,7 +55,7 @@
           "evidence": "open_access.oa_status = \"closed\", oa_url = None"
         }
       ],
-      "after_code": "verified_by_rule"
+      "after_code": "verified_one_source"
     },
     "author1:affiliation at time of publication": {
       "gap": {
@@ -76,7 +76,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -97,7 +97,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author3:affiliation at time of publication": {
       "gap": {
@@ -118,7 +118,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author4:orcid": {
       "gap": {
@@ -165,7 +165,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author5:affiliation at time of publication": {
       "gap": {
@@ -186,7 +186,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author6:affiliation at time of publication": {
       "gap": {
@@ -207,7 +207,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "abstract": {
       "gap": {
@@ -259,7 +259,7 @@
           "evidence": "openalex author ORCID 0000-0002-5691-0746"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author2:orcid": {
       "gap": {
@@ -278,7 +278,7 @@
           "evidence": "openalex author ORCID 0000-0001-9219-1956"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author3:orcid": {
       "gap": {
@@ -297,7 +297,7 @@
           "evidence": "openalex author ORCID 0000-0001-6020-5540"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author5:orcid": {
       "gap": {
@@ -316,7 +316,7 @@
           "evidence": "openalex author ORCID 0000-0001-5690-439X"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     }
   },
   "ris_checks": {
@@ -375,55 +375,50 @@
       "alternatives": []
     },
     "authors": {
-      "status": "verified_agreement",
+      "status": "review_disagreement",
       "value": [
-        "Niemann",
-        "Assenmacher",
-        "Brunk",
-        "Riehle",
-        "Trautmann",
-        "Becker"
-      ],
-      "families": [
-        "crossref",
-        "openalex"
-      ],
-      "support": [
-        {
-          "family": "crossref",
-          "source": "crossref",
-          "value": [
-            "Niemann",
-            "Assenmacher",
-            "Brunk",
-            "Riehle",
-            "Trautmann",
-            "Becker"
-          ],
-          "source_url": "https://api.crossref.org/works/10.1007/978-3-658-35658-3_13"
-        },
-        {
-          "family": "openalex",
-          "source": "openalex",
-          "value": [
-            "Niemann",
-            "Assenmacher",
-            "Brunk",
-            "Riehle",
-            "Trautmann",
-            "Becker"
-          ],
-          "source_url": "https://api.openalex.org/works/W4285160552"
-        }
-      ],
-      "alternatives": [],
-      "ris_value": [
         "Niemann",
         "Assenmacher",
         "Brunk",
         "Riehle",
         "Becker",
         "Trautmann"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Niemann",
+            "Assenmacher",
+            "Brunk",
+            "Riehle",
+            "Trautmann",
+            "Becker"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-658-35658-3_13"
+          ]
+        },
+        {
+          "value": [
+            "Niemann",
+            "Assenmacher",
+            "Brunk",
+            "Riehle",
+            "Trautmann",
+            "Becker"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4285160552"
+          ]
+        }
       ]
     },
     "doi": {
@@ -458,7 +453,7 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "Hate Speech — Definitionen, Ausprägungen, Lösungen",
       "families": [
         "crossref"
@@ -477,13 +472,12 @@
       "alternatives": []
     },
     "isbn": {
-      "status": "verified_with_vor",
+      "status": "verified_agreement",
       "value": [
         "978-3-658-35658-3"
       ],
       "families": [
-        "crossref",
-        "vor"
+        "crossref"
       ],
       "support": [
         {
@@ -494,15 +488,6 @@
             "9783658356583"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-658-35658-3_13"
-        },
-        {
-          "family": "vor",
-          "source": "paper_pdf",
-          "value": [
-            "978-3-658-35658-3"
-          ],
-          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
-          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -554,21 +539,20 @@
       "alternatives": []
     },
     "publisher": {
-      "status": "review_disagreement",
+      "status": "verified_agreement",
       "value": "VS Verlag für Sozialwissenschaften",
-      "families": [],
-      "support": [],
-      "alternatives": [
+      "families": [
+        "crossref"
+      ],
+      "support": [
         {
+          "family": "crossref",
+          "source": "crossref",
           "value": "Springer Fachmedien Wiesbaden",
-          "families": [
-            "crossref"
-          ],
-          "sources": [
-            "https://api.crossref.org/works/10.1007/978-3-658-35658-3_13"
-          ]
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-658-35658-3_13"
         }
-      ]
+      ],
+      "alternatives": []
     },
     "author1:name": {
       "status": "verified_with_vor",
@@ -749,7 +733,7 @@
       "alternatives": []
     },
     "author6:orcid": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "0000-0002-9788-8282",
       "families": [
         "openalex"

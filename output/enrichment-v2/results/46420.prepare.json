@@ -106,7 +106,7 @@
           "evidence": "open_access.oa_status = \"closed\", oa_url = None"
         }
       ],
-      "after_code": "verified_by_rule"
+      "after_code": "verified_one_source"
     },
     "author1:affiliation at time of publication": {
       "gap": {
@@ -128,7 +128,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author2:orcid": {
       "gap": {
@@ -176,7 +176,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author3:orcid": {
       "gap": {
@@ -224,7 +224,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "author4:affiliation at time of publication": {
       "gap": {
@@ -246,7 +246,7 @@
           "evidence": "authorships[].raw_affiliation_strings"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     },
     "keywords": {
       "gap": {
@@ -287,7 +287,7 @@
           "evidence": "openalex author ORCID 0000-0003-4681-1346"
         }
       ],
-      "after_code": "review_single_source"
+      "after_code": "verified_one_source"
     }
   },
   "ris_checks": {
@@ -405,7 +405,7 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "Parallel Problem Solving from Nature – PPSN X",
       "families": [
         "crossref"
@@ -424,7 +424,7 @@
       "alternatives": []
     },
     "isbn": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": [
         "978-3-540-87700-4"
       ],
@@ -507,7 +507,7 @@
       "alternatives": []
     },
     "publisher": {
-      "status": "review_single_source",
+      "status": "verified_agreement",
       "value": "Springer Berlin Heidelberg",
       "families": [
         "crossref"
@@ -523,7 +523,7 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "review_single_source",
+      "status": "verified_with_vor",
       "value": "A systematic approach for determining the generation number at which a specific Multi-Objective Evolutionary Algorithm (MOEA) has converged for a given optimization problem is introduced. Convergence is measured by the performance indicators Generational Distance, Spread and Hypervolume. The stochastic nature of the MOEA is taken into account by repeated runs per generation number which results in a highly robust procedure. For each generation number the MOEA is repeated a fixed number of times, and the Kolmogorow-Smirnov-Test is used in order to decide if a significant change in performance is gained in comparison to preceding generations. A comparison of different MOEAs on a problem with respect to necessary generation numbers becomes possible, and the understanding of the algorithm’s behaviour is supported by analysing the development of the indicator values. The procedure is illustrated by means of standard test problems.",
       "families": [
         "vor"

@@ -88,7 +88,9 @@ def agrees(field: str, a: Any, b: Any) -> bool:
         return _title_ratio(" ".join(_as_list(a))[:1500], " ".join(_as_list(b))[:1500]) >= 0.8
     if field in ("publisher", "venue (journal / proceedings / book title)"):
         na, nb = _norm(" ".join(_as_list(a))), _norm(" ".join(_as_list(b)))
-        return na == nb or (na and nb and (na in nb or nb in na)) or bool(_org_tokens(na) & _org_tokens(nb))
+        # same name, or one is a whole-word short form of the other ("Springer" / "Springer Nature"). One shared word
+        # is not enough ("Cambridge University Press" ≠ "Oxford University Press"): the equivalence judge decides (D40).
+        return na == nb or bool(na and nb and (f" {na} " in f" {nb} " or f" {nb} " in f" {na} "))
     if field == URL_FIELD:  # a DOI link and the publisher landing URL of the same DOI agree
         ua, ub = str(a).rstrip("/").lower(), str(b).rstrip("/").lower()
         doi_of = lambda u: normalize_doi(u) if "doi.org/" in u else None
