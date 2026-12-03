@@ -1,6 +1,6 @@
 """ris-kg-audit: read a person's oldest papers from the UPB knowledge graph (SPARQL; needs the UPB network / VPN).
 
-  extract   KG values of each paper (title, ids, venue, people, affiliations …) -> output/kg-audit/kg/<id>.json
+  extract   KG values of each paper (title, ids, venue, people, affiliations …) -> output/kg/papers/<id>.json
 
 The Excel (scripts/build_excel.py) compares these KG values with the checked values from ris-fill.
 """
@@ -62,7 +62,7 @@ def cmd_extract(args, out: Path, kg_dir: Path) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="ris-kg-audit", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out-dir", default="output/kg-audit")
+    ap.add_argument("--out-dir", default="output/kg")
     sub = ap.add_subparsers(dest="cmd", required=True)
     e = sub.add_parser("extract", help="pick papers from the KG and save their metadata")
     e.add_argument("--orcid", default="0000-0002-9788-8282", help="person ORCID (default: Heike Trautmann)")
@@ -70,12 +70,12 @@ def main(argv: list[str] | None = None) -> int:
     e.add_argument("--newest", type=int, help="the person's N newest papers instead (written to selection_newest.json)")
     e.add_argument("--ids", help="comma-separated RIS ids instead of the person's oldest papers")
     e.add_argument("--raw", action="append", default=None,
-                   help="RIS records JSON with the papers' DOIs (repeatable; default output/raw_records.json)")
+                   help="RIS records JSON with the papers' DOIs (repeatable; default output/ris/raw_records.json)")
     args = ap.parse_args(argv)
-    args.raw = args.raw or ["output/raw_records.json"]
+    args.raw = args.raw or ["output/ris/raw_records.json"]
     out = Path(args.out_dir)
-    (out / "kg").mkdir(parents=True, exist_ok=True)
-    return cmd_extract(args, out, out / "kg")
+    (out / "papers").mkdir(parents=True, exist_ok=True)
+    return cmd_extract(args, out, out / "papers")
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
 """KG report: how the UPB KG compares with the checked workflow values (read-only; the KG is never changed).
 
-Reads output/enrichment-v2/kg_comparison.json (written by build_excel.py --final) and prints markdown tables:
+Reads output/runs/v2-15papers/kg_comparison.json (written by build_excel.py --final) and prints markdown tables:
 coverage before / after, KG values that are wrong and can be corrected, missing values that can be filled,
-their sources, and what still needs review. Also writes output/enrichment-v2/kg_report.csv (one row per value).
+their sources, and what still needs review. Also writes output/runs/v2-15papers/kg_report.csv (one row per value).
 Values are workflow values, not yet hand checked.
 Run: uv run --group reports python scripts/kg_report.py
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 import sys
-RUN = Path(sys.argv[1]) if len(sys.argv) > 1 else REPO / "output/enrichment-v2"  # a run folder with kg_comparison.json
+RUN = Path(sys.argv[1]) if len(sys.argv) > 1 else REPO / "output/runs/v2-15papers"  # a run folder with kg_comparison.json
 
 
 def category(v):
@@ -108,7 +108,7 @@ def duplicates(ids):
         return (last.strip().lower(), first.strip()[:1].lower())
     found = []
     for rid in ids:
-        f = REPO / f"output/kg-audit/kg/{rid}.json"
+        f = REPO / f"output/kg/papers/{rid}.json"
         if not f.exists():
             continue
         kg = json.loads(f.read_text(encoding="utf-8"))

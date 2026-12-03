@@ -1,0 +1,274 @@
+{
+  "iri": "http://upbkg.data.dice-research.org/id/publication/ris/47522",
+  "rdf_types": [
+    "https://schema.org/CreativeWork"
+  ],
+  "title": [
+    "Neural Networks as Black-Box Benchmark Functions Optimized for Exploratory Landscape Features"
+  ],
+  "year": [
+    "2023"
+  ],
+  "volume": [],
+  "issue": [],
+  "page_start": [
+    "129"
+  ],
+  "page_end": [
+    "139"
+  ],
+  "number_of_pages": [
+    "11"
+  ],
+  "abstract": [
+    "Artificial benchmark functions are commonly used in optimization research because of their ability to rapidly evaluate potential solutions, making them a preferred substitute for real-world problems. However, these benchmark functions have faced criticism for their limited resemblance to real-world problems. In response, recent research has focused on automatically generating new benchmark functions for areas where established test suites are inadequate. These approaches have limitations, such as the difficulty of generating new benchmark functions that exhibit exploratory landscape analysis (ELA) features beyond those of existing benchmarks.The objective of this work is to develop a method for generating benchmark functions for single-objective continuous optimization with user-specified structural properties. Specifically, we aim to demonstrate a proof of concept for a method that uses an ELA feature vector to specify these properties in advance. To achieve this, we begin by generating a random sample of decision space variables and objective values. We then adjust the objective values using CMA-ES until the corresponding features of our new problem match the predefined ELA features within a specified threshold. By iteratively transforming the landscape in this way, we ensure that the resulting function exhibits the desired properties. To create the final function, we use the resulting point cloud as training data for a simple neural network that produces a function exhibiting the target ELA features. We demonstrate the effectiveness of this approach by replicating the existing functions of the well-known BBOB suite and creating new functions with ELA feature values that are not present in BBOB."
+  ],
+  "language": [
+    "en"
+  ],
+  "url": [],
+  "access_rights": [
+    "Metadata"
+  ],
+  "publication_type": [
+    "Sonstiger Publikationstyp"
+  ],
+  "document_type": [],
+  "isbn": [
+    "9798400702020"
+  ],
+  "keywords": [
+    "Benchmarking",
+    "Black-Box Continuous Optimization",
+    "Instance Generator",
+    "Exploratory Landscape Analysis",
+    "Neural Networks"
+  ],
+  "same_as": [
+    "https://doi.org/10.1145/3594805.3607136"
+  ],
+  "code_repository": [],
+  "identifiers": {
+    "bibtex": [
+      "Prager_Dietrich_Schneider_Schäpermeier_Bischl_Kerschke_Trautmann_Mersmann_2023"
+    ],
+    "isbn": [
+      "9798400702020"
+    ],
+    "ris": [
+      "47522"
+    ],
+    "doi": [
+      "10.1145/3594805.3607136"
+    ]
+  },
+  "about": [
+    "https://openalex.org/subfields/1702",
+    "https://openalex.org/fields/17",
+    "https://openalex.org/subfields/1703"
+  ],
+  "authors": [
+    {
+      "iri": "http://upbkg.data.dice-research.org/id/person/hash/1e7c663778e8",
+      "names": [
+        "Schäpermeier, L",
+        "Schäpermeier, Lennart",
+        "Schneider, Lennart"
+      ],
+      "orcids": [
+        "0000-0003-3929-7465",
+        "0000-0003-4152-5308"
+      ],
+      "openalex": [
+        "https://openalex.org/A5024294898",
+        "https://openalex.org/A5084443103"
+      ],
+      "affiliations": [
+        {
+          "iri": "http://upbkg.data.dice-research.org/ror/01xnwqx93",
+          "names": [
+            "University Hospital Bonn"
+          ],
+          "ror": "https://ror.org/01xnwqx93"
+        },
+        {
+          "iri": "http://upbkg.data.dice-research.org/ror/00pd74e08",
+          "names": [
+            "University of Münster"
+          ],
+          "ror": "https://ror.org/00pd74e08"
+        }
+      ]
+    },
+    {
+      "iri": "http://upbkg.data.dice-research.org/id/person/hash/7392092075c2",
+      "names": [
+        "Bischl, Bernd",
+        "Bischl, B"
+      ],
+      "orcids": [
+        "0000-0001-6002-6980"
+      ],
+      "openalex": [
+        "https://openalex.org/A5069072700"
+      ],
+      "affiliations": [
+        {
+          "iri": "http://upbkg.data.dice-research.org/ror/02kqy4228",
+          "names": [
+            "Munich School of Philosophy"
+          ],
+          "ror": "https://ror.org/02kqy4228"
+        }
+      ]
+    },
+    {
+      "iri": "http://upbkg.data.dice-research.org/orcid/0000-0002-9788-8282",
+      "names": [
+        "Trautmann, Heike"
+      ],
+      "orcids": [
+        "0000-0002-9788-8282"
+      ],
+      "openalex": [
+        "https://openalex.org/A5084825454",
+        "https://openalex.org/A5014953281"
+      ],
+      "affiliations": [
+        {
+          "iri": "http://upbkg.data.dice-research.org/ror/058kzsd48",
+          "names": [
+            "Paderborn University"
+          ],
+          "ror": "https://ror.org/058kzsd48"
+        },
+        {
+          "iri": "http://upbkg.data.dice-research.org/ror/00pd74e08",
+          "names": [
+            "University of Münster"
+          ],
+          "ror": "https://ror.org/00pd74e08"
+        }
+      ]
+    },
+    {
+      "iri": "http://upbkg.data.dice-research.org/id/person/hash/2f96a370e6f8",
+      "names": [
+        "Kerschke, P",
+        "Kerschke, Pascal"
+      ],
+      "orcids": [
+        "0000-0003-2862-1418"
+      ],
+      "openalex": [
+        "https://openalex.org/A5008455153"
+      ],
+      "affiliations": [
+        {
+          "iri": "http://upbkg.data.dice-research.org/ror/042aqky30",
+          "names": [
+            "Technische Universität Dresden",
+            "TU Dresden"
+          ],
+          "ror": "https://ror.org/042aqky30"
+        }
+      ]
+    },
+    {
+      "iri": "http://upbkg.data.dice-research.org/id/person/hash/1aba5f89b80e",
+      "names": [
+        "Prager, Raphael Patrick"
+      ],
+      "orcids": [
+        "0000-0003-1237-4248"
+      ],
+      "openalex": [
+        "https://openalex.org/A5011446626"
+      ],
+      "affiliations": [
+        {
+          "iri": "http://upbkg.data.dice-research.org/ror/00pd74e08",
+          "names": [
+            "University of Münster"
+          ],
+          "ror": "https://ror.org/00pd74e08"
+        }
+      ]
+    },
+    {
+      "iri": "http://upbkg.data.dice-research.org/id/person/hash/db7d490a8fd1",
+      "names": [
+        "Dietrich, Konstantin"
+      ],
+      "orcids": [
+        "0000-0002-5383-7475"
+      ],
+      "openalex": [
+        "https://openalex.org/A5026639347"
+      ],
+      "affiliations": [
+        {
+          "iri": "http://upbkg.data.dice-research.org/ror/042aqky30",
+          "names": [
+            "Technische Universität Dresden",
+            "TU Dresden"
+          ],
+          "ror": "https://ror.org/042aqky30"
+        }
+      ]
+    },
+    {
+      "iri": "http://upbkg.data.dice-research.org/id/person/hash/438c243aaeba",
+      "names": [
+        "Mersmann, O",
+        "Mersmann, Olaf"
+      ],
+      "orcids": [
+        "0000-0002-7720-4939"
+      ],
+      "openalex": [
+        "https://openalex.org/A5089839408"
+      ],
+      "affiliations": [
+        {
+          "iri": "http://upbkg.data.dice-research.org/ror/014nnvj65",
+          "names": [
+            "TH Köln - University of Applied Sciences"
+          ],
+          "ror": "https://ror.org/014nnvj65"
+        }
+      ]
+    }
+  ],
+  "editors": [],
+  "venue": [
+    {
+      "iri": "http://upbkg.data.dice-research.org/id/venue/1cd87f832624",
+      "names": [
+        "FOGA ’23"
+      ],
+      "issn": [],
+      "other": {}
+    },
+    {
+      "iri": "http://upbkg.data.dice-research.org/id/venue/fccea9667ba0",
+      "names": [
+        "Proceedings of the 17th ACM/SIGEVO Conference on Foundations of Genetic Algorithms"
+      ],
+      "issn": [],
+      "other": {}
+    }
+  ],
+  "publisher": [
+    {
+      "iri": "http://upbkg.data.dice-research.org/id/org/7a9755288ec4",
+      "names": [
+        "Association for Computing Machinery"
+      ],
+      "locations": [
+        "New York, NY, USA",
+        "Dornbirn, Austria"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
                then code looks each value up in the text of the paper's PDF (free). Whatever that settles is
                done. The rest, plus the fields only the paper can show (affiliation, keywords, editors,
                peer-reviewed flag), become one task list per paper for the vor-checker agent.
-  (agent)      vor-checker reads output/enrichment-v2/tiebreak/<id>.json and writes results/<id>.vor.json.
+  (agent)      vor-checker reads output/runs/v2-15papers/tiebreak/<id>.json and writes results/<id>.vor.json.
   finalize     adds the agent's checked values and decides every key; writes final_metadata.json in the
                same format as method 1, so scripts/build_excel.py can read it.
 
@@ -22,7 +22,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-from .agreement import (AGREED, AGREED_VOR, BY_VOR, REVIEW_DISAGREE, REVIEW_MISSING, REVIEW_SINGLE, RIS_CHECKED,
+from .agreement import (AGREED, AGREED_VOR, BY_VOR, CODE_ONLY, REVIEW_DISAGREE, REVIEW_MISSING, REVIEW_SINGLE, RIS_CHECKED,
                         _as_list, _ids, _ris_agrees, _same_surname, agrees, api_candidates, decide, gap_key,
                         landing_hosts, ris_checks)
 from .apis import AFFILIATION, PAGE_FIRST, PAGE_LAST, _norm, _split_page, _title_ratio, match_paper
@@ -42,7 +42,7 @@ JUDGED = {"peer-reviewed flag", "open-access status", "full-text / landing-page 
 PAPER_VETO = "verified_paper_veto"  # sources disagree and the paper decides (D36)
 ONE_SOURCE = "verified_one_source"  # D44: no paper, one counted source has the value and none disagrees
 ACCEPTED = (AGREED, AGREED_VOR, ONE_SOURCE, PAPER_VETO)
-# A free copy (preprint / accepted manuscript) is not the paper: it is shown but doesn't count (D42, replaces D39).
+# A free copy (preprint / accepted manuscript) is not the paper: it is shown but doesn't count (D44).
 COPY = "copy"
 # An open-access copy (preprint / accepted manuscript) may differ from the published paper in pages, volume,
 # venue wording or year, so it only counts for these.
@@ -85,7 +85,8 @@ def pdf_confirms(field: str, value: Any, text: str | None, pages: list[tuple] = 
         s = str(value)
         last, first = (x.strip() for x in s.split(",", 1)) if "," in s else (s.split()[-1], " ".join(s.split()[:-1]))
         last, first = _norm(last), _norm(first)
-        return bool(last) and (f" {first} {last} " in words or (bool(first) and f" {first[0]} {last} " in words))
+        # only what is printed: "B. Naujoks" confirms "Naujoks, B." but not "Naujoks, Boris"
+        return bool(last) and f" {first} {last} " in words
     if field == "year":  # print year (D19): the citation line, not "© 2005" / "Published online" (online-first)
         y = n(value)
         return bool(re.search(rf"\(\s*{y}\s*\)\s*\d"                       # journal: "Metrika (2006) 63"
@@ -110,6 +111,32 @@ def pdf_confirms(field: str, value: Any, text: str | None, pages: list[tuple] = 
             ids += [isbn10(x) for x in ids if len(x) == 13 and x.startswith("978")]
         return any(len(x) >= 8 and x in digits for x in ids)
     return False
+
+
+def pdf_contradicts_name(value: Any, text: str | None) -> bool:
+    """True if the paper prints this surname only with initials, and none fits the value's first name
+    ("B. Naujoks" printed, the value is "Naujoks, Karl"). Absence proves nothing, so no initial printed → False."""
+    s = str(value or "")
+    if not text or "," not in s:
+        return False
+    last, first = (_norm(x) for x in s.split(",", 1))
+    if not last or not first:
+        return False
+    tokens = _norm(re.sub(r"(?<=[^\W\d_])[\d*†‡,]+", " ", text)).split()
+    n = len(last.split())
+    before = [tokens[i - 1] for i in range(1, len(tokens) - n + 1) if tokens[i:i + n] == last.split()]
+    initials = {t for t in before if len(t) == 1}
+    given = first.split()  # "Dennis Maximilian": a printed "M." (middle initial) fits too
+    return bool(initials) and not initials & {g[0] for g in given} and not any(t in given for t in before)
+
+
+def name_check(d: dict, field: str, text: str | None) -> dict:
+    """A name accepted from the databases goes to review when the paper's printed initial doesn't fit it."""
+    if field == "name" and d.get("status") in ACCEPTED and "vor" not in (d.get("families") or []) \
+            and pdf_contradicts_name(d.get("value"), text):
+        d["status"] = REVIEW_DISAGREE
+        d["vor_note"] = "the paper prints an initial that doesn't fit this first name"
+    return d
 
 
 def isbn10(isbn13: str) -> str:
@@ -395,6 +422,8 @@ def run_prepare(v1_dir: Path, to: Path, report: dict, raw_records: list[dict], i
     def in_ris(raw: dict) -> dict:  # the values RIS already has, for the fields we check (as ris-gaps reads them)
         vals = {f.label: v for f in spec.fields if f.label in RIS_CHECKED and f.level_for(raw.get("type", "")) is not None
                 and (v := _field_value(raw, f)) is not None}
+        if raw.get("type"):  # not a field in the spec: RIS's record type itself (D47)
+            vals["publication type"] = raw["type"]
         # ris-gaps wraps an article number as {"article_number": …}; the databases give the bare number
         return {k: v["article_number"] if isinstance(v, dict) and "article_number" in v else v for k, v in vals.items()}
     (to / "results").mkdir(parents=True, exist_ok=True)
@@ -425,7 +454,7 @@ def run_prepare(v1_dir: Path, to: Path, report: dict, raw_records: list[dict], i
                 for v in list({json.dumps(c["value"], sort_keys=True): c["value"] for c in cands}.values()):
                     if usable(g["field"]) and pdf_confirms(g["field"], v, text, pages):
                         cands.append(pdf_cand(v))
-                d = decide_strict(g["field"], cands, same)
+                d = name_check(decide_strict(g["field"], cands, same), g["field"], text if usable(g["field"]) else None)
                 gaps[key] = {"gap": {k: g.get(k) for k in ("target", "field", "author_position", "author_name", "level")},
                              "candidates": cands, "after_code": d["status"]}
                 if g["field"] in PAPER_ONLY or d["status"] not in ACCEPTED or (pdf and d["status"] == ONE_SOURCE):
@@ -442,7 +471,8 @@ def run_prepare(v1_dir: Path, to: Path, report: dict, raw_records: list[dict], i
                     d["families"] = sorted({c["family"] for c in d["support"]})
                 d["status"] = _status_from(d["support"], d["alternatives"], field)
                 paper_veto(d, field, same)  # the code already found RIS's value printed in the paper
-                if d["status"] not in ACCEPTED or (pdf and d["status"] == ONE_SOURCE):  # the paper may say otherwise
+                name_check(d, field, text if usable(field) else None)
+                if field not in CODE_ONLY and (d["status"] not in ACCEPTED or (pdf and d["status"] == ONE_SOURCE)):  # the paper may say otherwise
                     tasks.append({"key": f"ris:{key}", "field": field, "target": "ris value", "why": d["status"],
                                   "author_position": int(key[6:key.index(":")]) if re.match(r"author\d+:", key) else None,
                                   "values_so_far": [{"value": d["value"], "families": ["ris"] + d["families"]}]
@@ -524,11 +554,12 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
                 return pdf_ok_cache[url]
 
             pdf_text = _pdf_text(Path(prep["pdf"]).read_bytes()) if prep.get("pdf") and Path(prep["pdf"]).exists() else None
+            paper_text = pdf_text if prep.get("pdf_kind") == "publisher" else None  # a free copy doesn't count
 
             def agent(key, field):
                 c, note = _agent(key, field)
                 if c and prep.get("pdf_kind") == "open-access copy" and c.get("source_url") in (prep["pdf"], prep["pdf_source"]):
-                    c |= {"family": COPY, "source": COPY}  # D39
+                    c |= {"family": COPY, "source": COPY}  # D44: shown, not counted
                 return c, note
 
             def _agent(key, field):
@@ -552,7 +583,7 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
                     c, note = None, KEPT
                 if c:
                     cands.append(c)
-                d = decide_strict(x["gap"]["field"], cands, same) | x["gap"]
+                d = name_check(decide_strict(x["gap"]["field"], cands, same) | x["gap"], x["gap"]["field"], paper_text)
                 if note:
                     d["vor_note"] = note
                 decisions[key] = d
@@ -582,6 +613,7 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
                 d["status"] = _status_from(d["support"], d["alternatives"], field,
                                            ris=not replaced and "ris_value" not in d)  # D44
                 paper_veto(d, field, same)
+                name_check(d, field, paper_text)
                 if replaced:
                     d["replaces_ris"] = True
                 if note:
@@ -595,9 +627,12 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
             print(f"{rid}: gaps {count(decisions)} · RIS values {count(checks)}")
             unsettled |= same.unsettled
 
-    if write_pending(unsettled):
-        print(f"{len(unsettled)} name pairs code could not settle -> {JUDGE_DIR / 'pending.json'}: run the two "
-              "equivalence-judge agents, then `ris-fill judge-merge`, then finalize again")
+    # Not judged yet: both values are kept. build_excel.py --final adds the KG's pairs and writes the judges' input (D40).
+    pairs_path = to / "unsettled_pairs.json"
+    old = json.loads(pairs_path.read_text(encoding="utf-8")) if pairs_path.exists() else {}
+    pairs_path.write_text(json.dumps({k: v for k, v in old.items() if k not in judged} | unsettled, ensure_ascii=False,
+                                     indent=1, default=str), encoding="utf-8")
+    print(f"{len(unsettled)} source name pairs code could not settle, kept apart -> {pairs_path}")
     path = to / "final_metadata.json"
     if path.exists():
         ledger = [p for p in json.loads(path.read_text(encoding="utf-8")) if p["ris_id"] not in ids] + ledger

@@ -52,6 +52,32 @@ REVIEW_DISAGREE, REVIEW_SINGLE, REVIEW_MISSING = "review_disagreement", "review_
 
 # ------------------------------------------------------------------ comparing values
 
+# D46: RIS stores ISO 639-2 ("eng"), Crossref, OpenAlex and the KG ISO 639-1 ("en").
+LANG = {"eng": "en", "ger": "de", "deu": "de", "fre": "fr", "fra": "fr", "spa": "es", "ita": "it", "dut": "nl", "nld": "nl",
+        "por": "pt", "english": "en", "german": "de", "deutsch": "de"}
+# D47: the RIS types a database or KG type name is consistent with. Crossref types LNCS proceedings papers as
+# book-chapter, and conference papers are also chapters of the proceedings, so those two families overlap.
+TYPE_FITS = {
+    "journal-article": {"journal_article", "review"}, "article": {"journal_article", "review"},
+    "review": {"review", "journal_article"}, "Journalartikel": {"journal_article", "review"},
+    "proceedings-article": {"conference", "book_chapter"}, "conference-paper": {"conference", "book_chapter"},
+    "book-chapter": {"book_chapter", "conference"}, "Sammelbandbeitrag": {"book_chapter", "conference"},
+    "proceedings": {"conference_editor"}, "edited-book": {"conference_editor", "edited_volume"},
+    "book": {"book", "conference_editor", "edited_volume"}, "Konferenzband": {"conference_editor"},
+    "report": {"report", "working_paper"}, "preprint": {"preprint", "report", "working_paper"},
+    "posted-content": {"preprint", "report", "working_paper"},
+}
+
+
+def _lang(v: Any) -> set[str]:
+    return {LANG.get(x.strip().lower(), x.strip().lower()) for x in _as_list(v)}
+
+
+def _type_fits(a: Any, b: Any) -> bool:
+    """Two type names agree when they fit a common RIS type (RIS, database and KG names can all be compared)."""
+    fits = lambda v: {v} | TYPE_FITS.get(v, set())
+    return any(fits(x) & fits(y) for x in _as_list(a) for y in _as_list(b))
+
 def _as_list(v: Any) -> list[str]:
     if v is None or v == "":
         return []
@@ -78,6 +104,10 @@ def agrees(field: str, a: Any, b: Any) -> bool:
         return bool(_ids(a) & _ids(b))  # print vs electronic of the same item both count
     if field == "orcid":
         return _bare_orcid(str(a)) == _bare_orcid(str(b))
+    if field == "language":
+        return bool(_lang(a) & _lang(b))
+    if field == "publication type":
+        return _type_fits(a, b)
     if field == AFFILIATION:
         return any(_org_tokens(x) & _org_tokens(y) for x in _as_list(a) for y in _as_list(b))
     if field == "keywords":
@@ -187,7 +217,8 @@ def api_candidates(api: ApiClient, raw: dict, gap: dict, match: dict) -> list[di
 # ------------------------------------------------------------------ checking values RIS already has
 
 RIS_CHECKED = ("title", "year", "authors", "venue (journal / proceedings / book title)", "doi", "issn", "isbn",
-               "volume", "issue", PAGE_FIRST, PAGE_LAST, "publisher", "abstract")
+               "volume", "issue", PAGE_FIRST, PAGE_LAST, "publisher", "abstract", "language", "publication type")
+CODE_ONLY = {"language", "publication type"}  # checked against the databases only, never an agent task (D46, D47)
 
 
 def _check_values(field: str, match: dict) -> dict[str, Any]:

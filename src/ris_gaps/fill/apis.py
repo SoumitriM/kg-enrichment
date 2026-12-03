@@ -241,6 +241,12 @@ def paper_values(field: str, match: dict, unpaywall: dict | None) -> dict[str, t
             put("doi", f"https://doi.org/{match['doi']}", "canonical DOI link")
         landing = (oa.get("primary_location") or {}).get("landing_page_url")
         put("openalex", landing, f'primary_location.landing_page_url = "{landing}"')
+    elif field == "language":  # ISO 639-1 in both; compared with RIS's ISO 639-2 by agrees() (D46)
+        put("crossref", cr.get("language"), f'language = "{cr.get("language")}"')
+        put("openalex", oa.get("language"), f'language = "{oa.get("language")}"')
+    elif field == "publication type":  # each database's own type name; agrees() maps it to RIS's types (D47)
+        put("crossref", cr.get("type"), f'type = "{cr.get("type")}"')
+        put("openalex", oa.get("type"), f'type = "{oa.get("type")}"')
     return out
 
 

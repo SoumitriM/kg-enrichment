@@ -14,7 +14,7 @@ The KG sheet is computed at build time, so re-run this script after hand checkin
 The workflow results are frozen in output/handcheck/frozen_final_metadata.json the first time this runs;
 --refreeze replaces that copy (only do this deliberately, checks may no longer fit the values).
 
-Inputs: a final_metadata.json (--final, or the frozen copy), output/enrichment/work/*.json, output/kg-audit/kg/*.json (KG values)
+Inputs: a final_metadata.json (--final, or the frozen copy), output/runs/v1-15papers/work/*.json, output/kg/papers/*.json (KG values)
 Run:    uv run --group reports python scripts/build_excel.py [--refreeze] [--out FILE]
 """
 import argparse
@@ -37,9 +37,11 @@ sys.path.insert(0, str(REPO / "src"))
 from ris_gaps.fill.agreement import _ris_agrees, _same_surname, agrees  # noqa: E402
 from ris_gaps.fill.apis import _norm  # noqa: E402
 from ris_gaps.fill.formats import issn_ok  # noqa: E402
+from ris_gaps.fill.http import ApiClient  # noqa: E402
+from ris_gaps.fill.v2 import JUDGE_DIR, Matcher, load_judged, write_pending  # noqa: E402
 from ris_gaps.kgaudit.kg import kg_values  # noqa: E402
 
-PDF_DIR = REPO / "paper-pdfs"  # next to the Excel, so relative links work when both are uploaded together
+PDF_DIR = REPO / "reports/archive/paper-pdfs"  # next to the Excel, so relative links work when both are uploaded together
 HANDCHECK = REPO / "output/handcheck"
 FROZEN = HANDCHECK / "frozen_final_metadata.json"
 
@@ -82,7 +84,7 @@ EMPTY_OK_KEYS = {"keywords", "volume", "issue", "abstract"}
 INITIALS_ONLY = re.compile(r"^(?:[A-ZÄÖÜ]\.?[\s-]*)+$")
 
 ROUTE = {"verified_agreement": "Two sources agreed", "verified_with_vor": "Publisher/PDF + another source",
-         "verified_by_vor": "Publisher/PDF alone", "verified_by_rule": "One source, by rule (D26/D43)", "verified_one_source": "One source, none disagreeing (D44)", "verified_paper_veto": "Paper decides (D36)", "review_single_source": "Review: one source",
+         "verified_by_vor": "Publisher/PDF alone", "verified_by_rule": "One source, by rule (older runs)", "verified_one_source": "One source, none disagreeing (D44)", "verified_paper_veto": "Paper decides (D36)", "review_single_source": "Review: one source",
          "review_missing": "Review: no source", "review_disagreement": "Review: disagreement"}
 SOURCE = {"openalex": "openalex", "crossref": "crossref", "doi": "doi.org", "unpaywall": "unpaywall", "orcid": "orcid",
           "publisher": "publisher site", "paper_pdf": "paper pdf", "index": "index", "repository": "repository",
@@ -266,6 +268,10 @@ def same_people(a, b, with_initial=False):
     return True
 
 
+MATCHER = None  # --final: the workflow's own matcher, so KG and source names are compared the same way (D40)
+JUDGED_KEYS = ("venue (journal / proceedings / book title)", "publisher", AFF)
+
+
 def kg_agrees(key, truth, kg):
     if key in ("authors", "editors"):
         return same_people(truth, kg)
@@ -278,6 +284,8 @@ def kg_agrees(key, truth, kg):
         return same_people(truth, k, with_initial=True)
     if key == "orcid":
         return any(agrees("orcid", t, k) for t in (truth if isinstance(truth, list) else [truth]) for k in (kg if isinstance(kg, list) else [kg]))
+    if key in JUDGED_KEYS and MATCHER:  # code or a stored judge verdict; a pair neither settles goes to the judges
+        return any(agrees(key, truth, k) or MATCHER(key, truth, k) for k in (kg if isinstance(kg, list) and key != AFF else [kg]))
     if isinstance(kg, list) and key not in LIST_KEYS:  # the KG sometimes stores several spellings: any one may match
         return any(kg_agrees(key, truth, k) for k in kg)
     if key in ("title", "year"):
@@ -345,7 +353,8 @@ def _log(rid, key, pos, kg_val, corr, state, row):
     return {"ris_id": rid, "key": key, "author": pos, "kg_value": text(kg_val), "kg_has_value": text(kg_val) != "",
             "state": state, "corrected": corr, "workflow_value": (row or {}).get("Workflow value", ""),
             "sources": (row or {}).get("Sources", ""), "route": (row or {}).get("Route", ""),
-            "outcome": (row or {}).get("Outcome", "")}
+            "outcome": (row or {}).get("Outcome", ""),
+            "others": (row or {}).get("_others", [])}  # values the sources disagreeing with the workflow give
 
 
 def build_kg(wb, by_id, hand, kg_records, finals, works, n_checked, n_rows):
@@ -378,6 +387,11 @@ def build_kg(wb, by_id, hand, kg_records, finals, works, n_checked, n_rows):
             kg_val = unique(values.get(kg_field))
             if key in NEVER_COMPARED:
                 put(r, col, text(kg_val), f"not compared: {NEVER_COMPARED[key]}", "not_compared")
+                state, corr = "not_compared", ""
+            elif key == "publication type" and (by_id.get(row_id) or {}).get("_value") == "conference":
+                # O18 / D47: the KG has no type for conference papers ("Sonstiger Publikationstyp" for all of them):
+                # one mapping issue for DICE, not counted per paper
+                put(r, col, text(kg_val), "not compared: the KG has no conference-paper type (O18)", "not_compared")
                 state, corr = "not_compared", ""
             elif kg_field == "issn" and kg_val and [x for x in (kg_val if isinstance(kg_val, list) else [kg_val]) if not issn_ok(x)]:
                 bad = [x for x in (kg_val if isinstance(kg_val, list) else [kg_val]) if not issn_ok(x)]
@@ -674,27 +688,27 @@ def build_rules(wb):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--refreeze", action="store_true", help="replace the frozen workflow results with the current ones")
-    ap.add_argument("--out", default=str(REPO / "heike-tested-papers.xlsx"))
+    ap.add_argument("--out", default=str(REPO / "reports/archive/heike-tested-papers.xlsx"))
     ap.add_argument("--final", help="build from this final_metadata.json (e.g. method 2) instead of the frozen copy")
     args = ap.parse_args()
     out = Path(args.out)
-    if args.final and out.resolve() == (REPO / "heike-tested-papers.xlsx").resolve():
+    if args.final and out.resolve() == (REPO / "reports/archive/heike-tested-papers.xlsx").resolve():
         raise SystemExit("--final needs its own --out, so the hand-check workbook is not replaced")
 
     HANDCHECK.mkdir(parents=True, exist_ok=True)
     if not args.final and (args.refreeze or not FROZEN.exists()):
-        shutil.copyfile(REPO / "output/enrichment/final_metadata.json", FROZEN)
+        shutil.copyfile(REPO / "output/runs/v1-15papers/final_metadata.json", FROZEN)
     final = json.load(open(args.final or FROZEN))
     finals = {r["ris_id"]: r for r in final}
-    base = Path(args.final).parent if args.final else REPO / "output/enrichment"  # the run's work files and PDFs
+    base = Path(args.final).parent if args.final else REPO / "output/runs/v1-15papers"  # the run's work files and PDFs
     works = {i: json.load(open(base / "work" / f"{i}.json")) for i in finals}
-    kg_records = {i: json.load(open(REPO / f"output/kg-audit/kg/{i}.json")) for i in finals
-                  if (REPO / f"output/kg-audit/kg/{i}.json").exists()}  # papers `ris-kg-audit extract` fetched
+    kg_records = {i: json.load(open(REPO / f"output/kg/papers/{i}.json")) for i in finals
+                  if (REPO / f"output/kg/papers/{i}.json").exists()}  # papers `ris-kg-audit extract` fetched
 
     global PDF_DIR
-    if args.final:  # its own copy: the hand-check workbook links to paper-pdfs/
-        PDF_DIR = REPO / "paper-pdfs-v2"
-    PDF_DIR.mkdir(exist_ok=True)
+    if args.final:  # its own copy: the hand-check workbook links to reports/archive/paper-pdfs/
+        PDF_DIR = REPO / "reports/paper-pdfs-v2"
+    PDF_DIR.mkdir(parents=True, exist_ok=True)
     for src in sorted((base / "review_pdfs").glob("*.pdf")):
         dst = PDF_DIR / src.name
         if not dst.exists() or dst.read_bytes() != src.read_bytes():
@@ -717,7 +731,19 @@ def main():
 
     wb = Workbook()
     n_checked = sum(1 for h in hand.values() if h)
-    corrected, tally = build_kg(wb, by_id, hand, kg_records, finals, works, n_checked, len(rows))
+    global MATCHER
+    with ApiClient(base / "cache" / "api") as api:
+        if args.final:
+            MATCHER = Matcher(api, judged=load_judged(REPO / JUDGE_DIR))
+        corrected, tally = build_kg(wb, by_id, hand, kg_records, finals, works, n_checked, len(rows))
+    if MATCHER:  # the judges get the sources' unsettled pairs and the KG's together, after the KG comparison (D40)
+        src_pairs = base / "unsettled_pairs.json"
+        pairs = (json.load(open(src_pairs)) if src_pairs.exists() else {}) | MATCHER.unsettled
+        pairs = {k: v for k, v in pairs.items() if k not in MATCHER.judged}
+        if write_pending(pairs, REPO / JUDGE_DIR):
+            print(f"{len(pairs)} name pairs for the judges ({len(MATCHER.unsettled)} with the KG's value) -> "
+                  f"{JUDGE_DIR / 'pending.json'}: run the two equivalence-judge agents, `ris-fill judge-merge`, "
+                  "then finalize and this script again")
     refs = build_workflow(wb, rows, checks, finals, works, corrected)
     sample = recheck_rows(rows)
     recheck_row = build_recheck(wb, sample, rechecks, finals, works)

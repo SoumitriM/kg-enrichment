@@ -20,6 +20,26 @@ def test_pdf_confirms_finds_printed_values():
     assert pdf_confirms("year", "2008", PAGE)
 
 
+def test_printed_initial_confirms_only_the_initial():
+    page = "Boris and B. Naujoks1, TU Dortmund"
+    assert pdf_confirms("name", "Naujoks, B.", page)
+    assert not pdf_confirms("name", "Naujoks, Boris", page)  # the paper doesn't show the first name
+    assert not pdf_confirms("name", "Naujoks, Bernd", page)
+
+
+def test_printed_initial_contradicts_another_first_name():
+    from ris_gaps.fill.v2 import name_check, pdf_contradicts_name
+    page = "B. Naujoks1 and H. Trautmann2, TU Dortmund"
+    assert pdf_contradicts_name("Naujoks, Karl", page)
+    assert not pdf_contradicts_name("Naujoks, Boris", page)  # fits the initial
+    assert not pdf_contradicts_name("Mehnen, Jörn", PAGE)  # full name printed
+    assert not pdf_contradicts_name("Naujoks, Karl", "Naujoks et al.")  # no initial printed: absence proves nothing
+    assert not pdf_contradicts_name("Riehle, Dennis Maximilian", "Dennis M. Riehle and D. M. Riehle")  # middle initial
+    accepted = {"value": "Naujoks, Karl", "status": AGREED, "families": ["crossref", "openalex"]}
+    assert name_check(dict(accepted), "name", page)["status"] == REVIEW_DISAGREE
+    assert name_check(dict(accepted, value="Naujoks, Boris"), "name", page)["status"] == AGREED
+
+
 def test_pdf_confirms_rejects_what_is_not_printed():
     assert not pdf_confirms("volume", "5200", PAGE)
     assert not pdf_confirms(PAGE_FIRST, "836", PAGE, [("836", "840")])  # range not printed
@@ -296,3 +316,21 @@ def test_a_chapter_doi_is_not_a_printed_isbn():
     assert not pdf_confirms("isbn", ["9783031217432"], text)  # the DOI holds the ISBN's digits, the paper prints none
     assert pdf_confirms("isbn", ["9783031217432"], text + " ISBN 978-3-031-21743-2")
     assert pdf_confirms("isbn", ["9781424429592"], "978-1-4244-2959-2/09 $25.00 © 2009 IEEE")  # IEEE footer still counts
+
+
+def test_language_codes_match_across_iso_forms():
+    from ris_gaps.fill.agreement import agrees
+    assert agrees("language", "eng", "en") and agrees("language", ["eng"], ["en"])
+    assert not agrees("language", "ger", "en")
+
+
+def test_publication_type_maps_database_and_kg_names_to_ris_types():
+    from ris_gaps.fill.agreement import agrees
+    assert agrees("publication type", "conference", "proceedings-article")
+    assert agrees("publication type", "conference", "book-chapter")  # Crossref's type for LNCS papers
+    assert agrees("publication type", "journal_article", "Journalartikel")
+    assert agrees("publication type", "conference_editor", "Konferenzband")
+    assert not agrees("publication type", "conference", "article")
+    assert not agrees("publication type", "journal_article", "Sonstiger Publikationstyp")
+    assert agrees("publication type", "article", "Journalartikel")  # a database type against a KG type
+    assert not agrees("publication type", "article", "Konferenzband")

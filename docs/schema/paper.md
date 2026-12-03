@@ -82,7 +82,7 @@ Not stored at all: author order, affiliation per paper, ISSN as its own property
 
 *A Convergence Criterion for Multiobjective Evolutionary Algorithms Based on Systematic
 Statistical Testing*, PPSN X, 2008. The "Correct?" column is the result of the audit in
-`output/kg-audit/` (truth = publisher page, then Crossref).
+`output/kg/` (truth = publisher page, then Crossref).
 
 ### Paper node `…/id/publication/ris/46420`
 

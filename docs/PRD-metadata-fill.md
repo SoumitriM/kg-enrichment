@@ -5,7 +5,7 @@
 | Status | Simplified on 2026-11-24 to one workflow (§8c). Since 2026-11-26 the target is the KG's data and the rule is D44 (§8d); corrections and fills are re-checked by a reviewer agent. Run on 15 papers. |
 | Owner | Soumitri |
 | Last updated | 2026-11-26 |
-| Builds on | `ris-gaps` (finds the gaps → `output/missing_metadata.json`) |
+| Builds on | `ris-gaps` (finds the gaps → `output/ris/missing_metadata.json`) |
 | Code | `src/ris_gaps/fill/` (`v2.py` decides), `.claude/agents/vor-checker.md`, `.claude/skills/fill-gaps/` |
 
 > **Note (2026-11-24).** Sections 5–7 and 8–9 describe the **earlier method** (researcher → verifier → 2-source
@@ -58,7 +58,7 @@ missing_metadata.json + raw_records.json
         ▼
  1. Match paper        ┐
  2. Free APIs          │  Python: uv run ris-fill apis --limit 5
- 3. Sufficiency check  ┘  → output/enrichment/work/<ris_id>.json
+ 3. Sufficiency check  ┘  → output/runs/v1-15papers/work/<ris_id>.json
         │
         ▼
  4. Web search         ── Claude Code subagent "metadata-researcher"
@@ -118,8 +118,8 @@ in Claude Code (`.claude/skills/fill-gaps/SKILL.md`).
 | affiliation at publication time | OpenAlex `raw_affiliation_strings` | Crossref `affiliation`. Email addresses some publishers append are stripped. |
 | keywords, peer-reviewed flag | none | always sent to web search |
 
-All responses are cached in `output/enrichment/cache/api/`. Each host has its own throttle
-and backs off on 429/5xx. Call counts accumulate in `output/enrichment/api_calls.json`.
+All responses are cached in `output/runs/v1-15papers/cache/api/`. Each host has its own throttle
+and backs off on 429/5xx. Call counts accumulate in `output/runs/v1-15papers/api_calls.json`.
 
 ### 5.3 When the APIs are insufficient
 
@@ -215,8 +215,8 @@ many fields from Crossref, so a wrong publisher deposit can pass with two agreei
 
 **Values RIS already has** are the original and are checked too (`ris_checks` in
 `<id>.agreement.json` and `final_metadata.json`). Title, year, authors (surnames in order), venue,
-DOI, ISSN, ISBN, volume, issue, pages, publisher and abstract are compared with Crossref and
-OpenAlex; on the Authors sheet the name (surname + first initial) and an ORCID from RIS (also
+DOI, ISSN, ISBN, volume, issue, pages, publisher, abstract, language (D46) and publication type (D47)
+are compared with Crossref and OpenAlex (language and type by code only, never an agent task); on the Authors sheet the name (surname + first initial) and an ORCID from RIS (also
 against the ORCID works list). Same statuses as below: 2 confirming sources → confirmed; one
 source, a disagreeing source or no source → human review. For LNCS-type chapters OpenAlex names
 the book series as venue; that neither confirms nor contradicts. First run (10 papers): real
@@ -271,7 +271,7 @@ login is done in the VPN app. Off the VPN only open-access PDFs download (the co
 
 ## 6. Outputs
 
-All outputs go in `output/enrichment/`. RIS inputs are never modified.
+All outputs go in `output/runs/v1-15papers/`. RIS inputs are never modified.
 
 | File | Content |
 |---|---|
@@ -291,7 +291,7 @@ All outputs go in `output/enrichment/`. RIS inputs are never modified.
 | `review_list.csv` | Every value a human must check, with the PDF or publisher link |
 | `review_pdfs/<id>.pdf` | Publisher PDFs for review (local only, not committed) |
 | `paper-pdfs/<id>.pdf` (project root) | Copy of those PDFs next to the Excel; the Excel's review links point here, so they work when the Excel and this folder are uploaded together (not committed) |
-| `../../heike-tested-papers.xlsx` | Excel, one row per paper, each key one column. **KG**: KG value plus corrected column with `[source: …]`, red if missing or different, empty if it agrees, grey if not compared; author keys hold one line per author. **Workflow**: value, sources as `[openalex, crossref, publisher site]` and a check column per key (`ok`, `absent`, `can't check` or the right value; for authors `2: value \| 3: absent`), paper link; pink rows needed a KG correction. **Stats**: formulas over the checks (accuracy of accepted values with Wilson interval, coverage, unnecessary review, miss rate; by route, case, key, source combination, publisher, paper), through a hidden per-value **Stats data** sheet. **Re-check**: a fixed 10% to check twice. **Rules**: how to fill it, matching rules. A source is listed only if it supports the value; the publisher site is listed whenever the value used it |
+| `../../reports/archive/heike-tested-papers.xlsx` | Excel, one row per paper, each key one column. **KG**: KG value plus corrected column with `[source: …]`, red if missing or different, empty if it agrees, grey if not compared; author keys hold one line per author. **Workflow**: value, sources as `[openalex, crossref, publisher site]` and a check column per key (`ok`, `absent`, `can't check` or the right value; for authors `2: value \| 3: absent`), paper link; pink rows needed a KG correction. **Stats**: formulas over the checks (accuracy of accepted values with Wilson interval, coverage, unnecessary review, miss rate; by route, case, key, source combination, publisher, paper), through a hidden per-value **Stats data** sheet. **Re-check**: a fixed 10% to check twice. **Rules**: how to fill it, matching rules. A source is listed only if it supports the value; the publisher site is listed whenever the value used it |
 | `../handcheck/frozen_final_metadata.json` | The workflow results the hand check is based on. Written on first build; replaced only with `build_excel.py --refreeze` |
 
 Field statuses:
@@ -338,7 +338,7 @@ uv run --group reports python scripts/build_excel.py
 
 `ris-fill apis` also takes `--required-only` (§5.3).
 
-Global options: `--out-dir` (default `output/enrichment`), `--report`, `--raw`, `--spec`.
+Global options: `--out-dir` (default `output/runs/v1-15papers`), `--report`, `--raw`, `--spec`.
 
 In Claude Code: `/fill-gaps <ids> [--required-only] [--force]` runs everything in order.
 Headless: `claude -p "/fill-gaps …" --allowedTools …` (see README).
@@ -402,9 +402,9 @@ after the PDF download).
 
 ## 8c. Current workflow: databases + PDF checked by code + one agent read (2026-11-24)
 
-Code: `src/ris_gaps/fill/v2.py`; agent: `vor-checker`; outputs under `output/enrichment-v2/`; commands in the README.
+Code: `src/ris_gaps/fill/v2.py`; agent: `vor-checker`; outputs under `output/runs/v2-15papers/`; commands in the README.
 PDFs come from the publisher's DOI link (UPB VPN), else a free copy OpenAlex knows, or Semantic Scholar when OpenAlex has none (D38).
-A free copy is shown but doesn't count as a source (D44, replaces D39). The KG's values come from `ris-kg-audit extract` and are compared in the Excel.
+A free copy is shown but doesn't count as a source (D44). The KG's values come from `ris-kg-audit extract` and are compared in the Excel.
 
 1. **Databases** (Crossref, OpenAlex, ORCID works list; Semantic Scholar's abstract is shown but doesn't count, D44) for every gap *and* every value RIS already has.
 2. **Code checks the PDF text** (first 2 pages): DOI, title, authors in order, names, ISSN/ISBN, volume,
@@ -414,9 +414,10 @@ A free copy is shown but doesn't count as a source (D44, replaces D39). The KG's
    peer-reviewed flag. No researcher or verifier agent.
 4. **Matching:** affiliations by ROR id (ROR's free affiliation matching; 35 of 37 strings matched, old names such
    as "University of Dortmund" included), venues by ISBN (ISSN for journals) or near-identical titles, authors by
-   exact surname and position. Pairs neither settles: the agent's `same_as` verdict, else two independent
-   `equivalence-judge` agents (a verdict counts only when both give it and both pass known-answer calibration
-   pairs; stored once for all runs, D40).
+   exact surname and position. Pairs neither settles: the agent's `same_as` verdict; otherwise both values are
+   kept apart. After the KG comparison these pairs, together with the KG value against the workflow value, go to
+   two independent `equivalence-judge` agents (a verdict counts only when both give it and both pass known-answer
+   calibration pairs; stored once for all runs, D40); then finalize and the Excel run again.
 5. **Rule (D44, 2026-11-26):** the KG's values are what we check. If the paper shows a value, the paper is always
    right, also against the databases (D36). If it doesn't, the value is accepted when one counted source has it or
    several agree, and goes to review when they disagree. Counted: RIS, Crossref, OpenAlex, the ORCID works list (for
@@ -449,8 +450,8 @@ Otherwise a value is accepted when one counted source has it or several agree; a
 Counted: RIS, Crossref, OpenAlex, the ORCID works list (ORCIDs). On the 15 papers: 307 of 353 accepted; in review
 42 with no value anywhere and 4 disagreements (all 46299: year, pages, ISSN).
 
-**Name matching (D40).** Publisher, venue and affiliation pairs code can't match go to two `equivalence-judge`
-agents, mixed with 24 known-answer pairs; a verdict counts only when both give it and neither is wrong on a
+**Name matching (D40).** Publisher, venue and affiliation pairs code can't match (between sources, and the KG's value
+against the workflow's) go to two `equivalence-judge` agents after the KG comparison, mixed with 24 known-answer pairs; a verdict counts only when both give it and neither is wrong on a
 known-answer pair. Verdicts are stored for all runs in `output/equivalence/verdicts.json`. First run: 46 of 48
 calibration answers right, 0 wrong; 3 real pairs settled (Taylor & Francis = Informa UK Limited, VS Verlag =
 Springer Fachmedien ×2), 2 left to a human.
@@ -461,7 +462,7 @@ RIS article numbers are compared unwrapped; ISBN / ISSN / ORCID aren't looked up
 DOI 10.1007/978-3-031-21743-2_1 holds the book's ISBN digits: 4 ISBNs had been wrongly credited to the paper).
 
 **Review sheets.** `scripts/kg_corrections_excel.py` writes `kg-corrections-v2.xlsx` (wrong KG values: before,
-after, sources) and, with `--fills`, `kg-fills-v2.xlsx` (missing KG values that were filled). The
+after, sources) and, with `--fills`, `kg-fills-v2.xlsx` (every missing KG value: filled, or why it stays empty; only the filled ones go to the reviewer). The
 `kg-correction-reviewer` agent re-checks every row against the PDF and live Crossref / OpenAlex / RIS and gives a
 yes/no Verdict. Result: corrections 36 of 36 yes (3 Springer publisher rows noted as the same publisher written
 differently, i.e. probably not KG errors); fills 26 of 27 yes (46423 publisher no: the paper prints "Springer-Verlag",
@@ -471,8 +472,8 @@ Crossref "Springer Science and Business Media LLC", the same company under D22).
 
 Test set: the same input format as the real run. It held 10 planted wrong values and 10
 values already known to be correct, shuffled within each paper. The verifier got its normal
-instructions and was not told about the planted values. The inputs are in
-`output/enrichment-redteam/`; the answer key was kept out of the repo.
+instructions and was not told about the planted values. The inputs were in
+`output/enrichment-redteam/` (removed with the verifier agent; in git history up to commit e964189); the answer key was kept out of the repo.
 
 | Planted error | Verdict |
 |---|---|

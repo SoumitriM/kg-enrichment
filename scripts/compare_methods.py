@@ -1,4 +1,4 @@
-"""Compare method 1 (frozen hand-check results) with method 2 (output/enrichment-v2), value by value.
+"""Compare method 1 (frozen hand-check results) with method 2 (output/runs/v2-15papers), value by value.
 
 Writes method-v1-vs-v2.xlsx: Summary (counts, agent effort) and Values (one row per paper + key).
 Reads only; the hand-check workbook heike-tested-papers.xlsx is not opened.
@@ -18,8 +18,8 @@ sys.path.insert(0, str(REPO / "src"))
 from ris_gaps.fill.agreement import agrees  # noqa: E402
 
 V1 = REPO / "output/handcheck/frozen_final_metadata.json"
-V2 = REPO / "output/enrichment-v2/final_metadata.json"
-OUT = REPO / "method-v1-vs-v2.xlsx"
+V2 = REPO / "output/runs/v2-15papers/final_metadata.json"
+OUT = REPO / "reports/archive/method-v1-vs-v2.xlsx"
 ACCEPTED = {"verified_agreement", "verified_with_vor", "verified_by_vor", "verified_by_rule", "verified_paper_veto", "verified_one_source"}
 LABEL = {"verified_agreement": "accepted: 2 databases", "verified_with_vor": "accepted: paper + database",
          "verified_by_vor": "accepted: paper only", "verified_by_rule": "accepted: one source by rule", "verified_paper_veto": "accepted: paper decides", "verified_one_source": "accepted: one source", "review_single_source": "review: one source",
@@ -102,8 +102,8 @@ def main():
     for k, n in Counter(r["Change"] for r in rows).most_common():
         put(k, n)
     put()
-    r1, v1v, v1o = (effort(glob.glob(str(REPO / f"output/enrichment/results/*.{k}.json"))) for k in ("research", "verify", "vor"))
-    v2o = effort(glob.glob(str(REPO / "output/enrichment-v2/results/*.vor.json")))
+    r1, v1v, v1o = (effort(glob.glob(str(REPO / f"output/runs/v1-15papers/results/*.{k}.json"))) for k in ("research", "verify", "vor"))
+    v2o = effort(glob.glob(str(REPO / "output/runs/v2-15papers/results/*.vor.json")))
     put("Agent effort (as reported by the agents)", "Agent files", "Fetches", "Searches", bold=True)
     put("Method 1: researcher", *r1)
     put("Method 1: verifier", *v1v)

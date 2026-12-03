@@ -1,5 +1,594 @@
 [
   {
+    "key": "affiliation at time of publication\naachen university chair for ai methodology rwth aachen germany\naachen university chair for ai methodology rwth aachen germany|chair for ai methodology rwth aachen university aachen germany",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Aachen University,Chair for AI Methodology RWTH,Aachen,Germany"
+    ],
+    "b": [
+      "Aachen University,Chair for AI Methodology RWTH,Aachen,Germany",
+      "Chair for AI Methodology RWTH, Aachen University, Aachen, Germany"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Both are RWTH Aachen University.",
+    "reason_b": "shared affiliation string"
+  },
+  {
+    "key": "affiliation at time of publication\nada research group leiden university the netherlands|artificial intelligence methodology rtwh aachen university germany|university of british columbia canada\nuniversity of rome tor vergata",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Artificial Intelligence Methodology, RTWH Aachen University, Germany",
+      "ADA Research Group, Leiden University, The Netherlands",
+      "University of British Columbia, Canada"
+    ],
+    "b": [
+      "University of Rome Tor Vergata"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Different institutions from Rome Tor Vergata.",
+    "reason_b": "different institutions"
+  },
+  {
+    "key": "affiliation at time of publication\nalison bradshaw legal glenside south australia australia\nuniversity of liverpool",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Alison Bradshaw Legal, Glenside, South Australia, Australia"
+    ],
+    "b": [
+      "University of Liverpool"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "a law firm vs a university",
+    "reason_b": "a law firm vs a university"
+  },
+  {
+    "key": "affiliation at time of publication\ncenter for artificial intelligence university of sao paulo brazil\ndemos",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Center for Artificial Intelligence, University of São Paulo, Brazil"
+    ],
+    "b": [
+      "Demos"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "University of São Paulo vs Demos",
+    "reason_b": "University of São Paulo vs Demos"
+  },
+  {
+    "key": "affiliation at time of publication\ncenter for research and advanced studies of the national polytechnic institute|instituto politecnico nacional\ncinvestav ipn mexico city mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "CINVESTAV-IPN, Mexico city, Mexico"
+    ],
+    "b": [
+      "Center for Research and Advanced Studies of the National Polytechnic Institute",
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN",
+    "reason_b": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN"
+  },
+  {
+    "key": "affiliation at time of publication\ncenter for research and advanced studies of the national polytechnic institute|instituto politecnico nacional\ncinvestav mexico city mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Cinvestav, Mexico City, Mexico"
+    ],
+    "b": [
+      "Center for Research and Advanced Studies of the National Polytechnic Institute",
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Cinvestav is the Center for Research and Advanced Studies.",
+    "reason_b": "Cinvestav is the Center for Research and Advanced Studies of the IPN"
+  },
+  {
+    "key": "affiliation at time of publication\ncenter for research and advanced studies of the national polytechnic institute|instituto politecnico nacional\ncomputer science department cinvestav ipn 07360 mexico city mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Computer Science Department, CINVESTAV-IPN, 07360 Mexico City, Mexico"
+    ],
+    "b": [
+      "Center for Research and Advanced Studies of the National Polytechnic Institute",
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN.",
+    "reason_b": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN"
+  },
+  {
+    "key": "affiliation at time of publication\ncenter for research and advanced studies of the national polytechnic institute|instituto politecnico nacional\ncomputer science department cinvestav ipn av ipn 2508 col san pedro zacatenco 07360 mexico city mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Computer Science Department, CINVESTAV-IPN, Av. IPN 2508, Col. San Pedro Zacatenco, 07360, Mexico City, Mexico"
+    ],
+    "b": [
+      "Center for Research and Advanced Studies of the National Polytechnic Institute",
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN",
+    "reason_b": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN"
+  },
+  {
+    "key": "affiliation at time of publication\ncenter for research and advanced studies of the national polytechnic institute|instituto politecnico nacional\ncomputer science department cinvestav ipn mexico d f mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Computer Science Department, CINVESTAV-IPN, Mexico D.F., Mexico"
+    ],
+    "b": [
+      "Center for Research and Advanced Studies of the National Polytechnic Institute",
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN",
+    "reason_b": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN"
+  },
+  {
+    "key": "affiliation at time of publication\ncenter for research and advanced studies of the national polytechnic institute|instituto politecnico nacional\ndepartamento de computacion cinvestav ipn mexico d f mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Departamento de Computación, CINVESTAV-IPN, Mexico D.F., Mexico"
+    ],
+    "b": [
+      "Center for Research and Advanced Studies of the National Polytechnic Institute",
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN",
+    "reason_b": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN"
+  },
+  {
+    "key": "affiliation at time of publication\ncenter for research and advanced studies of the national polytechnic institute|instituto politecnico nacional\ndepartment of computer science cinvestav ipn ciudad de mexico 07360 mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Department of Computer Science, CINVESTAV-IPN, Ciudad de Mexico 07360, Mexico"
+    ],
+    "b": [
+      "Center for Research and Advanced Studies of the National Polytechnic Institute",
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN.",
+    "reason_b": "CINVESTAV-IPN is the Center for Research and Advanced Studies of the IPN"
+  },
+  {
+    "key": "affiliation at time of publication\ncinvestav ipn\ncinvestav ipn mexico|cinvestav ipn mexico city mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "CINVESTAV-IPN"
+    ],
+    "b": [
+      "CINVESTAV-IPN, Mexico City, Mexico",
+      "CINVESTAV-IPN, Mexico"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Both are CINVESTAV-IPN.",
+    "reason_b": "same CINVESTAV-IPN"
+  },
+  {
+    "key": "affiliation at time of publication\ncinvestav ipn mexico|department of computer science cinvestav ipn ciudad de mexico mexico\ndepartment of computer science cinvestav ipn ciudad de mexico mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Department of Computer Science, CINVESTAV-IPN, Ciudad de Mexico, Mexico"
+    ],
+    "b": [
+      "Department of Computer Science, CINVESTAV-IPN, Ciudad de Mexico, Mexico",
+      "CINVESTAV-IPN, Mexico"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Both lists contain the same CINVESTAV-IPN department.",
+    "reason_b": "shared affiliation string"
+  },
+  {
+    "key": "affiliation at time of publication\ncinvestav mexico city mexico\ninstituto politecnico nacional",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Cinvestav, Mexico City, Mexico"
+    ],
+    "b": [
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "Cinvestav is related to IPN but may be a separate institution.",
+    "reason_b": "Cinvestav is part of IPN system but a distinct institution"
+  },
+  {
+    "key": "affiliation at time of publication\ncomputer science department cinvestav ipn 07360 mexico city mexico\ninstituto politecnico nacional",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Computer Science Department, CINVESTAV-IPN, 07360 Mexico City, Mexico"
+    ],
+    "b": [
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "CINVESTAV is related to IPN but may be a separate institution.",
+    "reason_b": "Cinvestav is part of IPN system but a distinct institution"
+  },
+  {
+    "key": "affiliation at time of publication\ncomputer science department iimas unam 04510 mexico city mexico\nuniversidad complutense de madrid",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Computer Science Department, IIMAS-UNAM, 04510 Mexico City, Mexico"
+    ],
+    "b": [
+      "Universidad Complutense de Madrid"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "UNAM and Complutense are different universities.",
+    "reason_b": "UNAM vs Complutense Madrid"
+  },
+  {
+    "key": "affiliation at time of publication\ncranfield university uk\noldham council",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Cranfield University, UK"
+    ],
+    "b": [
+      "Oldham Council"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "a university and a local council",
+    "reason_b": "a university and a council"
+  },
+  {
+    "key": "affiliation at time of publication\ndata science statistics and optimization universities of munster twente munster enschede germany netherlands\nuniversity of munster data science statistics and optimization munster germany",
+    "field": "affiliation at time of publication",
+    "a": [
+      "University of Münster,Data Science: Statistics and Optimization,Münster,Germany"
+    ],
+    "b": [
+      "Data Science: Statistics and Optimization, Universities of Münster/Twente, Münster/Enschede, Germany/Netherlands"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Both name the University of Münster.",
+    "reason_b": "same Münster data science group"
+  },
+  {
+    "key": "affiliation at time of publication\ndepartment of computer science cinvestav ipn ciudad de mexico 07360 mexico\ninstituto politecnico nacional",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Department of Computer Science, CINVESTAV-IPN, Ciudad de Mexico 07360, Mexico"
+    ],
+    "b": [
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "CINVESTAV is related to IPN but may be a separate institution.",
+    "reason_b": "Cinvestav is part of IPN system but a distinct institution"
+  },
+  {
+    "key": "affiliation at time of publication\ndepartment of machine learning and optimisation university of paderborn paderborn germany\ndepartment of machine learning and optimisation university of paderborn paderborn germany|university of paderborn germany",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Department of Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany"
+    ],
+    "b": [
+      "Department of Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
+      "University of Paderborn, Germany"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Both are the University of Paderborn.",
+    "reason_b": "same University of Paderborn"
+  },
+  {
+    "key": "affiliation at time of publication\ndepto de ingenieria electrica seccion de computacion cinvestav ipn 07738 mexico city mexico\ninstituto politecnico nacional",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Depto. de Ingeniería Eléctrica, Sección de Computación, CINVESTAV-IPN, 07738, Mexico City, Mexico"
+    ],
+    "b": [
+      "Instituto Politécnico Nacional"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "CINVESTAV is related to but a distinct body from IPN",
+    "reason_b": "CINVESTAV vs IPN as a whole; relation depends on convention"
+  },
+  {
+    "key": "affiliation at time of publication\nfraunhofer research institution for battery cell production\nstatistics and optimization group university of munster munster germany|university of munster",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Statistics and optimization Group, University of Münster, Münster, Germany",
+      "University of Münster"
+    ],
+    "b": [
+      "Fraunhofer Research Institution for Battery Cell Production"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "University of Münster vs Fraunhofer institution",
+    "reason_b": "University of Münster vs Fraunhofer institution"
+  },
+  {
+    "key": "affiliation at time of publication\niimas unam\niimas unam mexico|iimas unam mexico city mexico",
+    "field": "affiliation at time of publication",
+    "a": [
+      "IIMAS-UNAM"
+    ],
+    "b": [
+      "IIMAS-UNAM, Mexico City, Mexico",
+      "IIMAS-UNAM, Mexico"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Both are IIMAS-UNAM.",
+    "reason_b": "same IIMAS-UNAM"
+  },
+  {
+    "key": "affiliation at time of publication\ninria lille nord europe villeneuve d ascq france\ninstitut national de recherche en informatique et en automatique",
+    "field": "affiliation at time of publication",
+    "a": [
+      "INRIA Lille - Nord Europe, Villeneuve d'Ascq, France"
+    ],
+    "b": [
+      "Institut national de recherche en informatique et en automatique"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "INRIA is Institut national de recherche en informatique et en automatique",
+    "reason_b": "INRIA is Institut national de recherche en informatique et en automatique"
+  },
+  {
+    "key": "affiliation at time of publication\ninstitut fur neuroinformatik ruhr universitat bochum germany\nuniversity of copenhagen",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Institut für Neuroinformatik, Ruhr-Universität Bochum, Germany"
+    ],
+    "b": [
+      "University of Copenhagen"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Ruhr-Universität Bochum vs University of Copenhagen",
+    "reason_b": "different universities"
+  },
+  {
+    "key": "affiliation at time of publication\nkreiskrankenhaus gummersbach\nlog n gmbh schwelm germany",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Log!n GmbH, Schwelm, Germany."
+    ],
+    "b": [
+      "Kreiskrankenhaus Gummersbach"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "a company vs a hospital",
+    "reason_b": "company vs hospital"
+  },
+  {
+    "key": "affiliation at time of publication\nleiden university\nstatistics and optimization group university of munster munster germany|university of munster",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Statistics and optimization Group, University of Münster, Münster, Germany",
+      "University of Münster"
+    ],
+    "b": [
+      "Leiden University"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Münster vs Leiden",
+    "reason_b": "Münster vs Leiden"
+  },
+  {
+    "key": "affiliation at time of publication\nleiden university leiden netherlands|rtwh aachen university aachen germany\nuniversity of rome tor vergata",
+    "field": "affiliation at time of publication",
+    "a": [
+      "RTWH Aachen University, Aachen, Germany",
+      "Leiden University, Leiden, Netherlands"
+    ],
+    "b": [
+      "University of Rome Tor Vergata"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Aachen and Leiden are not Rome Tor Vergata.",
+    "reason_b": "different institutions"
+  },
+  {
+    "key": "affiliation at time of publication\noptimisation and logistics the university of adelaide adelaide australia\npaderborn university",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Optimisation and Logistics, The University of Adelaide, Adelaide, Australia"
+    ],
+    "b": [
+      "Paderborn University"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Adelaide vs Paderborn",
+    "reason_b": "Adelaide vs Paderborn"
+  },
+  {
+    "key": "affiliation at time of publication\npaderborn university\nthe university of adelaide australia",
+    "field": "affiliation at time of publication",
+    "a": [
+      "The University of Adelaide, Australia"
+    ],
+    "b": [
+      "Paderborn University"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Adelaide vs Paderborn",
+    "reason_b": "Adelaide vs Paderborn"
+  },
+  {
+    "key": "affiliation at time of publication\nschool of computer science the university of adelaide australia\nsiemens germany",
+    "field": "affiliation at time of publication",
+    "a": [
+      "School of Computer Science, The University of Adelaide, Australia"
+    ],
+    "b": [
+      "Siemens (Germany)"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "University of Adelaide vs Siemens",
+    "reason_b": "university vs company"
+  },
+  {
+    "key": "affiliation at time of publication\nschool of computer science the university of adelaide australia\nuniversity of stuttgart",
+    "field": "affiliation at time of publication",
+    "a": [
+      "School of Computer Science, The University of Adelaide, Australia"
+    ],
+    "b": [
+      "University of Stuttgart"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Adelaide vs Stuttgart",
+    "reason_b": "different universities"
+  },
+  {
+    "key": "affiliation at time of publication\nsiemens germany\nthe university of adelaide adelaide australia",
+    "field": "affiliation at time of publication",
+    "a": [
+      "The University of Adelaide, Adelaide, Australia"
+    ],
+    "b": [
+      "Siemens (Germany)"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "University of Adelaide vs Siemens",
+    "reason_b": "university vs company"
+  },
+  {
+    "key": "affiliation at time of publication\nsiemens germany\nuniversity of adelaide south australia australia",
+    "field": "affiliation at time of publication",
+    "a": [
+      "University of Adelaide, South Australia, Australia"
+    ],
+    "b": [
+      "Siemens (Germany)"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "University of Adelaide vs Siemens",
+    "reason_b": "University of Adelaide vs Siemens"
+  },
+  {
+    "key": "affiliation at time of publication\nstatistics and optimization group university of munster munster germany|university of munster\ntechnische universitat dresden",
+    "field": "affiliation at time of publication",
+    "a": [
+      "Statistics and optimization Group, University of Münster, Münster, Germany",
+      "University of Münster"
+    ],
+    "b": [
+      "Technische Universität Dresden"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Münster vs TU Dresden",
+    "reason_b": "Münster vs TU Dresden"
+  },
+  {
+    "key": "affiliation at time of publication\nthe university of adelaide adelaide australia\nuniversity of exeter",
+    "field": "affiliation at time of publication",
+    "a": [
+      "The University of Adelaide, Adelaide, Australia"
+    ],
+    "b": [
+      "University of Exeter"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Adelaide vs Exeter",
+    "reason_b": "different universities"
+  },
+  {
+    "key": "affiliation at time of publication\nthe university of adelaide adelaide australia\nuniversity of stuttgart",
+    "field": "affiliation at time of publication",
+    "a": [
+      "The University of Adelaide, Adelaide, Australia"
+    ],
+    "b": [
+      "University of Stuttgart"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "Adelaide vs Stuttgart",
+    "reason_b": "different universities"
+  },
+  {
+    "key": "affiliation at time of publication\nuniversity of paderborn\nuniversity of paderborn germany|university of paderborn paderborn germany",
+    "field": "affiliation at time of publication",
+    "a": [
+      "University of Paderborn"
+    ],
+    "b": [
+      "University of Paderborn, Paderborn, Germany",
+      "University of Paderborn, Germany"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Both are the University of Paderborn.",
+    "reason_b": "same University of Paderborn"
+  },
+  {
     "key": "publisher\ninforma uk limited\ntaylor francis",
     "field": "publisher",
     "a": "Taylor & Francis",
@@ -9,6 +598,50 @@
     "judge_b": "same",
     "reason_a": "Informa UK Limited is the legal entity publishing as Taylor & Francis",
     "reason_b": "Informa UK Limited is the legal entity behind Taylor & Francis"
+  },
+  {
+    "key": "publisher\nmdpi\nmultidisciplinary digital publishing institute",
+    "field": "publisher",
+    "a": "MDPI",
+    "b": "Multidisciplinary Digital Publishing Institute",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "MDPI abbreviates Multidisciplinary Digital Publishing Institute",
+    "reason_b": "MDPI expanded"
+  },
+  {
+    "key": "publisher\nspringer berlin heidelberg\nspringer verlag",
+    "field": "publisher",
+    "a": "Springer Berlin Heidelberg",
+    "b": "Springer-Verlag",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Springer Berlin Heidelberg and Springer-Verlag are the same publisher group",
+    "reason_b": "both are Springer imprints"
+  },
+  {
+    "key": "publisher\nspringer berlin heidelberg\nspringer verlag berlin heidelberg",
+    "field": "publisher",
+    "a": "Springer-Verlag Berlin Heidelberg",
+    "b": "Springer Berlin Heidelberg",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Springer-Verlag Berlin Heidelberg is the same imprint as Springer Berlin Heidelberg",
+    "reason_b": "same Springer imprint with Verlag spelled out"
+  },
+  {
+    "key": "publisher\nspringer cham\nspringer verlag",
+    "field": "publisher",
+    "a": "Springer, Cham",
+    "b": "Springer-Verlag",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Springer Cham is an imprint/location of Springer-Verlag, same publisher",
+    "reason_b": "Springer Cham is a Springer location of Springer-Verlag"
   },
   {
     "key": "publisher\nspringer fachmedien wiesbaden\nvs verlag fur sozialwissenschaften",
@@ -33,6 +666,28 @@
     "reason_b": "VS Verlag für Sozialwissenschaften is an imprint of Springer Fachmedien Wiesbaden"
   },
   {
+    "key": "publisher\nspringer international publishing\nspringer nature switzerland",
+    "field": "publisher",
+    "a": "Springer International Publishing",
+    "b": "Springer Nature Switzerland",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Springer International Publishing was renamed Springer Nature Switzerland.",
+    "reason_b": "Springer International Publishing renamed Springer Nature Switzerland"
+  },
+  {
+    "key": "publisher\nspringer international publishing\nspringer nature switzerland ag",
+    "field": "publisher",
+    "a": "Springer Nature Switzerland AG",
+    "b": "Springer International Publishing",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Springer International Publishing was renamed Springer Nature Switzerland AG",
+    "reason_b": "Springer International Publishing was renamed Springer Nature Switzerland AG"
+  },
+  {
     "key": "venue (journal / proceedings / book title)\n2007 ieee congress on evolutionary computation\nieee congress on evolutionary computation cec",
     "field": "venue (journal / proceedings / book title)",
     "a": "2007 IEEE Congress on Evolutionary Computation",
@@ -53,5 +708,690 @@
     "judge_b": "unsure",
     "reason_a": "one value is the 2009 edition, the other has no year",
     "reason_b": "a is the 2009 edition, b names the series without a year"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\n2013 ieee conference on computational inteligence in games cig\nieee conference on computational intelligence and games cig",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "2013 IEEE Conference on Computational Inteligence in Games (CIG)",
+    "b": "IEEE Conference on Computational Intelligence and Games (CIG)",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "same CIG conference, typo and year added",
+    "reason_b": "same CIG conference, typo and year added"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\n2020 ieee congress on evolutionary computation cec\nproceedings of the ieee congress on evolutionary computation cec",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the IEEE Congress on Evolutionary Computation (CEC)",
+    "b": [
+      "2020 IEEE Congress on Evolutionary Computation (CEC)"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a has no year, b is CEC 2020",
+    "reason_b": "a has no year, b is CEC 2020"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\n2020 ieee symposium series on computational intelligence ssci\nproceedings of the ieee symposium series on computational intelligence ssci",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the IEEE Symposium Series on Computational Intelligence (SSCI)",
+    "b": [
+      "2020 IEEE Symposium Series on Computational Intelligence (SSCI)"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a has no year, b is SSCI 2020",
+    "reason_b": "a has no year, b is SSCI 2020"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\n2020 international joint conference on neural networks ijcnn\nproceedings of the international joint conference on neural networks ijcnn",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the International Joint Conference on Neural Networks (IJCNN)",
+    "b": [
+      "2020 International Joint Conference on Neural Networks (IJCNN)"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a has no year, b is IJCNN 2020",
+    "reason_b": "a has no year, b is IJCNN 2020"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\n2021 ieee symposium series on computational intelligence ssci\nieee symposium series on computational intelligence ssci",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "2021 IEEE Symposium Series on Computational Intelligence (SSCI)",
+    "b": "IEEE Symposium Series on Computational Intelligence (SSCI)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a is SSCI 2021, b has no year",
+    "reason_b": "a is SSCI 2021, b has no year"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\n2023 ieee symposium series on computational intelligence ssci\nieee symposium series on computational intelligence ssci",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "2023 IEEE Symposium Series on Computational Intelligence (SSCI)",
+    "b": "IEEE Symposium Series on Computational Intelligence (SSCI)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "One names the 2023 edition, the other gives no year.",
+    "reason_b": "same conference, year prefix only"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nadvances in intelligent systems and computing\nevolve a bridge between probability set oriented numerics and evolutionary computation ii",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "EVOLVE — A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation II",
+    "b": "Advances in Intelligent Systems and Computing",
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "a book vs a series",
+    "reason_b": "book series vs a book in it"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nadvances in intelligent systems and computing\nevolve a bridge between probability set oriented numerics and evolutionary computation iv",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "EVOLVE — A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation IV",
+    "b": "Advances in Intelligent Systems and Computing",
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "a book vs a series",
+    "reason_b": "book series vs a book in it"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\napplications of evolutionary computation\nlecture notes in computer science",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Applications of Evolutionary Computation",
+    "b": "Lecture Notes in Computer Science",
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "A book title versus the series LNCS.",
+    "reason_b": "book vs series"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\napplications of evolutionary computation 27th european conference evoapplications 2024 held as part of evostar 2024 aberystwyth uk april 3 5 2024 proceedings part i\napplications of evolutionary computation|lecture notes in computer science",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Applications of Evolutionary Computation - 27th European Conference, EvoApplications 2024, Held as Part of EvoStar 2024, Aberystwyth, UK, April 3-5, 2024, Proceedings, Part I",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Applications of Evolutionary Computation"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "The book title has no edition, so the volume is unclear.",
+    "reason_b": "list includes Applications of Evolutionary Computation"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\napplications of evolutionary computation 29th european conference evoapplications 2026 held as part of evostar 2026 toulouse france april 8 10 2026 proceedings part ii\napplications of evolutionary computation|lecture notes in computer science",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Applications of Evolutionary Computation - 29th European Conference, EvoApplications 2026, Held as Part of EvoStar 2026, Toulouse, France, April 8-10, 2026, Proceedings, Part II",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Applications of Evolutionary Computation"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "The book title has no edition, so the volume is unclear.",
+    "reason_b": "list includes Applications of Evolutionary Computation volume"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nat automatisierungstechnik\nauto",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "at-Automatisierungstechnik",
+    "b": [
+      "auto"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "auto may be a short title of at-Automatisierungstechnik but not certain",
+    "reason_b": "auto may be an abbreviation of the journal but not certain"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ncompanion proceedings of the conference on genetic and evolutionary computation gecco 2023 companion volume lisbon portugal july 15 19 2023\ngenetic and evolutionary computation conference companion gecco companion",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Companion Proceedings of the Conference on Genetic and Evolutionary Computation, GECCO 2023, Companion Volume, Lisbon, Portugal, July 15-19, 2023",
+    "b": "Genetic and Evolutionary Computation Conference Companion (GECCO Companion)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "GECCO 2023 Companion versus a Companion title with no year.",
+    "reason_b": "same GECCO companion"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ncompanion proceedings of the conference on genetic and evolutionary computation gecco 2023 companion volume lisbon portugal july 15 19 2023\nproceedings of the companion conference on genetic and evolutionary computation",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Companion Proceedings of the Conference on Genetic and Evolutionary Computation, GECCO 2023, Companion Volume, Lisbon, Portugal, July 15-19, 2023",
+    "b": [
+      "Proceedings of the Companion Conference on Genetic and Evolutionary Computation"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Same GECCO Companion proceedings, title reworded.",
+    "reason_b": "same GECCO companion proceedings"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nevol comput\nevolutionary computation",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Evol. Comput.",
+    "b": "Evolutionary Computation",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Evol. Comput. abbreviates Evolutionary Computation.",
+    "reason_b": "abbreviated journal name"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nevolutionary multi criterion optimization 11 th international conference emo 2021 shenzhen china march 28 31 2021 proceedings\nevolutionary multi criterion optimization|lecture notes in computer science",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Evolutionary Multi-Criterion Optimization: 11$^th$ International Conference, EMO 2021, Shenzhen, China, March 28–31, 2021, Proceedings",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Evolutionary Multi-Criterion Optimization"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a is EMO 2021, b has no year",
+    "reason_b": "a is EMO 2021, b has no edition"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nevolutionary multi criterion optimization 13th international conference emo 2025 canberra act australia march 4 7 2025 proceedings part i\nevolutionary multi criterion optimization|lecture notes in computer science",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Evolutionary Multi-Criterion Optimization - 13th International Conference, EMO 2025, Canberra, ACT, Australia, March 4-7, 2025, Proceedings, Part I",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Evolutionary Multi-Criterion Optimization"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "The book title has no edition, so the volume is unclear.",
+    "reason_b": "list includes EMO volume"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nevolutionary multi criterion optimization 7 th international conference emo 2013 sheffield uk proceedings\nevolutionary multi criterion optimization|lecture notes in computer science",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Evolutionary Multi-Criterion Optimization — 7$^th$ International Conference, EMO 2013, Sheffield, UK, Proceedings",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Evolutionary Multi-Criterion Optimization"
+    ],
+    "verdict": null,
+    "judge_a": "same",
+    "judge_b": "unsure",
+    "reason_a": "b lists Evolutionary Multi-Criterion Optimization, the title of a",
+    "reason_b": "b has series and generic EMO title; edition not given"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nfoundations of genetic algorithms\nproceedings of the 16 th acm sigevo conference on foundations of genetic algorithms foga xvi",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 16$^th$ ACM/SIGEVO Conference on Foundations of genetic Algorithms (FOGA XVI)",
+    "b": "Foundations of Genetic Algorithms",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a is FOGA XVI, b is the series name without edition",
+    "reason_b": "a is FOGA XVI, b is the series name without edition"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nfoundations of genetic algorithms\nproceedings of the 17th acm sigevo conference on foundations of genetic algorithms",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 17th ACM/SIGEVO Conference on Foundations of Genetic Algorithms",
+    "b": "Foundations of Genetic Algorithms",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a is the 17th FOGA, b is the series name without edition",
+    "reason_b": "a is the 17th FOGA, b has no edition"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nfoundations of genetic algorithms\nproceedings of the 18th acm sigevo conference on foundations of genetic algorithms foga 2025 leiden the netherlands august 27 29 2025",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 18th ACM/SIGEVO Conference on Foundations of Genetic Algorithms, FOGA 2025, Leiden, The Netherlands, August 27-29, 2025",
+    "b": "Foundations of Genetic Algorithms",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "FOGA 2025 proceedings versus the generic FOGA series title.",
+    "reason_b": "FOGA proceedings written generically"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngecco 22\nproceedings of the genetic and evolutionary computation conference companion",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference Companion",
+    "b": "GECCO ’22",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "GECCO 2022 main vs Companion not determinable from GECCO '22",
+    "reason_b": "GECCO 22 could be main or Companion proceedings"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference companion gecco companion\nproceeding of the fifteenth annual conference companion on genetic and evolutionary computation conference companion",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceeding of the Fifteenth Annual Conference Companion on Genetic and Evolutionary Computation Conference Companion",
+    "b": "Genetic and Evolutionary Computation Conference Companion (GECCO Companion)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "a is the 2013 companion, b is the generic companion name",
+    "reason_b": "same GECCO 2013 Companion proceedings"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference companion gecco companion\nproceedings of the genetic and evolutionary computation conference companion",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference Companion",
+    "b": "Genetic and Evolutionary Computation Conference Companion (GECCO Companion)",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Both are the GECCO Companion proceedings.",
+    "reason_b": "same GECCO Companion"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference companion gecco companion\nproceedings of the genetic and evolutionary computation conference companion gecco 2024 melbourne vic australia july 14 18 2024",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference Companion, GECCO 2024, Melbourne, VIC, Australia, July 14-18, 2024",
+    "b": "Genetic and Evolutionary Computation Conference Companion (GECCO Companion)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "GECCO 2024 Companion versus a Companion title with no year.",
+    "reason_b": "GECCO Companion proceedings with details added"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference companion gecco companion\nproceedings of the genetic and evolutionary computation conference gecco 2025 nh malaga hotel malaga spain july 14 18 2025",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2025, NH Malaga Hotel, Malaga, Spain, July 14-18, 2025",
+    "b": "Genetic and Evolutionary Computation Conference Companion (GECCO Companion)",
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "GECCO main proceedings versus the Companion.",
+    "reason_b": "main proceedings vs Companion"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference gecco\nproceedings of the 13th annual conference on genetic and evolutionary computation",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 13th Annual Conference on Genetic and Evolutionary Computation",
+    "b": "Genetic and Evolutionary Computation Conference (GECCO)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a is the 2011 edition, b is the generic GECCO name",
+    "reason_b": "specific 2011 edition vs generic GECCO series name"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference gecco\nproceedings of the 14th annual conference on genetic and evolutionary computation",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 14th Annual Conference on Genetic and Evolutionary Computation",
+    "b": "Genetic and Evolutionary Computation Conference (GECCO)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a is the 2012 edition, b is the generic GECCO name",
+    "reason_b": "specific 2012 edition vs generic GECCO series name"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference gecco\nproceedings of the genetic and evolutionary computation conference",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference",
+    "b": "Genetic and Evolutionary Computation Conference (GECCO)",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "same GECCO proceedings name, acronym added",
+    "reason_b": "same conference, acronym added"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference gecco\nproceedings of the genetic and evolutionary computation conference gecco 20",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference (GECCO ’20)",
+    "b": "Genetic and Evolutionary Computation Conference (GECCO)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a is GECCO 2020, b has no year",
+    "reason_b": "a is GECCO 2020, b has no year"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference gecco\nproceedings of the genetic and evolutionary computation conference gecco 2025 nh malaga hotel malaga spain july 14 18 2025",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2025, NH Malaga Hotel, Malaga, Spain, July 14-18, 2025",
+    "b": "Genetic and Evolutionary Computation Conference (GECCO)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "GECCO 2025 versus a generic GECCO title with no year.",
+    "reason_b": "same GECCO 2025 conference"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ngenetic and evolutionary computation conference gecco\nproceedings of the genetic and evolutionary computation conference gecco 2026 centro internacional de convenciones cic ande san jose costa rica july 13 17 2026",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2026, Centro Internacional de Convenciones CIC-ANDE, San Jose, Costa Rica, July 13-17, 2026",
+    "b": "Genetic and Evolutionary Computation Conference (GECCO)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "GECCO 2026 versus a generic GECCO title with no year.",
+    "reason_b": "same GECCO 2026 conference"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nhate speech aktivismus und propagandaforschung\nhate speech definitionen auspragungen losungen",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Hate Speech, Aktivismus- und Propagandaforschung",
+    "b": "Hate Speech — Definitionen, Ausprägungen, Lösungen",
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "two different book titles",
+    "reason_b": "different book titles"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nieee congress on evolutionary computation cec\nproceedings of the 2013 ieee congress on evolutionary computation cec",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 2013 IEEE Congress on Evolutionary Computation (CEC)",
+    "b": "IEEE Congress on Evolutionary Computation (CEC)",
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a is the 2013 edition, b is the generic CEC name",
+    "reason_b": "2013 edition vs generic CEC name"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nieee congress on evolutionary computation cec\nproceedings of the ieee congress on evolutionary computation cec",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the IEEE Congress on Evolutionary Computation (CEC)",
+    "b": "IEEE Congress on Evolutionary Computation (CEC)",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "same CEC name, Proceedings of added",
+    "reason_b": "same conference, no year in either"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nieee symposium series on computational intelligence ssci\nproceedings of the ieee symposium series on computational intelligence ssci",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the IEEE Symposium Series on Computational Intelligence (SSCI)",
+    "b": "IEEE Symposium Series on Computational Intelligence (SSCI)",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "same SSCI name, Proceedings of added",
+    "reason_b": "same conference, no year in either"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\ninternational joint conference on neural networks ijcnn\nproceedings of the international joint conference on neural networks ijcnn",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the International Joint Conference on Neural Networks (IJCNN)",
+    "b": "International Joint Conference on Neural Networks (IJCNN)",
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "same IJCNN name, Proceedings of added",
+    "reason_b": "same conference, Proceedings of dropped"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nlearning and intelligent optimization 18th international conference lion 18 ischia island italy june 9 13 2024 revised selected papers\nlearning and intelligent optimization|lecture notes in computer science",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Learning and Intelligent Optimization - 18th International Conference, LION 18, Ischia Island, Italy, June 9-13, 2024, Revised Selected Papers",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Learning and Intelligent Optimization"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "The book title has no edition, so the volume is unclear.",
+    "reason_b": "list includes LION volume series title"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nlearning and intelligent optimization 18th international conference lion 18 ischia island italy june 9 13 2024 revised selected papers\nlecture notes in computer science",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Learning and Intelligent Optimization - 18th International Conference, LION 18, Ischia Island, Italy, June 9-13, 2024, Revised Selected Papers",
+    "b": "Lecture Notes in Computer Science",
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "A book volume versus its book series.",
+    "reason_b": "specific volume vs book series"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nlearning and intelligent optimization 4 th international conference lion 4 venice italy\nlearning and intelligent optimization|lecture notes in computer science",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Learning and Intelligent Optimization, 4$^th$ International Conference, LION 4, Venice, Italy",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Learning and Intelligent Optimization"
+    ],
+    "verdict": null,
+    "judge_a": "same",
+    "judge_b": "unsure",
+    "reason_a": "b lists Learning and Intelligent Optimization, the title of a",
+    "reason_b": "b has a generic LION title and series; edition not given"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nlearning and intelligent optimization|lecture notes in computer science\nproceedings of the 14 th learning and intelligent optimization conference lion 2020",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 14$^th$ Learning and Intelligent Optimization Conference (LION 2020)",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Learning and Intelligent Optimization"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "unsure",
+    "reason_a": "a is LION 2020, b is the series without year",
+    "reason_b": "unclear if LION 2020 proceedings equals the book titled Learning and Intelligent Optimization"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nlecture notes in computer science\nparallel problem solving from nature ppsn xvii",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Parallel Problem Solving from Nature — PPSN XVII",
+    "b": "Lecture Notes in Computer Science",
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "book series vs a book in it",
+    "reason_b": "book series vs a book in it"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nlecture notes in computer science\nparallel problem solving from nature ppsn xviii 18th international conference ppsn 2024 hagenberg austria september 14 18 2024 proceedings part ii",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Parallel Problem Solving from Nature - PPSN XVIII - 18th International Conference, PPSN 2024, Hagenberg, Austria, September 14-18, 2024, Proceedings, Part II",
+    "b": "Lecture Notes in Computer Science",
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "a book vs the book series",
+    "reason_b": "book series versus a volume in it"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nlecture notes in computer science|parallel problem solving from nature ppsn xvi\nproceedings of the 16 th international conference on parallel problem solving from nature ppsn xvi",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 16$^th$ International Conference on Parallel Problem Solving from Nature (PPSN XVI)",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Parallel Problem Solving from Nature – PPSN XVI"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "b contains the PPSN XVI volume title, same as a",
+    "reason_b": "b lists the PPSN XVI volume, same as a"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nlecture notes in computer science|parallel problem solving from nature ppsn xviii\nparallel problem solving from nature ppsn xviii 18th international conference ppsn 2024 hagenberg austria september 14 18 2024 proceedings part ii",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Parallel Problem Solving from Nature - PPSN XVIII - 18th International Conference, PPSN 2024, Hagenberg, Austria, September 14-18, 2024, Proceedings, Part II",
+    "b": [
+      "Lecture Notes in Computer Science",
+      "Parallel Problem Solving from Nature – PPSN XVIII"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "The list contains PPSN XVIII, the same conference as a.",
+    "reason_b": "list contains PPSN XVIII"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nparallel problem solving from nature ppsn xi\nproceedings of the 11th international conference on parallel problem solving from nature part i",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 11th International Conference on Parallel Problem Solving from Nature: Part I",
+    "b": [
+      "Parallel Problem Solving from Nature, PPSN XI"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "PPSN XI is the 11th PPSN conference",
+    "reason_b": "PPSN XI is the 11th PPSN conference"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nparallel problem solving from nature ppsn xi\nspringer ebooks",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Parallel Problem Solving from Nature, PPSN XI",
+    "b": "Springer eBooks",
+    "verdict": null,
+    "judge_a": "different",
+    "judge_b": "unsure",
+    "reason_a": "a specific proceedings vs a generic Springer platform name",
+    "reason_b": "Springer eBooks is a generic container, not clearly this volume"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceeding of the fifteenth annual conference companion on genetic and evolutionary computation conference companion\nproceedings of the 15th annual conference companion on genetic and evolutionary computation",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceeding of the Fifteenth Annual Conference Companion on Genetic and Evolutionary Computation Conference Companion",
+    "b": [
+      "Proceedings of the 15th annual conference companion on Genetic and evolutionary computation"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "same 2013 GECCO companion proceedings, fifteenth = 15th",
+    "reason_b": "same GECCO 2013 companion proceedings, wording differs"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceedings of the 11th international conference on parallel problem solving from nature part i\nspringer ebooks",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 11th International Conference on Parallel Problem Solving from Nature: Part I",
+    "b": "Springer eBooks",
+    "verdict": null,
+    "judge_a": "different",
+    "judge_b": "unsure",
+    "reason_a": "a specific proceedings vs a generic Springer platform name",
+    "reason_b": "Springer eBooks is a generic container, not clearly this volume"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceedings of the 16 th acm sigevo conference on foundations of genetic algorithms foga xvi\nproceedings of the 16th acm sigevo conference on foundations of genetic algorithms",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 16$^th$ ACM/SIGEVO Conference on Foundations of genetic Algorithms (FOGA XVI)",
+    "b": [
+      "Proceedings of the 16th ACM/SIGEVO Conference on Foundations of Genetic Algorithms"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "same 16th FOGA proceedings",
+    "reason_b": "both 16th FOGA proceedings"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceedings of the 18th acm sigevo conference on foundations of genetic algorithms\nproceedings of the 18th acm sigevo conference on foundations of genetic algorithms foga 2025 leiden the netherlands august 27 29 2025",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the 18th ACM/SIGEVO Conference on Foundations of Genetic Algorithms, FOGA 2025, Leiden, The Netherlands, August 27-29, 2025",
+    "b": [
+      "Proceedings of the 18th ACM/SIGEVO Conference on Foundations of Genetic Algorithms"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "Same 18th FOGA proceedings, with or without the location and dates.",
+    "reason_b": "same FOGA 2025 proceedings"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceedings of the 2020 genetic and evolutionary computation conference\nproceedings of the genetic and evolutionary computation conference gecco 20",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference (GECCO ’20)",
+    "b": [
+      "Proceedings of the 2020 Genetic and Evolutionary Computation Conference"
+    ],
+    "verdict": true,
+    "judge_a": "same",
+    "judge_b": "same",
+    "reason_a": "both are GECCO 2020 proceedings",
+    "reason_b": "both GECCO 2020 proceedings"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceedings of the genetic and evolutionary computation conference\nproceedings of the genetic and evolutionary computation conference gecco 2025 nh malaga hotel malaga spain july 14 18 2025",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2025, NH Malaga Hotel, Malaga, Spain, July 14-18, 2025",
+    "b": [
+      "Proceedings of the Genetic and Evolutionary Computation Conference"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "GECCO 2025 versus a title with no year.",
+    "reason_b": "same GECCO proceedings"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceedings of the genetic and evolutionary computation conference\nproceedings of the genetic and evolutionary computation conference gecco 2026 centro internacional de convenciones cic ande san jose costa rica july 13 17 2026",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2026, Centro Internacional de Convenciones CIC-ANDE, San Jose, Costa Rica, July 13-17, 2026",
+    "b": [
+      "Proceedings of the Genetic and Evolutionary Computation Conference"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "GECCO 2026 versus a title with no year.",
+    "reason_b": "same GECCO proceedings"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceedings of the genetic and evolutionary computation conference companion\nproceedings of the genetic and evolutionary computation conference companion gecco 2024 melbourne vic australia july 14 18 2024",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference Companion, GECCO 2024, Melbourne, VIC, Australia, July 14-18, 2024",
+    "b": [
+      "Proceedings of the Genetic and Evolutionary Computation Conference Companion"
+    ],
+    "verdict": null,
+    "judge_a": "unsure",
+    "judge_b": "same",
+    "reason_a": "GECCO 2024 Companion versus a Companion title with no year.",
+    "reason_b": "same GECCO Companion proceedings"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceedings of the genetic and evolutionary computation conference companion\nproceedings of the genetic and evolutionary computation conference gecco 2025 nh malaga hotel malaga spain july 14 18 2025",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Genetic and Evolutionary Computation Conference, GECCO 2025, NH Malaga Hotel, Malaga, Spain, July 14-18, 2025",
+    "b": [
+      "Proceedings of the Genetic and Evolutionary Computation Conference Companion"
+    ],
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "GECCO main proceedings versus the Companion.",
+    "reason_b": "main proceedings vs Companion"
+  },
+  {
+    "key": "venue (journal / proceedings / book title)\nproceedings of the neural information processing systems track on datasets and benchmarks 1 neurips datasets and benchmarks 2021\nzenodo cern european organization for nuclear research",
+    "field": "venue (journal / proceedings / book title)",
+    "a": "Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks 1 (NeurIPS Datasets and Benchmarks 2021)",
+    "b": "Zenodo (CERN European Organization for Nuclear Research)",
+    "verdict": false,
+    "judge_a": "different",
+    "judge_b": "different",
+    "reason_a": "NeurIPS proceedings vs Zenodo repository",
+    "reason_b": "NeurIPS proceedings vs Zenodo"
   }
 ]

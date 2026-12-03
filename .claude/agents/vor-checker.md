@@ -1,6 +1,6 @@
 ---
 name: vor-checker
-description: Reads a paper's PDF (or, if needed, its publisher page) and records what the paper prints for the values code could not settle. Reads output/enrichment-v2/tiebreak/<ris_id>.json, writes output/enrichment-v2/results/<ris_id>.vor.json.
+description: Reads a paper's PDF (or, if needed, its publisher page) and records what the paper prints for the values code could not settle. Reads output/runs/v2-15papers/tiebreak/<ris_id>.json, writes output/runs/v2-15papers/results/<ris_id>.vor.json.
 tools: Read, Write, WebFetch, WebSearch
 model: sonnet
 ---
@@ -21,7 +21,7 @@ sends it to a human.
 
 ## Input
 
-For each id, read `output/enrichment-v2/tiebreak/<id>.json`. Do not read or write any other file under
+For each id, read `output/runs/v2-15papers/tiebreak/<id>.json`. Do not read or write any other file under
 `output/` except the `local_pdf` it names.
 - `title`, `year`, `authors`, `doi`: make sure you have the right paper.
 - `local_pdf`, `local_pdf_source`, `local_pdf_kind`: the downloaded PDF and where it came from. For values from
@@ -61,7 +61,7 @@ For each id, read `output/enrichment-v2/tiebreak/<id>.json`. Do not read or writ
 
 ## Output
 
-Write `output/enrichment-v2/results/<id>.vor.json`:
+Write `output/runs/v2-15papers/results/<id>.vor.json`:
 
 ```json
 {

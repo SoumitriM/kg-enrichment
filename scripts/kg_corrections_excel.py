@@ -1,10 +1,10 @@
 """Write the KG review sheets: one row per KG value the workflow changed, with before, after and sources.
 
-  (default)  wrong KG values with a correction  -> kg-corrections-v2.xlsx, reviewer files in output/kg-review/
-  --fills    missing KG values that were filled -> kg-fills-v2.xlsx,       reviewer files in output/kg-review-fills/
+  (default)  wrong KG values with a correction  -> reports/kg-corrections-v2.xlsx, reviewer files in output/review/corrections/
+  --fills    missing KG values (filled, rightly empty or not found) -> reports/kg-fills-v2.xlsx, reviewer files in output/review/fills/
 
-Reads output/enrichment-v2/kg_comparison.json (written by build_excel.py --final), final_metadata.json (DOI, PDF) and
-output/raw_records.json (titles, author names). Writes the kg-correction-reviewer agent's input per paper
+Reads output/runs/v2-15papers/kg_comparison.json (written by build_excel.py --final), final_metadata.json (DOI, PDF) and
+output/ris/raw_records.json (titles, author names). Writes the kg-correction-reviewer agent's input per paper
 (<dir>/<id>.input.json) and fills Verdict / Reviewer note from its <dir>/<id>.review.json where present.
 Run: uv run --group reports python scripts/kg_corrections_excel.py [--fills]
 """
@@ -20,32 +20,40 @@ from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 
 sys.path.insert(0, str(Path(__file__).parent))
-from kg_report import FILLED, WRONG, category  # noqa: E402  the same categories as the KG report
+from kg_report import EMPTY_OK, FILLED, MISSING_REVIEW, NOWHERE, UNCHECKED, WRONG, category  # noqa: E402  as the KG report
 
 REPO = Path(__file__).resolve().parents[1]
-RUN = REPO / "output/enrichment-v2"
-HEADERS = ["RIS id", "Paper", "Field", "Author", "KG value (before)", "Value (after)", "Sources", "Verdict",
-           "Reviewer note"]
-WIDTHS = [9, 40, 22, 22, 45, 55, 28, 9, 50]
+RUN = REPO / "output/runs/v2-15papers"
+HEADERS = ["RIS id", "Paper", "Field", "Author", "KG value (before)", "Disagreeing values (source: value)",
+           "Value (after)", "Result", "Sources", "Verdict", "Reviewer note"]
+WIDTHS = [9, 40, 22, 22, 45, 45, 55, 30, 28, 9, 50]
+# --fills also lists the missing KG values that stay empty, with why; only changed values go to the reviewer
+RESULT = {WRONG: "corrected", FILLED: "filled", EMPTY_OK: "stays empty: the paper prints none",
+          NOWHERE: "stays empty: not found in any source", MISSING_REVIEW: "stays empty: needs review",
+          UNCHECKED: "stays empty: not checked"}
+VERDICT_COL = HEADERS.index("Verdict")
 
 
 def main(argv: list[str]) -> int:
     fills = "--fills" in argv
-    cat, out, rdir, title = (FILLED, REPO / "kg-fills-v2.xlsx", REPO / "output/kg-review-fills", "KG fills") if fills \
-        else (WRONG, REPO / "kg-corrections-v2.xlsx", REPO / "output/kg-review", "KG corrections")
+    cats, out, rdir, title = ({FILLED, EMPTY_OK, NOWHERE, MISSING_REVIEW, UNCHECKED}, REPO / "reports/kg-fills-v2.xlsx", REPO / "output/review/fills", "KG fills") if fills \
+        else ({WRONG}, REPO / "reports/kg-corrections-v2.xlsx", REPO / "output/review/corrections", "KG corrections")
     values = json.loads((RUN / "kg_comparison.json").read_text(encoding="utf-8"))
-    raw = {str(r["_id"]): r for r in json.loads((REPO / "output/raw_records.json").read_text(encoding="utf-8"))}
+    raw = {str(r["_id"]): r for r in json.loads((REPO / "output/ris/raw_records.json").read_text(encoding="utf-8"))}
     final = {p["ris_id"]: p for p in json.loads((RUN / "final_metadata.json").read_text(encoding="utf-8"))}
     rdir.mkdir(parents=True, exist_ok=True)
-    review = {k: r for f in rdir.glob("*.review.json")
+    edir = REPO / "output/review/empty"  # --fills: the reviewer also checks why a value stays empty
+    review = {k: r for d in (rdir, edir) for f in d.glob("*.review.json")
               for k, r in json.loads(f.read_text(encoding="utf-8")).get("rows", {}).items()}
     wb = Workbook()
     ws = wb.active
     ws.title = title
     ws.append(HEADERS)
     inputs: dict[str, dict] = {}
+    empty: dict[str, dict] = {}
     for v in values:
-        if category(v) != cat:
+        cat = category(v)
+        if cat not in cats:
             continue
         rid, rec = v["ris_id"], raw.get(v["ris_id"], {})
         authors = rec.get("author") or []
@@ -57,14 +65,27 @@ def main(argv: list[str]) -> int:
         sources = v["sources"].strip("[]").replace("paper pdf", "paper (PDF)") or ("ris" if v["outcome"] == "Accepted" else "")
         row_id = f"{rid}|{v['key']}|{pos or ''}"
         r = review.get(row_id, {})
-        ws.append([rid, rec.get("title"), v["key"], f"{pos}. {name}" if name else None, before, after, sources,
-                   r.get("verdict"), r.get("note")])
+        others = "\n".join(v.get("others") or []) or None  # empty: no source disagreed
+        result = "stays empty: no source has a DOI (D27)" if cat == EMPTY_OK and v["key"] == "DOI" else RESULT[cat]
+        ws.append([rid, rec.get("title"), v["key"], f"{pos}. {name}" if name else None, before, others, after, result,
+                   sources if cat in (WRONG, FILLED) else None, r.get("verdict"), r.get("note")])
         p, pdf = final.get(rid, {}), final.get(rid, {}).get("pdf")
+        if cat not in (WRONG, FILLED):  # nothing changes in the KG: the reviewer checks the reason it stays empty
+            empty.setdefault(rid, {"ris_id": rid, "title": rec.get("title"),
+                                   "doi": (p.get("landing_url") or "").replace("https://doi.org/", "") or None,
+                                   "local_pdf": str((REPO / pdf).resolve()) if pdf else None, "rows": []})["rows"].append(
+                {"row_id": row_id, "field": v["key"], "author_position": pos, "author_name": name,
+                 "kg_before": "", "after": "", "claim": result})
+            continue
         inputs.setdefault(rid, {"ris_id": rid, "title": rec.get("title"),
                                 "doi": (p.get("landing_url") or "").replace("https://doi.org/", "") or None,
                                 "local_pdf": str((REPO / pdf).resolve()) if pdf else None, "rows": []})["rows"].append(
             {"row_id": row_id, "field": v["key"], "author_position": pos, "author_name": name,
              "kg_before": before, "after": after, "sources": sources})
+    if empty:
+        edir.mkdir(parents=True, exist_ok=True)
+    for rid, inp in empty.items():
+        (edir / f"{rid}.input.json").write_text(json.dumps(inp, ensure_ascii=False, indent=1), encoding="utf-8")
     for rid, inp in inputs.items():
         (rdir / f"{rid}.input.json").write_text(json.dumps(inp, ensure_ascii=False, indent=1), encoding="utf-8")
     for i, w in enumerate(WIDTHS, start=1):
@@ -74,14 +95,14 @@ def main(argv: list[str]) -> int:
     for row in ws.iter_rows(min_row=2):
         for cell in row:
             cell.alignment = Alignment(wrap_text=True, vertical="top")
-        verdict = row[7]
+        verdict = row[VERDICT_COL]
         if verdict.value in ("yes", "no"):
             verdict.fill = PatternFill("solid", fgColor="C6EFCE" if verdict.value == "yes" else "FFC7CE")
     ws.freeze_panes = "A2"
     ws.auto_filter.ref = ws.dimensions
     wb.save(out)
     n = ws.max_row - 1
-    print(f"wrote {out.name}: {n} values, {sum(1 for r in ws.iter_rows(min_row=2, values_only=True) if r[7])} reviewed; "
+    print(f"wrote {out.name}: {n} values, {sum(1 for r in ws.iter_rows(min_row=2, values_only=True) if r[VERDICT_COL])} reviewed; "
           f"reviewer inputs for {len(inputs)} papers in {rdir.relative_to(REPO)}/")
     return 0
 

@@ -1,14 +1,17 @@
 """ris-fill: fill and check RIS metadata against the databases and the paper itself.
 
-Everything goes to --out-dir (default output/enrichment-v2):
+Everything goes to --out-dir (default output/runs/v2-15papers):
   apis         Crossref / OpenAlex / ORCID for each paper's gaps            -> work/<id>.json
   fetch-pdfs   the publisher's PDF (UPB VPN) or a free copy OpenAlex knows   -> review_pdfs/<id>.pdf (+ .json: source)
   prepare      code checks the values against the PDF, writes agent tasks   -> tiebreak/<id>.json
   (agent)      vor-checker reads the PDF for what is left                    -> results/<id>.vor.json
-  finalize     decides every value (2 sources, none disagreeing)            -> final_metadata.json
-               (+ output/equivalence/pending.json: name pairs code could not settle)
+  finalize     decides every value (D44); name pairs code can't settle stay apart -> final_metadata.json
+               (+ unsettled_pairs.json)
+  (scripts/build_excel.py --final compares with the KG and writes output/equivalence/pending.json: the sources'
+   unsettled pairs plus the KG value vs the workflow value)
   (agents)     two equivalence-judge agents judge those pairs              -> output/equivalence/judge-a|b.json
   judge-merge  keeps the verdicts both judges give, if they pass calibration -> output/equivalence/verdicts.json
+               (then finalize and build_excel.py again)
 """
 
 from __future__ import annotations
@@ -20,14 +23,14 @@ from pathlib import Path
 from .apis import build_work
 from .http import ApiClient
 
-RESULTS = "output/enrichment-v2"
+RESULTS = "output/runs/v2-15papers"
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p = argparse.ArgumentParser(prog="ris-fill", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--out-dir", default=RESULTS, help="where every step reads and writes")
-    p.add_argument("--report", default="output/missing_metadata.json", help="ris-gaps report")
-    p.add_argument("--raw", default="output/raw_records.json", help="raw RIS records")
+    p.add_argument("--report", default="output/ris/missing_metadata.json", help="ris-gaps report")
+    p.add_argument("--raw", default="output/ris/raw_records.json", help="raw RIS records")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     a = sub.add_parser("apis", help="free databases, write work files")

@@ -9,7 +9,7 @@ node_modules/
 # API response caches (re-created on demand)
 output/**/cache/
 # Publisher PDFs downloaded for human review: copyrighted, keep local only
-output/enrichment/review_pdfs/
+output/runs/v1-15papers/review_pdfs/
 output/**/review_pdfs/*.pdf
 # Raw full-page screenshots; the *_crop.png files used by the deck are committed
 scripts/deck/shots/ris.png
@@ -20,3 +20,7 @@ scripts/deck/shots/orcid.png
 # Publisher PDFs next to the Excel (licensed, never committed)
 paper-pdfs/
 paper-pdfs-v2/
+
+# Local secrets (OpenAlex key)
+.env
+output/**/openalex_pdfs/*.pdf

@@ -1,6 +1,6 @@
 ---
 name: kg-correction-reviewer
-description: Independently re-checks KG values the workflow corrected or filled (kg-corrections-v2.xlsx, kg-fills-v2.xlsx) against the paper's PDF and the live Crossref, OpenAlex and RIS APIs; says yes/no per row. Reads <dir>/<ris_id>.input.json, writes <dir>/<ris_id>.review.json (dir: output/kg-review or output/kg-review-fills, given in the prompt).
+description: Independently re-checks KG values the workflow corrected or filled (kg-corrections-v2.xlsx, kg-fills-v2.xlsx), and why a missing KG value stays empty, against the paper's PDF and the live Crossref, OpenAlex and RIS APIs; says yes/no per row. Reads <dir>/<ris_id>.input.json, writes <dir>/<ris_id>.review.json (dir: output/review/corrections, output/review/fills or output/review/empty, given in the prompt).
 tools: Read, Write, Bash
 model: sonnet
 ---
@@ -11,7 +11,7 @@ Don't trust the workflow: look at each source yourself.
 
 ## Input
 
-For each RIS id you are given, read `<dir>/<id>.input.json` (the prompt names `<dir>`; default `output/kg-review`): `title`, `doi`, `local_pdf` (may be null) and
+For each RIS id you are given, read `<dir>/<id>.input.json` (the prompt names `<dir>`; default `output/review/corrections`): `title`, `doi`, `local_pdf` (may be null) and
 `rows`. Each row has `row_id`, `field`, `author_position` / `author_name` (author fields), `kg_before`, `after`
 (the corrected value) and `sources` (comma-separated: `paper (PDF)`, `crossref`, `openalex`, `orcid`,
 `ris`, `ISSN check digit`). Read no other file under `output/` except the `local_pdf` named there.
@@ -44,6 +44,22 @@ For each RIS id you are given, read `<dir>/<id>.input.json` (the prompt names `<
 - **`no`**: at least one listed source doesn't give it, gives something else, or you couldn't reach it (say which).
 - In `note`, add one short sentence when useful, always for `no`, and also when the `kg_before` value looks
   **not actually wrong** (e.g. the same publisher written differently): say so, but that doesn't change the verdict.
+
+## Rows where the value stays empty (`claim`, dir `output/review/empty`)
+
+These rows have no `after` and no `sources`, only a `claim` why the KG value stays empty. Check the claim:
+
+- **"stays empty: the paper prints none"**: read `local_pdf` (pages "1-2"; for keywords and abstract, page 1 is
+  where they would be). `yes` if the paper really prints no such value for this paper (e.g. no "Keywords" /
+  "Index Terms" line, no abstract, no volume number of the paper's own book or series). `no` if it prints one: quote it.
+- **"stays empty: not found in any source"**: look in Crossref, OpenAlex, the RIS export and, if `local_pdf` is not
+  null, the PDF. `yes` if none gives a value. Keywords count only as the authors' own keywords (not OpenAlex
+  topics, concepts or IEEE / INSPEC terms); an ORCID only from Crossref / OpenAlex for that author or the person's
+  ORCID record listing this paper. `no` if a source has it: quote it and name the source.
+- **"stays empty: no source has a DOI (D27)"**: search Crossref and OpenAlex by title (no `doi` is given).
+  `yes` if neither has this paper with a DOI.
+
+In `checked`, give per source you looked at what it says, e.g. `"crossref": "no keywords field"`.
 
 ## Output
 
