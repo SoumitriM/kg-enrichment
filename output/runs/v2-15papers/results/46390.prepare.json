@@ -55,9 +55,19 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34",
           "evidence": "ISBN = ['9783642371394', '9783642371400'], isbn-type = [{'value': '9783642371394', 'type': 'print'}, {'value': '9783642371400', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-642-37139-4",
+            "978-3-642-37140-0"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34",
+          "evidence": "printIsbn = 978-3-642-37139-4, electronicIsbn = 978-3-642-37140-0"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "publisher place": {
       "gap": {
@@ -154,7 +164,13 @@
             "Technische Universität, Dortmund"
           ],
           "source_url": "https://api.openalex.org/works/W1137530",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -176,7 +192,13 @@
             "Technische Universität, Dortmund"
           ],
           "source_url": "https://api.openalex.org/works/W1137530",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -198,7 +220,13 @@
             "Jadavpur university"
           ],
           "source_url": "https://api.openalex.org/works/W1137530",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/02af4h012",
+              "name": "Jadavpur University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -246,7 +274,17 @@
             "CINVESTAV—IPN"
           ],
           "source_url": "https://api.openalex.org/works/W1137530",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/059sp8j34",
+              "name": "Instituto Politécnico Nacional"
+            },
+            {
+              "ror": "https://ror.org/009eqmr18",
+              "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -259,8 +297,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "multiobjective optimization",
+            "evolutionary multiobjective algorithm",
+            "evenly spaced Pareto front approximation",
+            "averaged Hausdorff measure",
+            "triangulation"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_34.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "author1:orcid": {
       "gap": {
@@ -300,6 +352,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -314,6 +367,12 @@
           "source": "openalex",
           "value": "Evenly Spaced Pareto Front Approximations for Tricriteria Problems Based on Triangulation",
           "source_url": "https://api.openalex.org/works/W1137530"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Evenly Spaced Pareto Front Approximations for Tricriteria Problems Based on Triangulation",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34"
         },
         {
           "family": "vor",
@@ -331,6 +390,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -345,6 +405,12 @@
           "source": "openalex",
           "value": 2013,
           "source_url": "https://api.openalex.org/works/W1137530"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2013",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34"
         },
         {
           "family": "vor",
@@ -423,6 +489,15 @@
       "families": [],
       "support": [],
       "alternatives": [
+        {
+          "value": "Evolutionary Multi-Criterion Optimization",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-642-37140-0_34"
+          ]
+        },
         {
           "value": [
             "Lecture Notes in Computer Science",
@@ -521,6 +596,7 @@
       "value": "Springer",
       "families": [
         "crossref",
+        "springer",
         "vor"
       ],
       "support": [
@@ -529,6 +605,12 @@
           "source": "crossref",
           "value": "Springer Berlin Heidelberg",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34"
         },
         {
           "family": "vor",
@@ -562,9 +644,16 @@
       "status": "verified_with_vor",
       "value": "In some technical applications like multiobjective online control an evenly spaced approximation of the Pareto front is desired. Since standard evolutionary multiobjective optimization (EMO) algorithms have not been designed for that kind of approximation we propose an archive-based plug-in method that builds an evenly spaced approximation using averaged Hausdorff measure between archive and reference front. In case of three objectives this reference font is constructed from a triangulated approximation of the Pareto front from a previous experiment. The plug-in can be deployed in online or offline mode for any kind of EMO algorithm.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "In some technical applications like multiobjective online control an evenly spaced approximation of the Pareto front is desired. Since standard evolutionary multiobjective optimization (EMO) algorithms have not been designed for that kind of approximation we propose an archive-based plug-in method that builds an evenly spaced approximation using averaged Hausdorff measure between archive and reference front. In case of three objectives this reference font is constructed from a triangulated approximation of the Pareto front from a previous experiment. The plug-in can be deployed in online or offline mode for any kind of EMO algorithm.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

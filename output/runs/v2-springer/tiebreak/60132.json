@@ -1,0 +1,159 @@
+{
+  "ris_id": "60132",
+  "title": "Learned Features vs. Classical ELA on Affine BBOB Functions",
+  "year": "2024",
+  "authors": [
+    "Seiler, Moritz",
+    "Skvorc, Urban",
+    "Cenikj, Gjorgjina",
+    "Doerr, Carola",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-031-70068-2_9",
+  "landing_url": "https://doi.org/10.1007/978-3-031-70068-2_9",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-springer/review_pdfs/60132.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-031-70068-2_9.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nLearned Features vs. Classical ELA\non Aﬃne BBOB Functions\nMoritz Seiler1(B)\n, Urban ˇSkvorc1\n, Gjorgjina Cenikj2\n, Carola Doerr3\n,\nand Heike Trautmann1,4\n1 Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany\n{moritz.seiler,urban.skvorc,heike.trautmann}@uni-paderborn.de\n2 Computer Systems Department, Joˇzef Stefan Institute, Ljubljana, Slovenia\ngjorgjina.cenikj@ijs.si\n3 Sorbonne Université, CNRS, LIP6, Paris, France\ncarola.doerr@lip6.fr\n4 DMB Group, University of Twente, Enschede, Netherlands\nAbstract. Automated algorithm selection has proven to be eﬀective to\nimprove optimization performance by using machine learning to select\nthe best-performing algorithm for the particular problem being solved.\nHowever, doing so requires the ability to describe the landscape of opti-\nmization problems using numerical features, which is a diﬃcult task. In\nthis work, we analyze the synergies and complementarity of recently pro-\nposed feature sets TransOpt and Deep ELA, which are based on deep-\nlearning, and compare them to the commonly used classical ELA fea-\ntures. We analyze the correlation between the feature sets as well as how\nwell one set can predict the other. We show that while the feature sets\ncontain some shared information, each also contains important unique\ninformation. Further, we compare and benchmark the diﬀerent feature\nsets for the task of automated algorithm selection on the recently pro-\nposed aﬃne black-box optimization problems. We ﬁnd that while classi-\ncal ELA is the best-performing feature set by itself, using selected fea-\ntures from a combination of all three feature sets provides superior per-\nformance, and all three sets individually substantially outperform the\nsingle best solver.\nKeywords: Black-box Optimization · Exploratory Landscape\nAnalysis · Automated Algorithm Selection · Deep Learning\n1\nIntroduction\nIt is well known that an optimization algorithm’s performance depends heav-\nily on the speciﬁc problem to be solved. Therefore, choosing the most suitable\nalgorithm for a given problem is crucial to achieve good optimization results.\nAutomating this task, known as Automated Algorithm Selection (AAS [28]), has\nlong been of interest to the research community. A prerequisite of the AAS task\nis the representation of optimization problems in terms of numerical features\nc\n⃝The Author(s), under exclusive license to Springer Nature Switzerland AG 2024\nM. Aﬀenzeller et al. (Eds.): PPSN 2024, LNCS 15149, pp. 137–153, 2024.\nhttps://doi.org/10.1007/978-3-031-70068-2_9\n\n--- page 2 ---\n138\nM. Seiler et al.\nwhich can be used as input to various machine learning (ML) models to predict\nthe algorithms’ performances. In recent years, the development of Exploratory\nLandscape Analysis (ELA [22]), a method of transforming samples of an opti-\nmization problem into informative landscape feature, has shown promising results\nfor these tasks [1,18]. However, ELA has shown certain ﬂaws, such as a large\ncorrelation between the individual features, costly computation times, a lack of\nrobustness and expressiveness of some of the features [27], as well as a lack of gen-\neralizability to problem sets outside of the widely used Black Box Optimization\nBenchmark (BBOB [14]) [19,26,35].\nRecently, novel problem sets were proposed on which these features can be\nfurther evaluated, e.g. for the AAS task [11,24,33,36], as well as innovative\nmethods for computing landscape features supposed to solve the inherent draw-\nbacks of classical ELA features [6,29,31]. In this paper, we focus on two recently\nproposed approaches that utilize deep learning to learn landscape features auto-\nmatically. These two approaches are TransOpt [6] and Deep Exploratory Land-\nscape Analysis (Deep ELA [29]) which we compare with each other and also\nwith classical ELA on a recently proposed set of Aﬃne BBOB problems [37],\nwhich consists of linear combinations of the 24 widely used single objective opti-\nmization problems from the BBOB suite. Thereby, we compare classical ELA\nfeatures and learned features on novel optimization problems that classical ELA\nwas not speciﬁcally designed for. We split this analysis into two parts:\nFirst, we compare the features themselves, by analyzing their correlation and by\nusing ML to determine if one set of features is predicative of the other. The\ngoal is to understand the complementarity of these features, and the amount\nof new information that is captured by them.\nSecond, we examine how these features can be used for AAS, and speciﬁcally\nwhether combining all of these feature sets and conducting feature selection\noutperforms only using a single set.\n2\nBackground\nIn the following, we brieﬂy describe the diﬀerences between the three considered\nfeature sets and provide an improvement to Deep-ELA which is the overall fourth\nconsidered feature set. In general, we consider two types of feature sets, classical\n(human-designed) (see Sect. 2.1) and learned feature sets (see Sect. 2.2).\n2.1\nClassical Exploratory Landscape Analysis\nFor Automated Algorithm Selection (AAS), it is essential to have a method\nfor characterizing the optimization problem’s landscape quantitatively, which\nmachine learners can leverage. In current research, the extraction of ELA fea-\ntures is typically used. Pioneered by Mersmann et al. [22], ELA enables the\nautomated extraction of low-level ELA features that directly relate to the high-\nlevel characteristics of a problem, like its (multi-)modality or its landscape’s\n",
+  "tasks": [
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Cham",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Seiler, Moritz",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
+            "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Cenikj, Gjorgjina",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Computer Systems Department, Jožef Stefan Institute, Ljubljana, Slovenia",
+            "IJS - Jozef Stefan Institute [Ljubljana] (Jamova cesta 39, 1000 Ljubljana Slovenia - Slovenia)"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Doerr, Carola",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Sorbonne Université, CNRS, LIP6, Paris, France",
+            "RO - Recherche Opérationnelle (France)"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "DMB Group, University of Twente, Enschede, Netherlands",
+            "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
+            "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)",
+            "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Netherlands)"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Parallel Problem Solving from Nature - PPSN XVIII - 18th International Conference, PPSN 2024, Hagenberg, Austria, September 14-18, 2024, Proceedings, Part II",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": "Parallel Problem Solving from Nature – PPSN XVIII",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-031-70068-2_9"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "ris_id": "46322",
+  "title": "Towards Decision Support in Dynamic Bi-Objective Vehicle Routing",
+  "year": "2020",
+  "authors": [
+    "Bossek, Jakob",
+    "Grimme, Christian",
+    "Rudolph, Günter",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1109/cec48606.2020.9185778",
+  "landing_url": "https://doi.org/10.1109/cec48606.2020.9185778",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46322.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9185778",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nTowards Decision Support in Dynamic Bi-Objective\nVehicle Routing\nJakob Bossek∗, Christian Grimme†, Günter Rudolph ‡ and Heike Trautmann†\n∗School of Computer Science, The University of Adelaide, Australia\n†Dept. of Information Systems, University of Münster, Germany\n‡Dept. of Computer Science, TU Dortmund University, Germany\nAbstract—We consider a dynamic bi-objective vehicle routing\nproblem, where a subset of customers ask for service over\ntime. Therein, the distance traveled by a single vehicle and\nthe number of unserved dynamic requests is minimized by\na dynamic evolutionary multi-objective algorithm (DEMOA),\nwhich operates on discrete time windows (eras). A decision\nis made at each era by a decision-maker, thus any decision\ndepends on irreversible decisions made in foregoing eras. To\nunderstand effects of sequences of decision-making and interac-\ntions/dependencies between decisions made, we conduct a series\nof experiments. More precisely, we ﬁx a set of decision-maker\npreferences D and the number of eras nt and analyze all |D|nt\ncombinations of decision-maker options. We ﬁnd that for random\nuniform instances (a) the ﬁnal selected solutions mainly depend\non the ﬁnal decision and not on the decision history, (b) solutions\nare quite robust with respect to the number of unvisited dynamic\ncustomers, and (c) solutions of the dynamic approach can even\ndominate solutions obtained by a clairvoyant EMOA. In contrast,\nfor instances with clustered customers, we observe a strong\ndependency on decision-making history as well as more variance\nin solution diversity.\nIndex Terms—Transportation, vehicle routing, decision mak-\ning, multi-objective optimization, combinatorial optimization,\norienteering, dynamic optimization\nI. INTRODUCTION\nIn industry, especially logistics [17] and 24/7 production\n[26], many decisions must be made under uncertain knowl-\nedge about future events. Production planning problems may\ninclude tasks appearing over time, which is often expressed\nvia release dates [30], while logistic problems like the trav-\neling salesperson problem (TSP) may be augmented with\ndynamically changing trafﬁc [11] or – more abstract – with\ndynamically changing distance matrices [33].\nHere, we consider the scenario that repeated decision re-\nquests are not independent from the previous ones; rather, ev-\nery decision reduces the number of possible actions/decisions\nin future affecting the quality of the best possible solution that\ncan be achieved. If optimization methods are used to support\nthe decision process, an optimizer could iterate for short\ntime intervals (eras). After each era, a human decision maker\n(DM) may decide whether the proposed solution is executed\nor not. This situation is studied in the ﬁeld of interactive\noptimization [23] (headword: human-in-the-loop).\nIn analyzing the quality of optimization algorithms it is\nquite common to replace the human DM by a software agent\n(automatic decision maker) [2] to speed up experiments or\nto make it amenable to a theoretical analysis. The software\nagent may obey some simple guidelines or even a complex\nset of user-supplied preferences to arrive at a decision. The\nsituation becomes even more complex in case of multiple\nobjectives [10]; if the multi-objective optimizer uses the a-\nposteriori approach, the (automatic) DM must additionally\ndecide, which non-dominated solution should be picked from\nthe Pareto-front.\nHere, we also take the approach of replacing the human by\nan automatic decision maker in case of a dynamic bi-objective\nvehicle routing problem, where the goal is to minimize both\nthe distance traveled by a single vehicle and at the same\ntime minimize the number of unvisited customers which\nask for services over time. This special variant of the TSP\nproblem includes the additional problem of subset selection\nof serviced customers and is similar to the so-called TSP with\nproﬁts [1]. However, the problem considered here comprises\na dynamically growing set of customers, who request service\nover time.\nIt is important to note, that the focus of this work is not on\nthe performance of the optimization algorithm but (1) on the\nimpacts of speciﬁc (automatic) decision making rules on the\nﬁnal solution and (2) the visualization of subsequent decisions\nand solutions as a preliminary step towards an (interactive)\ndecision support system. The dynamically generated solutions\nare compared to the solution of the so-called clairvoyant\noptimizer which has complete knowledge about the future,\ni.e., request times of dynamic customers. In our study we run\nexperiments for all possible combinations of a ﬁxed set of\nautomatic DM decision rules to scrutinize as many aspects of\nthe decision rule as possible.\nThe work is organized as follows: Section II details the dy-\nnamic multi-objective problem before describing the dynamic\nmulti-objective evolutionary optimization algorithm support-\ning the decision maker in Section III. The experimental\nsetup (including the automatic decision maker) and results are\ndescribed in Section IV. The conclusion and the prospects\nof this work towards inclusion in interactive decision support\nsystems are presented in Section V.\nII. PROBLEM DESCRIPTION\nWe consider a dynamic vehicle routing problem for which\nthe overall goal is to have a single service vehicle visiting\ncustomer locations from the set C of all customer locations.\n978-1-7281-6929-3/20/$31.00 ©2020 IEEE\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 09,2026 at 14:53:24 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nThe dynamic character of this problem originates in the\ntime-dependent appearance of customers from C. The set of\ncustomers C \\ {1, N} = Cm ∪Co is divided into two disjoint\nsubsets: Mandatory customers Cm are known at time t = 0\nand must be visited by the vehicle while dynamic customers\nc ∈Co ask for service at request time rt(c), t > 0 as time\npasses by. They can either be visited or not. In a real-world\ncontext, we may imagine the vehicle as a customer service\nvehicle with ﬁxed orders and spare time to handle dynamically\nemerging service requests.\nWe assume that the vehicle leaves w.l.o.g. at a start depot\n1 ∈C and ends at an end depot N ∈C.1 The optimization\ntask is to (1) minimize the overall tour length and at the\nsame time (2) minimize the number of unserved dynamic\ncustomers. Undoubtedly, the goals conﬂict with each other and\nwe are faced with a complex dynamic combinatorial multi-\nobjective optimization problem (MOP), for which we strive\nto ﬁnd a set of (near) optimal compromises. Here, we adopt\nthe notion of Pareto-dominance for a deﬁnition of optimal\ncompromise solutions: for two vehicle tours x and y we say\nthat x dominates y, if x is not worse in any objective and\nstrictly better in at least one objective [12]. The set of all\nnon-dominated solutions is termed the Pareto-set, its image\nin the objective space is called the Pareto-front. Hence, in\nour scenario for each point in time t ≥0 a bi-objective\nproblem needs to be solved and the problem can be fully\ndescribed by the sequence of all trade-off solution sets. Since\ntime is continuous, this approach is infeasible in practice. A\ncommon approach is to discretize the time horizon, i. e., the\ntime interval in which dynamic customers pose requests, into\na number of phases nt, so-called eras, of length ∆∈R≥0\n(see, e. g. [31]).\nAt the beginning of each era j time t = (j −1) · ∆\nhas already passed and we may consider the set Cm ∪Co\n≤t,\nwith Co\n≤t being the set of dynamic customers, which asked\nfor service before time t, as a static MOP. Tackling this\nstatic MOP with the algorithm of our choice results in an\napproximation of the Pareto-set. Finally, a decision maker\n(DM) is given the resulting set of trade-off solutions in each\nera j and has to decide on how to guide the vehicle on the\nroad until the beginning of the next era where then, more\nknowledge about dynamic customers becomes available. A\ncrucial aspect here is that in each era j > 0 time already passed\nand consequently the vehicle might already have visited a\nsubset of mandatory and/or optional customer locations. These\ndecisions are irreversible and (1) may have a strong impact on\nthe achievable solution quality (this is because a part of the\nsolution space may become infeasible) and (2) exhibit a strong\ndependence on the decisions made by the DM in foregoing\neras.\nStatic formulations of bi-objective vehicle routing problems\nor so-called traveling salesperson problems with proﬁts [14]\nhave been addressed by several authors so far, e. g. proposing\n1This assumption is more general than starting and ending at the same\ndepot, although a circular tour may be the normal case in real-world scenarios.\nexact ε-constraint methods [4], approximations schemes [15]\nor meta-heuristics [1], [20]. Additionally, dynamic decision\nmaking gained some attention in the context of vehicle\nrouting problems in general [24], [29]. However, work on\nthe intersection, i. e. dynamic multi-objective vehicle routing\nproblems is still rare. Braekers et al. [9] show in their extensive\nliterature review that less then 3% of the literature between\n2009 and 2015 address dynamic aspects. According to them,\nmentionable research includes work by [32], [22], [21], [18],\nand [3]. This list may be extended by mostly evolutionary\napproaches of [28], [16]. Although of dynamic nature, the\nproblem formulations have very diverse characteristics like\nmoving service time windows, multiple vehicles, or changing\nstructures of the network. Own work addressed a clairvoyant\nand non-dynamic variant of the here discussed problem with\nan evolutionary multi-objective algorithm (EMOA) [25]. We\nenhanced the EMOA in a follow-up work by local search\nintegration into the evolutionary search process [7]. This\nclairvoyant approach is considered here as reference approach.\nA sophisticated dynamic variant was presented in [8].\nIII. THE DYNAMIC MULTI-OBJECTIVE EVOLUTIONARY\nALGORITHM\nWe adopt the DEMOA introduced in [8]. Note that the\nfocus of this work is on the inﬂuence of subsequent decision-\nmaking. Therefore, and due to space limitations, we omit most\nimplementation details and present the working principles. For\ndetailed pseudo-code we refer the interested reader to [8]. Also\nthe implementation is available in a public GitHub repository2.\nWe advice the reader to consult Fig. 1 for visual support while\nreading the following text.\nThe input for the DEMOA is a problem instance C =\n{1, N} ∪Cm ∪Co, a time resolution ∆, a number of eras\nnt and a population size µ. The optimization process starts at\ntime t = 0 and the algorithm treats the problem as a sequence\nof nt static MOPs (see Section II). Note however, that the ﬁrst\nera is a special case, since Co\n≤t = ∅, i. e., no dynamic requests\narrived so far, and there is no possibility to vary the second\nobjective. Hence, in the 1st era, a single-objective Hamiltonian\npath problem (HPP) on the set {1, N}∪Cm has to be solved.\nAn approximate solution is calculated with the state-of-the-art\nsolver EAX [27] for the symmetric Travelling-Salesperson-\nProblem (TSP) after reducing the HPP to a symmetric TSP\nproblem by a sequence of transformations [19]. Note that in\nthe ﬁrst era the decision-maker has no choice as there is just\na single solution (see era 1 in Fig. 1). In subsequent eras\nj = 2, . . . , nt time t = (j −1) · ∆already passed, Co\n≤t is\nnon-empty and as a consequence the problem turns into a\ntrue multi-objective problem. Here, the DEMOA calls a static\nEMOA whose internals are discussed in the following. The\nEMOA initializes a multi-set P of µ candidate solutions. Each\ncandidate solution x ∈P is fully described by three vectors of\nlength N −2. A binary vector x.b = (b2, ..., bN−1) indicates\nwhich customers are to be visited by the service vehicle (note\n2https://github.com/jakobbossek/dynvrp\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 09,2026 at 14:53:24 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Grimme, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-8608-8773",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Rudolph, Günter",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-4223-5257",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Proceedings of the IEEE Congress on Evolutionary Computation (CEC)",
+          "families": [
+            "ris",
+            "openalex"
+          ]
+        },
+        {
+          "value": [
+            "2020 IEEE Congress on Evolutionary Computation (CEC)"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/cec48606.2020.9185778"
+          ]
+        }
+      ]
+    }
+  ]
+}

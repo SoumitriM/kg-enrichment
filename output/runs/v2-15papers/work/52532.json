@@ -98,19 +98,20 @@
       "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0",
       "evidence": "ISSN = ['0943-4062', '1613-9658'], issn-type = [{'value': '0943-4062', 'type': 'print'}, {'value': '1613-9658', 'type': 'electronic'}]",
       "agreeing_sources": [
-        "openalex"
+        "openalex",
+        "springer"
       ],
       "skip_verifier": true,
       "spot_check": true
     },
     {
       "target": "paper",
-      "field": "publisher",
-      "level": "optional",
-      "value": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0",
-      "evidence": "publisher = \"Springer Science and Business Media LLC\"",
+      "field": "abstract",
+      "level": "required",
+      "value": "We present a new way to estimate the lifetime distribution of a reparable system consisted of similar (equal) components. We consider as a reparable system, a system where we can replace a failed component by a new one. Assuming that the lifetime distribution of all components (originals and replaced ones) are the same, the position of a single component can be represented as a renewal process. There is a considerable amount of works related to estimation methods for this kind of problem. However, the data has information only about the time of replacement. It was not recorded which component was replaced. That is, the replacement data are available in an aggregate form. Using both Bayesian and a maximum likelihood function approaches, we propose an estimation procedure for the lifetime distribution of components in a repairable system with aggregate data. Based on a latent variables method, our proposed method out-perform the commonly used estimators for this problem. The proposed procedure is generic and can be used with any lifetime probability model. Aside from point estimates, interval estimates are presented for both approaches. The performances of the proposed methods are illustrated through several simulated data, and their efficiency and applicability are shown based on the so-called cylinder problem. The computational implementation is available in the R package srplv .",
+      "source": "springer",
+      "source_url": null,
+      "evidence": "abstract",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -164,7 +165,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3180184150",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -194,7 +195,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3180184150",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -210,7 +211,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3180184150",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -225,7 +226,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3180184150",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -240,7 +241,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3180184150",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -270,7 +271,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3180184150",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -300,7 +301,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3180184150",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
@@ -308,15 +309,19 @@
   "web_gaps": [
     {
       "target": "paper",
-      "field": "abstract",
-      "level": "required",
-      "reason": "empty"
-    },
-    {
-      "target": "paper",
       "field": "keywords",
       "level": "required",
       "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "publisher",
+      "level": "optional",
+      "reason": "conflict",
+      "api_values": {
+        "crossref": "Springer Science and Business Media LLC",
+        "springer": "Springer Berlin Heidelberg"
+      }
     },
     {
       "target": "paper",

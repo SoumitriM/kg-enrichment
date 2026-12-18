@@ -1,0 +1,674 @@
+{
+  "ris_id": "46337",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46337.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-030-05348-2_19",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19",
+          "evidence": "DOI = \"10.1007/978-3-030-05348-2_19\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-030-05348-2_19",
+          "source_url": "https://api.openalex.org/works/W2807661575",
+          "evidence": "doi = \"https://doi.org/10.1007/978-3-030-05348-2_19\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/978-3-030-05348-2_19",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W2807661575",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-030-05348-2_19",
+          "source_url": "https://doi.org/10.1007/978-3-030-05348-2_19",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-030-05348-2_19",
+          "source_url": "https://api.openalex.org/works/W2807661575",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-030-05348-2_19\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2807661575",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Bossek, Jakob",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2807661575",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2807661575",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Algorithm selection",
+            "Performance measurement"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Multi-Objective Performance Measurement: Alternatives to PAR10 and Expected Running Time",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Multi-objective Performance Measurement: Alternatives to PAR10 and Expected Running Time",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Multi-objective Performance Measurement: Alternatives to PAR10 and Expected Running Time",
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Multi-objective Performance Measurement: Alternatives to PAR10 and Expected Running Time",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Multi-Objective Performance Measurement: Alternatives to PAR10 and Expected Running Time",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2019",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2019,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2019",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2019",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Bossek",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Bossek",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Bossek",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Bossek",
+            "Trautmann"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Learning and Intelligent Optimization",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Learning and Intelligent Optimization"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Learning and Intelligent Optimization",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-05348-2_19"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-030-05347-5"
+      ],
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783030053475",
+            "9783030053482"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-030-05347-5",
+            "978-3-030-05348-2"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-05348-2_19"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_with_vor",
+      "value": 11353,
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": 11353,
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "215",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "215",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "215",
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "215",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "219",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "219",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "219",
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "219",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "A multiobjective perspective onto common performance measures such as the PAR10 score or the expected runtime of single-objective stochastic solvers is presented by directly investigating the tradeoff between the fraction of failed runs and the average runtime. Multi-objective indicators operating in the bi-objective space allow for an overall performance comparison on a set of instances paving the way for instance-based automated algorithm selection techniques.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "A multiobjective perspective onto common performance measures such as the PAR10 score or the expected runtime of single-objective stochastic solvers is presented by directly investigating the tradeoff between the fraction of failed runs and the average runtime. Multi-objective indicators operating in the bi-objective space allow for an overall performance comparison on a set of instances paving the way for instance-based automated algorithm selection techniques.",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "A multiobjective perspective onto common performance measures such as the PAR10 score or the expected runtime of single-objective stochastic solvers is presented by directly investigating the tradeoff between the fraction of failed runs and the average runtime. Multi-objective indicators operating in the bi-objective space allow for an overall performance comparison on a set of instances paving the way for instance-based automated algorithm selection techniques.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Bossek, Jakob",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jakob Bossek",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jakob Bossek",
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Bossek, Jakob",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-4121-4668",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4121-4668",
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-4121-4668",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-4121-4668/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-05348-2_19"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-05348-2_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2807661575"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

@@ -110,8 +110,10 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-642-13800-3_34",
       "evidence": "ISBN = ['9783642137990', '9783642138003'], isbn-type = [{'value': '9783642137990', 'type': 'print'}, {'value': '9783642138003', 'type': 'electronic'}]",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -174,7 +176,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W1557737099",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -189,7 +191,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W1557737099",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -219,7 +221,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W1557737099",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -234,7 +236,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W1557737099",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }

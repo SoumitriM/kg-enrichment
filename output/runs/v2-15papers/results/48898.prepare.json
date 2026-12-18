@@ -165,7 +165,13 @@
             "Data Management and Biometrics, University of Twente, Enschede, Netherlands"
           ],
           "source_url": "https://api.openalex.org/works/W4390483336",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -196,7 +202,13 @@
             "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4390483336",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -257,7 +269,13 @@
             "Chair for AI Methodology RWTH, Aachen University, Aachen, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4390483336",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/04xfq0f34",
+              "name": "RWTH Aachen University"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -300,8 +318,20 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Per-Instance Algorithm Configuration",
+            "Traveling Salesperson Problem",
+            "Deep Reinforcement Learning"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10372008",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "editors": {
       "gap": {

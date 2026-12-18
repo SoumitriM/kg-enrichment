@@ -1,0 +1,674 @@
+{
+  "ris_id": "46375",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/2739480.2754642",
+          "source_url": "https://doi.org/10.1145/2739480.2754642",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/2739480.2754642",
+          "source_url": "https://api.openalex.org/works/W2095314857",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/2739480.2754642\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/2739480.2754642",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2095314857",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W2095314857",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Muenster, Muenster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Muenster, Muenster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2095314857",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2095314857",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Wessing, Simon",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2095314857",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Muenster, Muenster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Muenster, Muenster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2095314857",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://api.openalex.org/works/W2095314857",
+          "evidence": "openalex author ORCID 0000-0003-4681-1346"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Wessing, Simon",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Detecting Funnel Structures by Means of Exploratory Landscape Analysis",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Detecting Funnel Structures by Means of Exploratory Landscape Analysis",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Detecting Funnel Structures by Means of Exploratory Landscape Analysis",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2015",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2015,
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2015,
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Kerschke",
+        "Preuss",
+        "Wessing",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Kerschke",
+            "Preuss",
+            "Wessing",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Kerschke",
+            "Preuß",
+            "Wessing",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/2739480.2754642",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/2739480.2754642",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/2739480.2754642",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the Genetic and Evolutionary Computation Conference (GECCO ’15)",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Proceedings of the 2015 Annual Conference on Genetic and Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Genetic and Evolutionary Computation Conference (GECCO)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2095314857"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_one_source",
+      "value": [
+        "978-1-4503-3472-3"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "265",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "265",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "265",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "272",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "272",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "272",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "ACM",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "ACM",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "In single-objective optimization different optimization strategies exist depending on the structure and characteristics of the underlying problem. In particular, the presence of so-called funnels in multimodal problems offers the possibility of applying techniques exploiting the global structure of the function. The recently proposed Exploratory Landscape Analysis approach automatically identifies problem characteristics based on a moderately small initial sample of the objective function and proved to be effective for algorithm selection problems in continuous black-box optimization. In this paper, specific features for detecting funnel structures are introduced and combined with the existing ones in order to classify optimization problems regarding the funnel property. The effectiveness of the approach is shown by experiments on specifically generated test instances and validation experiments on standard benchmark problems.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "In single-objective optimization different optimization strategies exist depending on the structure and characteristics of the underlying problem. In particular, the presence of so-called funnels in multimodal problems offers the possibility of applying techniques exploiting the global structure of the function. The recently proposed Exploratory Landscape Analysis approach automatically identifies problem characteristics based on a moderately small initial sample of the objective function and proved to be effective for algorithm selection problems in continuous black-box optimization. In this paper, specific features for detecting funnel structures are introduced and combined with the existing ones in order to classify optimization problems regarding the funnel property. The effectiveness of the approach is shown by experiments on specifically generated test instances and validation experiments on standard benchmark problems.",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Preuss, Mike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mike Preuss",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mike Preuß",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Wessing, Simon",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Simon Wessing",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Simon Wessing",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/2739480.2754642"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2095314857"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

@@ -58,8 +58,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "multi-objective optimization",
+            "evolutionary computation",
+            "dominated hypervolume",
+            "local search",
+            "directed search"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-01128-8_13",
+          "evidence": "keyword (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "open-access status": {
       "gap": {
@@ -152,10 +166,11 @@
   },
   "ris_checks": {
     "title": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "The Directed Search Method for Pareto Front Approximations with Maximum Dominated Hypervolume",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -163,15 +178,23 @@
           "source": "crossref",
           "value": "The Directed Search Method for Pareto Front Approximations with Maximum Dominated Hypervolume",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-319-01128-8_13"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "The Directed Search Method for Pareto Front Approximations with Maximum Dominated Hypervolume",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-01128-8_13",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
     },
     "year": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "2013",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -179,6 +202,13 @@
           "source": "crossref",
           "value": 2013,
           "source_url": "https://api.crossref.org/works/10.1007/978-3-319-01128-8_13"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "2013",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-01128-8_13",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
@@ -227,10 +257,11 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "EVOLVE — A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation IV",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -241,17 +272,25 @@
             "EVOLVE - A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation IV"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-319-01128-8_13"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "EVOLVE - A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation IV",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-01128-8_13",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
     },
     "isbn": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": [
         "978-3-319-01127-1"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -262,6 +301,16 @@
             "9783319011288"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-319-01128-8_13"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "978-3-319-01127-1",
+            "978-3-319-01128-8"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-01128-8_13",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
@@ -306,10 +355,11 @@
       "alternatives": []
     },
     "publisher": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Springer International Publishing",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -317,6 +367,13 @@
           "source": "crossref",
           "value": "Springer International Publishing",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-319-01128-8_13"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-01128-8_13",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
@@ -340,10 +397,20 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "verified_one_source",
+      "status": "verified_with_vor",
       "value": "In many applications one is faced with the problem that multiple objectives have to be optimized at the same time. Since typically the solution set of such multi-objective optimization problems forms a manifold which cannot be computed analytically, one is in many cases interested in a suitable finite size approximation of this set. One widely used approach is to find a representative set that maximizes the dominated hypervolume that is defined by the images in objective space of these solutions and a given reference point.\r\n\r\nIn this paper, we propose a new point-wise iterative search procedure, Hypervolume Directed Search (HVDS), that aims to increase the hypervolume of a given point in an archive for bi-objective unconstrained optimization problems. We present the HVDS both as a standalone algorithm and as a local searcher within a specialized evolutionary algorithm. Numerical results confirm the strength of the novel approach.",
-      "families": [],
-      "support": [],
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "In many applications one is faced with the problem that multiple objectives have to be optimized at the same time. Since typically the solution set of such multi-objective optimization problems forms a manifold which cannot be computed analytically, one is in many cases interested in a suitable finite size approximation of this set. One widely used approach is to find a representative set that maximizes the dominated hypervolume that is defined by the images in objective space of these solutions and a given reference point. In this paper, we propose a new point-wise iterative search procedure, Hypervolume Directed Search (HVDS), that aims to increase the hypervolume of a given point in an archive for bi-objective unconstrained optimization problems. We present the HVDS both as a standalone algorithm and as a local searcher within a specialized evolutionary algorithm. Numerical results confirm the strength of the novel approach.",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-01128-8_13",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
       "alternatives": []
     },
     "publication type": {

@@ -100,7 +100,13 @@
             "Comp. Intelligence Group TU Dortmund"
           ],
           "source_url": "https://api.openalex.org/works/W2096287700",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -143,7 +149,13 @@
             "School of Computing Blekinge Institute of Technology"
           ],
           "source_url": "https://api.openalex.org/works/W2096287700",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/0093a8w51",
+              "name": "Blekinge Institute of Technology"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -165,7 +177,13 @@
             "Information Systems and Statistics Münster University"
           ],
           "source_url": "https://api.openalex.org/works/W2096287700",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -411,10 +429,11 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "review_disagreement",
+      "status": "verified_agreement",
       "value": "2013 IEEE Conference on Computational Inteligence in Games (CIG)",
       "families": [
-        "crossref"
+        "crossref",
+        "openalex"
       ],
       "support": [
         {
@@ -424,19 +443,15 @@
             "2013 IEEE Conference on Computational Inteligence in Games (CIG)"
           ],
           "source_url": "https://api.crossref.org/works/10.1109/cig.2013.6633627"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "IEEE Conference on Computational Intelligence and Games (CIG)",
+          "source_url": "https://api.openalex.org/works/W2096287700"
         }
       ],
-      "alternatives": [
-        {
-          "value": "IEEE Conference on Computational Intelligence and Games (CIG)",
-          "families": [
-            "openalex"
-          ],
-          "sources": [
-            "https://api.openalex.org/works/W2096287700"
-          ]
-        }
-      ]
+      "alternatives": []
     },
     "first page (or article number)": {
       "status": "verified_agreement",

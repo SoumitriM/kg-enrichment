@@ -1,0 +1,716 @@
+{
+  "ris_id": "1927",
+  "pdf": "output/runs/sample100/review_pdfs/1927.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "45",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9",
+          "evidence": "volume = \"45\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "45",
+          "source_url": "https://api.openalex.org/works/W2007661053",
+          "evidence": "biblio.volume = \"45\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "45",
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9",
+          "evidence": "volume = \"45\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "language": {
+      "gap": {
+        "target": "paper",
+        "field": "language",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9",
+          "evidence": "language = \"en\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2007661053",
+          "evidence": "language = \"en\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The problem of scalable and robust distributed data storage has recently attracted a lot of attention. A common approach in the area of peer-to-peer systems has been to use a distributed hash table (or DHT). DHTs are based on the concept of virtual space. Peers and data items are mapped to points in that space, and local-control rules are used to decide, based on these virtual locations, how to interconnect the peers and how to map the data to the peers. DHTs are known to be highly scalable and easy to update as peers enter and leave the system. It is relatively easy to extend the DHT concept so that a constant fraction of faulty peers can be handled without any problems, but handling adversarial peers is very challenging. The biggest threats appear to be join-leave attacks (i.e., adaptive join-leave behavior by the adversarial peers) and attacks on the data management level (i.e., adaptive insert and lookup attacks by the adversarial peers) against which no provably robust mechanisms are known so far. Join-leave attacks, for example, may be used to isolate honest peers in the system, and attacks on the data management level may be used to create a high load-imbalance, seriously degrading the correctness and scalability of the system. We show, on a high level, that both of these threats can be handled in a scalable manner, even if a constant fraction of the peers in the system is adversarial, demonstrating that open systems for scalable distributed data storage that are robust against even massive adversarial behavior are feasible.",
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The problem of scalable and robust distributed data storage has recently attracted a lot of attention. A common approach in the area of peer-to-peer systems has been to use a distributed hash table (or DHT). DHTs are based on the concept of virtual space. Peers and data items are mapped to points in that space, and local-control rules are used to decide, based on these virtual locations, how to interconnect the peers and how to map the data to the peers. DHTs are known to be highly scalable and easy to update as peers enter and leave the system. It is relatively easy to extend the DHT concept so that a constant fraction of faulty peers can be handled without any problems, but handling adversarial peers is very challenging. The biggest threats appear to be join-leave attacks (i.e., adaptive join-leave behavior by the adversarial peers) and attacks on the data management level (i.e., adaptive insert and lookup attacks by the adversarial peers) against which no provably robust mechanisms are known so far. Join-leave attacks, for example, may be used to isolate honest peers in the system, and attacks on the data management level may be used to create a high load-imbalance, seriously degrading the correctness and scalability of the system. We show, on a high level, that both of these threats can be handled in a scalable manner, even if a constant fraction of the peers in the system is adversarial, demonstrating that open systems for scalable distributed data storage that are robust against even massive adversarial behavior are feasible.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s00224-008-9099-9",
+          "source_url": "https://doi.org/10.1007/s00224-008-9099-9",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s00224-008-9099-9",
+          "source_url": "https://api.openalex.org/works/W2007661053",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s00224-008-9099-9\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/s00224-008-9099-9",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2007661053",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Awerbuch, Baruch",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computer Science, Johns Hopkins University, Baltimore, MD, 21218, USA"
+          ],
+          "source_url": "https://api.openalex.org/works/W2007661053",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00za53h95",
+              "name": "Johns Hopkins University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Computer Science, Johns Hopkins University, Baltimore, MD, 21218, USA"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Scheideler, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute for Computer Science, Technical University of Munich, Boltzmannstr. 3, 85748, Garching, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2007661053",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02kkvpp62",
+              "name": "Technical University of Munich"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1432-4350",
+            "1433-0490"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9",
+          "evidence": "ISSN = ['1432-4350', '1433-0490'], issn-type = [{'value': '1432-4350', 'type': 'print'}, {'value': '1433-0490', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0025-5661",
+            "1432-4350",
+            "1433-0490"
+          ],
+          "source_url": "https://api.openalex.org/works/W2007661053",
+          "evidence": "primary_location.source.issn = ['0025-5661', '1432-4350', '1433-0490']"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "1432-4350",
+            "1433-0490"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9",
+          "evidence": "issn = 1432-4350, eIssn = 1433-0490"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Hash Function",
+            "Data Item",
+            "Distribute Hash Table",
+            "Expansion Property",
+            "Blue Node"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9",
+          "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer-Verlag",
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9",
+          "evidence": "publisherName = \"Springer-Verlag\""
+        }
+      ],
+      "after_code": "review_disagreement"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Awerbuch, Baruch",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Scheideler, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5278-528X",
+          "source_url": "https://api.openalex.org/works/W2007661053",
+          "evidence": "openalex author ORCID 0000-0002-5278-528X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Towards a Scalable and Robust DHT",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Towards a Scalable and Robust DHT",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Towards a Scalable and Robust DHT",
+          "source_url": "https://api.openalex.org/works/W2007661053"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Towards a Scalable and Robust DHT",
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Towards a Scalable and Robust DHT",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2009",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2009,
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2009",
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2009",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Awerbuch",
+        "Scheideler"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Awerbuch",
+            "Scheideler"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Awerbuch",
+            "Scheideler"
+          ],
+          "source_url": "https://api.openalex.org/works/W2007661053"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Awerbuch",
+            "Scheideler"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/s00224-008-9099-9",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s00224-008-9099-9",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s00224-008-9099-9",
+          "source_url": "https://api.openalex.org/works/W2007661053"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/s00224-008-9099-9",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_paper_veto",
+      "value": "Theory Comput. Syst.",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Theory Comput. Syst.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "Theory of Computing Systems"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+          ]
+        },
+        {
+          "value": "Theory of Computing Systems",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2007661053"
+          ]
+        },
+        {
+          "value": "Theory of Computing Systems",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s00224-008-9099-9"
+          ]
+        }
+      ]
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "2",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "2",
+          "source_url": "https://api.openalex.org/works/W2007661053"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2",
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "234",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "234",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "234",
+          "source_url": "https://api.openalex.org/works/W2007661053"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "234",
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "234",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "260",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "260",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "260",
+          "source_url": "https://api.openalex.org/works/W2007661053"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "260",
+          "source_url": "https://link.springer.com/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "260",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2007661053"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Awerbuch, Baruch",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Baruch Awerbuch",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Baruch Awerbuch",
+          "source_url": "https://api.openalex.org/works/W2007661053"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Awerbuch, Baruch",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Scheideler, Christian",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Scheideler",
+          "source_url": "https://api.crossref.org/works/10.1007/s00224-008-9099-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Scheideler",
+          "source_url": "https://api.openalex.org/works/W2007661053"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Scheideler, Christian",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

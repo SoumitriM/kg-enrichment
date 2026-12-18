@@ -1,0 +1,134 @@
+{
+  "ris_id": "46379",
+  "title": "R2 Indicator Based Multiobjective Search",
+  "year": "2015",
+  "authors": [
+    "Brockhoff, D",
+    "Wagner, T",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1162/evco_a_00135",
+  "landing_url": "https://doi.org/10.1162/evco_a_00135",
+  "allowed_publisher_hosts": [
+    "direct.mit.edu",
+    "mitpressjournals.org"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46379.pdf",
+  "local_pdf_source": "https://inria.hal.science/hal-01329559/document",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nHAL Id: hal-01329559\nhttps://inria.hal.science/hal-01329559v1\nSubmitted on 10 Jun 2016\nHAL is a multi-disciplinary open access archive\nfor the deposit and dissemination of scientific re-\nsearch documents, whether they are published or not.\nThe documents may come from teaching and research\ninstitutions in France or abroad, or from public or pri-\nvate research centers.\nL’archive ouverte pluridisciplinaire HAL, est des-\ntinée au dépôt et à la diffusion de documents scien-\ntifiques de niveau recherche, publiés ou non, émanant\ndes établissements d’enseignement et de recherche\nfrançais ou étrangers, des laboratoires publics ou\nprivés.\nHAL Authorization\nR2 Indicator Based Multiobjective Search\nDimo Brockhoff, Tobias Wagner, Heike Trautmann\nTo cite this version:\nDimo Brockhoff, Tobias Wagner, Heike Trautmann. R2 Indicator Based Multiobjective Search. Evolutionary\nComputation, 2015, 23 (3), pp.369-395. ⟨10.1162/EVCO_a_00135⟩. ⟨hal-01329559⟩\n\n--- page 2 ---\nR2 Indicator Based Multiobjective Search*\nDimo Brockhoff\ndimo.brockhoff@inria.fr\nDOLPHIN team, INRIA Lille - Nord Europe, 59650 Villeneuve d’Ascq, France\nTobias Wagner\nwagner@isf.de\nInstitute of Machining Technology, TU Dortmund University, Germany\nHeike Trautmann\ntrautmann@wi.uni-muenster.de\nInformation Systems and Statistics, Münster University, Germany\nAbstract\nIn multiobjective optimization, set-based performance indicators are commonly used\nto assess the quality of a Pareto front approximation. Based on the scalarization ob-\ntained by these indicators, a performance comparison of multiobjective optimization\nalgorithms becomes possible. The R2 and the Hypervolume (HV) indicator repre-\nsent two recommended approaches which have shown a correlated behavior in recent\nempirical studies. Whereas the HV indicator has been comprehensively analyzed in\nthe last years, almost no studies on the R2 indicator exist. In this extended version\nof our previous conference paper, we thus perform a comprehensive investigation of\nthe properties of the R2 indicator in a theoretical and empirical way. The inﬂuence\nof the number and distribution of the weight vectors on the optimal distribution of\nµ solutions is analyzed. Based on a comparative analysis, speciﬁc characteristics and\ndifferences of the R2 and HV indicator are presented. Furthermore, the R2 indica-\ntor is integrated into an indicator-based steady-state evolutionary multiobjective opti-\nmization algorithm (EMOA). It is shown that the so-called R2-EMOA can accurately\napproximate the optimal distribution of µ solutions regarding R2.\nKeywords\nMultiobjective optimization, performance assessment, R2 indicator, R2-EMOA,\nindicator-based search, environmental selection.\n1\nIntroduction\nMultiobjective optimization comprises the optimization of vectors⃗a = (a1, . . . , am)\nof m objectives.\nWe assume minimization tasks in the following, as maximization\nproblems can easily be transferred to those by negation. A solution⃗a in the objec-\ntive space Rm is said to dominate a solution⃗b ∈Rm (⃗a ≺⃗b), iff⃗a is better than or\nequal to⃗b in all objectives (∀i ∈{1, . . . , m} : ai ≤bi) and better than⃗b in at least one\n(∃j ∈{1, . . . , m} : aj < bj). Only the ﬁrst condition is necessary for⃗a to weakly dom-\ninate⃗b (⃗a ⪯⃗b). The aim of multiobjective optimization is to detect the Pareto optimal\nfront P = {⃗a ∈Rm | ∄⃗b ∈Rm :⃗b ≺⃗a}.\nEvolutionary multiobjective algorithms (EMOAs) are a speciﬁc class of solvers for\nmultiobjective problems. They basically aim at approximating the true Pareto front\nof the problem at hand by minimizing the distance to the true Pareto front (conver-\ngence) and simultaneously covering all its parts (spread) in a well-deﬁned way (distri-\n∗This\nis\nthe\nauthors’\nversion\nof\nthe\npaper\nof\nthe\nsame\ntitle,\npublished\nin\nthe\njournal\nEvolutionary Computation, 23(2):369–395. The copyright is with MIT Press.\nc⃝2015 by the Massachusetts Institute of Technology\nEvolutionary Computation 23(2): 369-395\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "MIT Press",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "Multiobjective optimization",
+            "performance assessment",
+            "R2 indicator",
+            "R2-EMOA",
+            "indicator-based search",
+            "environmental selection"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Brockhoff, D",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-3566-9989",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Wagner, T",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-5064-0960",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2015",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": 2014,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2069192243"
+          ]
+        }
+      ]
+    }
+  ]
+}

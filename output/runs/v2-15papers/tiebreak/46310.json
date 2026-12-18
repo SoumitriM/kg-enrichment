@@ -16,10 +16,27 @@
     "linkinghub.elsevier.com",
     "sciencedirect.com"
   ],
-  "local_pdf": null,
-  "local_pdf_source": null,
-  "local_pdf_kind": null,
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46310.pdf",
+  "local_pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nTheoretical Computer Science 940 (2023) 123–145\nContents lists available at ScienceDirect\nTheoretical Computer Science\njournal homepage: www.elsevier.com/locate/tcs\nA study on the effects of normalized TSP features for \nautomated algorithm selection ✩\nJonathan Heins a,∗, Jakob Bossek b, Janina Pohl c, Moritz Seiler c, \nHeike Trautmann c, Pascal Kerschke a\na Big Data Analytics in Transportation TU Dresden, Dresden, Germany\nb AI Methodology, RWTH Aachen University, Aachen, Germany\nc Statistics and Optimization, University of Muenster, Muenster, Germany\na r t i c l e \ni n f o\na b s t r a c t\nArticle history:\nReceived 31 March 2022\nReceived in revised form 6 October 2022\nAccepted 11 October 2022\nAvailable online 20 October 2022\nKeywords:\nFeature normalization\nAlgorithm selection\nTraveling salesperson problem\nClassic automated algorithm selection (AS) for (combinatorial) optimization problems \nheavily relies on so-called instance features, i.e., numerical characteristics of the problem \nat hand ideally extracted with computationally low-demanding routines. For the traveling \nsalesperson problem (TSP) a plethora of features have been suggested. Most of these \nfeatures are, if at all, only normalized imprecisely raising the issue of feature values \nbeing strongly affected by the instance size. Such artifacts may have detrimental effects \non algorithm selection models. We propose a normalization for two feature groups which \nstood out in multiple AS studies on the TSP: (a) features based on a minimum spanning \ntree (MST) and (b) nearest neighbor relationships of the input instance. To this end we \ntheoretically derive minimum and maximum values for properties of MSTs and k-nearest \nneighbor graphs (NNG) of Euclidean graphs. We analyze the differences in feature space \nbetween normalized versions of these features and their unnormalized counterparts. Our \nempirical investigations on various TSP benchmark sets point out that the feature scaling \nsucceeds in eliminating the effect of the instance size. A proof-of-concept AS-study shows \npromising results: models trained with normalized features tend to outperform those \ntrained with the respective vanilla features.\n© 2022 Elsevier B.V. All rights reserved.\n1. Introduction\nThe Euclidean traveling salesperson problem (TSP) is a prominent NP-hard combinatorial optimization problem of huge \npractical relevance, e.g., for the fabrication of printed circuit boards as well as for transportation and logistics applications. \nThe problem can be described as follows: we are given a complete undirected graph G = (V , E) with n = |V | nodes, node \nset V = {1, ..., n} and pairwise distances d(i, j), 1 ≤i, j ≤n between the nodes which are determined by the Euclidean \nmetric. The goal is to compute a tour of minimal length that visits each city exactly once and eventually returns to the start \nof the tour. Formally, we seek a permutation π : V →V that minimizes the cost function\n✩Conference version published at FOGA2021.\n* Corresponding author.\nE-mail address: jonathan.heins@tu-dresden.de (J. Heins).\nhttps://doi.org/10.1016/j.tcs.2022.10.019\n0304-3975/© 2022 Elsevier B.V. All rights reserved.\n",
   "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
     {
       "key": "author1:affiliation at time of publication",
       "field": "affiliation at time of publication",
@@ -147,26 +164,17 @@
       "values_so_far": []
     },
     {
-      "key": "ris:year",
-      "field": "year",
-      "target": "ris value",
-      "why": "review_disagreement",
-      "author_position": null,
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Seiler, Moritz",
+      "why": "read from the paper",
       "values_so_far": [
         {
-          "value": "2023",
-          "families": [
-            "ris",
-            "crossref"
-          ]
-        },
-        {
-          "value": 2022,
+          "value": "0000-0002-1750-9060",
           "families": [
             "openalex"
-          ],
-          "sources": [
-            "https://api.openalex.org/works/W4306889144"
           ]
         }
       ]

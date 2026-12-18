@@ -1,0 +1,36 @@
+{
+ "ris_id": "46338",
+ "title": "Bi-Objective Orienteering: Towards a Dynamic Multi-Objective Evolutionary Algorithm",
+ "doi": "10.1007/978-3-030-12598-1_41",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46338.pdf",
+ "rows": [
+  {
+   "row_id": "46338|ISSN|",
+   "field": "ISSN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "03012597; 03012598",
+   "after": "delete 03012597, 03012598 (not a valid ISSN)",
+   "sources": "ISSN check digit"
+  },
+  {
+   "row_id": "46338|Affiliation at publication|1",
+   "field": "Affiliation at publication",
+   "author_position": 1,
+   "author_name": "Bossek, Jakob",
+   "kg_before": "Paderborn University",
+   "after": "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149 Münster, Germany",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46338|Affiliation at publication|3",
+   "field": "Affiliation at publication",
+   "author_position": 3,
+   "author_name": "Meisel, Stephan",
+   "kg_before": "University of Twente",
+   "after": "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149 Münster, Germany",
+   "sources": "openalex, paper (PDF)"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nBi-objective Orienteering: Towards a\nDynamic Multi-objective Evolutionary\nAlgorithm\nJakob Bossek1, Christian Grimme1(B), Stephan Meisel1, Günter Rudolph2,\nand Heike Trautmann1\n1 Department of Information Systems, University of Münster, Leonardo-Campus 3,\n48149 Münster, Germany\n{bossek,grimme,meisel,trautmann}@wi.uni-muenster.de\n2 Department of Computer Science, TU Dortmund University, Otto-Hahn-Str. 14,\n44227 Dortmund, Germany\nguenter.rudolph@tu-dortmund.de\nAbstract. We tackle a bi-objective dynamic orienteering problem where\ncustomer requests arise as time passes by. The goal is to minimize the\ntour length traveled by a single delivery vehicle while simultaneously\nkeeping the number of dismissed dynamic customers to a minimum.\nWe propose a dynamic Evolutionary Multi-Objective Algorithm which\nis grounded on insights gained from a previous series of work on an\na-posteriori version of the problem, where all request times are known\nin advance. In our experiments, we simulate diﬀerent decision maker\nstrategies and evaluate the development of the Pareto-front approxima-\ntions on exemplary problem instances. It turns out, that despite severely\nreduced computational budget and no oracle-knowledge of request times\nthe dynamic EMOA is capable of producing approximations which par-\ntially dominate the results of the a-posteriori EMOA and dynamic integer\nlinear programming strategies.\nKeywords: Multi-objective optimization · Metaheuristics ·\nVehicle routing · Combinatorial optimization · Dynamic optimization\n1\nIntroduction\nBi-objective orienteering belongs to the class of vehicle routing problems. It dif-\nfers from classical Traveling Salesperson Problems (TSP) in that the number\nof cities resp. customers is not ﬁxed but rather a certain number of dynamic\ncustomer requests have to be handled on the way from the start to the end\ndepot. Naturally, both the overall tour length as well as the number of unvisited\ncustomers are desired to be minimized and we would like to dynamically react\nto new customer requests so that previously optimized tours can be adjusted in\nan eﬃcient and optimal way. The design of an appropriate optimization algo-\nrithm given this scenario is not trivial, especially as, additionally, decision mak-\ners’ preferences regarding the importance of both objectives have to be taken\nc\n⃝Springer Nature Switzerland AG 2019\nK. Deb et al. (Eds.): EMO 2019, LNCS 11411, pp. 516–528, 2019.\nhttps://doi.org/10.1007/978-3-030-12598-1_41\n\n--- page 2 ---\nBi-objective Orienteering: First Steps Towards a Dynamic EMOA\n517\ninto account which might vary in the course of the operation time of the whole\ntour. This paper introduces such a real-time expert system in terms of a spe-\nciﬁc dynamic evolutionary multi-objective algorithm (EMOA) integrating local\nsearch strategies via inexact TSP solvers. The algorithm was designed by relating\nto the detailed problem insights gained by previous studies which approached the\nproblem in a retrospective, oﬄine way leading to a Pareto-front approximation\nexploiting the full information about the dynamic problem characteristics.\nExperimental studies provide a proof-of-concept analysis of the proposed app-\nroach. It will be shown that it has the potential of outperforming competitive\ninteger linear programming (ILP) strategies in terms of solution quality. More-\nover, the algorithm is capable of generating Pareto-front approximations which\ncome very close to and even partially dominate the solutions which resulted from\nthe oﬄine approach. First results show that clustered instances are more chal-\nlenging compared to random ones. As purely numerical performance assessment\nis not trivial due to a lack of an appropriate performance indicator capturing\nall requirements stated above, sophisticated visualizations illustrate algorithm\ncharacteristics.\nThe paper is organized as follows: Sect. 2 gives an overview on related work,\nfollowed by a detailed description of our proposed dynamic multi-objective evo-\nlutionary algorithm in Sect. 3. Experimental results are provided in Sect. 4 and\nsummarized in Sect. 5, supplemented by an outlook on promising further research\nbuilding on the consolidated ﬁndings.\n2\nBackground and Related Work\n2.1\nStatic Multi-objective Optimization Problems\nLet X and Θ be nonempty sets and f(x; θ) = (f1(x; θ), . . . , fd(x; θ))T a vector-\nvalued mapping with d ≥2 functions fi : X × Θ →R for i = 1, . . . , d, where\nx is variable and θ ∈Θ a tuple of ﬁxed parameters. If these functions are to\nbe minimized simultaneously, they are called objective functions of the multi-\nobjective optimization problem min{f(x; θ) : x ∈X} with decision set X ⊆X.\nThe optimality of a multi-objective optimization problem (MOP) is deﬁned by\nthe concept of dominance.\nLet u, v ∈F ⊆Rd where F is equipped with the partial order ⪯deﬁned by\nu ⪯v ⇔∀i = 1, . . . d : ui ≤vi. If u ≺v ⇔u ⪯v ∧u̸ = v then v is said to be\ndominated by u. An element u is termed non-dominated relative to V ⊆F if there\nis no v ∈V that dominates u. The set ND(V, ⪯) = {u ∈V | ∄v ∈V : v ≺u} is\ncalled the non-dominated set relative to V .\nIf F = f(X; θ) is the objective set of some MOP with decision set X ⊆Rn and\nobjective function f(·) then the set F ∗= ND(f(X; θ), ⪯) is called the Pareto-\nfront (PF). Elements x ∈X with f(x) ∈F ∗are termed Pareto-optimal and the\nset X∗of all Pareto-optimal points is called the Pareto set (PS).\n"
+}

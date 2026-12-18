@@ -1,0 +1,54 @@
+{
+ "ris_id": "46320",
+ "title": "A Two-Phase Framework for Detecting Manipulation Campaigns in Social Media",
+ "doi": "10.1007/978-3-030-49570-1_14",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46320.pdf",
+ "rows": [
+  {
+   "row_id": "46320|Volume|",
+   "field": "Volume",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "12194",
+   "sources": "paper (PDF)"
+  },
+  {
+   "row_id": "46320|Keywords|",
+   "field": "Keywords",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "Social campaign detection; Stream clustering; Unsupervised learning",
+   "sources": "paper (PDF)"
+  },
+  {
+   "row_id": "46320|ORCID|5",
+   "field": "ORCID",
+   "author_position": 5,
+   "author_name": "Grimme, C",
+   "kg_before": "",
+   "after": "0000-0002-8608-8773",
+   "sources": "openalex"
+  },
+  {
+   "row_id": "46320|Affiliation at publication|3",
+   "field": "Affiliation at publication",
+   "author_position": 3,
+   "author_name": "Pohl, JS",
+   "kg_before": "",
+   "after": "Information Systems and Statistics, University of Münster, Münster, Germany",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46320|Affiliation at publication|5",
+   "field": "Affiliation at publication",
+   "author_position": 5,
+   "author_name": "Grimme, C",
+   "kg_before": "",
+   "after": "Information Systems and Statistics, University of Münster, Münster, Germany",
+   "sources": "openalex, paper (PDF)"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nA Two-Phase Framework for Detecting\nManipulation Campaigns in Social Media\nDennis Assenmacher(B), Lena Clever, Janina Susanne Pohl, Heike Trautmann,\nand Christian Grimme\nInformation Systems and Statistics, University of Münster, Münster, Germany\n{dennis.assenmacher,lena.clever, janina.pohl,\nheike.trautmann,christian.grimme}@uni-muenster.de\nAbstract. The identiﬁcation of coordinated campaigns within Social\nMedia is a complex task that is often hindered by missing labels and\nlarge amounts of data that have to be processed. We propose a new two-\nphase framework that uses unsupervised stream clustering for detecting\nsuspicious trends over time in a ﬁrst step. Afterwards, traditional oﬄine\nanalyses are applied to distinguish between normal trend evolution and\nmalicious manipulation attempts. We demonstrate the applicability of\nour framework in the context of the ﬁnal days of the Brexit in 2019/2020.\nKeywords: Social campaign detection · Stream clustering ·\nUnsupervised learning\n1\nIntroduction\nSocial media has become an important infrastructure for modern information\nsharing and networking. In most developed countries, the majority of people\nare already connected via one or multiple platforms [6]. Even more important,\ndecision makers like politicians or multiplicators like journalists are also an inte-\ngral part of social media networks. These groups function as bridge between\nthe social media ecosystem and the oﬄine world outside social media. While\npoliticians try to get in touch with the sentiment of public debates about their\nprograms or decisions, journalists try to pick up stories and use the public sphere\nas additional outlet.\nQuite logically, social media has become a central platform for campaigns.\nPoliticians try to reach the public with their ideas, but in contrast to former\nmedia types, users can also reach politicians directly. Both can also try to initiate\nsocietal debates by placing topics. And when journalists pick up these topics\nbecause they seem of critical importance in social media, their reach goes even\nbeyond the boundaries of the social media ecosystem.\nAs such it is of utmost importance not only for journalists but for the whole\nsociety to provide some transparency on campaigns in social media. This shall\nprovide insights into the origins of and motivations behind an observed topic: is a\nc\n⃝Springer Nature Switzerland AG 2020\nG. Meiselwitz (Ed.): HCII 2020, LNCS 12194, pp. 201–214, 2020.\nhttps://doi.org/10.1007/978-3-030-49570-1_14\n\n--- page 2 ---\n202\nD. Assenmacher et al.\ncampaign organic or orchestrated (automatic as well as human-driven), i.e., who\nis participating in these campaigns? What means are employed when placing a\ntopic?\nThese questions go beyond the challenge of classifying single accounts as\nsocial bots or humans. We have to consider interaction of actors and thus the\ncomplete (or a representative sample of the) data stream, which is produced on\na social media platform. These analyses do no longer focus on singular accounts\nor a group of users but on the content produced over time. Clearly, the corpus\nof data that needs to be analyzed is far too large for human manual inspection.\nBut also classical methods of data analysis are not capable to store all data and\nprocess it in real time. Real-time detection of possible campaigns, however, is\nnecessary to not lag behind with analysis, when topics reach critical popularity.\nAt the same time, we still need to verify whether campaigns are organic or\nartiﬁcial. This decision can usually not be made ad-hoc and often needs a deeper,\nsometimes even forensic analysis of campaign data.\nIn order to address both challenges at the same time, we propose a two-phase\nframework which supports both campaign and trend detection and a-posteriori\nin-depth analysis of respective data. Our idea integrates a stream-based unsu-\npervised detection of critical topics and an independent, oﬄine, and extendable\nanalytics environment. This allows to instantly identify upcoming and impor-\ntant topics and subsequently analyze and verify their artiﬁcial character. Note\nthat this approach should be considered as a human-in-the-loop support tool,\nwhere no automatic decision on a campaign’s quality is made. In principle, it is\ndesigned to enable detection and transparent analysis of current topics in many\ncontexts, either the discovery of new and interesting topics or the ﬁght against\nmanipulation via artiﬁcial campaigns.\nThe rest of this work is structured as follows: the next section will summarize\nrelated research in the context of this work and then Sect. 3 will detail the two-\nstep framework’s concept proposed in this paper. Section 4 shows the application\nof our framework in the context of the Brexit discussion two months before and\nat the ﬁnal Brexit date at the end of January 2020. Finally, Sect. 5 summarizes\nand discusses the results of our work and provides some future perspectives.\n2\nRelated Work\nSocial media has been discussed as environment for disinformation, manipula-\ntion, or deception for more than a decade [8] and since the Brexit decision in 2016\nas well as the election of Donald Trump for president of the United States, social\nmedia is considered an important infrastructure for manipulating societies [3,22].\nMuch eﬀort has been put into the (computer-aided) detection of automation in\nsocial media. Social Bots are considered very potent actors in the distribution of\ndisinformation [10,11,14,18], and consequently, detection techniques for social\nbots have been (and still are) an important topic of research [9,10,13,20]. While\nresearch started with a focus on the classiﬁcation of single accounts as bots-\nor human-driven, some recent publications emphasize the importance of detect-\ning collaboration of multiple actors [9,12]. An exceptionally early proposal was\n"
+}

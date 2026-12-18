@@ -1,0 +1,406 @@
+{
+  "ris_id": "67342",
+  "ris_url": "https://ris.uni-paderborn.de/record/67342",
+  "type": "conference",
+  "year": "2026",
+  "title": "ASTRA: Adaptive Structure-Aware Post-Hoc Alignment of Knowledge Graph Embeddings",
+  "venue": "ECML PKDD 2026",
+  "ris_doi": null,
+  "authors": [
+    {
+      "position": 1,
+      "first_name": "Duygu",
+      "last_name": "Ekinci Birol",
+      "orcid": null
+    },
+    {
+      "position": 2,
+      "first_name": "N’Dah Jean",
+      "last_name": "Kouagou",
+      "orcid": null
+    },
+    {
+      "position": 3,
+      "first_name": "Shivam",
+      "last_name": "Sharma",
+      "orcid": null
+    },
+    {
+      "position": 4,
+      "first_name": "Albert",
+      "last_name": "Khomich",
+      "orcid": null
+    },
+    {
+      "position": 5,
+      "first_name": "Mohamed Ahmed",
+      "last_name": "Sherif",
+      "orcid": null
+    },
+    {
+      "position": 6,
+      "first_name": "Axel-Cyrille",
+      "last_name": "Ngonga Ngomo",
+      "orcid": null
+    }
+  ],
+  "ris_values": {
+    "publication": "ECML PKDD 2026"
+  },
+  "match": {
+    "status": "found",
+    "doi": "10.1007/978-3-032-37657-2_26",
+    "openalex_id": "https://openalex.org/W7211911371",
+    "crossref_doi": "10.1007/978-3-032-37657-2_26",
+    "canonical_link": "https://doi.org/10.1007/978-3-032-37657-2_26",
+    "identity": {
+      "openalex": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      },
+      "crossref": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      }
+    },
+    "api_record_urls": {
+      "crossref": "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26",
+      "openalex": "https://api.openalex.org/works/W7211911371",
+      "doi": "https://doi.org/10.1007/978-3-032-37657-2_26"
+    },
+    "container_title": [
+      "Lecture Notes in Computer Science",
+      "Machine Learning and Knowledge Discovery in Databases. Research Track"
+    ]
+  },
+  "api_candidates": [
+    {
+      "target": "paper",
+      "field": "doi",
+      "level": "required",
+      "value": "10.1007/978-3-032-37657-2_26",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26",
+      "evidence": "DOI = \"10.1007/978-3-032-37657-2_26\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "first page (or article number)",
+      "level": "required",
+      "value": "465",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26",
+      "evidence": "page = \"465-482\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "last page (or article number)",
+      "level": "required",
+      "value": "482",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26",
+      "evidence": "page = \"465-482\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "publisher",
+      "level": "required",
+      "value": "Springer Nature Switzerland",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26",
+      "evidence": "publisher = \"Springer Nature Switzerland\"",
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "language",
+      "level": "required",
+      "value": "en",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26",
+      "evidence": "language = \"en\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "Many existing knowledge graph embedding (KGE) algorithms learn vector representations of entities on a single knowledge graph (KG), which can be leveraged for downstream tasks such as link prediction, entity typing, and multi-hop query answering. However, when embeddings are trained separately on different KGs, even using the same KGE model, they are located in separate vector spaces, which makes them unsuitable for cross-KG tasks such as entity disambiguation, nearest neighbor search, or cross-domain recommendation. One common strategy to address this challenge is to fuse multiple KGs into a unified KG prior to KGE training; however, this approach introduces substantial computational overhead and becomes infeasible for large-scale KGs due to hardware limitations. To overcome these limitations, we propose AstrA (Adaptive Structure-Aware Post-Hoc Alignment), a model-agnostic framework that aligns independently trained KGEs without requiring KGE retraining or KG fusion. By learning adaptive structure-aware non-linear transformations, AstrA preserves the original domain-specific semantics while enabling consistent cross-KG inference. Experiments on benchmark datasets for entity alignment and link prediction show that AstrA substantially improves post-hoc alignment quality while producing embeddings that remain usable for cross-KG inference.",
+      "source": "springer",
+      "source_url": null,
+      "evidence": "abstract",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "editors",
+      "level": "optional",
+      "value": [
+        "Ceci, Michelangelo",
+        "Kocev, Dragi",
+        "Monreale, Anna",
+        "Vens, Celine",
+        "Flach, Peter",
+        "Manco, Giuseppe",
+        "Spiliopoulou, Myra",
+        "Masciari, Elio"
+      ],
+      "source": "springer",
+      "source_url": null,
+      "evidence": "bookEditors = ['Ceci, Michelangelo', 'Kocev, Dragi', 'Monreale, Anna', 'Vens, Celine', 'Flach, Peter', 'Manco, Giuseppe', 'Spiliopoulou, Myra', 'Masciari, Elio']",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "issn",
+      "level": "optional",
+      "value": [
+        "0302-9743",
+        "1611-3349"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26",
+      "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "isbn",
+      "level": "optional",
+      "value": [
+        "9783032376565",
+        "9783032376572"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26",
+      "evidence": "ISBN = ['9783032376565', '9783032376572'], isbn-type = [{'value': '9783032376565', 'type': 'print'}, {'value': '9783032376572', 'type': 'electronic'}]",
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "publisher place",
+      "level": "optional",
+      "value": "Cham",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26",
+      "evidence": "publisher-location = \"Cham\"",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "level": "optional",
+      "value": "https://doi.org/10.1007/978-3-032-37657-2_26",
+      "source": "doi",
+      "source_url": "https://doi.org/10.1007/978-3-032-37657-2_26",
+      "evidence": "canonical DOI link",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "open-access status",
+      "level": "optional",
+      "value": "closed",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W7211911371",
+      "evidence": "open_access.oa_status = \"closed\", oa_url = None",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Ekinci Birol, Duygu",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W7211911371",
+      "evidence": "authorships[].affiliations, one per institution",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Kouagou, N’Dah Jean",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W7211911371",
+      "evidence": "authorships[].affiliations, one per institution",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Sharma, Shivam",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W7211911371",
+      "evidence": "authorships[].affiliations, one per institution",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Khomich, Albert",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W7211911371",
+      "evidence": "authorships[].affiliations, one per institution",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Sherif, Mohamed Ahmed",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0002-9927-2203",
+      "source": "orcid",
+      "source_url": "https://pub.orcid.org/v3.0/0000-0002-9927-2203/works",
+      "evidence": "ORCID works list contains this paper",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Sherif, Mohamed Ahmed",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W7211911371",
+      "evidence": "authorships[].affiliations, one per institution",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Ngonga Ngomo, Axel-Cyrille",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W7211911371",
+      "evidence": "authorships[].affiliations, one per institution",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    }
+  ],
+  "web_gaps": [
+    {
+      "target": "paper",
+      "field": "volume",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "peer-reviewed flag",
+      "level": "optional",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Ekinci Birol, Duygu",
+      "field": "orcid",
+      "level": "author",
+      "reason": "orcid_unconfirmed"
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Kouagou, N’Dah Jean",
+      "field": "orcid",
+      "level": "author",
+      "reason": "orcid_unconfirmed"
+    },
+    {
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Sharma, Shivam",
+      "field": "orcid",
+      "level": "author",
+      "reason": "orcid_unconfirmed"
+    },
+    {
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Khomich, Albert",
+      "field": "orcid",
+      "level": "author",
+      "reason": "orcid_unconfirmed"
+    },
+    {
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Ngonga Ngomo, Axel-Cyrille",
+      "field": "orcid",
+      "level": "author",
+      "reason": "orcid_unconfirmed"
+    }
+  ],
+  "not_searched": []
+}

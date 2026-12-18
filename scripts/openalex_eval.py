@@ -32,7 +32,7 @@ import build_excel as bx  # noqa: E402
 from openpyxl import Workbook  # noqa: E402
 from openpyxl.styles import Alignment, Font, PatternFill  # noqa: E402
 from ris_gaps.fill.agreement import _ids, _title_ratio, agrees  # noqa: E402
-from ris_gaps.fill.apis import _norm  # noqa: E402
+from ris_gaps.fill.apis import _norm, openalex_affiliations  # noqa: E402
 from ris_gaps.fill.formats import normalize_doi  # noqa: E402
 from ris_gaps.fill.http import ApiClient  # noqa: E402
 from ris_gaps.fill.v2 import JUDGE_DIR, Matcher, judge_key, load_judged  # noqa: E402
@@ -56,7 +56,7 @@ WHERE = {  # where each column comes from in OpenAlex, or why it is not there
     "Keywords": "work.keywords (OpenAlex-assigned, not the author keywords)", "Open-access status": "work.open_access.oa_status",
     "Publication type": "work.type", URL_LABEL: "work.primary_location.landing_page_url",
     "Author names": "authorship.author.display_name", "ORCID": "authorship.author.orcid",
-    "Affiliation at publication": "authorship.raw_affiliation_strings (else institutions[].display_name)",
+    "Affiliation at publication": "authorship.affiliations, one text per institution (else institutions[].display_name)",
 }
 
 
@@ -121,13 +121,29 @@ def oa_values(rec: dict) -> tuple[dict, list[dict], dict]:
         URL_LABEL: loc.get("landing_page_url"),
     }
     authors = [{"Author names": a["author"].get("display_name"), "ORCID": a["author"].get("orcid"),
-                "Affiliation at publication": a.get("raw_affiliation_strings")
+                "Affiliation at publication": openalex_affiliations(a)
                 or [i["display_name"] for i in a.get("institutions") or []] or None}
                for a in w.get("authorships") or []]
     pdfs = [l.get("pdf_url") for l in [w.get("best_oa_location")] + (w.get("locations") or []) if l and l.get("pdf_url")]
     content = {"openalex_id": w.get("id"), "has_content": w.get("has_content"), "content_urls": w.get("content_urls"),
                "pdf_urls": list(dict.fromkeys(pdfs)), "oa_url": (w.get("open_access") or {}).get("oa_url")}
     return paper, authors, content
+
+
+def oa_author(authors: list[dict], pos: int, who: str) -> dict:
+    """OpenAlex's entry for the RIS author at `pos`: the one with `who`'s surname, else the one at `pos`.
+    Name, ORCID and affiliation all belong to the person: RIS order is not always the printed order (46300)."""
+    by_pos = authors[pos - 1] if 0 < pos <= len(authors) else {}
+    if not who:
+        return by_pos
+    hits = [i for i, x in enumerate(authors) if x.get("Author names") and bx._same_surname(
+        bx.surname(who), bx.surname(x["Author names"]))]
+    if not hits:
+        return by_pos
+    # two people with one surname (Tanja and Alexander Tornede): same first initial, then the nearest position
+    initial = bx.given_initial(who) if "," in who or len(who.split()) > 1 else ""  # a bare surname has no initial
+    return authors[min(hits, key=lambda i: (bool(initial) and initial != bx.given_initial(authors[i]["Author names"]),
+                                            abs(i + 1 - pos)))]
 
 
 def pdf_text(rid: str, url: str | None, key: str) -> str | None:
@@ -491,13 +507,7 @@ def main() -> None:
         for r in comparison:
             label, rid, pos = r["key"], r["ris_id"], r["author"]
             if pos:
-                a = oa_data[rid]["authors"]
-                by_pos = a[int(pos) - 1] if int(pos) <= len(a) else {}
-                if label != "Author names":  # an ORCID or affiliation belongs to the person, not the position
-                    who = names.get((rid, pos), "")
-                    by_pos = next((x for x in a if x.get("Author names") and bx._same_surname(
-                        bx.surname(who), bx.surname(x["Author names"]))), by_pos)
-                oa = by_pos.get(label)
+                oa = oa_author(oa_data[rid]["authors"], int(pos), names.get((rid, pos), "")).get(label)
             else:
                 oa = oa_data[rid]["paper"].get(label)
             t = truth_of(r, None) + (kg_status_of(r),)

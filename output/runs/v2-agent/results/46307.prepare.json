@@ -1,0 +1,731 @@
+{
+  "ris_id": "46307",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46307.pdf",
+  "pdf_source": "https://arxiv.org/pdf/2204.05752",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/3512290.3528834",
+          "source_url": "https://doi.org/10.1145/3512290.3528834",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/3512290.3528834",
+          "source_url": "https://api.openalex.org/works/W4292103359",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/3512290.3528834\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/3512290.3528834",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W4292103359",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/2204.05752"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4292103359",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4292103359",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W4292103359",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dresden, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4292103359",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany and University of Twente, The Netherlands"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany and University of Twente, The Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W4292103359",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Seiler, Moritz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1750-9060",
+          "source_url": "https://api.openalex.org/works/W4292103359",
+          "evidence": "openalex author ORCID 0000-0002-1750-9060"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://api.openalex.org/works/W4292103359",
+          "evidence": "openalex author ORCID 0000-0003-1237-4248"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "A Collection of Deep Learning-based Feature-Free Approaches for Characterizing Single-Objective Continuous Fitness Landscapes",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "A collection of deep learning-based feature-free approaches for characterizing single-objective continuous fitness landscapes",
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A collection of deep learning-based feature-free approaches for characterizing single-objective continuous fitness landscapes",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "A Collection of Deep Learning-based Feature-Free Approaches for Characterizing Single-Objective Continuous Fitness Landscapes",
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2022",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2022,
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2022,
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Seiler",
+        "Prager",
+        "Kerschke",
+        "Trautmann"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Seiler",
+            "Prager",
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Seiler",
+            "Prager",
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Seiler",
+            "Prager",
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/3512290.3528834",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/3512290.3528834",
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/3512290.3528834",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the Genetic and Evolutionary Computation Conference",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Proceedings of the Genetic and Evolutionary Computation Conference"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Genetic and Evolutionary Computation Conference (GECCO)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4292103359"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_one_source",
+      "value": [
+        "9781450392372"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "657",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "657",
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "657",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "665",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "665",
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "665",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "review_disagreement",
+      "value": "Association for Computing Machinery",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "ACM",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3512290.3528834"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "Exploratory Landscape Analysis is a powerful technique for numerically characterizing landscapes of single-objective continuous optimization problems. Landscape insights are crucial both for problem understanding as well as for assessing benchmark set diversity and composition. Despite the irrefutable usefulness of these features, they suffer from their own ailments and downsides. Hence, in this work we provide a collection of different approaches to characterize optimization landscapes. Similar to conventional landscape features, we require a small initial sample. However, instead of computing features based on that sample, we develop alternative representations of the original sample. These range from point clouds to 2D images and, therefore, are entirely feature-free. We demonstrate and validate our devised methods on the BBOB testbed and predict, with the help of Deep Learning, the high-level, expert-based landscape properties such as the degree of multimodality and the existence of funnel structures. The quality of our approaches is on par with methods relying on the traditional landscape features. Thereby, we provide an exciting new perspective on every research area which utilizes problem information such as problem understanding and algorithm design as well as automated algorithm configuration and selection.",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Exploratory Landscape Analysis is a powerful technique for numerically characterizing landscapes of single-objective continuous optimization problems. Landscape insights are crucial both for problem understanding as well as for assessing benchmark set diversity and composition. Despite the irrefutable usefulness of these features, they suffer from their own ailments and downsides. Hence, in this work we provide a collection of different approaches to characterize optimization landscapes. Similar to conventional landscape features, we require a small initial sample. However, instead of computing features based on that sample, we develop alternative representations of the original sample. These range from point clouds to 2D images and, therefore, are entirely feature-free. We demonstrate and validate our devised methods on the BBOB testbed and predict, with the help of Deep Learning, the high-level, expert-based landscape properties such as the degree of multimodality and the existence of funnel structures. The quality of our approaches is on par with methods relying on the traditional landscape features. Thereby, we provide an exciting new perspective on every research area which utilizes problem information such as problem understanding and algorithm design as well as automated algorithm configuration and selection.",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Exploratory Landscape Analysis is a powerful technique for numerically characterizing landscapes of single-objective continuous optimization problems. Landscape insights are crucial both for problem understanding as well as for assessing benchmark set diversity and composition. Despite the irrefutable usefulness of these features, they suffer from their own ailments and downsides. Hence, in this work we provide a collection of different approaches to characterize optimization landscapes. Similar to conventional landscape features, we require a small initial sample. However, instead of computing features based on that sample, we develop alternative representations of the original sample. These range from point clouds to 2D images and, therefore, are entirely feature-free. We demonstrate and validate our devised methods on the BBOB testbed and predict, with the help of Deep Learning, the high-level, expert-based landscape properties such as the degree of multimodality and the existence of funnel structures. The quality of our approaches is on par with methods relying on the traditional landscape features. Thereby, we provide an exciting new perspective on every research area which utilizes problem information such as problem understanding and algorithm design as well as automated algorithm configuration and selection.",
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Seiler, Moritz",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Moritz Vinzent Seiler",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Seiler, Moritz",
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Prager, Raphael Patrick",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Prager, Raphael Patrick",
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Kerschke, Pascal",
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Trautmann, Heike",
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4292103359"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

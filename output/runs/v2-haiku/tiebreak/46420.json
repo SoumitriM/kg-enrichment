@@ -1,0 +1,149 @@
+{
+  "ris_id": "46420",
+  "title": "A Convergence Criterion for Multiobjective Evolutionary Algorithms Based on Systematic Statistical Testing",
+  "year": "2008",
+  "authors": [
+    "Trautmann, Heike",
+    "Ligges, Uwe",
+    "Mehnen, Jörn",
+    "Preuss, Mike"
+  ],
+  "doi": "10.1007/978-3-540-87700-4_82",
+  "landing_url": "https://doi.org/10.1007/978-3-540-87700-4_82",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-haiku/review_pdfs/46420.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-540-87700-4_82.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nA Convergence Criterion for Multiobjective\nEvolutionary Algorithms Based on Systematic Statistical\nTesting\nHeike Trautmann1, Uwe Ligges2, Jörn Mehnen3, and Mike Preuss4\n1 Department of Statistics, Technische Universität Dortmund\ntrautmann@statistik.uni-dortmund.de\n2 Department of Statistics, Technische Universität Dortmund\nligges@statistik.uni-dortmund.de\n3 Decision Engineering Centre, Cranﬁeld University, UK\nj.mehnen@cranfield.ac.uk\n4 Chair of Algorithm Engineering, Technische Universität Dortmund\nmike.preuss@uni-dortmund.de\nAbstract. A systematic approach for determining the generation number\nat which a speciﬁc Multi-Objective Evolutionary Algorithm (MOEA) has\nconverged for a given optimization problem is introduced. Convergence is\nmeasured by the performance indicators Generational Distance, Spread and Hy-\npervolume. The stochastic nature of the MOEA is taken into account by re-\npeated runs per generation number which results in a highly robust procedure.\nFor each generation number the MOEA is repeated a ﬁxed number of times, and\nthe Kolmogorow-Smirnov-Test is used in order to decide if a signiﬁcant change in\nperformance is gained in comparison to preceding generations. A comparison of\ndifferent MOEAs on a problem with respect to necessary generation numbers be-\ncomes possible, and the understanding of the algorithm’s behaviour is supported\nby analysing the development of the indicator values. The procedure is illustrated\nby means of standard test problems.\n1\nIntroduction\nConvergence properties for Multi-Objective Evolutionary Algorithms (MOEA) are an\nequally important issue as for single objective optimization. The question when to\nstop a stochastic search algorithm depends on practical as well as on technical deci-\nsions. Due to the fact that MOEAs are a fairly recent phenomenon there do not exist\nmany mathematical convergence theories yet. Some of the current theories state back\nto single-objective theory (Deb 2004). Rudolph and Agapie (2000) and Rudolph (2001)\nproved that MOEAs with elitism and positive variation kernel can have the property\nof converging to the true Pareto front in ﬁnite number of function evaluations in ﬁ-\nnite search space problems. Further rigorous results are available for t →∞(Hanne\n1999). Laumanns et al. (2003, 2002) provided results on theoretical as well as empiri-\ncal convergence properties for ϵ-MOEAs introducing additional spread properties. Van\nVeldhuizen and Lamont (1998a) derive results on sufﬁcient conditions of convergence.\nG. Rudolph et al. (Eds.): PPSN X, LNCS 5199, pp. 825–836, 2008.\n© Springer-Verlag Berlin Heidelberg 2008\n\n--- page 2 ---\n826\nH. Trautmann et al.\nIn contrast to ofﬂine convergence analysis also online termination criteria for an\nMOEA exist, i.e. the MOEA is started for a single run, and it is stopped once a speciﬁc\ntermination criterion has been met. In practice it is generally difﬁcult to ﬁnd a good ter-\nmination criterion for MOEAs without sufﬁcient a-priori knowledgeabout the optimiza-\ntion problem at hand. The most frequently used termination criterion is the maximum\nnumber of generations or execution time. An alternative is to measure the difference\nof improvements during a certain time interval. If the improvement is smaller than a\ncertain threshold the termination criterion holds. The problem here lies in the determi-\nnation of the threshold. Furthermore, this criterion may also be misleading in cases of\nfunctions with very small inclinations. Another criterion is to stop after a certain qual-\nity of a solution is reached. This leaves the problem of choosing a proper quality limit\nthat allows for a ﬁnite termination of the algorithm. Rudenko and Schoenauer (2004)\nmention various online termination criteria for elite MOEAs. They discuss e.g. disap-\npearance of all dominated individuals or deterioration of the number of newly produced\nnon-dominated individuals. They propose a technique for determining stagnation using\na stability measure of the crowding distance (Deb 2002). Deb and Jain (2002) investi-\ngate so-called running performance metrics for convergence and diversity of solutions\nto be monitored in the course of the algorithm.\nEspecially for problems with yet unknown characteristics a systematic analysis of\nthe required run length of the MOEA becomes necessary as no sufﬁcient a-priori-\nknowledge is available for choosing the desired solution quality. Termination criteria\noften are heuristical procedures with the disadvantage of being statistically unrobust as\nonly a single run of the algorithm is taken into account.\nIn this paper a systematic ofﬂine convergence analysis of MOEA behaviour with\nrespect to multiple performance indicators is suggested (Testing-based Runlength De-\ntection (TRD)). Here Generational Distance (GD, Van Veldhuizen and Lamont 1998),\nSpread (Deb 2002) and Hypervolume (Zitzler and Thiele 1999) were chosen exemplary.\nFor each generation number in a predeﬁned (preliminary) interval the MOEA is applied\nm times resulting in m values of the performance indicators. This makes the procedure\nvery robust as the stochastic nature of the MOEA is addressed.\nSubsequently a Kolmogorow-Smirnov-Test (Sheskin 2000) is applied for each indi-\ncator in order to check if the distribution of the indicator at a speciﬁc generation num-\nber signiﬁcantly differs from the distribution of the indicator values obtained at the ﬁve\nprevious generations. The procedure stops in case the p-value of the test exceeds the\nsigniﬁcance level for three successive generations, and the indicator-speciﬁc optimal\ngeneration number is determined. The overall optimal generation number then comes\nout as the maximum of the indicator-speciﬁc optimal numbers. In case the preliminary\nupper generation limit has not been high enough it is redeﬁned and the procedure is\nrestarted beginning at the previous upper generation limit. Thus no computational re-\ncources are wasted.\nBy the proposed procedure it becomes possible to compare different MOEAs on an\noptimization problem in a systematic way with respect to the required generation num-\nbers. Ideally the remaining MOEA-parameters should be adapted or tuned upfront for\nthe given problem to allow highest possible algorithm performance. The method also\nideally suits problems which have to be optimised repeatedly with the same or slightly\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Statistics, Technische Universität Dortmund, Germany",
+            "Department of Statistics, Technische Universität Dortmund,#TAB#"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Ligges, Uwe",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Statistics, Technische Universität Dortmund, Germany",
+            "Department of Statistics, Technische Universität Dortmund,#TAB#"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Mehnen, Jörn",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Decision Engineering Centre, Cranfield University, UK",
+            "Decision Engineering Centre, Cranfield University, UK#TAB#"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Preuss, Mike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Chair of Algorithm Engineering, Technische Universität Dortmund, Germany",
+            "Chair of Algorithm Engineering, Technische Universität Dortmund#TAB#"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Preuss, Mike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-4681-1346",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

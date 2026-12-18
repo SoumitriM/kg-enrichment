@@ -1,0 +1,578 @@
+{
+  "ris_id": "54548",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1089-778X",
+            "1089-778X",
+            "1941-0026"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560",
+          "evidence": "ISSN = ['1089-778X', '1089-778X', '1941-0026'], issn-type = [{'value': '1089-778X', 'type': 'print'}, {'value': '1089-778X', 'type': 'print'}, {'value': '1941-0026', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1089-778X",
+            "1941-0026"
+          ],
+          "source_url": "https://api.openalex.org/works/W4396817366",
+          "evidence": "primary_location.source.issn = ['1089-778X', '1941-0026']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "29",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560",
+          "evidence": "volume = \"29\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "29",
+          "source_url": "https://api.openalex.org/works/W4396817366",
+          "evidence": "biblio.volume = \"29\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560",
+          "evidence": "issue = \"4\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4",
+          "source_url": "https://api.openalex.org/works/W4396817366",
+          "evidence": "biblio.issue = \"4\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Exploratory landscape analysis and fitness landscape analysis in general have given valuable insight into problem hardness understanding as well as facilitating algorithm design and endeavors such as automated algorithm selection and configuration. These techniques have largely been limited to search spaces of a single domain. In this work, we provide the means to compute exploratory landscape features for mixed-variable problems where the decision space is a mixture of continuous, binary, integer, and categorical variables. This is achieved by introducing a preprocessing scheme which needs to be incorporated into the process of exploratory landscape analysis feature generation. To highlight the merit of our approach for practical applications, we design and conduct an automated algorithm selection study based on a hyperparameter optimization benchmark suite and our preprocessing scheme. Our trained algorithm selector is able to close the gap between the single best and the virtual best solver by 57.5% over all benchmark problems.",
+          "source_url": "https://api.openalex.org/works/W4396817366",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560",
+          "evidence": "publisher = \"Institute of Electrical and Electronics Engineers (IEEE)\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/tevc.2024.3399560",
+          "source_url": "https://doi.org/10.1109/tevc.2024.3399560",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1109/tevc.2024.3399560",
+          "source_url": "https://api.openalex.org/works/W4396817366",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1109/tevc.2024.3399560\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/tevc.2024.3399560",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W4396817366",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://research.utwente.nl/en/publications/fa8b3463-33ed-400d-b8b9-524ce6643ca2"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560",
+          "evidence": "crossref author ORCID 0000-0003-1237-4248"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://api.openalex.org/works/W4396817366",
+          "evidence": "openalex author ORCID 0000-0003-1237-4248"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1237-4248/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Information Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4396817366",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Computer Science Department, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Computer Science Department, Paderborn University, Paderborn, Germany",
+            "Data Management and Biometrics Group, The Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W4396817366",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Exploratory Landscape Analysis for Mixed-Variable Problems",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Exploratory Landscape Analysis for Mixed-Variable Problems",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Exploratory Landscape Analysis for Mixed-Variable Problems",
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2024",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2024,
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": 2025,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Prager",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Patrick Prager",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Prager",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1109/TEVC.2024.3399560",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/tevc.2024.3399560",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/tevc.2024.3399560",
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "IEEE Transactions on Evolutionary Computation",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "IEEE Transactions on Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "IEEE Transactions on Evolutionary Computation",
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": "1",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "936",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+          ]
+        },
+        {
+          "value": "936",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4396817366"
+          ]
+        }
+      ]
+    },
+    "last page (or article number)": {
+      "status": "review_disagreement",
+      "value": "1",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "947",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+          ]
+        },
+        {
+          "value": "947",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4396817366"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Prager, Raphael Patrick",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4396817366"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

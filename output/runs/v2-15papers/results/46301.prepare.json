@@ -5,6 +5,32 @@
   "pdf_note": "title found in the PDF (publisher)",
   "pdf_kind": "publisher",
   "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Stream clustering is a technique capable of identifying homogeneous groups of observations that continuously arrive in a digital stream. In this work, we inherently refine a TF-IDF-based text stream clustering algorithm by the introduction of an automated distance threshold adaption technique for document insertion and cluster merging, improving the performance during distributional changes in the data stream. By conducting a thorough evaluation study, we show that our new fast approach outperforms state-of-the-art one-pass and batch-based stream clustering algorithms on various existing benchmarking datasets as well as a newly introduced dataset that poses additional challenges to the community. Moreover, we find that current evaluation approaches in the field of textual stream clustering are not adequate for a sound clustering performance assessment of evolving distributions. We thus demand the utilization of time-based evaluation.",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-21743-2_1",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Stream clustering is a technique capable of identifying homogeneous groups of observations that continuously arrive in a digital stream. In this work, we inherently refine a TF-IDF-based text stream clustering algorithm by the introduction of an automated distance threshold adaption technique for document insertion and cluster merging, improving the performance during distributional changes in the data stream. By conducting a thorough evaluation study, we show that our new fast approach outperforms state-of-the-art one-pass and batch-based stream clustering algorithms on various existing benchmarking datasets as well as a newly introduced dataset that poses additional challenges to the community. Moreover, we find that current evaluation approaches in the field of textual stream clustering are not adequate for a sound clustering performance assessment of evolving distributions. We thus demand the utilization of time-based evaluation.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-21743-2_1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
     "issn": {
       "gap": {
         "target": "paper",
@@ -55,9 +81,19 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1",
           "evidence": "ISBN = ['9783031217425', '9783031217432'], isbn-type = [{'value': '9783031217425', 'type': 'print'}, {'value': '9783031217432', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-031-21742-5",
+            "978-3-031-21743-2"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-031-21743-2_1",
+          "evidence": "printIsbn = 978-3-031-21742-5, electronicIsbn = 978-3-031-21743-2"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "full-text / landing-page url": {
       "gap": {
@@ -160,10 +196,25 @@
             "GESIS - Leibniz Institute for the Social Sciences, Cologne, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4312898104",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/018afyw53",
+              "name": "GESIS - Leibniz Institute for the Social Sciences"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "GESIS - Leibniz Institute for the Social Sciences, Cologne, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-21743-2_1.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -181,21 +232,25 @@
             "University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4312898104",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-21743-2_1.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
-    },
-    "abstract": {
-      "gap": {
-        "target": "paper",
-        "field": "abstract",
-        "author_position": null,
-        "author_name": null,
-        "level": "required"
-      },
-      "candidates": [],
-      "after_code": "review_missing"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -205,8 +260,20 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Stream clustering",
+            "Text mining",
+            "Concept drift"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-21743-2_1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "volume": {
       "gap": {
@@ -227,6 +294,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -241,6 +309,12 @@
           "source": "openalex",
           "value": "Textual One-Pass Stream Clustering with Automated Distance Threshold Adaption",
           "source_url": "https://api.openalex.org/works/W4312898104"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Textual One-Pass Stream Clustering with Automated Distance Threshold Adaption",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-21743-2_1"
         },
         {
           "family": "vor",
@@ -258,6 +332,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -272,6 +347,12 @@
           "source": "openalex",
           "value": 2022,
           "source_url": "https://api.openalex.org/works/W4312898104"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2022",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-21743-2_1"
         },
         {
           "family": "vor",
@@ -361,7 +442,8 @@
       "status": "verified_agreement",
       "value": "Intelligent Information and Database Systems",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -372,6 +454,12 @@
             "Intelligent Information and Database Systems"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Intelligent Information and Database Systems",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-21743-2_1"
         }
       ],
       "alternatives": []
@@ -442,7 +530,8 @@
       "status": "verified_agreement",
       "value": "Springer International Publishing",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -450,6 +539,12 @@
           "source": "crossref",
           "value": "Springer International Publishing",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-21743-2_1"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-21743-2_1"
         }
       ],
       "alternatives": []

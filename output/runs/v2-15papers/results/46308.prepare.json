@@ -33,6 +33,16 @@
           ],
           "source_url": "https://api.openalex.org/works/W4294612820",
           "evidence": "primary_location.source.issn = ['1567-7818', '1572-9796']"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "1567-7818",
+            "1572-9796"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s11047-022-09919-w",
+          "evidence": "issn = 1567-7818, eIssn = 1572-9796"
         }
       ],
       "after_code": "verified_agreement"
@@ -59,6 +69,13 @@
           "value": "2",
           "source_url": "https://api.openalex.org/works/W4294612820",
           "evidence": "biblio.issue = \"2\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2",
+          "source_url": "https://link.springer.com/10.1007/s11047-022-09919-w",
+          "evidence": "number = \"2\""
         }
       ],
       "after_code": "verified_agreement"
@@ -78,9 +95,16 @@
           "value": "Springer Science and Business Media LLC",
           "source_url": "https://api.crossref.org/works/10.1007/s11047-022-09919-w",
           "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Netherlands",
+          "source_url": "https://link.springer.com/10.1007/s11047-022-09919-w",
+          "evidence": "publisherName = \"Springer Netherlands\""
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "review_disagreement"
     },
     "full-text / landing-page url": {
       "gap": {
@@ -151,10 +175,30 @@
             "Statistics and Optimization Group, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4294612820",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            },
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "LIACS, University of Leiden, Leiden, The Netherlands",
+            "Statistics and Optimization Group, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s11047-022-09919-w.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -172,10 +216,25 @@
             "Statistics and Optimization Group, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4294612820",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics and Optimization Group, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s11047-022-09919-w.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:orcid": {
       "gap": {
@@ -219,10 +278,25 @@
             "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4294612820",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s11047-022-09919-w.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author4:orcid": {
       "gap": {
@@ -266,10 +340,25 @@
             "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4294612820",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s11047-022-09919-w.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author5:affiliation at time of publication": {
       "gap": {
@@ -288,10 +377,30 @@
             "Statistics and Optimization Group, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4294612820",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Data Management & Biometrics Group, University of Twente, Enschede, The Netherlands",
+            "Statistics and Optimization Group, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s11047-022-09919-w.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author6:orcid": {
       "gap": {
@@ -342,10 +451,25 @@
             "Statistics and Optimization Group, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4294612820",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics and Optimization Group, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s11047-022-09919-w.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -355,8 +479,21 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Multiobjectivization",
+            "Multimodal optimization",
+            "Continuous optimization",
+            "Local search"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s11047-022-09919-w.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "author1:orcid": {
       "gap": {
@@ -404,6 +541,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -418,6 +556,12 @@
           "source": "openalex",
           "value": "The objective that freed me: a multi-objective local search approach for continuous single-objective optimization",
           "source_url": "https://api.openalex.org/works/W4294612820"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The objective that freed me: a multi-objective local search approach for continuous single-objective optimization",
+          "source_url": "https://link.springer.com/10.1007/s11047-022-09919-w"
         },
         {
           "family": "vor",
@@ -442,6 +586,15 @@
           ],
           "sources": [
             "https://api.crossref.org/works/10.1007/s11047-022-09919-w"
+          ]
+        },
+        {
+          "value": "2023",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s11047-022-09919-w"
           ]
         }
       ]
@@ -527,6 +680,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -543,6 +697,12 @@
           "source": "openalex",
           "value": "Natural Computing",
           "source_url": "https://api.openalex.org/works/W4294612820"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Natural Computing",
+          "source_url": "https://link.springer.com/10.1007/s11047-022-09919-w"
         },
         {
           "family": "vor",
@@ -577,6 +737,15 @@
           "sources": [
             "https://api.openalex.org/works/W4294612820"
           ]
+        },
+        {
+          "value": "22",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s11047-022-09919-w"
+          ]
         }
       ]
     },
@@ -603,6 +772,15 @@
           "sources": [
             "https://api.openalex.org/works/W4294612820"
           ]
+        },
+        {
+          "value": "271",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s11047-022-09919-w"
+          ]
         }
       ]
     },
@@ -628,6 +806,15 @@
           ],
           "sources": [
             "https://api.openalex.org/works/W4294612820"
+          ]
+        },
+        {
+          "value": "285",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s11047-022-09919-w"
           ]
         }
       ]
@@ -663,6 +850,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -677,6 +865,12 @@
           "source": "openalex",
           "value": "Single-objective continuous optimization can be challenging, especially when dealing with multimodal problems. This work sheds light on the effects that multi-objective optimization may have in the single-objective space. For this purpose, we examine the inner mechanisms of the recently developed sophisticated local search procedure SOMOGSA. This method solves multimodal single-objective continuous optimization problems based on first expanding the problem with an additional objective (e.g., a sphere function) to the bi-objective domain and subsequently exploiting local structures of the resulting landscapes. Our study particularly focuses on the sensitivity of this multiobjectivization approach w.r.t. (1) the parametrization of the artificial second objective, as well as (2) the position of the initial starting points in the search space. As SOMOGSA is a modular framework for encapsulating local search, we integrate Nelder–Mead local search as optimizer in the respective module and compare the performance of the resulting hybrid local search to its original single-objective counterpart. We show that the SOMOGSA framework can significantly boost local search by multiobjectivization. Hence, combined with more sophisticated local search and metaheuristics, this may help solve highly multimodal optimization problems in the future.",
           "source_url": "https://api.openalex.org/works/W4294612820"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Single-objective continuous optimization can be challenging, especially when dealing with multimodal problems. This work sheds light on the effects that multi-objective optimization may have in the single-objective space. For this purpose, we examine the inner mechanisms of the recently developed sophisticated local search procedure SOMOGSA. This method solves multimodal single-objective continuous optimization problems based on first expanding the problem with an additional objective (e.g., a sphere function) to the bi-objective domain and subsequently exploiting local structures of the resulting landscapes. Our study particularly focuses on the sensitivity of this multiobjectivization approach w.r.t. (1) the parametrization of the artificial second objective, as well as (2) the position of the initial starting points in the search space. As SOMOGSA is a modular framework for encapsulating local search, we integrate Nelder–Mead local search as optimizer in the respective module and compare the performance of the resulting hybrid local search to its original single-objective counterpart. We show that the SOMOGSA framework can significantly boost local search by multiobjectivization. Hence, combined with more sophisticated local search and metaheuristics, this may help solve highly multimodal optimization problems in the future.",
+          "source_url": "https://link.springer.com/10.1007/s11047-022-09919-w"
         },
         {
           "family": "vor",

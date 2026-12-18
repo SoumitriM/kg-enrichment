@@ -1,0 +1,147 @@
+{
+  "ris_id": "1927",
+  "title": "Towards a Scalable and Robust DHT",
+  "year": "2009",
+  "authors": [
+    "Awerbuch, Baruch",
+    "Scheideler, Christian"
+  ],
+  "doi": "10.1007/s00224-008-9099-9",
+  "landing_url": "https://doi.org/10.1007/s00224-008-9099-9",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/1927.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/s00224-008-9099-9.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nTheory Comput Syst (2009) 45: 234–260\nDOI 10.1007/s00224-008-9099-9\nTowards a Scalable and Robust DHT\nBaruch Awerbuch · Christian Scheideler\nPublished online: 1 February 2008\n© Springer Science+Business Media, LLC 2008\nAbstract The problem of scalable and robust distributed data storage has recently\nattracted a lot of attention. A common approach in the area of peer-to-peer systems\nhas been to use a distributed hash table (or DHT). DHTs are based on the concept\nof virtual space. Peers and data items are mapped to points in that space, and local-\ncontrol rules are used to decide, based on these virtual locations, how to interconnect\nthe peers and how to map the data to the peers.\nDHTs are known to be highly scalable and easy to update as peers enter and leave\nthe system. It is relatively easy to extend the DHT concept so that a constant fraction\nof faulty peers can be handled without any problems, but handling adversarial peers\nis very challenging. The biggest threats appear to be join-leave attacks (i.e., adaptive\njoin-leave behavior by the adversarial peers) and attacks on the data management\nlevel (i.e., adaptive insert and lookup attacks by the adversarial peers) against which\nno provably robust mechanisms are known so far. Join-leave attacks, for example,\nmay be used to isolate honest peers in the system, and attacks on the data management\nlevel may be used to create a high load-imbalance, seriously degrading the correctness\nand scalability of the system.\nWe show, on a high level, that both of these threats can be handled in a scalable\nmanner, even if a constant fraction of the peers in the system is adversarial, demon-\nstrating that open systems for scalable distributed data storage that are robust against\neven massive adversarial behavior are feasible.\nSupported by NSF-ANIR 0240551, NSF-CCF 0515080, and NSF-CCR 0311795.\nB. Awerbuch\nDepartment of Computer Science, Johns Hopkins University, Baltimore, MD 21218, USA\ne-mail: baruch@cs.jhu.edu\nC. Scheideler (\u0002)\nInstitute for Computer Science, Technical University of Munich, Boltzmannstr. 3,\n85748 Garching, Germany\ne-mail: scheideler@in.tum.de\n\n--- page 2 ---\nTheory Comput Syst (2009) 45: 234–260\n235\n1 Introduction\nIn a distributed storage system, information is distributed among multiple storage\ndevices, simply called nodes in the following. To provide a basic lookup service, the\nfollowing operations have to be implemented:\n• Insert(d): this inserts data item d into the system.\n• Lookup(name): this returns any data item d with Name(d) = name, if it exists.\nOnce a distributed storage system becomes large enough, one also has to deal with\nnodes leaving and joining the system, simply because storage devices may break\ndown or new devices have to be added in order to maintain a desired service quality.\nHence, two more operations are needed:\n• Join(v): node v joins the system\n• Leave(v): node v leaves the system\nHow can these four operations be implemented to obtain a robust and scalable dis-\ntributed storage system? The most prominent approach studied in the research com-\nmunity is to implement a distributed hash table, or DHT. DHTs have been realized\nin various contexts including server-based systems such as Akamai and peer-to-peer\nsystems such as Chord [35], CAN [26], Pastry [11], and Tapestry [38]. Most of the\nDHT-based systems are based on two inﬂuential papers: a paper by Plaxton, Rajara-\nman, and Richa on locality-preserving data management in distributed environments\n[25] and a paper by Karger et al. on consistent hashing and web caching [16]. The\nconsistent hashing approach is a very simple and elegant approach that is based on\nthe following rule:\nSuppose that we have two random functions f and g. The function f maps the\nnodes randomly to real numbers in [0,1), and the function g maps the data items\nrandomly to real numbers in [0,1). Every data item d is stored at the node v with a\nminimum distance between f (v) and g(d) (viewing [0,1) here as a ring). It turns out\nthat this rule has several nice features [16]:\n• On expectation, every node has the same load,\n• when integrating a node into or removing a node from a system of n nodes, only a\n1/n-fraction of the data has to be replaced on expectation, and\n• when storing O(logn) copies of each data item, the system is robust against a\nconstant fraction of faulty nodes.\nHowever, all of these properties only hold if f and g are random and the names se-\nlected for the nodes and the data items are independent of f and g. Unfortunately, in\na DHT, g must be a ﬁxed hash function because otherwise it would not be possible to\ncompute the location of the data items. Hence, it is easy for the adversary to generate\nmany data items that all need to be stored at the same node, even if it cannot invert g.\nIt just has to try sufﬁciently many names. In fact, millions of names can be quickly\ntested with hash functions like SHA-1.\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Awerbuch, Baruch",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Computer Science, Johns Hopkins University, Baltimore, MD, 21218, USA",
+            "Johns Hopkins University, Department of Computer Science, 21218, Baltimore, MD, USA"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Scheideler, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institute for Computer Science, Technical University of Munich, Boltzmannstr. 3, 85748, Garching, Germany",
+            "Technical University of Munich, Institute for Computer Science, Boltzmannstr. 3, 85748, Garching, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Hash Function",
+            "Data Item",
+            "Distribute Hash Table",
+            "Expansion Property",
+            "Blue Node"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": "Springer Science and Business Media LLC",
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": "Springer-Verlag",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s00224-008-9099-9"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Awerbuch, Baruch",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Scheideler, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-5278-528X",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

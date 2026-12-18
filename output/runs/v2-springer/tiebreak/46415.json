@@ -1,0 +1,153 @@
+{
+  "ris_id": "46415",
+  "title": "Pareto-dominance in noisy environments",
+  "year": "2009",
+  "authors": [
+    "Trautmann, Heike",
+    "Mehnen, Jorn",
+    "Naujoks, Boris"
+  ],
+  "doi": "10.1109/cec.2009.4983338",
+  "landing_url": "https://doi.org/10.1109/cec.2009.4983338",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/v2-springer/review_pdfs/46415.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=4983338",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nPareto-Dominance in Noisy Environments\nHeike Trautmann, Faculty of Statistics, TU Dortmund University (Germany)\nJörn Mehnen, Decision Engineering Centre, Cranﬁeld University (UK)\nBoris Naujoks, Chair of Algorithm Engineering, TU Dortmund University (Germany)\nAbstract— Noisy environments are a challenging task for\nmultiobjective evolutionary algorithms. The algorithms may be\ntrapped in local optima or even become a random search in\nthe decision and objective space. In the course of the paper the\nclassical deﬁnition of Pareto-dominance is enhanced subject to\nnoisy objective functions in order to make the evolutionary\nsearch process more robust and to generate a reliable Pareto\nfront. At each point in the decision space the objective functions\nare evaluated a ﬁxed number of times and the convex hull\nof the objective function vectors is computed. Expectation is\nassociated with the median of the objective function values\nwhile uncertainty is reﬂected by the average distance of the\nmedian in each dimension to the points deﬁning the convex\nhull. By combining these two indicators a new concept of\nPareto-dominance is set up. An implementation in NSGA-II\nand application to test problems show a gain in robustness and\nsearch quality.\nI. INTRODUCTION\nNoisy environments are a frequent challenge that has to be\nfaced during the optimization of practical multiobjective ap-\nplications due to technical accuracy limitations, missing data,\nmeasurement errors etc. Noise affects either the objective\nfunctions or the decision variables. The latter is the problem\nof ﬁnding robust Pareto solutions, i.e. slight perturbations\nof the solutions will not lead to severe objective changes\n(see Deb et al. [12]). In the following, we will focus on the\nﬁrst problem of noisy objective functions, which may hinder\nMOEAs from leaving local optima or lead to a pure random\nsearch of the respective algorithms.\nWhereas a lot of research has been carried out to address\nthis problem for single-objective evolutionary algorithms, the\nmultiobjective case has not been studied comprehensively yet\n(see Yin and Branke [18] as well as Goh and Tan [14] for\nan overview). A standard approach is sampling, i.e. evaluate\nthe objective function at each decision point a ﬁxed number\nof times and use the arithmetic mean as an estimate for its\nexpected value. This works well for small noise levels but\nMOEA still tend to have severe problems in particular in\nthe presence of moderate to high noise. However, not only\nthe amount of noise affects the evolutionary search process.\nA signiﬁcant ﬁnding by Arnold and Beyer [1] shows that\nGaussian, Cauchy and χ2 noise affect the performance of a\n(μ/μ,λ)-ES very differently.\nThe majority of publications on noisy multiobjective\noptimization deals with Gaussian noise [21]. Branke and\nSchmidt [6] introduce a sequential sampling method that\nCorresponding author: trautmann@statistik.uni-dortmund.de;\nCoauthors: j.mehnen@cranﬁeld.ac.uk, boris.naujoks@uni-dortmund.de\nindividually adjusts the sampling size in the course of the\noptimization with regard to the reached conﬁdence level.\nHughes [16] and Teich [22] suggest to replace the dominance\ndecision with the probability of being dominated assum-\ning additive normally distributed error terms respectively\nobjective values constrained by intervals. Büche at al. [8]\nintroduce the non-elitist strategy NT-SPEA (Noise-Tolerant\nStrength Pareto Evolutionary Algorithm) which incorporates\nthe effects of outliers by using Teich’s probability dom-\nination criterion, a limited lifespan for individuals and a\nspecial archiving technique. Basseur and Zitzler [4] intro-\nduce a steady-state IBEA (Indicator Based Evolutionary\nAlgorithm) which uses the ϵ+-indicator and the expected\nindicator values using averages to guide the algorithm.\nBabbar et al. [2] propose a clustering-based modiﬁcation\nto the NSGA-II ranking scheme whereas Goh and Tan [14]\nanalyze the performance of an experiential learning directed\nperturbation operator, a gene adaptation selection strategy\nand a probabilistic archiving model. Recently, Tan and\nGoh [21] introduced the MOEA-RF (MOEA with Robust\nFeatures) which utilizes the heuristics ELDP (Experiential\nLearning Directed Perturbation) for better decision-making at\nearly evolutionary stages, GASS (Gene Adaptation Selection\nStrategy) to provide a desired search range when dealing with\nhigh noise levels, and a possibilistic archiving method.\nIn this paper noise in the ﬁtness functions is dealt with\nonly. No explicit assumption is made with respect to the\ndistribution of the noise. This makes the approach gene-\nrally applicable to many problems. A new Pareto-dominance\nconcept based on both expectation and uncertainty of the\nobjective functions at a given decision point is presented.\nBoth indicators are combined into a dominance criterion,\nwhich sets up an uncertainty zone from one solution into\nthe direction of the remaining one. A dominance decision is\nthereby only made in case the objective function values are\nreliable enough.\nSection II provides details of the proposed concept for\nthe Pareto dominance decisions. The whole concept was\nimplemented in NSGA-II (Deb et al. [13]). No fundamental\nchanges to NSGA-II are necessary except keeping track of\nthe noise measured during the evaluations of each individual\nfor this is needed for the dominance decision. In Section\nIII simulations on standard test problems in comparison to\nthe original NSGA-II show that the noise inﬂuence can\nefﬁciently be reduced by the method proposed and that\nreliable solutions are generated. A summary is given in\nSection V.\n3119\n978-1-4244-2959-2/09/$25.00 c⃝2009 IEEE\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on November 24,2026 at 19:14:43 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nII. PARETO-DOMINANCE IN NOISY ENVIRONMENTS\nThe standard multiobjective optimization problem is\nextended by introducing noisy objective functions in a very\ngeneral way.\nMultiobjective Noisy Optimization Problem (MNOP)\nThe MNOP is deﬁned as\nMin.\ny = (f|x, ϵ) = (f1, . . . , fk|x, ϵ)\nwith\ny = (y1, . . . , yk) ∈Y,\nobjectives\n(fi|x, ε) ∼Fi,\ni = 1, . . . , k, objective functions\nFi,\ni = 1, . . . , k,\ndistribution functions\nx = (x1, . . . , xn) ∈X,\ndecision variables\nϵ = (ϵ1, . . . , ϵk)\nerror terms.\nNote that neither a distribution assumption of the fi is\nconsidered nor additive structure of model error terms is\nassumed. It is only required that the fi are random variables\nthat follow the distribution Fi. This is the general situation\nin practical applications where the kind and structure of the\nnoise is mostly unknown. In particular, it cannot be taken for\ngranted that the standard assumption of normally distributed\nadditive error terms is valid.\nA. Dominance Criterion\nPareto-Dominance in Uncertain Environments (PDU)\nA solution x of the multiobjective optimization problem\nMNOP dominates a solution x∗iff\n∃i ∈{1, . . . , k} :\nE(fi|x, ϵ) + U(fi|x, ϵ) < E(fi|x∗, ϵ) −U(fi|x∗, ϵ);\n∀j = (1, . . . , k), j̸ = i :\nE(fj|x, ϵ) + U(fj|x, ϵ) ≤E(fj|x∗, ϵ) −U(fj|x∗, ϵ)\nTheoretically, the expected value E(fi|x, ϵ) has to be\ncomputed for each point x in the decision space, which has\nto be evaluated. As this is impossible when facing unknown\nnoise structures, this expected value has to be approximated\n(see section II-B). Besides the expectation, however, the\nuncertainty U(fi|x, ϵ) of the objective functions fi at the\ngiven decision point is a very important factor to be taken\ninto account in order to evaluate the reliability of the solution\nfound. This uncertainty is approximated based on convex hull\ncomputations and explained in detail in section II-C. By the\nnew Pareto dominance criterion PDU, an uncertainty zone is\nset up around the expected value of the respective objective\nfunction in the direction of the respective other solution to\nbe compared with. This is done in order to prevent uncertain\ndecisions. An example visualizes the concept in section II-D.\nThe set of non-dominated solutions of the last generation\nin the decision space is called the (approximated) Pareto set.\nThe (approximated) Pareto front with respect to the domi-\nnance criterion above is represented by an approximation of\nthe expected value of the objective functions for all points\nof the Pareto set (see section II-B).\nIn case of deterministic objective functions this deﬁnition\nreduces to the classical Pareto dominance concept. Without\nany necessary distribution assumption, PDU can be seen as\na general deﬁnition of Pareto-dominance for deterministic\nas well as noisy environments.\nB. Expectation of solutions\nThe problem to be dealt with is the stochastic character\nof the objective functions. As these functions are noisy,\nthey become random variables, and each observed value of\n(fi|x, ϵ) is only a random realization of which the extent\nof representativeness regarding the objective space is not\nknown. Ideally we would like to observe the expected value\nof fi at a point x which can only be estimated during\noptimization.\nSeveral approaches investigating an efﬁcient method for\nthis estimation have been suggested. Most of them are based\non repeated sampling of the objective function values for\ngiven decision space points (Yin and Branke [18]). The\nstandard approach is to evaluate the objective functions a\nﬁxed number of times for a given decision vector and use\nthe arithmetic mean as a unbiased estimator of the expected\nobjective value (theoretically for sample size m →∞).\nUsually only a small m is realistic in practical applications\ndue to cost or time restrictions. Thus the arithmetic mean of\nthe m samples becomes very sensitive regarding outliers and\nbiased results may occur.\nTherefore in the proposed approach the median of the m\nevaluations of the objective functions,\nmed(fm)\n=\n(med(f1m|x, ϵ), . . . , med(fkm|x, ϵ)),\n(fim|x, ϵ)\n=\n(f 1\nim, . . . , f m\nim|x, ϵ)T ,\ni = 1, . . . , k,\nis used as an estimator for the expected value of the objective\nfunctions as it is more robust with regard to outliers than the\narithmetic mean (Davies and Gather [10]). Thus for PDU,\nE(fi|x, ϵ) ≈med(fim) ∀i ∈{1, ..., k} is the considered\napproximation of the expected value in section II-A.\nC. Uncertainty of solutions\nIn order to construct an indicator for the uncertainty of\nthe objective function values at point x = (x1, . . . , xn)T we\nrelate to the theory of convex hulls (de Berg et al. [11]). The\nconvex hull CH(S) of a set of points S is the intersection\nof all convex sets that contain S = {s1, . . . , sk}:\nCHP(S)\n:=\n\u0002 k\n\u0003\ni=1\nβisi|si ∈S ⊆Rn, βi ∈R+,\nk\n\u0003\ni=1\nβi = 1, k ≥(n + 1)\n\u0004\n.\nBy a linear combination of the vectors si using the coef-\nﬁcients βi the set of vectors si is spanned in the respective\nvector space. Imagine an elastic band stretched open to\nencompass the given point set in two dimensions. If it is\nreleased, it will form the convex hull of the set (Figure 1).\n3120\n2009 IEEE Congress on Evolutionary Computation (CEC 2009)\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on November 24,2026 at 19:14:43 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Faculty of Statistics, Technical University Dortmund, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Mehnen, Jorn",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Decision Engineering Centre, Cranfield University, UK"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Naujoks, Boris",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Chair of Algorithm Engineering, Technical University Dortmund, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:issn",
+      "field": "issn",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "1941-0026"
+          ],
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    }
+  ]
+}

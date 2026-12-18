@@ -1,0 +1,61 @@
+{
+ "title": "Using Reinforcement Learning for Per-Instance Algorithm Configuration on the TSP",
+ "year": "2023",
+ "authors": [
+  {
+   "name": "Moritz Vinzent Seiler",
+   "affiliations": [
+    "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+   ]
+  },
+  {
+   "name": "Jeroen Rook",
+   "affiliations": [
+    "Data Management and Biometrics, University of Twente, Enschede, Netherlands"
+   ]
+  },
+  {
+   "name": "Jonathan Heins",
+   "affiliations": [
+    "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
+   ]
+  },
+  {
+   "name": "Oliver Ludger Preuß",
+   "affiliations": [
+    "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+   ]
+  },
+  {
+   "name": "Jakob Bossek",
+   "affiliations": [
+    "Chair for AI Methodology, RWTH Aachen University, Aachen, Germany"
+   ]
+  },
+  {
+   "name": "Heike Trautmann",
+   "affiliations": [
+    "Data Science: Statistics and Optimization, Universities of Münster/Twente, Münster/Enschede, Germany/Netherlands"
+   ]
+  }
+ ],
+ "doi": "10.1109/SSCI52147.2023.10372008",
+ "venue": "2023 IEEE Symposium Series on Computational Intelligence (SSCI)",
+ "volume": null,
+ "issue": null,
+ "first_page": "361",
+ "last_page": null,
+ "publisher": "IEEE",
+ "publisher_place": null,
+ "issn": [],
+ "isbn": [
+  "978-0-7381-4409-2",
+  "978-1-6654-3065-4"
+ ],
+ "keywords": [
+  "Per-Instance Algorithm Configuration",
+  "Traveling Salesperson Problem",
+  "Deep Reinforcement Learning"
+ ],
+ "abstract": "Automated Algorithm Configuration (AAC) usually takes a global perspective: it identifies a parameter configuration for an (optimization) algorithm that maximizes a performance metric over a set of instances. However, the optimal choice of parameters strongly depends on the instance at hand and should thus be calculated on a per-instance basis. We explore the potential of Per-Instance Algorithm Configuration (PIAC) by using Reinforcement Learning (RL). To this end, we propose a novel PIAC approach that is based on deep neural networks. We apply it to predict configurations for the Lin–Kernighan heuristic (LKH) for the Traveling Salesperson Problem (TSP) individually for every single instance. To train our PIAC approach, we create a large set of 100 000 TSP instances with 2 000 nodes each — currently the largest benchmark set to the best of our knowledge. We compare our approach to the state-of-the-art AAC method Sequential Model-based Algorithm Configuration (SMAC). The results show that our PIAC approach outperforms this baseline on both the newly created instance set and established instance sets."
+}

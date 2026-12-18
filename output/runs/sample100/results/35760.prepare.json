@@ -1,0 +1,674 @@
+{
+  "ris_id": "35760",
+  "pdf": "output/runs/sample100/review_pdfs/35760.pdf",
+  "pdf_source": "https://psyarxiv.com/3cukx/download",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Studies have shown the potential of explainer videos. An alternative is a written explanation, as found in science textbooks. Prior research suggests that instructional explanations sometimes lead to the belief that a topic has been fully understood, even though that is, not the case. This ‘illusion of understanding’ may be affected by the medium of the explanation. Also, prior studies comparing the achievement from explainer videos and writen explanations come to ambiguous results. In the present experimental study (video group: nV = 78, written explanation group nW = 72), we compared the effects of an explainer video introducing the concept of force to a written explanation containing the script of the video, as though it is a page from a textbook. Both groups achieved comparable degrees of declarative knowledge, however, the written explanation video group had a significantly higher belief of understanding (partial η2 = 0.043) that did not correspond with their actual learning progress. Consequences of this may include lower cognitive activation and less motivation in science classrooms if learning environments exclude further learning tasks that allow for a more realistic picture of understanding. That might suggest that it is sometimes potentially harmful to leave physics learners to their own devices with instructional material.",
+          "source_url": "https://api.openalex.org/works/W4286492778",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1080/09500693.2022.2100507",
+          "source_url": "https://doi.org/10.1080/09500693.2022.2100507",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1080/09500693.2022.2100507",
+          "source_url": "https://api.openalex.org/works/W4286492778",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1080/09500693.2022.2100507\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1080/09500693.2022.2100507",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W4286492778",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://doi.org/10.1080/09500693.2022.2100507"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Kulgemeyer, Christoph",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-6659-8170",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507",
+          "evidence": "crossref author ORCID 0000-0001-6659-8170"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6659-8170",
+          "source_url": "https://api.openalex.org/works/W4286492778",
+          "evidence": "openalex author ORCID 0000-0001-6659-8170"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6659-8170",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6659-8170/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Kulgemeyer, Christoph",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Institute of Science Education, Physics Education Group, University of Bremen, Bremen, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Science Education, Physics Education Group, University of Bremen, Bremen, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4286492778",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04ers2y35",
+              "name": "University of Bremen"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Hörnlein, Madeleine",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Physics Education, Department of Physics, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Physics Education, Department of Physics, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4286492778",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Sterzing, Fabian Gabriel",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Physics Education, Department of Physics, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Physics Education, Department of Physics, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4286492778",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Sterzing, Fabian Gabriel",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-2289-4001",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507",
+          "evidence": "crossref author ORCID 0000-0003-2289-4001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2289-4001",
+          "source_url": "https://api.openalex.org/works/W4286492778",
+          "evidence": "openalex author ORCID 0000-0003-2289-4001"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Exploring the effects of physics explainer videos and written explanations on declarative knowledge and the illusion of understanding",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Exploring the effects of physics explainer videos and written explanations on declarative knowledge and the illusion of understanding",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Exploring the effects of physics explainer videos and written explanations on declarative knowledge and the illusion of understanding",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Exploring the effects of physics explainer videos and written explanations on declarative knowledge and the illusion of understanding",
+          "source_url": "https://psyarxiv.com/3cukx/download",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2022",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2022,
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2022,
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Kulgemeyer",
+        "Hörnlein",
+        "Sterzing"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Kulgemeyer",
+            "Hörnlein",
+            "Sterzing"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Kulgemeyer",
+            "Hörnlein",
+            "Sterzing"
+          ],
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1080/09500693.2022.2100507",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1080/09500693.2022.2100507",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1080/09500693.2022.2100507",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "International Journal of Science Education",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "International Journal of Science Education"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "International Journal of Science Education",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0950-0693",
+        "1464-5289"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0950-0693",
+            "1464-5289"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0950-0693",
+            "1464-5289"
+          ],
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 44,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "44",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "44",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "11",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "11",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "11",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1855",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1855",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1855",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1875",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1875",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1875",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Informa UK Limited",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Informa UK Limited",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Kulgemeyer, Christoph",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christoph Kulgemeyer",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christoph Kulgemeyer",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Kulgemeyer, Christoph",
+          "source_url": "https://psyarxiv.com/3cukx/download",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Hörnlein, Madeleine",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Madeleine Hörnlein",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Madeleine Hörnlein",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-4220-930X",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-4220-930X",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4220-930X",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Sterzing, Fabian Gabriel",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Fabian Sterzing",
+          "source_url": "https://api.crossref.org/works/10.1080/09500693.2022.2100507"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Fabian Sterzing",
+          "source_url": "https://api.openalex.org/works/W4286492778"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

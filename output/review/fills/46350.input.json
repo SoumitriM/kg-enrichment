@@ -1,0 +1,90 @@
+{
+ "ris_id": "46350",
+ "title": "Accurate WiFi based indoor positioning with continuous location sampling",
+ "doi": "10.1007/978-3-030-10997-4_32",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46350.pdf",
+ "rows": [
+  {
+   "row_id": "46350|Editors|",
+   "field": "Editors",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "Brefeld, Ulf; Curry, Edward; Daly, Elizabeth; MacNamee, Brian; Marascu, Alice; Pinelli, Fabio; Berlingerio, Michele; Hurley, Neil",
+   "sources": "springer"
+  },
+  {
+   "row_id": "46350|ISSN|",
+   "field": "ISSN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "0302-9743; 1611-3349",
+   "sources": "openalex, crossref"
+  },
+  {
+   "row_id": "46350|ISBN|",
+   "field": "ISBN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "9783030109967; 9783030109974",
+   "sources": "crossref, springer"
+  },
+  {
+   "row_id": "46350|Volume|",
+   "field": "Volume",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "11053",
+   "sources": "paper (PDF)"
+  },
+  {
+   "row_id": "46350|Keywords|",
+   "field": "Keywords",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "Indoor positioning; Gaussian processes Crowd flow analysis; Machine learning; WiFi",
+   "sources": "paper (PDF)"
+  },
+  {
+   "row_id": "46350|ORCID|1",
+   "field": "ORCID",
+   "author_position": 1,
+   "author_name": "van Engelen, J.E.",
+   "kg_before": "",
+   "after": "0000-0001-7220-5441",
+   "sources": "openalex"
+  },
+  {
+   "row_id": "46350|Affiliation at publication|1",
+   "field": "Affiliation at publication",
+   "author_position": 1,
+   "author_name": "van Engelen, J.E.",
+   "kg_before": "",
+   "after": "Department of Computer Science (LIACS), Leiden University, Leiden, The Netherlands",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46350|Affiliation at publication|2",
+   "field": "Affiliation at publication",
+   "author_position": 2,
+   "author_name": "van Lier, J.J.",
+   "kg_before": "",
+   "after": "Big Data & Analytics, KPMG Advisory N.V., Amstelveen, The Netherlands",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46350|Affiliation at publication|3",
+   "field": "Affiliation at publication",
+   "author_position": 3,
+   "author_name": "Takes, F.W.",
+   "kg_before": "",
+   "after": "Department of Computer Science (LIACS), Leiden University, Leiden, The Netherlands",
+   "sources": "openalex, paper (PDF)"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nAccurate WiFi-Based Indoor Positioning\nwith Continuous Location Sampling\nJ. E. van Engelen1(B), J. J. van Lier2, F. W. Takes1, and H. Trautmann3\n1 Department of Computer Science (LIACS), Leiden University,\nLeiden, The Netherlands\njesper.van.engelen@gmail.com, takes@liacs.nl\n2 Big Data & Analytics, KPMG Advisory N.V., Amstelveen, The Netherlands\njvlier@gmail.com\n3 Department of Information Systems, University of Münster, Münster, Germany\ntrautmann@wi.uni-muenster.de\nAbstract. The ubiquity of WiFi access points and the sharp increase\nin WiFi-enabled devices carried by humans have paved the way for\nWiFi-based indoor positioning and location analysis. Locating people\nin indoor environments has numerous applications in robotics, crowd\ncontrol, indoor facility optimization, and automated environment map-\nping. However, existing WiFi-based positioning systems suﬀer from two\nmajor problems: (1) their accuracy and precision is limited due to inher-\nent noise induced by indoor obstacles, and (2) they only occasionally\nprovide location estimates, namely when a WiFi-equipped device emits\na signal. To mitigate these two issues, we propose a novel Gaussian pro-\ncess (GP) model for WiFi signal strength measurements. It allows for\nsimultaneous smoothing (increasing accuracy and precision of estima-\ntors) and interpolation (enabling continuous sampling of location esti-\nmates). Furthermore, simple and eﬃcient smoothing methods for loca-\ntion estimates are introduced to improve localization performance in real-\ntime settings. Experiments are conducted on two data sets from a large\nreal-world commercial indoor retail environment. Results demonstrate\nthat our approach provides signiﬁcant improvements in terms of preci-\nsion and accuracy with respect to unﬁltered data. Ultimately, the GP\nmodel realizes continuous location sampling with consistently high qual-\nity location estimates.\nKeywords: Indoor positioning · Gaussian processes\nCrowd ﬂow analysis · Machine learning · WiFi\n1\nIntroduction\nThe increasing popularity of wireless networks (WiFi) has greatly boosted both\ncommercial and academic interest in indoor positioning systems. Requiring no\nspecialized hardware, WiFi-based positioning systems utilize oﬀ-the-shelf wire-\nless access points to determine the location of objects and people in indoor envi-\nronments using wireless signals, emitted by a multitude of electronic devices.\nc\n⃝Springer Nature Switzerland AG 2019\nU. Brefeld et al. (Eds.): ECML PKDD 2018, LNAI 11053, pp. 524–540, 2019.\nhttps://doi.org/10.1007/978-3-030-10997-4_32\n\n--- page 2 ---\nAccurate WiFi-Based Indoor Positioning\n525\nThis location information ﬁnds a broad range of applications, including in\nrobotics, indoor navigation systems, and facility management and planning in\nretail stores, universities, airports, public buildings, etc. [12,13].\nWiFi-based positioning systems use sensors to capture the signals transmit-\nted by WiFi-equipped devices such as smartphones and laptops. Since the signals\nare attenuated (i.e., reduced in strength) as they travel through physical space,\na sensor close to a device emitting a signal will measure a higher signal strength\nthan a sensor farther away from the device. By combining measurements of the\nsame signal by diﬀerent sensors, indoor positioning systems can approximate the\nsignal’s origin. Two broad groups of localization techniques exist: ﬁngerprinting-\nbased and model-based methods. The former can be regarded as a form of super-\nvised learning, where a model is trained to predict a device’s location based on\ngrouped signal strength measurements by passing it pairs of measurement groups\n(sample features) and known locations (labels). Consequently, ﬁngerprinting-\nbased methods require training data [5,24]. Model-based methods, on the other\nhand, require no training data and rely on physical models for the propagation\nof signals through space to determine the most likely location of the device [20].\nThey include lateration-based methods, which estimate the distance to multiple\nsensors based on the received signal strengths and use regression methods to\ndetermine the most likely position of the device.\nThe ﬁrst concern with all of these approaches is the unpredictability of sig-\nnal propagation through indoor environments. Static obstacles such as walls,\nceilings, and furniture attenuate the transmitted signal and prohibit the con-\nstruction of an accurate model for the received signal strength. Furthermore,\nthe refraction of signals by these obstacles leads to multiple observations of the\nsame signal by a single sensor, but at diﬀerent signal strengths (the multipath\nphenomenon, see [16]). Dynamic obstacles such as people further complicate\nthe process, as these cannot be modeled oﬄine. The resulting observation noise\nresults in signiﬁcant variance of location estimates in all existing approaches\n[12]. The second problem encountered using these methods is that they can only\nestimate the location of a device when it transmits a signal. In practice, signals\nare transmitted infrequently and at irregular intervals, thus only allowing for\nintermittent positioning.\nBoth of these problems form major hurdles in the application of WiFi-based\nlocation analysis to real-world issues. With intermittent, inaccurate, and impre-\ncise location estimates, any further data mining and analysis becomes exceed-\ningly diﬃcult. In this paper, we propose a novel method to mitigate these issues.\nWe employ a nonparametric approach to approximate sensors’ received signal\nstrength distributions over time. For this, we use a Gaussian process (GP) model\nto obtain an a posterior estimate and associated variance information of signal\nstrengths, which simultaneously allows us to resample from the distribution at\nany timestamp, and to sample only measurements with suﬃciently low variance.\nThe proposed approach can greatly enhance any model based on signal strengths.\nIn addition to the Gaussian process model, we also compare several smoothing\nmethods for location estimates. Ultimately, our main contribution is an accurate\n"
+}

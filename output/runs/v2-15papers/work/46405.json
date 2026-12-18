@@ -82,6 +82,22 @@
     },
     {
       "target": "paper",
+      "field": "editors",
+      "level": "optional",
+      "value": [
+        "Schaefer, Robert",
+        "Cotta, Carlos",
+        "Kołodziej, Joanna",
+        "Rudolph, Günter"
+      ],
+      "source": "springer",
+      "source_url": null,
+      "evidence": "bookEditors = ['Schaefer, Robert', 'Cotta, Carlos', 'Kołodziej, Joanna', 'Rudolph, Günter']",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
       "field": "full-text / landing-page url",
       "level": "optional",
       "value": "https://doi.org/10.1007/978-3-642-15844-5_8",
@@ -131,7 +147,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W2127143521",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -146,7 +162,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W2127143521",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -161,18 +177,12 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W2127143521",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
   ],
   "web_gaps": [
-    {
-      "target": "paper",
-      "field": "editors",
-      "level": "optional",
-      "reason": "empty"
-    },
     {
       "target": "paper",
       "field": "issn",

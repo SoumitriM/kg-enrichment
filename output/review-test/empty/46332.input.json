@@ -1,0 +1,54 @@
+{
+ "ris_id": "46332",
+ "title": "Multiobjectivization of Local Search: Single-Objective Optimization Benefits From Multi-Objective Gradient Descent",
+ "doi": "10.1109/ssci47803.2020.9308259",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46332.pdf",
+ "rows": [
+  {
+   "row_id": "46332|Editors|",
+   "field": "Editors",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "",
+   "claim": "stays empty: not found in any source"
+  },
+  {
+   "row_id": "46332|ISSN|",
+   "field": "ISSN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "",
+   "claim": "stays empty: not found in any source"
+  },
+  {
+   "row_id": "46332|ISBN|",
+   "field": "ISBN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "",
+   "claim": "stays empty: not found in any source"
+  },
+  {
+   "row_id": "46332|Volume|",
+   "field": "Volume",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "",
+   "claim": "stays empty: the paper prints none"
+  },
+  {
+   "row_id": "46332|Keywords|",
+   "field": "Keywords",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "",
+   "claim": "stays empty: the paper prints none"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nA PREPRINT - OCTOBER 5, 2020\nMULTIOBJECTIVIZATION OF LOCAL SEARCH:\nSINGLE-OBJECTIVE OPTIMIZATION BENEFITS FROM\nMULTI-OBJECTIVE GRADIENT DESCENT\nA PREPRINT\nVera Steinhoff\nStatistics and Optimization\nUniversity of M¨unster\nM¨unster, Germany\nv.steinhoff@uni-muenster.de\nPascal Kerschke\nStatistics and Optimization\nUniversity of M¨unster\nM¨unster, Germany\nkerschke@uni-muenster.de\nPelin Aspar\nStatistics and Optimization\nUniversity of M¨unster\nM¨unster, Germany\nasparp@uni-muenster.de\nHeike Trautmann\nStatistics and Optimization\nUniversity of M¨unster\nM¨unster, Germany\ntrautmann@uni-muenster.de\nChristian Grimme\nStatistics and Optimization\nUniversity of M¨unster\nM¨unster, Germany\nchristian.grimme@uni-muenster.de\nOctober 5, 2020\nABSTRACT\nMultimodality is one of the biggest difﬁculties for optimization as local optima are often preventing\nalgorithms from making progress. This does not only challenge local strategies that can get stuck. It\nalso hinders meta-heuristics like evolutionary algorithms in convergence to the global optimum. In\nthis paper we present a new concept of gradient descent, which is able to escape local traps. It relies\non multiobjectivization of the original problem and applies the recently proposed and here slightly\nmodiﬁed multi-objective local search mechanism MOGSA. We use a sophisticated visualization\ntechnique for multi-objective problems to prove the working principle of our idea. As such, this\nwork highlights the transfer of new insights from the multi-objective to the single-objective domain\nand provides ﬁrst visual evidence that multiobjectivization can link single-objective local optima in\nmultimodal landscapes.\n1\nIntroduction\nOptimization is essentially everywhere and most real-world problems are of non-linear and multimodal nature, i.e.,\nthere may exist multiple local optima that become traps for local search [23]. That is, classical local search based on\ngradient descent will get stuck in local optima unless restart mechanisms or search space exploration methods prevent\npremature convergence. Much effort has been put into this issue. Early attempts tried to make local search more\nﬂexible, e.g., by adding search points or spanning simplex structures, to discover patterns in search space and allow\nnon-derivative descent to the optimum [20]. However, local search cannot solve these problems in general. Thus, later\napproaches [1] combine originally one-dimensional global search mechanisms like the STEP global search [30] and\na local interpolation technique proposed by Brent [3] for the multivariate case. Others combine established stochastic\nglobal search mechanisms based on clustering [24] with newer elements of global optimizers [29] to gain quality\nimprovements of solutions and to avoid ﬁnding only local optima [22].\n©2020 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current\nor future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective\nworks, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.\nThis version has been accepted for publication at the IEEE Symposium Series on Computational Intelligence (IEEE SSCI) 2020.\narXiv:2010.01004v1  [cs.NE]  2 Oct 2020\n\n--- page 2 ---\nIn the context of global optimization, one of the most popular heuristics for ﬁnding the global optimum and for dealing\nwith multimodal problems are population-based methods like evolutionary algorithms (EAs). Inspired by Darwinian\nevolution theory, this approach applies mutation, recombination, and environmental selection of good solutions in an\nevolutionary loop and theoretically ensures global convergence [2,26]. Consequently, modern global heuristics build\non EAs to ensure global optimality. Two exemplary, successful, and advanced heuristics are the HCMA [19] and\nIPOP-CMA [32]. Both extend the covariance matrix adaptation evolutionary strategy (CMA-ES) proposed by Hansen\net al. [12], which improved global search capabilities of EAs signiﬁcantly by adapting the mutation distribution during\nthe algorithm’s run. The ﬁrst adds the STEP global line search and a surrogate model approach, while the second\nadapts a termination mechanism and control of the initial step-size for restart strategies within the CMA-ES. Within\nall these aforementioned concepts, the global search mechanism is the driving force that steers the hybrid algorithm\ninto the surrounding of the global optimum, while local search is only in charge of ﬁne-tuning the results in the basin\nof attraction to reach maximum precision and increase efﬁciency of the approach.\nIn contrast to the common focus on global search, we here focus on the challenges that gradient-based local search is\nfacing in multimodal landscapes. In that context, we propose a conceptually new approach that transfers recent ideas\nfrom the domain of multi-objective optimization towards the single-objective domain for enabling a sophisticated\ngradient-based local search. This approach is able to escape local traps just by (multi-objective) gradient descent\nand to converge to better local optima, sometimes even into the global optimum. Therefore, we revisit the topic of\nmultiobjectivization [18,27], i.e., the reformulation of single-objective problems as multi-objective ones. We exploit\nrecent insights into the structure of problem landscapes of multi-objective problems [9] and adopt the recently proposed\nmulti-objective gradient sliding algorithm (MOGSA), a multi-objective local search strategy, to move towards the\nglobal efﬁcient set. Interestingly, multi-objective landscape characteristics show that local optima are not necessarily\ntraps, when we follow the multi-objective gradient and the efﬁcient set. This provides (also in the context of single-\nobjective optimization) the opportunity to descent from one local optimum towards another and often better local\noptimum. As a byproduct, we thus also provide a ﬁrst visual and conceptual proof that multiobjectivization can “link”\nlocal optima and enable directed descent towards superior areas of the search space in single-objective optimization.\nThe paper is structured as follows: after providing the background of our considered problem context in Section 2,\nwe brieﬂy review the visualization technique for multi-objective landscapes applied here and describe our concept\nin Section 3. Section 4 then exemplarily demonstrates our concept’s working principle and algorithmic behavior\ncompared to standard gradient local search before Section 5 concludes the paper.\n2\nBackground\nIn the following, we aim for optimizing box-constrained continuous single-objective optimization problems, which\nare of the form:\nmin\nl≤x≤u f(x)\n(1)\nwith f : Rn →R, and x, u, l ∈Rn, u, l being box constraints.\nAs we aim to transfer, exploit, and evaluate insights from multi-objective optimization in the area of single-objective\nmultimodal optimization, this work is part of the ﬁeld of multiobjectivization research. Knowles et al. [18] were the\nﬁrst demonstrating the positive effect of multiobjectivization for reducing local optima in search space, and since\nthen, several authors followed in conducting theoretical and empirical studies on this topic. Jensen [14] empirically\nshowed the beneﬁts of so-called helper-objectives, while Neumann and Wegener [21] provided theoretical results on\nan improved search behavior of evolutionary algorithms using one additional objective. However, other work [4, 10]\nalso showed, that multiobjectivization can have positive and negative effects on search behavior. Still, the main\nargument for multiobjectivization is, that within a multi-objective environment, more information is available that\ncan be exploited by algorithms for improving their search behavior. As a consequence, some authors try to use the\nseemingly mightier multi-objective optimizers like NSGA-II [6] on these problems [31]. Others concretely report on\nlandscapes and the existence of plateau “networks”, which makes evading local optima easier [7].\nContrary to previous research (for an extensive review, we refer to Segura et al. [27, 28]), we will use a local and\ndeterministic multi-objective optimizer to exploit the properties of multi-objective landscapes, which we identiﬁed\nusing a recently developed visualization technique [9]. Also in our setting the multi-objective problem (MOP) is\ngenerated by considering one additional objective function. We deﬁne this problem using a vector valued function\nF(x) = (f1(x), ..., fm(x))T ∈Rm\n(2)\nthat shall minimize all m objectives in F(x) simultaneously. (Semi-)ranking of solutions is done using the dominance\nrelation, which states that for a, b ∈Rm a dominates b (a ≺b), if and only if ai ≤bi for all i ∈{1 . . . m} and\naj < bj for at least one j ∈{1 . . . m}. Clearly, for (at least partially) contradicting objectives there is no single\n2\n"
+}

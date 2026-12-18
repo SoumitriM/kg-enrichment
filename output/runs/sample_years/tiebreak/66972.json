@@ -1,0 +1,224 @@
+{
+  "ris_id": "66972",
+  "title": "Scheduling for On-Board Federated Learning with Satellite Clusters",
+  "year": "2024",
+  "authors": [
+    "Razmi, Nasrin",
+    "Matthiesen, Bho",
+    "Dekorsy, Armin",
+    "Popovski, Petar"
+  ],
+  "doi": "10.1109/gcwkshps58843.2023.10465164",
+  "landing_url": "https://doi.org/10.1109/gcwkshps58843.2023.10465164",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/sample_years/review_pdfs/66972.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nScheduling for On-Board Federated Learning with\nSatellite Clusters\nNasrin Razmi∗†, Bho Matthiesen∗†, Armin Dekorsy∗†, and Petar Popovski‡∗\n∗Dept. of Communications Engineering, University of Bremen, Germany\n†Gauss-Olbers Space Technology Transfer Center, University of Bremen, Germany\n‡ Dept. of Electronic Systems, Aalborg University, Denmark\nEmails: {razmi, matthiesen, dekorsy}@ant.uni-bremen.de, petarp@es.aau.dk\nAbstract—Mega-constellations of small satellites have evolved\ninto a source of massive amount of valuable data. To manage\nthis data efficiently, on-board federated learning (FL) enables\nsatellites to train a machine learning (ML) model collaboratively\nwithout having to share the raw data. This paper introduces a\nscheme for scheduling on-board FL for constellations connected\nwith intra-orbit inter-satellite links. The proposed scheme utilizes\nthe predictable visibility pattern between satellites and ground\nstation (GS), both at the individual satellite level and cumulatively\nwithin the entire orbit, to mitigate intermittent connectivity and\nbest use of available time. To this end, two distinct schedulers\nare employed: one for coordinating the FL procedures among\norbits, and the other for controlling those within each orbit. These\ntwo schedulers cooperatively determine the appropriate time to\nperform global updates in GS and then allocate suitable duration\nto satellites within each orbit for local training, proportional\nto usable time until next global update. This scheme leads to\nimproved test accuracy within a shorter time.\nIndex Terms—Satellite constellations, low Earth orbit, federated\nlearning, intra-orbit inter-satellite links, scheduling.\nI. INTRODUCTION\nMega-constellations of low Earth orbit (LEO) satellites\nplay a crucial role in various applications, ranging from\nglobal internet coverage and Earth observation to space\nexploration [1]–[3]. However, the deluge of data produced by\nthe unprecedented numbers of satellites, e.g., high-resolution\nhyperspectral images, poses a challenge for transmitting them\nback to the Earth, particularly considering the limitations on\navailable bandwidth and constraints on delay. Furthermore,\nspecific types of data, e.g., satellite-captured images obscured\nby clouds, may not be suitable to be sent to the Earth [4].\nTo tackle these challenges, machine learning (ML) algo-\nrithms can be implemented in on-board of satellites to extract\nvaluable insight from the data, leading to reduced needs for\ncommunication and improved operational efficiency. A notable\nexample is the Phisat-1, ESA mission [4], which employs a\nconvolutional neural network (CNN) to transmit only non-\ncloudy images to the Earth, while discarding those with cloud\nlevel exceeding a predefined threshold.\nThis work was funded in part by the German Research Foundation (DFG)\nunder Germany’s Excellence Strategy (EXC 2077 at University of Bremen,\nUniversity Allowance).\nEquator\nFig. 1: A satellite constellation with P = 5 orbital planes and K = 40\nsatellites. The number of equidistant satellites in all orbits is Kp = 8,\n∀p ∈P = {1, . . . , 5}.\nTo attain an accurate ML model, exploiting data of all\nsatellites is essential. However, constraints such as limited band-\nwidth impede the sharing of raw data. Here, federated learning\n(FL) offers a solution by which satellites can collaboratively\ntrain an ML model without the need to share the raw data. In\ncanonical FL [5], which is a synchronous scheme, ML model\nparameters are communicated between the participating clients\nand parameter server (PS) in several iterations. However, when\nthe clients are satellites, these iterations take longer time due to\nlack of consistent connection caused by non-visibility periods\nbetween the satellites and the PS, located in a ground station\n(GS), challenging the adoption of FL in satellite constellations\n[6]. The visibility status of a satellite to a GS forms a pattern\ncalled visibility pattern. To deal with the non-visibility periods,\nan asynchronous FL algorithm is proposed in [7], whose test\naccuracy is further improved in [8], exploiting the predictability\nof visibility patterns to schedule the transmissions between\nsatellites and the GS. Subsequently, to make also synchronous\nFL feasible for satellite constellations, an approach using intra-\norbit inter-satellite links (ISLs) is presented in [9] to address\nthe long delay caused by non-visibility periods. This approach\nrequires only one satellite from each orbit to be visible to\nthe GS to access the necessary information from all other\nsatellites in that orbit. Nevertheless, in specific constellations,\nthis approach may not effectively reduce the delay due to the\nprolonged non-visibility of all satellites in some orbits [10].\nAlthough this particular issue has not been studied in other\nsubsequent works related to satellite FL such as [11]–[14], its\n978-1-6654-3540-6/22 © 2022 IEEE\n2023 IEEE Globecom Workshops (GC Wkshps): Workshop on Artificial Intelligence Driven Integrated Satellite-Terrestrial Network\n979-8-3503-7021-8/23/$31.00 ©2023 European Union\n426\n2023 IEEE Globecom Workshops (GC Wkshps) | 979-8-3503-7021-8/23/$31.00 ©2023 EU | DOI: 10.1109/GCWKSHPS58843.2023.10465164\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:44:38 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\neffect can be mitigated by appropriate scheduling, addressed\nin the current study.\nIn this paper, as an extension to our previous works [9] and\n[10], we propose a scheduling scheme that leverages both the\npredictability of the visibility pattern of each satellite and the\ncumulative visibility pattern of all satellites within each orbit.\nThe satellites in each orbit are connected together in a ring\nformation through intra-orbit ISLs. From the GS perspective,\nthe connected satellites are considered as a unified entity,\nreferred to as a cluster. The proposed scheme comprises two\nschedulers: 1) global update (GU) scheduler and 2) cluster\nupdate (CU) scheduler. The GU scheduler, executed at the GS,\ndetermines the appropriate time instants for performing global\niterations. On the other hand, CU scheduler is responsible to\nschedule FL procedures within each cluster based on the time\ninstants received from the GU scheduler for global updates,\nallocating suitable learning duration to satellites within that\ncluster. The proposed schedulers lead to enhanced accuracy in\na shorter duration.\nII. SYSTEM MODEL\nA. Constellation Configuration\nWe consider a satellite constellation as Fig. 1 with P orbits\nand a GS located at a predetermined position on Earth. Each\norbit p ∈P = {1, . . . , P} is located at an altitude hp with\ninclination ap and contains Kp equidistant satellites denoted\nby Kp = {kp,1, . . . , kp,Kp}. The set of all satellites within the\nconstellation is K = SP\np=1 Kp = {k1,1, . . . ,kP,KP } with the\ntotal number of K = PP\np=1 Kp satellites.\nB. Cumulative Visibility Pattern\nAt any given time, a satellite in the orbit p may be either\nvisible or non-visible to the GS, depending on their respective\nlocations. The visibility periods are the intervals in which\nthe connection between satellite and the GS is not obstructed\nby the Earth. In contrast, during non-visibility periods, Earth\nblocks the line-of-sight (LoS) link between them, resulting\nin intermittent connectivity. The visibility and non-visibility\nstatus of satellite with respect to time is referred to as visibility\npattern of that satellite. Here, it is worth mentioning that due\nto the nature of satellite movements and Earth rotation, the\nvisibility pattern of satellites in any constellation is known in\nadvance.\nSatellites in any orbit p as are connected with intra-orbit\nISLs form a cluster, denoted by Cp. Each satellite in Cp can\nexchange data, through other connected satellites, with the\nGS if there is at least one visible satellite to the GS in that\ncluster. In this regard, we introduce the concept of cumulative\nvisibility pattern in which a cluster has a visible status if there\nis at least one visible satellite to the GS in that cluster.\nFig. 2 shows the cumulative visibility pattern with respect\nto wall-clock time for a constellation consisting of five orbits\nP = 5, each orbit as a cluster containing eight satellites\nKp = 8, considering GSs located in two different positions:\na) Bremen, Germany, b) São Paulo, Brazil. For the case GS\nlocated in Bremen, we observe that each cluster experiences\na visibility period, followed by a prolonged non-visibility\nperiod. However, for the other case, with GS in São Paulo,\nthe visibility and non-visibility periods are shorter but occur\nmore frequently. These examples highlight the importance of\ncumulative visibility patterns in scheduling the procedures of\nFL for satellite constellations.\nC. Communication Model\nEach satellite can connect to the GS through ground-satellite\nlink (GSL) and can also communicate with the two nearest\nneighboring satellites in its orbit via intra-orbit ISLs. To\nfacilitate these connections, each satellite is equipped with\nthree antennas. The GSL antenna is directed toward the Earth’s\ncenter, while the intra-orbit ISL antennas are positioned on both\nsides of the satellites, pointing toward the nearest neighboring\nsatellite. Note that we only consider intra-orbit ISLs since\ninter-orbit ISLs require more complex control [15].\nCommunication between two satellites k and i is only\nfeasible when there is an unobstructed LoS link between\nthem, meaning that their Euclidean distance, dk,i, is less\nthan the maximum slant range dS\nk,i =\nq\nh2\np(k) + 2rEhp(k) +\nq\nh2\np(i) + 2rEhp(i), where p(k) is the orbit index of k-th\nsatellite, and rE is the Earth radius. Considering GSL, the\nconnectivity between a satellite and the GS is feasible when\nπ\n2 −∠(rgs, rk −rgs) ≥αe, where rk and rgs denote the\npositions of satellite k and the GS respectively, and αe is the\nminimum elevation angle [9]. The maximum achievable data\nrate for ISL transmission between satellites k and i is\nrk,i = B log2\n \n1 + PtGk,iGi,kc2\n16π2d2\nk,if 2c Nt\n!\n,\n(1)\nwhere Pt is the transmitted power, Gk,i is the antenna gain of\nsatellite k toward satellite i, c is the speed of light and fc is the\ncarrier frequency. The total noise power is Nt = kBBT where\nkB = 1.380649 × 10−23 J/K is the Boltzmann constant, B\nand T are the channel bandwidth and the receiver temperature\nrespectively.\nThe time needed for satellite k to deliver S bits of data to\nsatellite i is obtained by summing up the transmission time\nand the propagation time as\nT C\nk,i = S\nrk,i\n+ dk,i\nc .\n(2)\nSimilar to ISLs, this model can also be applied to the GSLs.\nFor simplicity, we consider the longest distance between each\nsatellite and the GS within visibility period to derive the rate\nand propagation time.\nD. Learning Model\nEach satellite k uses its local dataset Dk to train an ML\nmodel, consisting a set of parameters. The overall objective\n2023 IEEE Globecom Workshops (GC Wkshps): Workshop on Artificial Intelligence Driven Integrated Satellite-Terrestrial Network\n427\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:44:38 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Razmi, Nasrin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Bremen,Dept. of Communications Engineering,Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Matthiesen, Bho",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Bremen,Dept. of Communications Engineering,Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Dekorsy, Armin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Bremen,Dept. of Communications Engineering,Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Popovski, Petar",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Bremen,Dept. of Communications Engineering,Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Razmi, Nasrin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-3486-1672",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Dekorsy, Armin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-5790-1470",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2024",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": 2023,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+          ]
+        },
+        {
+          "value": 2023,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4393028626"
+          ]
+        }
+      ]
+    }
+  ]
+}

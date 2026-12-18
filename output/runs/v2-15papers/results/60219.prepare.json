@@ -55,9 +55,19 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17",
           "evidence": "ISBN = ['9789819635054', '9789819635061'], isbn-type = [{'value': '9789819635054', 'type': 'print'}, {'value': '9789819635061', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-981-96-3505-4",
+            "978-981-96-3506-1"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-981-96-3506-1_17",
+          "evidence": "printIsbn = 978-981-96-3505-4, electronicIsbn = 978-981-96-3506-1"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "publisher place": {
       "gap": {
@@ -154,7 +164,13 @@
             "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
           ],
           "source_url": "https://api.openalex.org/works/W4408061959",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -177,7 +193,17 @@
             "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Netherlands)"
           ],
           "source_url": "https://api.openalex.org/works/W4408061959",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -199,7 +225,13 @@
             "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)"
           ],
           "source_url": "https://api.openalex.org/works/W4408061959",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -221,7 +253,13 @@
             "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
           ],
           "source_url": "https://api.openalex.org/works/W4408061959",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -244,7 +282,21 @@
             "RO - Recherche Opérationnelle (France)"
           ],
           "source_url": "https://api.openalex.org/works/W4408061959",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/02feahw73",
+              "name": "Centre National de la Recherche Scientifique"
+            },
+            {
+              "ror": "https://ror.org/02en5vm52",
+              "name": "Sorbonne Université"
+            },
+            {
+              "ror": "https://ror.org/05krcen59",
+              "name": "LIP6"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -266,7 +318,13 @@
             "University of Manchester [Manchester] (Oxford Rd, Manchester M13 9PL - United Kingdom)"
           ],
           "source_url": "https://api.openalex.org/works/W4408061959",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027m9bs27",
+              "name": "University of Manchester"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -290,7 +348,17 @@
             "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Netherlands)"
           ],
           "source_url": "https://api.openalex.org/works/W4408061959",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -312,7 +380,13 @@
             "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
           ],
           "source_url": "https://api.openalex.org/works/W4408061959",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -325,8 +399,23 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Benchmarking is one of the key ways in which we can gain insight into the strengths and weaknesses of optimization algorithms. In sampling-based optimization, considering the anytime behavior of an algorithm can provide valuable insights for further developments. In the context of multi-objective optimization, this anytime perspective is not as widely adopted as in the single-objective context. In this paper, we propose a new software tool which uses principles from unbounded archiving as a logging structure. This leads to a clearer separation between experimental design and subsequent analysis decisions. We integrate this approach as a new Python module into the IOHprofiler framework and demonstrate the benefits of this approach by showcasing the ability to change indicators, aggregations, and ranking procedures during the analysis pipeline.",
+          "source_url": "https://link.springer.com/10.1007/978-981-96-3506-1_17",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Benchmarking is one of the key ways in which we can gain insight into the strengths and weaknesses of optimization algorithms. In sampling-based optimization, considering the anytime behavior of an algorithm can provide valuable insights for further developments. In the context of multi-objective optimization, this anytime perspective is not as widely adopted as in the single-objective context. In this paper, we propose a new software tool which uses principles from unbounded archiving as a logging structure. This leads to a clearer separation between experimental design and subsequent analysis decisions. We integrate this approach as a new Python module into the IOHprofiler framework and demonstrate the benefits of this approach by showcasing the ability to change indicators, aggregations, and ranking procedures during the analysis pipeline.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -336,8 +425,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Benchmarking Framework",
+            "Multi-Objective Optimization",
+            "Anytime Performance",
+            "Robust Ranking",
+            "Visualization"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-981-96-3506-1_17.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "author1:orcid": {
       "gap": {
@@ -461,6 +564,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -475,6 +579,12 @@
           "source": "openalex",
           "value": "MO-IOHinspector: Anytime Benchmarking of Multi-objective Algorithms Using IOHprofiler",
           "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "MO-IOHinspector: Anytime Benchmarking of Multi-objective Algorithms Using IOHprofiler",
+          "source_url": "https://link.springer.com/10.1007/978-981-96-3506-1_17"
         },
         {
           "family": "vor",
@@ -492,6 +602,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -506,6 +617,12 @@
           "source": "openalex",
           "value": 2025,
           "source_url": "https://api.openalex.org/works/W4408061959"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2025",
+          "source_url": "https://link.springer.com/10.1007/978-981-96-3506-1_17"
         },
         {
           "family": "vor",
@@ -622,6 +739,15 @@
       "support": [],
       "alternatives": [
         {
+          "value": "Evolutionary Multi-Criterion Optimization",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-981-96-3506-1_17"
+          ]
+        },
+        {
           "value": [
             "Lecture Notes in Computer Science",
             "Evolutionary Multi-Criterion Optimization"
@@ -726,6 +852,7 @@
       "value": "Springer",
       "families": [
         "crossref",
+        "springer",
         "vor"
       ],
       "support": [
@@ -734,6 +861,12 @@
           "source": "crossref",
           "value": "Springer Nature Singapore",
           "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Nature Singapore",
+          "source_url": "https://link.springer.com/10.1007/978-981-96-3506-1_17"
         },
         {
           "family": "vor",

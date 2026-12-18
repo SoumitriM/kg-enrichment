@@ -1,0 +1,1137 @@
+{
+  "ris_id": "46347",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46347.pdf",
+  "pdf_source": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234",
+          "evidence": "ISSN = ['1063-6560', '1530-9304'], issn-type = [{'value': '1063-6560', 'type': 'print'}, {'value': '1530-9304', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "primary_location.source.issn = ['1063-6560', '1530-9304']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "MIT Press",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234",
+          "evidence": "publisher = \"MIT Press\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1162/evco_a_00234",
+          "source_url": "https://doi.org/10.1162/evco_a_00234",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1162/evco_a_00234",
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1162/evco_a_00234\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1162/evco_a_00234",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Wang, Hao",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "LIACS, Leiden University, 2333 CA Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LIACS, Leiden University, 2333 CA Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "LIACS, Leiden University, 2333 CA Leiden, The Netherlands"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "openalex author ORCID 0000-0003-4681-1346"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4681-1346/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Deutz, André",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "LIACS, Leiden University, 2333 CA Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LIACS, Leiden University, 2333 CA Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "LIACS, Leiden University, 2333 CA Leiden, The Netherlands"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Emmerich, Michael",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7342-2090",
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "openalex author ORCID 0000-0002-7342-2090"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7342-2090",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7342-2090/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Emmerich, Michael",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "LIACS, Leiden University, 2333 CA Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LIACS, Leiden University, 2333 CA Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "LIACS, Leiden University, 2333 CA Leiden, The Netherlands"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Multi-Objective Optimization",
+            "Multimodality",
+            "Landscape Analysis",
+            "Hypervolume Gradient Ascent",
+            "Set Based Optimization"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Wang, Hao",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4933-5181",
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "openalex author ORCID 0000-0002-4933-5181"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "openalex author ORCID 0000-0002-8608-8773"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Deutz, André",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9047-6533",
+          "source_url": "https://api.openalex.org/works/W2894081182",
+          "evidence": "openalex author ORCID 0000-0002-9047-6533"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Search Dynamics on Multimodal Multi-Objective Problems",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Search Dynamics on Multimodal Multiobjective Problems",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Search Dynamics on Multimodal Multiobjective Problems",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Search Dynamics on Multimodal Multi-Objective Problems",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2019",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2019,
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": 2018,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2894081182"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Kerschke",
+        "Wang",
+        "Preuss",
+        "Grimme",
+        "Deutz",
+        "Trautmann",
+        "Emmerich"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Kerschke",
+            "Wang",
+            "Preuss",
+            "Grimme",
+            "Deutz",
+            "Trautmann",
+            "Emmerich"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Kerschke",
+            "Wang",
+            "Preuß",
+            "Grimme",
+            "Deutz",
+            "Trautmann",
+            "Emmerich"
+          ],
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Kerschke",
+            "Wang",
+            "Preuss",
+            "Grimme",
+            "Deutz",
+            "Trautmann",
+            "Emmerich"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1162/evco_a_00234",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1162/evco_a_00234",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1162/evco_a_00234",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Evolutionary Computation (ECJ)",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Evolutionary Computation",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 27,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "27",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "27",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "4",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "577",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "577",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "577",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "609",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "609",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "609",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "We continue recent work on the definition of multimodality in multiobjective optimization (MO) and the introduction of a test bed for multimodal MO problems. This goes beyond well-known diversity maintenance approaches but instead focuses on the landscape topology induced by the objective functions. More general multimodal MO problems are considered by allowing ellipsoid contours for single-objective subproblems. An experimental analysis compares two MO algorithms, one that explicitly relies on hypervolume gradient approximation, and one that is based on local search, both on a selection of generated example problems. We do not focus on performance but on the interaction induced by the problems and algorithms, which can be described by means of specific characteristics explicitly designed for the multimodal MO setting. Furthermore, we widen the scope of our analysis by additionally applying visualization techniques in the decision space. This strengthens and extends the foundations for Exploratory Landscape Analysis (ELA) in MO.",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "We continue recent work on the definition of multimodality in multiobjective optimization (MO) and the introduction of a test bed for multimodal MO problems. This goes beyond well-known diversity maintenance approaches but instead focuses on the landscape topology induced by the objective functions. More general multimodal MO problems are considered by allowing ellipsoid contours for single-objective subproblems. An experimental analysis compares two MO algorithms, one that explicitly relies on hypervolume gradient approximation, and one that is based on local search, both on a selection of generated example problems. We do not focus on performance but on the interaction induced by the problems and algorithms, which can be described by means of specific characteristics explicitly designed for the multimodal MO setting. Furthermore, we widen the scope of our analysis by additionally applying visualization techniques in the decision space. This strengthens and extends the foundations for Exploratory Landscape Analysis (ELA) in MO.",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "We continue recent work on the definition of multimodality in multiobjective optimization (MO) and the introduction of a test bed for multimodal MO problems. This goes beyond well-known diversity maintenance approaches but instead focuses on the landscape topology induced by the objective functions. More general multimodal MO problems are considered by allowing ellipsoid contours for single-objective subproblems. An experimental analysis compares two MO algorithms, one that explicitly relies on hypervolume gradient approximation, and one that is based on local search, both on a selection of generated example problems. We do not focus on performance but on the interaction induced by the problems and algorithms, which can be described by means of specific characteristics explicitly designed for the multimodal MO setting. Furthermore, we widen the scope of our analysis by additionally applying visualization techniques in the decision space. This strengthens and extends the foundations for Exploratory Landscape Analysis (ELA) in MO.",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "We continue recent work on the definition of multimodality in multiobjective optimization (MO) and the introduction of a test bed for multimodal MO problems. This goes beyond well-known diversity maintenance approaches but instead focuses on the landscape topology induced by the objective functions. More general multimodal MO problems are considered by allowing ellipsoid contours for single-objective subproblems. An experimental analysis compares two MO algorithms, one that explicitly relies on hypervolume gradient approximation, and one that is based on local search, both on a selection of generated example problems. We do not focus on performance but on the interaction induced by the problems and algorithms, which can be described by means of specific characteristics explicitly designed for the multimodal MO setting. Furthermore, we widen the scope of our analysis by additionally applying visualization techniques in the decision space. This strengthens and extends the foundations for Exploratory Landscape Analysis (ELA) in MO.",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "P. Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Wang, Hao",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H. Wang",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Hao Wang",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Preuss, Mike",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M. Preuss",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mike Preuß",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Preuss, Mike",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Grimme, Christian",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "C. Grimme",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Grimme",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Grimme, Christian",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "review_disagreement",
+      "value": "Deutz, André",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "A. H. Deutz",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Andre H. Deutz",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": [],
+      "vor_note": "the paper prints an initial that doesn't fit this first name"
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H. Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Trautmann, Heike",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/67309/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Emmerich, Michael",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M. T. M. Emmerich",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00234"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Michael Emmerich",
+          "source_url": "https://api.openalex.org/works/W2894081182"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

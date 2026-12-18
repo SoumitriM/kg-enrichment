@@ -1,0 +1,863 @@
+{
+  "ris_id": "46306",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-031-14714-2_40",
+          "source_url": "https://doi.org/10.1007/978-3-031-14714-2_40",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-031-14714-2_40",
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-031-14714-2_40\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-031-14714-2_40",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://link.springer.com/content/pdf/10.1007/978-3-031-14714-2_40.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Schneider, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-4152-5308",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40",
+          "evidence": "crossref author ORCID 0000-0003-4152-5308"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4152-5308",
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "openalex author ORCID 0000-0003-4152-5308"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4152-5308",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4152-5308/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Schneider, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Statistical Learning and Data Science, LMU Munich, Munich, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40",
+          "evidence": "crossref author ORCID 0000-0003-3929-7465"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "openalex author ORCID 0000-0003-3929-7465"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3929-7465/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40",
+          "evidence": "crossref author ORCID 0000-0003-1237-4248"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "openalex author ORCID 0000-0003-1237-4248"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1237-4248/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40",
+          "evidence": "crossref author ORCID 0000-0001-6002-6980"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "openalex author ORCID 0000-0001-6002-6980"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6002-6980/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Statistical Learning and Data Science, LMU Munich, Munich, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Data Management and Biometrics Group, University of Twente, Enschede, Netherlands",
+            "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40",
+          "evidence": "crossref author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4291270683",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "HPO x ELA: Investigating Hyperparameter Optimization Landscapes by Means of Exploratory Landscape Analysis",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "HPO $$\\times $$ ELA: Investigating Hyperparameter Optimization Landscapes by Means of Exploratory Landscape Analysis",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "HPO $$\\times $$ ELA: Investigating Hyperparameter Optimization Landscapes by Means of Exploratory Landscape Analysis",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2022",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2022,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2022,
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Schneider",
+        "Schäpermeier",
+        "Prager",
+        "Bischl",
+        "Trautmann",
+        "Kerschke"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Schneider",
+            "Schäpermeier",
+            "Prager",
+            "Bischl",
+            "Trautmann",
+            "Kerschke"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Schneider",
+            "Schäpermeier",
+            "Prager",
+            "Bischl",
+            "Trautmann",
+            "Kerschke"
+          ],
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-031-14714-2_40",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-031-14714-2_40",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-031-14714-2_40",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Parallel Problem Solving from Nature — PPSN XVII",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Parallel Problem Solving from Nature – PPSN XVII"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-031-14714-2"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783031147135",
+            "9783031147142"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "575",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "575",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "575",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "589",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "589",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "589",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Springer International Publishing",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "Hyperparameter optimization (HPO) is a key component of machine learning models for achieving peak predictive performance. While numerous methods and algorithms for HPO have been proposed over the last years, little progress has been made in illuminating and examining the actual structure of these black-box optimization problems. Exploratory landscape analysis (ELA) subsumes a set of techniques that can be used to gain knowledge about properties of unknown optimization problems. In this paper, we evaluate the performance of five different black-box optimizers on 30 HPO problems, which consist of two-, three- and five-dimensional continuous search spaces of the XGBoost learner trained on 10 different data sets. This is contrasted with the performance of the same optimizers evaluated on 360 problem instances from the black-box optimization benchmark (BBOB). We then compute ELA features on the HPO and BBOB problems and examine similarities and differences. A cluster analysis of the HPO and BBOB problems in ELA feature space allows us to identify how the HPO problems compare to the BBOB problems on a structural meta-level. We identify a subset of BBOB problems that are close to the HPO problems in ELA feature space and show that optimizer performance is comparably similar on these two sets of benchmark problems. We highlight open challenges of ELA for HPO and discuss potential directions of future research and applications.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Hyperparameter optimization (HPO) is a key component of machine learning models for achieving peak predictive performance. While numerous methods and algorithms for HPO have been proposed over the last years, little progress has been made in illuminating and examining the actual structure of these black-box optimization problems. Exploratory landscape analysis (ELA) subsumes a set of techniques that can be used to gain knowledge about properties of unknown optimization problems. In this paper, we evaluate the performance of five different black-box optimizers on 30 HPO problems, which consist of two-, three- and five-dimensional continuous search spaces of the XGBoost learner trained on 10 different data sets. This is contrasted with the performance of the same optimizers evaluated on 360 problem instances from the black-box optimization benchmark (BBOB). We then compute ELA features on the HPO and BBOB problems and examine similarities and differences. A cluster analysis of the HPO and BBOB problems in ELA feature space allows us to identify how the HPO problems compare to the BBOB problems on a structural meta-level. We identify a subset of BBOB problems that are close to the HPO problems in ELA feature space and show that optimizer performance is comparably similar on these two sets of benchmark problems. We highlight open challenges of ELA for HPO and discuss potential directions of future research and applications.",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Hyperparameter optimization (HPO) is a key component of machine learning models for achieving peak predictive performance. While numerous methods and algorithms for HPO have been proposed over the last years, little progress has been made in illuminating and examining the actual structure of these black-box optimization problems. Exploratory landscape analysis (ELA) subsumes a set of techniques that can be used to gain knowledge about properties of unknown optimization problems. In this paper, we evaluate the performance of five different black-box optimizers on 30 HPO problems, which consist of two-, three- and five-dimensional continuous search spaces of the XGBoost learner trained on 10 different data sets. This is contrasted with the performance of the same optimizers evaluated on 360 problem instances from the black-box optimization benchmark (BBOB). We then compute ELA features on the HPO and BBOB problems and examine similarities and differences. A cluster analysis of the HPO and BBOB problems in ELA feature space allows us to identify how the HPO problems compare to the BBOB problems on a structural meta-level. We identify a subset of BBOB problems that are close to the HPO problems in ELA feature space and show that optimizer performance is comparably similar on these two sets of benchmark problems. We highlight open challenges of ELA for HPO and discuss potential directions of future research and applications.",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Schneider, Lennart",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lennart Schneider",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lennart Schneider",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Schäpermeier, Lennart",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lennart Schäpermeier",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lennart Schäpermeier",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Prager, Raphael Patrick",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Bischl, Bernd",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W4291270683"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

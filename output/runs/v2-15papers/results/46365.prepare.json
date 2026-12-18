@@ -1,0 +1,680 @@
+{
+  "ris_id": "46365",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46365.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W2505019202",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-319-50349-3_4",
+          "source_url": "https://doi.org/10.1007/978-3-319-50349-3_4",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-319-50349-3_4",
+          "source_url": "https://api.openalex.org/works/W2505019202",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-319-50349-3_4\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-319-50349-3_4",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2505019202",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Bossek, Jakob",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Informations Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2505019202",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Informations Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Informations Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2505019202",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Informations Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TSP",
+            "Instance hardness",
+            "Algorithm selection",
+            "Feature selection"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Evolving Instances for Maximizing Performance Differences of State-of-The-Art Inexact TSP Solvers",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Evolving Instances for Maximizing Performance Differences of State-of-the-Art Inexact TSP Solvers",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Evolving Instances for Maximizing Performance Differences of State-of-the-Art Inexact TSP Solvers",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Evolving Instances for Maximizing Performance Differences of State-of-the-Art Inexact TSP Solvers",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Evolving Instances for Maximizing Performance Differences of State-of-The-Art Inexact TSP Solvers",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2016",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2016,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2016,
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2016",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2016",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Bossek",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Bossek",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Bossek",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Bossek",
+            "Trautmann"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-319-50349-3_4",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-319-50349-3_4",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-319-50349-3_4",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Learning and Intelligent Optimization",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Learning and Intelligent Optimization"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Learning and Intelligent Optimization",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_4"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-319-50348-6"
+      ],
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783319503486",
+            "9783319503493"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-319-50348-6",
+            "978-3-319-50349-3"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_4"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_with_vor",
+      "value": 10079,
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": 10079,
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "48",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "48",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "48",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "48",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "59",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "59",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "59",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "59",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer International Publishing",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Despite the intrinsic hardness of the Traveling Salesperson Problem (TSP) heuristic solvers, e.g., LKH+restart and EAX+restart, are remarkably successful in generating satisfactory or even optimal solutions. However, the reasons for their success are not yet fully understood. Recent approaches take an analytical viewpoint and try to identify instance features, which make an instance hard or easy to solve. We contribute to this area by generating instance sets for couples of TSP algorithms A and B by maximizing/minimizing their performance difference in order to generate instances which are easier to solve for one solver and much harder to solve for the other. This instance set offers the potential to identify key features which allow to distinguish between the problem hardness classes of both algorithms.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Despite the intrinsic hardness of the Traveling Salesperson Problem (TSP) heuristic solvers, e.g., LKH+restart and EAX+restart, are remarkably successful in generating satisfactory or even optimal solutions. However, the reasons for their success are not yet fully understood. Recent approaches take an analytical viewpoint and try to identify instance features, which make an instance hard or easy to solve. We contribute to this area by generating instance sets for couples of TSP algorithms A and B by maximizing/minimizing their performance difference in order to generate instances which are easier to solve for one solver and much harder to solve for the other. This instance set offers the potential to identify key features which allow to distinguish between the problem hardness classes of both algorithms.",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Despite the intrinsic hardness of the Traveling Salesperson Problem (TSP) heuristic solvers, e.g., LKH+restart and EAX+restart, are remarkably successful in generating satisfactory or even optimal solutions. However, the reasons for their success are not yet fully understood. Recent approaches take an analytical viewpoint and try to identify instance features, which make an instance hard or easy to solve. We contribute to this area by generating instance sets for couples of TSP algorithms A and B by maximizing/minimizing their performance difference in order to generate instances which are easier to solve for one solver and much harder to solve for the other. This instance set offers the potential to identify key features which allow to distinguish between the problem hardness classes of both algorithms.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Bossek, Jakob",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jakob Bossek",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jakob Bossek",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Bossek, Jakob",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-4121-4668",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4121-4668",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-4121-4668",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-4121-4668/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2505019202"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

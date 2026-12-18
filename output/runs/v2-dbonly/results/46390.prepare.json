@@ -1,0 +1,715 @@
+{
+  "ris_id": "46390",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W1137530",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783642371394",
+            "9783642371400"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34",
+          "evidence": "ISBN = ['9783642371394', '9783642371400'], isbn-type = [{'value': '9783642371394', 'type': 'print'}, {'value': '9783642371400', 'type': 'electronic'}]"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "978-3-642-37139-4",
+            "978-3-642-37140-0"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34",
+          "evidence": "printIsbn = 978-3-642-37139-4, electronicIsbn = 978-3-642-37140-0 (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Berlin, Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34",
+          "evidence": "publisher-location = \"Berlin, Heidelberg\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-642-37140-0_34",
+          "source_url": "https://doi.org/10.1007/978-3-642-37140-0_34",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-642-37140-0_34",
+          "source_url": "https://api.openalex.org/works/W1137530",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-642-37140-0_34\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-642-37140-0_34",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W1137530",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fakultät für Informatik, Technische Universität Dortmund, Germany",
+            "Technische Universität, Dortmund"
+          ],
+          "source_url": "https://api.openalex.org/works/W1137530",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fakultät Statistik, Technische Universität Dortmund, Germany",
+            "Technische Universität, Dortmund"
+          ],
+          "source_url": "https://api.openalex.org/works/W1137530",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Sengupta, S",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Jadavpur University, Kolkata, India",
+            "Jadavpur university"
+          ],
+          "source_url": "https://api.openalex.org/works/W1137530",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://api.openalex.org/works/W1137530",
+          "evidence": "openalex author ORCID 0000-0003-4970-9574"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4970-9574/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Departamento de Computación, CINVESTAV-IPN, Mexico D.F., Mexico",
+            "CINVESTAV—IPN"
+          ],
+          "source_url": "https://api.openalex.org/works/W1137530",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "multiobjective optimization",
+            "evolutionary multiobjective algorithm",
+            "evenly spaced Pareto front approximation",
+            "averaged Hausdorff measure",
+            "triangulation"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34",
+          "evidence": "keyword (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4223-5257",
+          "source_url": "https://api.openalex.org/works/W1137530",
+          "evidence": "openalex author ORCID 0000-0003-4223-5257"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Sengupta, S",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Evenly Spaced Pareto Front Approximations for Tricriteria Problems Based on Triangulation",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Evenly Spaced Pareto Front Approximations for Tricriteria Problems Based on Triangulation",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Evenly Spaced Pareto Front Approximations for Tricriteria Problems Based on Triangulation",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Evenly Spaced Pareto Front Approximations for Tricriteria Problems Based on Triangulation",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2013",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2013,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2013,
+          "source_url": "https://api.openalex.org/works/W1137530"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "2013",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Rudolph",
+        "Trautmann",
+        "Sengupta",
+        "Schütze"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Rudolph",
+            "Trautmann",
+            "Sengupta",
+            "Schütze"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Rudolph",
+            "Trautmann",
+            "Sengupta",
+            "Schütze"
+          ],
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "https://doi.org/10.1007/978-3-642-37140-0_34",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-642-37140-0_34",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-642-37140-0_34",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Evolutionary Multi-Criterion Optimization",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Evolutionary Multi-Criterion Optimization",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Evolutionary Multi-Criterion Optimization"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        }
+      ],
+      "alternatives": [],
+      "ris_value": "Evolutionary Multi-Criterion Optimization — 7$^th$ International Conference, EMO 2013, Sheffield, UK, Proceedings"
+    },
+    "volume": {
+      "status": "verified_one_source",
+      "value": 7811,
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "443",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "443",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "443",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "458",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "458",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "458",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "In some technical applications like multiobjective online control an evenly spaced approximation of the Pareto front is desired. Since standard evolutionary multiobjective optimization (EMO) algorithms have not been designed for that kind of approximation we propose an archive-based plug-in method that builds an evenly spaced approximation using averaged Hausdorff measure between archive and reference front. In case of three objectives this reference font is constructed from a triangulated approximation of the Pareto front from a previous experiment. The plug-in can be deployed in online or offline mode for any kind of EMO algorithm.",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "In some technical applications like multiobjective online control an evenly spaced approximation of the Pareto front is desired. Since standard evolutionary multiobjective optimization (EMO) algorithms have not been designed for that kind of approximation we propose an archive-based plug-in method that builds an evenly spaced approximation using averaged Hausdorff measure between archive and reference front. In case of three objectives this reference font is constructed from a triangulated approximation of the Pareto front from a previous experiment. The plug-in can be deployed in online or offline mode for any kind of EMO algorithm.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_34",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Rudolph, G",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Sengupta, S",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Soumyadip Sengupta",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Soumyadip Sengupta",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Schütze, O",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.openalex.org/works/W1137530"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

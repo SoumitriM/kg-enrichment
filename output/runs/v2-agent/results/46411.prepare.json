@@ -1,0 +1,769 @@
+{
+  "ris_id": "46411",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elsevier BV",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001",
+          "evidence": "publisher = \"Elsevier BV\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1016/j.cirpj.2010.06.001",
+          "source_url": "https://doi.org/10.1016/j.cirpj.2010.06.001",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1016/j.cirpj.2010.06.001",
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1016/j.cirpj.2010.06.001\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1016/j.cirpj.2010.06.001",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Azene, Y.T.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Applied Science, Cranfield University, Cranfield, Bedfordshire, MK43 0AL, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Roy, R.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5491-7437",
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "openalex author ORCID 0000-0001-5491-7437"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-5491-7437",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-5491-7437/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Roy, R.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Applied Science, Cranfield University, Cranfield, Bedfordshire, MK43 0AL, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Farrugia, D.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Corus Research, Development & Technology, Swindon Technology Centre, S60 3AR, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Onisa, C.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Corus Research, Development & Technology, Swindon Technology Centre, S60 3AR, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Mehnen, J.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6625-436X",
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "openalex author ORCID 0000-0001-6625-436X"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6625-436X",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6625-436X/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Mehnen, J.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Applied Science, Cranfield University, Cranfield, Bedfordshire, MK43 0AL, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2079862072",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Azene, Y.T.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Farrugia, D.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Onisa, C.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Work roll cooling system design optimisation in presence of uncertainty and constrains",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Work roll cooling system design optimisation in presence of uncertainty and constrains",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Work roll cooling system design optimisation in presence of uncertainty and constrains",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2010",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2010,
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2010,
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Azene",
+        "Roy",
+        "Farrugia",
+        "Onisa",
+        "Mehnen",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Azene",
+            "Roy",
+            "Farrugia",
+            "Onisa",
+            "Mehnen",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Azene",
+            "Roy",
+            "Farrugia",
+            "Onisa",
+            "Mehnen",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "https://doi.org/10.1016/j.cirpj.2010.06.001",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1016/j.cirpj.2010.06.001",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1016/j.cirpj.2010.06.001",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "CIRP Journal of Manufacturing Science and Technology",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "CIRP Journal of Manufacturing Science and Technology"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "CIRP journal of manufacturing science and technology",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "1755-5817"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1755-5817"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1878-0016",
+            "1755-5817"
+          ],
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 2,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "2",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "4",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "290",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "290",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "290",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "298",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "298",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "298",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_one_source",
+      "value": "The paper presents a framework to optimise the design of work roll based on the cooling performance. The framework develops meta-models from a set of finite element analyses (FEA) of the roll cooling. A design of experiment technique is used to identify the FEA runs. The research also identifies sources of uncertainties in the design process. A robust evolutionary multi-objective evaluation technique is applied to the design optimisation in constrained problems with real life uncertainty. The approach handles uncertainties associated both with design variables and fitness functions. Constraints violation within the neighbourhood of a design is considered as part of a measurement for degree of feasibility and robustness of a solution.",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Azene, Y.T.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Y.T. Azene",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Yoseph Tafasse Azene",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Roy, R.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "R. Roy",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Rajkumar Roy",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Farrugia, D.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "D. Farrugia",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Didier Farrugia",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Onisa, C.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "C. Onisa",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "C. Onisa",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Mehnen, J.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "J. Mehnen",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jörn Mehnen",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H. Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1016/j.cirpj.2010.06.001"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

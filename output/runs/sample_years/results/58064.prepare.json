@@ -1,0 +1,1256 @@
+{
+  "ris_id": "58064",
+  "pdf": "output/runs/sample_years/review_pdfs/58064.pdf",
+  "pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "305",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142",
+          "evidence": "volume = \"305\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "305",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "biblio.volume = \"305\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Sandwich packings are innovative separating column internals based on a periodic arrangement of two conventional structured packings with different geometrical surface areas. They are operated with partially flooded layers to intensify phase interactions and enhance mass transfer. The application of sandwich packings in absorption and distillation processes requires detailed understanding of the gas–liquid mass transfer phenomena in the individual layers. For this reason, we carried out an experimental investigation of CO 2 desorption and developed an additive approach to process the measured data. On this basis, liquid-side mass transfer correlations for the flow patterns in the flooded packings sections were derived. The novel additive approach together with the developed correlations allows accurate prediction of the liquid-side mass transfer in sandwich packings.",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Sandwich packings are innovative separating column internals based on a periodic arrangement of two conventional structured packings with different geometrical surface areas. They are operated with partially flooded layers to intensify phase interactions and enhance mass transfer. The application of sandwich packings in absorption and distillation processes requires detailed understanding of the gas–liquid mass transfer phenomena in the individual layers. For this reason, we carried out an experimental investigation of CO 2 desorption and developed an additive approach to process the measured data. On this basis, liquid-side mass transfer correlations for the flow patterns in the flooded packings sections were derived. The novel additive approach together with the developed correlations allows accurate prediction of the liquid-side mass transfer in sandwich packings.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1016/j.ces.2024.121142",
+          "source_url": "https://doi.org/10.1016/j.ces.2024.121142",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1016/j.ces.2024.121142",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1016/j.ces.2024.121142\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1016/j.ces.2024.121142",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://doi.org/10.1016/j.ces.2024.121142"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Franke, Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0000-2816-8778",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142",
+          "evidence": "crossref author ORCID 0009-0000-2816-8778"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0000-2816-8778",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "openalex author ORCID 0009-0000-2816-8778"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0000-2816-8778",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0000-2816-8778/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Franke, Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Fluid Process Engineering, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Schlattmann, Ulrich",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Fluid Process Engineering, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Devasthali, Oorv",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0008-8331-6591",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142",
+          "evidence": "crossref author ORCID 0009-0008-8331-6591"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0008-8331-6591",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "openalex author ORCID 0009-0008-8331-6591"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0008-8331-6591",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0008-8331-6591/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Devasthali, Oorv",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Fluid Process Engineering, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Lutters, Nicole",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Fluid Process Engineering, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Schubert, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Chemical Process Engineering, Dresden University of Technology, Dresden, Germany",
+            "Institute of Fluid Dynamics, Helmholtz-Zentrum Dresden-Rossendorf, Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01zy2cs03",
+              "name": "Helmholtz-Zentrum Dresden-Rossendorf"
+            },
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Hampel, Uwe",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-7371-0148",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142",
+          "evidence": "crossref author ORCID 0000-0002-7371-0148"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7371-0148",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "openalex author ORCID 0000-0002-7371-0148"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7371-0148",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7371-0148/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Hampel, Uwe",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Imaging Techniques in Energy and Process Engineering, Dresden University of Technology, Dresden, Germany",
+            "Institute of Fluid Dynamics, Helmholtz-Zentrum Dresden-Rossendorf, Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01zy2cs03",
+              "name": "Helmholtz-Zentrum Dresden-Rossendorf"
+            },
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Iliuta, Ion",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Chemical Engineering, Laval University, Québec, Canada"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04sjchr03",
+              "name": "Université Laval"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Larachi, Faïçal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Chemical Engineering, Laval University, Québec, Canada"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04sjchr03",
+              "name": "Université Laval"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Kenig, Eugeny",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-7521-9408",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142",
+          "evidence": "crossref author ORCID 0000-0002-7521-9408"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7521-9408",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "openalex author ORCID 0000-0002-7521-9408"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7521-9408",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7521-9408/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Kenig, Eugeny",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Fluid Process Engineering, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Schlattmann, Ulrich",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0005-2519-3202",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142",
+          "evidence": "crossref author ORCID 0009-0005-2519-3202"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0005-2519-3202",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "openalex author ORCID 0009-0005-2519-3202"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Schubert, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6218-0989",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "openalex author ORCID 0000-0002-6218-0989"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Iliuta, Ion",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2957-6439",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "openalex author ORCID 0000-0002-2957-6439"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Larachi, Faïçal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0127-4738",
+          "source_url": "https://api.openalex.org/works/W4405747615",
+          "evidence": "openalex author ORCID 0000-0002-0127-4738"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "An additive approach toward determination of liquid-phase mass transfer coefficients in sandwich packings",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "An additive approach toward determination of liquid-phase mass transfer coefficients in sandwich packings",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "An additive approach toward determination of liquid-phase mass transfer coefficients in sandwich packings",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "An additive approach toward determination of liquid-phase mass transfer coefficients in sandwich packings",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2024",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2024,
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": 2025,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Franke",
+        "Schlattmann",
+        "Devasthali",
+        "Lutters",
+        "Schubert",
+        "Hampel",
+        "Iliuta",
+        "Larachi",
+        "Kenig"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Franke",
+            "Schlattmann",
+            "Devasthali",
+            "Lutters",
+            "Schubert",
+            "Hampel",
+            "Iliuta",
+            "Larachi",
+            "Kenig"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Franke",
+            "Schlattmann",
+            "Devasthali",
+            "Lutters",
+            "Schubert",
+            "Hampel",
+            "Iliuta",
+            "Larachi",
+            "Kenig"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Franke",
+            "Schlattmann",
+            "Devasthali",
+            "Lutters",
+            "Schubert",
+            "Hampel",
+            "Iliuta",
+            "Larachi",
+            "Kenig"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1016/j.ces.2024.121142",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1016/j.ces.2024.121142",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1016/j.ces.2024.121142",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1016/j.ces.2024.121142",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Chemical Engineering Science",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chemical Engineering Science"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Chemical Engineering Science",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Chemical Engineering Science",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_with_vor",
+      "value": [
+        "0009-2509"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0009-2509"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0009-2509",
+            "1873-4405"
+          ],
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "0009-2509"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "121142",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "121142",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "121142",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "121142",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "121142",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "121142",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Elsevier BV",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elsevier BV",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Franke, Patrick",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Patrick Franke",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Patrick Franke",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Franke, Patrick",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Schlattmann, Ulrich",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ulrich Schlattmann",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ulrich Schlattmann",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Schlattmann, Ulrich",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Devasthali, Oorv",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oorv Devasthali",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oorv Devasthali",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Devasthali, Oorv",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Lutters, Nicole",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Nicole Lutters",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Nicole Lutters",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Lutters, Nicole",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:orcid": {
+      "status": "verified_agreement",
+      "value": "0009-0006-7828-8448",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0006-7828-8448",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0006-7828-8448",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0006-7828-8448",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0006-7828-8448/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Schubert, Markus",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Markus Schubert",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Markus Schubert",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Schubert, Markus",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Hampel, Uwe",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Uwe Hampel",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Uwe Hampel",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Hampel, Uwe",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_with_vor",
+      "value": "Iliuta, Ion",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ion Iliuta",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ion Iliuta",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Iliuta, Ion",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_with_vor",
+      "value": "Larachi, Faïçal",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Faïçal Larachi",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Faïçal Larachi",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Larachi, Faïçal",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_with_vor",
+      "value": "Kenig, Eugeny",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Eugeny Y. Kenig",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ces.2024.121142"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Eugeny Y. Kenig",
+          "source_url": "https://api.openalex.org/works/W4405747615"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kenig, Eugeny",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.ces.2024.121142?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

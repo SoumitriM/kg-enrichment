@@ -1,0 +1,739 @@
+{
+  "ris_id": "63633",
+  "title": "Best Practices For Empirical Meta-Algorithmic Research: Guidelines from the COSEAL Research Network",
+  "year": "2025",
+  "authors": [
+    "Eimer, Theresa",
+    "Schäpermeier, Lennart",
+    "Biedenkapp, André",
+    "Tornede, Alexander",
+    "Kotthoff, Lars",
+    "Leyman, Pieter",
+    "Feurer, Matthias",
+    "Eggensperger, Katharina",
+    "Maile, Kaitlin",
+    "Tornede, Tanja",
+    "Kozak, Anna",
+    "Xue, Ke",
+    "Wever, Marcel Dominik",
+    "Baratchi, Mitra",
+    "Pulatov, Damir",
+    "Trautmann, Heike",
+    "Kashgarani, Haniye",
+    "Lindauer, Marius"
+  ],
+  "doi": "10.48550/arxiv.2512.16491",
+  "landing_url": "https://doi.org/10.48550/arxiv.2512.16491",
+  "allowed_publisher_hosts": [
+    "arxiv.org"
+  ],
+  "local_pdf": "output/runs/opt-20papers/review_pdfs/63633.pdf",
+  "local_pdf_source": "https://arxiv.org/pdf/2512.16491",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nBEST PRACTICES FOR EMPIRICAL META-ALGORITHMIC\nRESEARCH: GUIDELINES FROM THE COSEAL RESEARCH\nNETWORK\nTheresa Eimer1,2\nLennart Schäpermeier3\nAndré Biedenkapp4\nAlexander Tornede\nLars Kotthoff5\nPieter Leyman6\nMatthias Feurer7,8\nKatharina Eggensperger7,8\nKaitlin Maile9\nTanja Tornede\nAnna Kozak10\nKe Xue11\nMarcel Wever1,2\nMitra Baratchi12\nDamir Pulatov13\nHeike Trautmann14\nHaniye Kashgarani15\nMarius Lindauer1,2\n1Leibniz University Hannover, 2L3S Research Center, 3University of Münster, 4University Freiburg, 5University of St. Andrews,\n6Ghent University, 7TU Dortmund University, 8Lamarr Institute for Machine Learning and Artificial Intelligence, 9Google,\n10Warsaw University of Technology, 11Nanjing University, 12Leiden University, 13University of North Carolina Wilmington,\n14Paderborn University, 15Purdue University\nABSTRACT\nEmpirical research on meta-algorithmics, such as algorithm selection, configuration, and scheduling,\noften relies on extensive and thus computationally expensive experiments. With the large degree of\nfreedom we have over our experimental setup and design comes a plethora of possible error sources\nthat threaten the scalability and validity of our scientific insights. Best practices for meta-algorithmic\nresearch exist, but they are scattered between different publications and fields, and continue to evolve\nseparately from each other. In this report, we collect good practices for empirical meta-algorithmic\nresearch across the subfields of the COSEAL community, encompassing the entire experimental\ncycle: from formulating research questions and selecting an experimental design, to executing ex-\nperiments, and ultimately, analyzing and presenting results impartially. It establishes the current\nstate-of-the-art practices within meta-algorithmic research and serves as a guideline to both new\nresearchers and practitioners in meta-algorithmic fields.\n1\nImproving Experimental Design in Meta-Algorithmic Research\nEmpirical meta-algorithmic research allows for a large degree of control over the experimental setup due to the com-\nputational nature of our experiments. However, this is a double-edged sword for research that is both meaningful\nand efficient: We encounter a plethora of decisions that must be made deliberately every step of the way. This can\nlead to divergent research practices and results, which in turn can diminish the amount of meaningful progress made\nin a field, as common standards for what constitutes reliable research results are important for long-term progress -\ncompare Aranha et al. (2022) and Rajwar et al. (2023) for the result of too much variation in a research field with too\nlittle systematic comparison.\nIn addition, we increasingly need to consider the impact our research has on other disciplines and society at large.\nPractices to ensure fairness and accountability in application (European Commission, 2019; Kaur et al., 2022; TAI-\nLOR, 2022), are not yet well integrated into meta-algorithmic research. Therefore, conducting meta-algorithmic\nresearch with reliable and reproducible outcomes for the different dimensions relevant for real-world applications is\nan ever-increasing challenge.\nOur Goals\nare to provide a written account of “common knowledge” principles and best practices from the\nCOSEAL1 community to improve the experimental design in meta-algorithmic research in order to promote more\nresearch that matters long-term for real-life applications. Specifically, we focus on:\n1. Drawing empirically sound conclusions through carefully designed evaluation pipelines.\n2. Improving efficiency of research workflows to enable more and better scientific insights throughout the field.\n1COSEAL (COnfiguration and SElection of ALgorithms) is an international research community on meta-algorithmic topics\nwith more than a decade of experience on empirical research; see also https://www.coseal.net/.\narXiv:2512.16491v2  [cs.AI]  19 Dec 2025\n\n--- page 2 ---\nBest Practices For Empirical Meta-Algorithmic Research\n3. Increasing trust in research results through applicability, robustness, fairness, and accountability.\nThe Structure\nof this paper mimics the typical research process in meta-algorithmics. We begin by discussing\nthe process of designing research questions. We move on to construct an empirical evaluation for these research\nquestions through high-level experimental design. Next, we investigate software, as it is our primary tool: helpful\ncode practices, working with benchmarks and dependencies, and other important considerations for research software.\nLastly, we discuss interpreting results, including visualization of results and statistical testing. All sections include\nexamples of good research practices, as well as common pitfalls to avoid.\nWe believe this framework is a useful guide to researchers at any level of experience and can serve as a structured\nintroduction to conducting meta-algorithmic research. Nevertheless, it is not our goal to provide a rule book or a\ncollection of best practices, since specific practices in each field evolve over time. Indeed, the question of how to\ndo computational research is a core part of our research field itself. As such, we encourage readers to challenge our\nrecommendations and add their findings to this living document 2. Similarly, we commend thoughtful breaking with\nthe practices we present if they do not serve the purpose of the research at hand, as in the spirit of furthering scientific\npractice, researchers occasionally “should forget the textbook and simply ask whether he has achieved these higher\npurposes” (Lessing, 1769).\n2\nFormulating Research Questions\nBefore starting empirical work or experiment design, it is crucial to clarify the objectives of a research project. This\nsection makes general suggestions for doing this, specifically by discussing best research practices and formulating\nresearch goals.\nTL;DR:\nBe familiar with the literature on reproducibility and best experimental practices in your field. Decide at\nthe start whether your research project will be confirmatory or exploratory. Start with a clear research question or\nhypothesis.\n2.1\nRead Best Practice Literature\nThe first step of any research project should be to know the best practices in the field. Without this background knowl-\nedge, even finding interesting research questions can be challenging, let alone designing an experimental evaluation.\nBuilding on a field’s established norms, on the other hand, can not only improve a project’s outcomes, but also save a\nlot of research and review effort.\nMuch research has studied best practices for empirical evaluations and experimental design in and around meta-\nalgorithmics (see, e.g. Mockus, 1989; Hooker, 1994; Johnson, 2002; McGeoch, 2012; Eggensperger, Lindauer, and\nHutter, 2019; Lipton and Steinhardt, 2019). Such best practices can contain a range of recommendations to be aware\nof: from high-level discussions of research directions (see the conversation around metaphor-based meta-heuristics by\nAranha et al., 2022 and supporting benchmarking results by Vermetten et al., 2024) to general points about the validity\nof theoretical and empirical results (Hooker, 1994; Johnson, 2002; Herrmann et al., 2024) and practical questions of\nreproducibility and replicability (Mitchell et al., 2019; Pineau et al., 2021; Bischl, Binder, et al., 2023), see Table 1.\nMany domains have their own set of best practices in addition to general recommendations for meta-algorithmic\nresearch - some like, e.g., algorithm configuration (Eggensperger, Lindauer, and Hutter, 2019), with highly developed\nstandards we can learn from. Therefore, we recommend reading up on how a specific community has formulated its\nbest practices and where they might differ from others. This should form a strong basis for formulating interesting\nresearch questions that move the field forward and validating them empirically.\nWe want to add a note on AI assistance at this point since it is relevant here but also for the rest of this paper. Many\nresearchers from different disciplines use AI tools to help with different research tasks, like summarizing literature,\nimproving writing or creating figures. It is certainly worth exploring if AI tools can improve your personal workflows,\nbut especially when it comes to literature research, you should always be able to verify, explain and reproduce the\nresult from an AI tool. This means reading the literature first before using AI summaries, thorough corrections of\nAI-assisted scientific writing and detailed scrutiny of other generated research artifacts like figures. Also, note the data\nprotection issues associated with many AI services. When using AI tools, we recommend systems hosted by trusted\ninstitutions (many universities now offer such internal services) or systems that allow for some measure of control\nover data usage rights.\n2Contributions & Questions are managed via GitHub: https://github.com/coseal/COSEAL-Best-Practices\n2\n",
+  "tasks": [
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Empirical research on meta-algorithmics, such as algorithm selection, configuration, and scheduling, often relies on extensive and thus computationally expensive experiments. With the large degree of freedom we have over our experimental setup and design comes a plethora of possible error sources that threaten the scalability and validity of our scientific insights. Best practices for meta-algorithmic research exist, but they are scattered between different publications and fields, and continue to evolve separately from each other. In this report, we collect good practices for empirical meta-algorithmic research across the subfields of the COSEAL community, encompassing the entire experimental cycle: from formulating research questions and selecting an experimental design, to executing experiments, and ultimately, analyzing and presenting results impartially. It establishes the current state-of-the-art practices within meta-algorithmic research and serves as a guideline to both new researchers and practitioners in meta-algorithmic fields.",
+          "families": [
+            "copy",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "full-text / landing-page url",
+      "field": "full-text / landing-page url",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": "https://doi.org/10.48550/arxiv.2512.16491",
+          "families": [
+            "crossref",
+            "ris"
+          ]
+        },
+        {
+          "value": "http://arxiv.org/abs/2512.16491",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4417530323"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Eimer, Theresa",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "L3S Research Center",
+            "Leibniz University Hannover"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Schäpermeier, Lennart",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Münster"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Biedenkapp, André",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University Freiburg"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Kotthoff, Lars",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of St. Andrews"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Leyman, Pieter",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Ghent University"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author7:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Feurer, Matthias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Lamarr Institute for Machine Learning and Artificial Intelligence",
+            "TU Dortmund University"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author8:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 8,
+      "author_name": "Eggensperger, Katharina",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Lamarr Institute for Machine Learning and Artificial Intelligence",
+            "TU Dortmund University"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author9:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 9,
+      "author_name": "Maile, Kaitlin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Google"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author11:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 11,
+      "author_name": "Kozak, Anna",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Warsaw University of Technology , 11"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author13:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 13,
+      "author_name": "Wever, Marcel Dominik",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "L3S Research Center",
+            "Leibniz University Hannover"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author16:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 16,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Paderborn University , 15 Purdue"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author17:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 17,
+      "author_name": "Kashgarani, Haniye",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Leiden University"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author18:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 18,
+      "author_name": "Lindauer, Marius",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "L3S Research Center",
+            "Leibniz University Hannover"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "number of pages",
+      "field": "number of pages",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Schäpermeier, Lennart",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-3929-7465",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Tornede, Alexander",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Tornede, Alexander",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author5:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Kotthoff, Lars",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-4635-6873",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Leyman, Pieter",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-3452-0413",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author7:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Feurer, Matthias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-9611-8588",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author9:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 9,
+      "author_name": "Maile, Kaitlin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-5867-6976",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author10:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 10,
+      "author_name": "Tornede, Tanja",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author10:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 10,
+      "author_name": "Tornede, Tanja",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author11:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 11,
+      "author_name": "Kozak, Anna",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-8523-3759",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author12:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 12,
+      "author_name": "Xue, Ke",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author12:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 12,
+      "author_name": "Xue, Ke",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author13:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 13,
+      "author_name": "Wever, Marcel Dominik",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-9782-6818",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author14:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 14,
+      "author_name": "Baratchi, Mitra",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author14:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 14,
+      "author_name": "Baratchi, Mitra",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author15:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 15,
+      "author_name": "Pulatov, Damir",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author15:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 15,
+      "author_name": "Pulatov, Damir",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author18:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 18,
+      "author_name": "Lindauer, Marius",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-9675-3175",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:authors",
+      "field": "authors",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "Eimer",
+            "Schäpermeier",
+            "Biedenkapp",
+            "Tornede",
+            "Kotthoff",
+            "Leyman",
+            "Feurer",
+            "Eggensperger",
+            "Maile",
+            "Tornede",
+            "Kozak",
+            "Xue",
+            "Wever",
+            "Baratchi",
+            "Pulatov",
+            "Trautmann",
+            "Kashgarani",
+            "Lindauer"
+          ],
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Eimer",
+            "Schäpermeier",
+            "Biedenkapp",
+            "Alexander",
+            "Kotthoff",
+            "Leyman",
+            "Feurer",
+            "Eggensperger",
+            "Maile",
+            "Tanja",
+            "Kozak",
+            "Ke",
+            "Wever",
+            "Mitra",
+            "Damir",
+            "Trautmann",
+            "Kashgarani",
+            "Lindauer"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4417530323"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author4:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 4,
+      "values_so_far": [
+        {
+          "value": "Tornede, Alexander",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author10:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 10,
+      "values_so_far": [
+        {
+          "value": "Tornede, Tanja",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author12:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 12,
+      "values_so_far": [
+        {
+          "value": "Xue, Ke",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author14:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 14,
+      "values_so_far": [
+        {
+          "value": "Baratchi, Mitra",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author15:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 15,
+      "values_so_far": [
+        {
+          "value": "Pulatov, Damir",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    }
+  ]
+}

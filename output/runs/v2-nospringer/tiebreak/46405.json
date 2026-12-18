@@ -1,0 +1,135 @@
+{
+  "ris_id": "46405",
+  "title": "Benchmarking Evolutionary Algorithms: Towards Exploratory Landscape Analysis",
+  "year": "2010",
+  "authors": [
+    "Mersmann, Olaf",
+    "Preuss, Mike",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-642-15844-5_8",
+  "landing_url": "https://doi.org/10.1007/978-3-642-15844-5_8",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/46405.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nBenchmarking Evolutionary Algorithms:\nTowards Exploratory Landscape Analysis\nOlaf Mersmann, Mike Preuss, and Heike Trautmann\nTU Dortmund University, Dortmund, Germany\nmike.preuss@cs.uni-dortmund.de\n{trautmann,olafm}@statistik.tu-dortmund.de\nAbstract. We present methods to answer two basic questions that arise when\nbenchmarking optimization algorithms. The ﬁrst one is: which algorithm is the\n‘best’ one? and the second one: which algorithm should I use for my real world\nproblem? Both are connected and neither is easy to answer. We present methods\nwhich can be used to analyse the raw data of a benchmark experiment and derive\nsome insight regarding the answers to these questions. We employ the presented\nmethods to analyse the BBOB’09 benchmark results and present some initial\nﬁndings.\nKeywords: evolutionary optimization, benchmarking, BBOB test set, multidi-\nmensional scaling, consensus ranking.\n1\nIntroduction\nThe last years have seen several competitions for optimization algorithms at evolu-\ntionary computation (EC) conferences, possibly starting with the CEC’05 [11], and\ncurrently most notably continued with the black-box optimization algorithm bench-\nmarking (BBOB) competitions at GECCO 2009 and 2010 [2]. However, this bears two\nmain questions: a) Given a number of comparison results on different functions, what is\nthe ‘best’ algorithm? and b) How can we transfer benchmarking results onto real-world\nsituations?\nTo answer the ﬁrst question, we turn to existing benchmarking theory, and especially\nto consensus ranking procedures. Answering the second question is surely harder. While\nit is relatively easy to control the settings of a benchmark experiment and to enforce ev-\nery problem property we can possibly imagine, not much is usually known about a\nreal-world problem we may have to deal with. The only possible solution for achieving\na good algorithm-problem matching may be to extract meaningful high-level empirical\nproperties and approach the matching from two sides: a) ﬁnd out which algorithms per-\nform especially well on certain property combinations and b), develop ways to cheaply\nand automatically extract problem properties from a concrete problem instance. The\nlatter may be termed Exploratory Landscape Analysis (ELA) and is our long-term ob-\njective which is not explicitly attempted in this work. However, in order to achieve any\nprogress in this directions, we need a good set of properties and to resolve the ﬁrst issue\nof detecting and evaluating algorithm-property dependencies.\nR. Schaefer et al. (Eds.): PPSN XI, Part I, LNCS 6238, pp. 73–82, 2010.\nc⃝Springer-Verlag Berlin Heidelberg 2010\n\n--- page 2 ---\n74\nO. Mersmann, M. Preuss, and H. Trautmann\nDeﬁne\nproblem domain\nChoose q\nquality indicators\nChoose t test functions\nChoose k algorithms\nRank algorithms\nAnalyze results\nFind consensus\nDeploy algorithm\nFig. 1. Flow chart describing the steps involved in a benchmark experiment\nAfter introducing benchmarking theory in Sec. 2 we will focus on the BBOB’09\ntest in Sec. 3 which is grouped into 5 categories using predeﬁned properties. We will\nanalyse if the measured performance of the benchmarked algorithms is in line with\nthis grouping and will include additional properties into the analysis. Furthermore, we\nwill explicitly make the distinction of low (2 and 3) and high (5-20) dimensions1 and\nanalyse how similar or different the algorithms behave with respect to these groups.\nConclusions are given in Sec. 4.\n2\nBenchmarking Theory\nThe outcome of benchmarking experiments and competitions strongly depends on cho-\nsen performance measures and ranking procedures ([7],[8]). The general setup of a\nbenchmark experiment is shown in Fig. 1.\nInitially a problem domain needs to be deﬁned. This step is crucial since it restricts\nthe domain to which any conclusions made in later steps can possibly generalize. Next,\nt test functions with a known global optimum value or a known bound that should be\nachieved are chosen. Finding good test functions is a hard problem since they should be\ndistributed in a ‘uniform’ fashion in the space of all possible functions from the problem\ndomain. To judge the performance of an optimization result, q (ideally independent)\nquality indicators are chosen. Finally, a set of candidate optimization procedures needs\nto be determined.\nThe next step is to determine the number of independent runs of each of the k algo-\nrithms on the t test functions with respect to the trade-off between speed and accuracy.\nIn practice 10 to 25 repetitions are a good rule of thumb. The result of this are t × q × k\nquality indicator estimates. Using these, individual rankings of the algorithm for each\nquality indicator and test function will be constructed.\n2.1\nIndividual Ranking\nBenchmarking theory is mainly based on the theoretical framework of relations and\norders [4] from which a formal deﬁnition of a ranking of a set of items can be derived\n1 The BBOB’09 data for 40 dimensions is not complete and therefore discarded.\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Preuss, Mike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-4681-1346",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Proceedings of the 11th International Conference on Parallel Problem Solving from Nature: Part I",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": "Springer eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2127143521"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:isbn",
+      "field": "isbn",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "3642158439"
+          ],
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "9783642158438",
+            "9783642158445"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+          ]
+        }
+      ]
+    }
+  ]
+}

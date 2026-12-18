@@ -101,7 +101,13 @@
             "The University of Adelaide, Australia"
           ],
           "source_url": "https://api.openalex.org/works/W3031670811",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00892tw58",
+              "name": "The University of Adelaide"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -131,7 +137,13 @@
             "University of Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3031670811",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -161,7 +173,13 @@
             "University of Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3031670811",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -174,8 +192,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Vehicle routing",
+            "decision making",
+            "multi-objective optimization",
+            "dynamic optimization",
+            "evolutionary algorithms"
+          ],
+          "source_url": "https://arxiv.org/pdf/2005.13872",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "review_single_source"
     },
     "editors": {
       "gap": {
@@ -346,8 +378,19 @@
     "venue (journal / proceedings / book title)": {
       "status": "review_disagreement",
       "value": "Proceedings of the Genetic and Evolutionary Computation Conference (GECCO ’20)",
-      "families": [],
-      "support": [],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Proceedings of the 2020 Genetic and Evolutionary Computation Conference"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3377930.3390146"
+        }
+      ],
       "alternatives": [
         {
           "value": "Genetic and Evolutionary Computation Conference (GECCO)",
@@ -356,17 +399,6 @@
           ],
           "sources": [
             "https://api.openalex.org/works/W3031670811"
-          ]
-        },
-        {
-          "value": [
-            "Proceedings of the 2020 Genetic and Evolutionary Computation Conference"
-          ],
-          "families": [
-            "crossref"
-          ],
-          "sources": [
-            "https://api.crossref.org/works/10.1145/3377930.3390146"
           ]
         }
       ]

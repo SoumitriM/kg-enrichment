@@ -1,0 +1,211 @@
+{
+  "ris_id": "63053",
+  "title": "An Evolutionary Approach for the Computation of ∈-Locally Optimal Solutions for Multi-Objective Multimodal Optimization",
+  "year": "2025",
+  "authors": [
+    "Hernández, Carlos",
+    "Rodriguez-Fernandez, Angel E.",
+    "Schäpermeier, Lennart",
+    "Cuate, Oliver",
+    "Trautmann, Heike",
+    "Schütze, Oliver"
+  ],
+  "doi": "10.1109/tevc.2025.3637276",
+  "landing_url": "https://doi.org/10.1109/tevc.2025.3637276",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/63053.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11269362",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nIEEE TRANSACTIONS ON EVOLUTIONARY COMPUTATION, VOL. 30, NO. 4, AUGUST 2026\n1747\nAn Evolutionary Approach for the Computation of\nϵ-Locally Optimal Solutions for Multiobjective\nMultimodal Optimization\nCarlos Hernández , Angel E. Rodriguez-Fernandez , Lennart Schäpermeier , Oliver Cuate,\nHeike Trautmann , Member, IEEE, and Oliver Schütze\nAbstract— In this article, we address the problem of efficiently\ncomputing finite-size approximations of the set of ϵ-locally\noptimal solutions of a given multiobjective optimization problem\n(MOP). Such sets are in particular interesting in the context\nof multiobjective multimodal optimization (MMO). To this end,\nwe first propose a bounded archiver, ArchiveU pdateL Q,ϵ B,\nthat is, a modification of a previously proposed unbounded\narchiver. These archivers can be used as external archivers to\nin principle any multiobjective evolutionary algorithm (MOEA).\nIn order to reduce the computational cost compared to such\narchive equipped MOEAs, we propose, in a next step L Q,ϵMOEA.\nThis evolutionary algorithm directly uses ArchiveU pdateL Q,ϵ B\nfor the selection process and hence does not need an external\narchive for the computation of ϵ-locally optimal solutions. We\nfurther propose a hybrid of L Q,ϵMOEA with a multiobjective\ncontinuation method, which significantly improves the accuracy\nof the obtained solutions in case the gradient information is at\nhand. Finally, we show some numerical results that demonstrate\nthe benefit of both the bounded archiver and the new MOEAs.\nIndex Terms— Archiving,\ncontinuation,\nevolutionary\nalgo-\nrithms, multimodal optimization, multiobjective optimization,\nnearly optimal solutions.\nReceived 16 March 2025; revised 20 July 2025 and 29 September 2025;\naccepted 9 November 2025. Date of publication 26 November 2025; date\nof current version 31 July 2026. This work was supported by the European\nResearch Center for Information Systems (ERCIS) https://www.ercis.org. The\nwork of Carlos Hernández was supported by UNAM’s Project PAPIIT under\nGrant IA102025. The work of Angel E. Rodriguez-Fernandez was supported\nby the SECIHTI to pursue his postdoc fellowship with the CINVESTAV-IPN.\nThe work of Lennart Schäpermeier was supported by the Center for Scalable\nData Analytics and Artificial Intelligence (ScaDS.AI) Dresden/Leipzig. The\nwork of Oliver Cuate was supported by SIP-20251029 Project. The work\nof Oliver Schütze was supported by CONAHCYT Project under Grant\nCBF2023-2024-1463. This article was approved by Associate Editor J. G.\nFalcón-Cardona. (Corresponding author: Angel E. Rodriguez-Fernandez.)\nCarlos Hernández is with the Computer Science Department, IIMAS-\nUNAM, 04510 Mexico City, Mexico.\nAngel E. Rodriguez-Fernandez and Oliver Schütze are with the Computer\nScience Department, CINVESTAV-IPN, 07360 Mexico City, Mexico (e-mail:\nangel.rodriguez@cinvestav.mx).\nLennart Schäpermeier is with the Department of Information Systems,\nUniversity of Münster, 48149 Münster, Germany.\nOliver Cuate is with the Department of Mathematics, ESFM-Instituto\nPolitécnico Nacional, 07738 Mexico City, Mexico.\nHeike Trautmann is with the Department of Computer Science, University of\nPaderborn, 33098 Paderborn, Germany, and also with the Department of Com-\nputer Science, University of Twente, 7522 NB Enschede, The Netherlands.\nThis\narticle\nhas\nsupplementary\ndownloadable\nmaterial\navailable\nat\nhttps://doi.org/10.1109/TEVC.2025.3637276, provided by the authors.\nDigital Object Identifier 10.1109/TEVC.2025.3637276\nI. INTRODUCTION\nM\nULTI-OBJECTIVE optimization is indispensable for\nthe decision-making in many fields in our increasingly\ncomplex world. For the solution of such MOPs, evolutionary\nstrategies have caught the attention of many researchers and\npractitioners during the last three decades [1]. So far, however,\nmost MOEAs still focus on the approximation of the Pareto\nfront of a given MOP. The latter represents a potential short-\ncoming since also other candidate solutions may be interesting\nfor the decision maker (DM): for instance, points on the\nPareto front may have multiple preimages that are typically\nnot entirely detected by the above mentioned MOEAs. Further,\neven dominated solutions could be interesting for the DM\nsince they may represent alternative or back-up solutions\nfor the realization of the given project. As a remedy, some\nresearchers have considered other sets of interests for which is\nin the meanwhile known as MMO (MMO, [2], [3]). One such\napproach is to consider all ϵ-approximate or nearly optimal\nsolutions of a MOP [4], [5], [6], [7], [8]. While all of these\npoints are potentially interesting for the DM, the dimension\nof this set is identical to the dimension of the domain of the\noriginal problem which is too high for many applications.\nRecently, Li et al. [9] suggested restricting the search to\nall locally optimal solutions within the set of nearly optimal\nsolutions which significantly reduces the dimension to k−1 (k\nbeing the number of objectives considered in the MOP). The\nidea was later adopted in Rodriguez-Fernandez et al. [10],\nwhere an unbounded archiver has been proposed to capture\nthis set in the limit.\nIn this work, we extend the work in [10] to efficiently\ncompute finite size approximations of such ϵ-locally optimal\nsolutions. To accomplish this task, we first propose a bounded\narchiver, ArchiveUpdateL Q,ϵ B, that is a modification of\nthe archiver presented in [10]. This archiver can be used\nas an external archiver to, in principle, any MOEA for the\ncomputation of ϵ-locally optimal solutions as, e.g., done\nin [11]. This approach, however, comes with two selection\nstrategies (one by the base MOEA and the other one by an\nexternal archiver) leading to increased computational cost.\nFurther, this approach may not be optimal since the two\nselection strategies may be in conflict with each other. In order\nto reduce the cost and to increase the efficiency compared\nto such archive equipped MOEAs, we propose in a next\n1941-0026 © 2025 IEEE. All rights reserved, including rights for text and data mining, and training of artificial intelligence\nand similar technologies. Personal use is permitted, but republication/redistribution requires IEEE permission.\nSee https://www.ieee.org/publications/rights/index.html for more information.\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 09:30:48 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\n1748\nIEEE TRANSACTIONS ON EVOLUTIONARY COMPUTATION, VOL. 30, NO. 4, AUGUST 2026\nstep L Q,ϵMOEA. This evolutionary algorithm directly uses\nArchiveUpdateL Q,ϵ B for the (internal) selection process,\nand hence does not need an external archive to compute\nϵ-locally optimal solutions. Next, we propose a hybrid of\nL Q,ϵMOEA and the multiobjective continuation method Pareto\nTracer (PT, [12], [13], [14]) which enhances the accuracy of\nthe obtained solutions, given that gradient information is at\nhand or can at least be approximated. We finally show some\nnumerical results that demonstrate the benefit of the bounded\narchiver and the two new MOEAs. More precisely, we com-\npared our proposed approach to NSGA-III [15], CMMO [16],\nand HREA [9] as they are representative algorithms from\nclassical and multimodal multiobjective optimization, respec-\ntively. We compared the approaches on several existing and\nfour newly proposed test problems. Our results show that the\nproposed MOEAs are highly competitive.\nThe main results of this work can be summarized as follows.\n1) Proposal of ArchiveUpdateL Q,ϵ B, a bounded archiver\naiming to capture a finite-size representation of the set\nof ϵ-locally optimal solutions of a MOP,\n2) Proposal of L Q,ϵMOEA and L Q,ϵMOEA-PT, two evolu-\ntionary strategies designed to compute ϵ-locally optimal\nsolutions of a MOP, and\n3) Proposal of Iacc, a performance indicator that measures\nthe accuracy of the obtained solution set w.r.t. local\noptimality.\nThe remainder of this article is organized as follows.\nin Section II, we shortly state the background required\nfor the understanding of the sequel. In Section III, we\npropose the bounded archiver ArchiveUpdateL Q,ϵ B. In Sec-\ntions IV and V, we propose the algorithms L Q,ϵMOEA\nand L Q,ϵMOEA-PT, respectively. In Section VI, we present\nsome numerical results, and finally, draw our conclusions\nin Section VII.\nII. BACKGROUND AND RELATED WORK\nIn this work, we consider continuous MOPs that can be\nformulated as\nmin\nx∈Q F(x).\n(MOP)\nF denotes the map that consists of the k individual objec-\ntives\nfi, i\n= 1, . . . , k, F\n:\nQ →Rk,\nF(x) =\n( f1(x), . . . , fk(x))T . The domain of F and fi, i = 1, . . . , k,\nis given by Q ⊂Rn. We assume that Q can be expressed\nby equality and inequality constraints. For two given vectors\nv, w ∈Rk, we say that v is less than w (v <p w) if vi < wi for\nall i ∈{1, . . . , k} (the relation ≤p is defined analogously). y ∈\nQ is dominated by a point x ∈Q (in short: x ≺y) wrt. (MOP)\nif F(x) ≤p F(y) and F(x)̸ = F(y). x ∈Q is called a Pareto\npoint or optimal if there exists no y ∈Q that dominates x.\nThe set of all Pareto optimal points, PQ, is termed the Pareto\nset, and its image F(PQ) is termed the Pareto front. For\nϵ = (ϵ1, . . . , ϵk)T ∈Rk\n+ we say that x ∈Q ϵ-dominates\ny ∈Q (x ≺ϵ y) wrt (MOP) if F(x) −ϵ ≤p F(y) and\nF(x) −ϵ̸ = F(y) [17], [18].\nMMO has recently started to attract attention by researchers\nand practitioners [2], [3], [19]. Up to date, there exist several\ncompeting perspectives on this subject. The first and until now\nmost frequently used view is to compute all the preimages\nof the Pareto front [2], [20], [21], [22]. The performance is\nhence mostly measured in decision variable space. Another\nperspective of MMO focuses on the identification of all locally\noptimal solutions of a given MOP [3], [23], [24], [25] which is,\ne.g., used in the context of landscape analysis and visualization\n[26], [27], [28], [29], [30]. Finally, another approach is to\nconsider all ϵ-approximate or nearly optimal solutions [4], [6],\n[7], [8], [11], [31], [32]. On the one hand, all of these points\nare of potential interest for the DM. For instance, all preimages\nof the Pareto front are contained in the set of nearly optimal\nsolutions for all chosen ϵ ∈Rn\n+. On the other hand, these\nsolutions form a set of dimension n (n being the number of\ndecision variables of the given MOP) while the Pareto set/front\ntypically forms a set of dimension k −1 (k being the number\nof objectives). This represents a severe drawback since one\ncan expect n to be much larger than k −1 in applications. As\na remedy, researchers have suggested to only consider nearly\noptimal solutions that are locally optimal [9], [10]. One can\nexpect that this set of ϵ-locally optimal solutions is again of\ndimension k −1.\nTwo notable multimodal multiobjective optimization algo-\nrithms are CMMO [16] and HREA [9]. CMMO co-evolves\ntwo distinct populations: 1) a convergence-first population (P1)\nand 2) a convergence-relaxed population (P2). P1 empha-\nsizes on convergence and diversity in both objective and\ndecision spaces, while P2 prioritizes decision space diversity\nusing a novel ϵ-Pareto dominance-based relaxation mecha-\nnism. This mechanism of two populations is similar to the\none proposed in [7]. Furthermore, this mechanism dynami-\ncally adjusts a relaxation factor to preserve dominated yet\ndiverse solutions, which can guide the search toward previ-\nously unexplored segments of the Pareto set. Each population\nemploys distinct environmental and selection strategies: the\nconvergence-first group favors nondominated, diverse solu-\ntions, while the relaxed group emphasizes decision-space\nspread. CMMO returns P1 that ideally approximates the\nentire Pareto set. HREA uses two main mechanisms: 1)\nlocal convergence quality, computed based on neighborhoods\nin the decision space, to preserve diverse regions (even if\nslightly suboptimal in the objective space) and 2) a hierarchy\nranking archive update guided by a user-defined parameter\nϵ, which allows the DM to control the acceptance of locally\nsuboptimal solutions. HREA co-evolves a main population and\na convergence archive, selecting parents from either based on\nprogress.\nPerformance indicators used in the context of MMO include\nIGDX [33], PSP [21], and 1p\n[34], [35]. These indicators\nare distance based and need complete approximations of the\nsets of interest. Thus, they are limited to the consideration\nof small dimensional problems (in particular in the number n\nof decision variables). As a remedy, the indicators EDR [10]\nand MST [8] have been introduced. We will use in our work\nEDR which measures the “essentially different realizations”\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 09:30:48 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "In this paper, we address the problem of efficiently computing finite-size approximations of the set of -locally optimal solutions of a given multi-objective optimization problem (MOP). Such sets are in particular interesting in the context of multi-objective multimodal optimization (MMO). To this end, we first propose a bounded archiver, ArchiveUpdateLQ,∈B, that is, a modification of a previously proposed unbounded archiver. These archivers can be used as external archivers to in principle any multi-objective evolutionary algorithm (MOEA). In order to reduce the computational cost compared to such archive equipped MOEAs, we propose, in a next step LQ,∈MOEA. This evolutionary algorithm directly uses ArchiveUpdateLQ,∈B for the selection process and hence does not need an external archive for the computation of ∈-locally optimal solutions. We further propose a hybrid of LQ,∈MOEA with a multi-objective continuation method, which significantly improves the accuracy of the obtained solutions in case the gradient information is at hand. Finally, we show some numerical results that demonstrate the benefit of both the bounded archiver and the new MOEAs.",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Hernández, Carlos",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "IIMAS-UNAM"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Rodriguez-Fernandez, Angel E.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "CINVESTAV-IPN"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Schäpermeier, Lennart",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Münster"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Cuate, Oliver",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "ESFM-Instituto Politécnico Nacional"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Paderborn"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Schütze, Oliver",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "CINVESTAV-IPN"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2025",
+          "families": [
+            "ris",
+            "openalex"
+          ]
+        },
+        {
+          "value": 2026,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/tevc.2025.3637276"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "ris_id": "35497",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1163/9789004426566",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566",
+          "evidence": "DOI = \"10.1163/9789004426566\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1163/9789004426566",
+          "source_url": "https://api.openalex.org/works/W4253552172",
+          "evidence": "doi = \"https://doi.org/10.1163/9789004426566\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The collection Imperial Middlebrow, edited by Christoph Ehland and Jana Gohrisch, takes middlebrow studies further in two ways. First, it focuses on the role middlebrow writing played in the popularisation and dissemination of imperial ideology. It combines the interest in the wider function of literature for a colonial society with close scrutiny of the ideological and socio-economic contexts of writers and readers. The essays cover the Girl’s Own Paper, fiction about colonial India including its appearance in Scottish writing, the West Indies, the South Pacific, as well as illustrations of Haggard’s South African imperial romances. Second, the volume proposes using the concept of the middlebrow as an analytical tool to read recent Black and Asian British as well as Nigerian fiction.",
+          "source_url": "https://api.openalex.org/works/W4253552172",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1163/9789004426566",
+          "source_url": "https://doi.org/10.1163/9789004426566",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1163/9789004426566",
+          "source_url": "https://api.openalex.org/works/W4253552172",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1163/9789004426566\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4253552172",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "edition": {
+      "gap": {
+        "target": "paper",
+        "field": "edition",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Imperial Middlebrow",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Imperial Middlebrow",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Imperial Middlebrow",
+          "source_url": "https://api.openalex.org/works/W4253552172"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2020",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2020,
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2020,
+          "source_url": "https://api.openalex.org/works/W4253552172"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "9789004426559"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9789004426566",
+            "9789004426559"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Brill",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "BRILL",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4253552172"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "review_disagreement",
+      "value": "book_editor",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "monograph",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1163/9789004426566"
+          ]
+        },
+        {
+          "value": "book",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4253552172"
+          ]
+        }
+      ]
+    }
+  }
+}

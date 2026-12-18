@@ -1,0 +1,500 @@
+{
+  "ris_id": "16731",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "110",
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246",
+          "evidence": "page = \"110-119\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "110",
+          "source_url": "https://api.openalex.org/works/W2043047774",
+          "evidence": "biblio.first_page = \"110\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "119",
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246",
+          "evidence": "page = \"110-119\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "119",
+          "source_url": "https://api.openalex.org/works/W2043047774",
+          "evidence": "biblio.last_page = \"119\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "ACM Press",
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246",
+          "evidence": "publisher = \"ACM Press\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "New York, New York, USA",
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246",
+          "evidence": "publisher-location = \"New York, New York, USA\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/165231.165246",
+          "source_url": "https://doi.org/10.1145/165231.165246",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/165231.165246",
+          "source_url": "https://api.openalex.org/works/W2043047774",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/165231.165246\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/165231.165246",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2043047774",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Dietzfelbinger, Martin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5484-3474",
+          "source_url": "https://api.openalex.org/works/W2043047774",
+          "evidence": "openalex author ORCID 0000-0001-5484-3474"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-5484-3474",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-5484-3474/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Article Free Access Share on Simple, efficient shared memory simulations Authors: Martin Dietzfelbinger View Profile , Friedhelm Meyer auf der Heide View Profile Authors Info & Claims SPAA '93: Proceedings of the fifth annual ACM symposium on Parallel Algorithms and ArchitecturesAugust 1993 Pages 110–119https://doi.org/10.1145/165231.165246Published:01 August 1993Publication History 46citation248DownloadsMetricsTotal Citations46Total Downloads248Last 12 Months5Last 6 weeks1 Get Citation AlertsNew Citation Alert added! This alert has been successfully added and will be sent to:You will be notified whenever a record that you have chosen has been cited. To manage your alert preferences, click on the button below. Manage my AlertsNew Citation Alert!Please log in to your account Save to BinderSave to BinderCreate a New BinderNameCancelCreateExport CitationPublisher SiteeReaderPDF",
+          "source_url": "https://api.openalex.org/works/W2043047774",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Dietzfelbinger, Martin",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Meyer auf der Heide, Friedhelm",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Meyer auf der Heide, Friedhelm",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Simple, efficient shared memory simulations",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Simple, efficient shared memory simulations",
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Simple, efficient shared memory simulations",
+          "source_url": "https://api.openalex.org/works/W2043047774"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "1993",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 1993,
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 1993,
+          "source_url": "https://api.openalex.org/works/W2043047774"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Dietzfelbinger",
+        "Meyer auf der Heide"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Dietzfelbinger",
+            "auf der Heide"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Dietzfelbinger",
+            "Heide"
+          ],
+          "source_url": "https://api.openalex.org/works/W2043047774"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/165231.165246",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/165231.165246",
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/165231.165246",
+          "source_url": "https://api.openalex.org/works/W2043047774"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the fifth annual ACM symposium on Parallel algorithms and architectures  - SPAA '93",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Proceedings of the fifth annual ACM symposium on Parallel algorithms and architectures  - SPAA '93"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "ACM Symposium on Parallelism in Algorithms and Architectures (SPAA)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2043047774"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_one_source",
+      "value": [
+        "0897915992"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2043047774"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2043047774"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Dietzfelbinger, Martin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Martin Dietzfelbinger",
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Martin Dietzfelbinger",
+          "source_url": "https://api.openalex.org/works/W2043047774"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Meyer auf der Heide, Friedhelm",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Friedhelm Meyer auf der Heide",
+          "source_url": "https://api.crossref.org/works/10.1145/165231.165246"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Friedhelm Meyer auf der Heide",
+          "source_url": "https://api.openalex.org/works/W2043047774"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

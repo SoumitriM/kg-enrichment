@@ -1,9 +1,9 @@
 {
   "ris_id": "61918",
-  "pdf": null,
-  "pdf_source": null,
-  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
-  "pdf_kind": null,
+  "pdf": "output/runs/v2-15papers/review_pdfs/61918.pdf",
+  "pdf_source": "https://content.openalex.org/works/W4413311621.pdf",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
   "gaps": {
     "abstract": {
       "gap": {
@@ -20,6 +20,13 @@
           "value": "In many real-world problems, instances arrive in a stream which is likely to experience drift in the instance space over time. If a classical algorithm selector is trained offline, i.e., on an initial part of the instance stream, downstream performance is often negatively impacted due to drift in the instance data. To overcome this limitation of classical algorithm selectors, we propose a novel online automated algorithm selection framework that first uses instance features to detect drift, and then periodically retrains a selector if drift occurs, ensuring continuity of performance in face of data-drift. To further improve both the effectiveness and efficiency of retraining, we also propose a process to continuously gather new training samples on the fly. Empirical comparison using a bin-packing scenario under three different drift scenarios shows that our framework is efficient in terms of the computational effort required to train a selector while maintaining good performance with respect to accuracy compared to several baselines.",
           "source_url": "https://api.openalex.org/works/W4413311621",
           "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "In many real-world problems, instances arrive in a stream which is likely to experience drift in the instance space over time. If a classical algorithm selector is trained offline, i.e., on an initial part of the instance stream, downstream performance is often negatively impacted due to drift in the instance data. To overcome this limitation of classical algorithm selectors, we propose a novel online automated algorithm selection framework that first uses instance features to detect drift, and then periodically retrains a selector if drift occurs, ensuring continuity of performance in face of data-drift. To further improve both the effectiveness and efficiency of retraining, we also propose a process to continuously gather new training samples on the fly. Empirical comparison using a bin-packing scenario under three different drift scenarios shows that our framework is efficient in terms of the computational effort required to train a selector while maintaining good performance with respect to accuracy compared to several baselines.",
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "after_code": "verified_one_source"
@@ -153,7 +160,17 @@
             "Paderborn University, Paderborn, Germany, University of Twente, Enschede, The Netherlands"
           ],
           "source_url": "https://api.openalex.org/works/W4413311621",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -216,7 +233,22 @@
             "Edinburgh Napier University, Edinburgh, Scotland, UK"
           ],
           "source_url": "https://api.openalex.org/works/W4413311621",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03zjvnn91",
+              "name": "Edinburgh Napier University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Edinburgh Napier University, Edinburgh, Scotland, UK"
+          ],
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "after_code": "verified_agreement"
@@ -246,7 +278,17 @@
             "Paderborn University, Paderborn, Germany, University of Twente, Enschede, The Netherlands"
           ],
           "source_url": "https://api.openalex.org/works/W4413311621",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -309,7 +351,22 @@
             "Edinburgh Napier University, Edinburgh, Scotland, UK"
           ],
           "source_url": "https://api.openalex.org/works/W4413311621",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03zjvnn91",
+              "name": "Edinburgh Napier University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Edinburgh Napier University, Edinburgh, Scotland, UK"
+          ],
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "after_code": "verified_agreement"
@@ -322,8 +379,20 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Online Automated Algorithm Selection",
+            "Drift detection",
+            "Parallel Algorithm Portfolios"
+          ],
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "review_single_source"
     },
     "editors": {
       "gap": {
@@ -375,6 +444,7 @@
       "status": "verified_agreement",
       "value": "Efficient Online Automated Algorithm Selection in the Face of Data-Drift in Optimisation Problem Instances",
       "families": [
+        "copy",
         "crossref",
         "openalex"
       ],
@@ -390,6 +460,13 @@
           "source": "openalex",
           "value": "Efficient Online Automated Algorithm Selection in the Face of Data-Drift in Optimisation Problem Instances",
           "source_url": "https://api.openalex.org/works/W4413311621"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Efficient Online Automated Algorithm Selection in the Face of Data-Drift in Optimisation Problem Instances",
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -426,6 +503,7 @@
         "Hart"
       ],
       "families": [
+        "copy",
         "crossref",
         "openalex"
       ],
@@ -451,6 +529,18 @@
             "Hart"
           ],
           "source_url": "https://api.openalex.org/works/W4413311621"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Rook",
+            "Renau",
+            "Trautmann",
+            "Hart"
+          ],
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -613,6 +703,7 @@
       "status": "verified_agreement",
       "value": "Rook, Jeroen",
       "families": [
+        "copy",
         "crossref",
         "openalex"
       ],
@@ -628,6 +719,13 @@
           "source": "openalex",
           "value": "Jeroen Rook",
           "source_url": "https://api.openalex.org/works/W4413311621"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Rook, Jeroen",
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -636,6 +734,7 @@
       "status": "verified_agreement",
       "value": "Renau, Quentin",
       "families": [
+        "copy",
         "crossref",
         "openalex"
       ],
@@ -651,6 +750,13 @@
           "source": "openalex",
           "value": "Quentin Renau",
           "source_url": "https://api.openalex.org/works/W4413311621"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Renau, Quentin",
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -659,6 +765,7 @@
       "status": "verified_agreement",
       "value": "Trautmann, Heike",
       "families": [
+        "copy",
         "crossref",
         "openalex"
       ],
@@ -674,6 +781,13 @@
           "source": "openalex",
           "value": "Heike Trautmann",
           "source_url": "https://api.openalex.org/works/W4413311621"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Trautmann, Heike",
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -712,6 +826,7 @@
       "status": "verified_agreement",
       "value": "Hart, Emma",
       "families": [
+        "copy",
         "crossref",
         "openalex"
       ],
@@ -727,6 +842,13 @@
           "source": "openalex",
           "value": "Emma Hart",
           "source_url": "https://api.openalex.org/works/W4413311621"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Hart, Emma",
+          "source_url": "https://content.openalex.org/works/W4413311621.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []

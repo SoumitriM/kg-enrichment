@@ -1,0 +1,833 @@
+{
+  "ris_id": "46328",
+  "pdf": "output/runs/v2-nospringer/review_pdfs/46328.pdf",
+  "pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510",
+          "evidence": "publisher = \"IEEE\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "IEEE",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/ssci47803.2020.9308510",
+          "source_url": "https://doi.org/10.1109/ssci47803.2020.9308510",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1109/ssci47803.2020.9308510",
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1109/ssci47803.2020.9308510\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/ssci47803.2020.9308510",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://scholarlypublications.universiteitleiden.nl/download/1887/3631973/1?col=81522199340002711"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Wang, Hao",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LIP6 Sorbonne Université, Paris, France"
+          ],
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "LIP6 Sorbonne Université, Paris, France"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Bäck, Thomas H. W.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6768-1478",
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "openalex author ORCID 0000-0001-6768-1478"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6768-1478",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6768-1478/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Bäck, Thomas H. W.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Leiden Institute of Advanced Computer Science University of Leiden, Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Leiden Institute of Advanced Computer Science University of Leiden, Leiden, The Netherlands"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Single-Objective Continuous Optimization",
+            "Algorithm Configuration",
+            "Exploratory Landscape Analysis",
+            "Modularized CMA-ES",
+            "Classifier Chains"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "openalex author ORCID 0000-0003-1237-4248"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Wang, Hao",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4933-5181",
+          "source_url": "https://api.openalex.org/works/W3107783396",
+          "evidence": "openalex author ORCID 0000-0002-4933-5181"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Per-Instance Configuration of the Modularized CMA-ES by Means of Classifier Chains and Exploratory Landscape Analysis",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Per-Instance Configuration of the Modularized CMA-ES by Means of Classifier Chains and Exploratory Landscape Analysis",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Per-Instance Configuration of the Modularized CMA-ES by Means of Classifier Chains and Exploratory Landscape Analysis",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Per-Instance Configuration of the Modularized CMA-ES by Means of Classifier Chains and Exploratory Landscape Analysis",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2020",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2020,
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2020,
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2020",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Prager",
+        "Trautmann",
+        "Wang",
+        "Bäck",
+        "Kerschke"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Prager",
+            "Trautmann",
+            "Wang",
+            "Back",
+            "Kerschke"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Prager",
+            "Trautmann",
+            "Wang",
+            "Bäck",
+            "Kerschke"
+          ],
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1109/SSCI47803.2020.9308510",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/ssci47803.2020.9308510",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/ssci47803.2020.9308510",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the IEEE Symposium Series on Computational Intelligence (SSCI)",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "IEEE Symposium Series on Computational Intelligence (SSCI)",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "2020 IEEE Symposium Series on Computational Intelligence (SSCI)"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "996",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "996",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "996",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1003",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1003",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1003",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "In this paper, we rely on previous work proposing a modularized version of CMA-ES, which captures several alterations to the conventional CMA-ES developed in recent years. Each alteration provides significant advantages under certain problem properties, e.g., multi-modality, high conditioning. These distinct advancements are implemented as modules which result in 4608 unique versions of CMA-ES. Previous findings illustrate the competitive advantage of enabling and disabling the aforementioned modules for different optimization problems. Yet, this modular CMA-ES is lacking a method to automatically determine when the activation of specific modules is auspicious and when it is not. We propose a well-performing instance-specific algorithm configuration model which selects an (almost) optimal configuration of modules for a given problem instance. In addition, the structure of this configuration model is able to capture inter-dependencies between modules, e.g., two (or more) modules might only be advantageous in unison for some problem types, making the orchestration of modules a crucial task. This is accomplished by chaining multiple random forest classifiers together into a so-called Classifier Chain based on a set of numerical features extracted by means of Exploratory Landscape Analysis (ELA) to describe the given problem instances.",
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "In this paper, we rely on previous work proposing a modularized version of CMA-ES, which captures several alterations to the conventional CMA-ES developed in recent years. Each alteration provides significant advantages under certain problem properties, e.g., multi-modality, high conditioning. These distinct advancements are implemented as modules which result in 4608 unique versions of CMA-ES. Previous findings illustrate the competitive advantage of enabling and disabling the aforementioned modules for different optimization problems. Yet, this modular CMA-ES is lacking a method to automatically determine when the activation of specific modules is auspicious and when it is not. We propose a well-performing instance-specific algorithm configuration model which selects an (almost) optimal configuration of modules for a given problem instance. In addition, the structure of this configuration model is able to capture inter-dependencies between modules, e.g., two (or more) modules might only be advantageous in unison for some problem types, making the orchestration of modules a crucial task. This is accomplished by chaining multiple random forest classifiers together into a so-called Classifier Chain based on a set of numerical features extracted by means of Exploratory Landscape Analysis (ELA) to describe the given problem instances.",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "In this paper, we rely on previous work proposing a modularized version of CMA-ES, which captures several alterations to the conventional CMA-ES developed in recent years. Each alteration provides significant advantages under certain problem properties, e.g., multi-modality, high conditioning. These distinct advancements are implemented as modules which result in 4608 unique versions of CMA-ES. Previous findings illustrate the competitive advantage of enabling and disabling the aforementioned modules for different optimization problems. Yet, this modular CMA-ES is lacking a method to automatically determine when the activation of specific modules is auspicious and when it is not. We propose a well-performing instance-specific algorithm configuration model which selects an (almost) optimal configuration of modules for a given problem instance. In addition, the structure of this configuration model is able to capture inter-dependencies between modules, e.g., two (or more) modules might only be advantageous in unison for some problem types, making the orchestration of modules a crucial task. This is accomplished by chaining multiple random forest classifiers together into a so-called Classifier Chain based on a set of numerical features extracted by means of Exploratory Landscape Analysis (ELA) to describe the given problem instances.",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Prager, Raphael Patrick",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Prager, Raphael Patrick",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Wang, Hao",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Hao Wang",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Hao Wang",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Wang, Hao",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Bäck, Thomas H. W.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Thomas H. W. Back",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Thomas Bäck",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1109/ssci47803.2020.9308510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kerschke, Pascal",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

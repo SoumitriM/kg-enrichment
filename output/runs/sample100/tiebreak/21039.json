@@ -1,0 +1,310 @@
+{
+  "ris_id": "21039",
+  "title": "Demonstration of coherent time-frequency Schmidt mode selection using dispersion-engineered frequency conversion",
+  "year": "2014",
+  "authors": [
+    "Brecht, Benjamin",
+    "Eckstein, Andreas",
+    "Ricken, Raimund",
+    "Quiring, Viktor",
+    "Suche, Hubertus",
+    "Sansoni, Linda",
+    "Silberhorn, Christine"
+  ],
+  "doi": "10.1103/physreva.90.030302",
+  "landing_url": "https://doi.org/10.1103/physreva.90.030302",
+  "allowed_publisher_hosts": [
+    "link.aps.org"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/21039.pdf",
+  "local_pdf_source": "https://arxiv.org/pdf/1403.4397",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\narXiv:1403.4397v3  [quant-ph]  16 Sep 2014\nDemonstration of coherent time-frequency Schmidt mode selection using\ndispersion-engineered frequency conversion\nBenjamin Brecht1⋆, Andreas Eckstein1,2, Raimund Ricken1, Viktor\nQuiring1, Hubertus Suche1, Linda Sansoni1, and Christine Silberhorn1\nIntegrated Quantum Optics, Applied Physics, University of Paderborn,\nWarburger Strasse 100 33098, Paderborn, Germany and\nClarendon Laboratory, University of Oxford, Parks Road, Oxford OX1 3PU, United Kingdom\n(Dated: October 14, 2018)\nTime-frequency Schmidt (TFS) modes of ultrafast quantum states are naturally compatible with\nhigh bit-rate integrated quantum communication networks. Thus they oﬀer an attractive alternative\nfor the realization of high dimensional quantum optics. Here, we present a quantum pulse gate based\non dispersion-engineered ultrafast frequency conversion in a nonlinear optical waveguide, which is\na key element for harnessing the potential of TFS modes. We experimentally retrieve the modal\nspectral-temporal structure of our device and demonstrate a single-mode operation ﬁdelity of 80%,\nwhich is limited by experimental shortcomings.\nIn addition, we retrieve a conversion eﬃciency\nof 87.7% with a high signal-to-noise ratio of 8.8 when operating the quantum pulse gate at the\nsingle-photon level.\nThe advent of the ﬁeld of quantum information and\ncomputation has changed our way of thinking about\ninformation.\nThe concept of mutually unbiased bases\n(MUBs) [1] lies at the heart of quantum information\nscience applications like quantum key distribution [2],\nquantum state tomography [3] or entanglement detec-\ntion [4]. Most of these applications concentrate on two-\ndimensional systems, without exploiting the full poten-\ntial of quantum mechanics. Only recently have people\nsuggested utilizing higher-dimensional bases, which are\nof fundamental interest for questions addressing nonlo-\ncality [5, 6]. In addition, they provide larger alphabets,\nwhich promise increased security for quantum cryptog-\nraphy [7, 8]. A major requirement for any implementa-\ntion of high-dimensional coding is a device which grants\naccess to diﬀerent basis states, in order to perform mea-\nsurements in diﬀerent MUBs.\nTo date, the most widely used approach to exploit\nhigh-dimensionality is to deploy the orbital angular mo-\nmentum (OAM) of photon pairs generated in parametric\ndown-conversion (PDC) [9–11]. Recent results demon-\nstrated an increased information capacity [12] and in-\ncreased security for quantum cryptography [13, 14], as\nwas predicted for high-dimensional coding.\nOAM states are appealing basis states, because they\nform a natural basis for describing spatial entanglement\nin PDC [15, 16].\nIn addition, there exists an eﬃcient\nmode sorter, which facilitates the deterministic separa-\ntion of many OAM states using only linear optical ele-\nments [17]. On the downside, OAM states are incompat-\nible with integrated single-mode network architectures,\nbecause they encode information in diﬀerent spatial ﬁeld\nmodes. This directly implies, that OAM states cannot be\ngenerated with waveguided PDC sources, which feature\nhigh brightness and excellent compatibility with ﬁber\nnetworks [18].\nHowever, PDC provides an alternative resource for\nhigh-dimensional information coding, namely energy-\ntime entanglement [19–21]. Here, the natural basis func-\ntions are the so-called time-frequency Schmidt (TFS)\nmodes [22]. Compared to OAM states, TFS modes oﬀer\nthree advantages for high-dimensional information cod-\ning: ﬁrst, they are well-suited to integration, because\nthey all live within the same spatial ﬁeld distribution; sec-\nond, a sophisticated toolbox for controlling the spectral-\ntemporal structure of PDC exists [23], and results on\nwaveguided PDC have already demonstrated the energy-\neﬃcient generation of single- and few-mode states with\ntunable spectral-temporal correlations [18, 24]; third,\nwaveguided PDC guarantees an intrinsic control over the\nspatial degree of freedom, which is largely decoupled from\nthe spectrum [25].\nThe drawback of TFS modes is, that their manipula-\ntion cannot be accomplished with linear optical elements,\nand a mode sorter has not been available. As an answer\nto this, we have recently proposed a so-called quantum\npulse gate (QPG) that is capable of selecting a single TFS\nmode from a high-dimensional input and convert it to a\ndiﬀerent frequency [26, 27]. Although theoretical stud-\nies suggest that the mode-selectivity of one single QPG\nis limited to around 87% [28, 29], recent work from D.\nReddy et al. shows that this issue can be overcome [30].\nIn this paper, we present the experimental implemen-\ntation of a QPG: we demonstrate TFS single-mode op-\neration with a ﬁdelity of up to 80%, and present a way\nof retrieving the QPG TFS mode structure in the exper-\niment. Moreover, we measure a conversion eﬃciency of\nclose to 90% when operating the device at the quantum\nlevel.\nThe QPG is based on dispersion-engineered, ultrafast\nsum-frequency generation in a periodically poled lithium\nniobate waveguide. Due to the careful tailoring of the de-\nvice, the input signal propagates through the waveguide\nat the same velocity as the pump pulses. In this case,\n\n--- page 2 ---\n2\nFIG. 1. (Color online) Illustration of a QPG. A single TFS\nmode Â from a multimode input state is selected and con-\nverted to an output mode Ĉ† at a diﬀerent frequency. The\nremaining modes are simply transmitted. For more informa-\ntion see the text.\nthe QPG operation on an input state |ψ⟩in is given by\n|ψ⟩out = exp\nh\nıθ Â Ĉ† + h.c.\ni\n|ψ⟩in ,\n(1)\nwhere the operators Â and Ĉ† are TFS mode operators\n[22]. They describe the annihilation of a photon in an\nultrafast pulse with spectrum A(ω) and the simultaneous\ngeneration of a photon in a pulse with spectrum C(ω),\nwhich is centered at a diﬀerent frequency.\nThe working principle of a QPG is illustrated in Fig.\n1. An input state comprising multiple TFS modes (left)\nis sent into a QPG, which is adapted such that the high-\nlighted TFS mode Â is selected and converted into Ĉ†.\nThe remaining TFS modes of the input are transmitted.\nThe magniﬁed view shows the underlying device. Ultra-\nfast, shaped pump pulses (lower left), which serve as a\ndial choosing the selected mode, are coupled to a periodi-\ncally poled nonlinear waveguide, together with the input\n(upper left). Inside the waveguide, pump and input prop-\nagate at the same group velocity and a converted output\nis generated at the sum-frequency of input and pump. At\nthe output of the QPG, converted and transmitted TFS\nmodes can be separated using a dichroic mirror. Note\nthat the shape of the selected TFS mode Â is deﬁned\nby the shape of the ultrafast pump pulses of the QPG,\nwhereas the converted mode Ĉ† is given by the waveguide\ndispersion.\nThe QPG can be interpreted as a special quantum me-\nchanical beamsplitter, which operates on a single TFS\nmode of an ultrafast quantum state. The reﬂectivity or\nconversion eﬃciency of the QPG is given given by sin2(θ)\n(compare Eq. (1)), where the coupling constant θ is a\nfunction of the pump power and complete conversion is,\nin principle, possible.\nThe general idea to verify the QPG operation in the\nexperiment, is to perform a tomographic reconstruction\nFIG. 2. (Color online) Experimental setup. PS, pulse shaper;\nOPO, optical parametric oscillator; BPF, bandpass ﬁlter; ND,\nneutral density ﬁlter; HWP, half-wave plate; DM, dichroic\nmirror; AL, aspheric lens; WG, waveguide sample; MMF,\nmultimode ﬁber; APD, avalanche photo diode; CCD, single-\nphoton sensitive CCD spectrometer.\nFor more information\nsee the text.\nof the TFS mode characteristics of the QPG. In contrast\nto quantum process tomography, where photon-number\nproperties of the process are evaluated [31], modal char-\nacteristics have the advantage that they are a mutual con-\ncept of classical and quantum light. Consequently they\nare accessible with classical measurements only. This fa-\ncilitates the complete characterization of the TFS mode\nstructure by evaluating the impact of the QPG on a set\nof coherent probe states. We point out that probing one\nQPG with a set of probe states is tantamount to probing\nmany diﬀerent QPGs with one single probe state.\nOur coherent probe state exhibited a Gaussian TFS\nmode Ĝ†, with an associated spectral distribution G(ω).\nIn addition, we implemented diﬀerent QPGs by shap-\ning of the classical pump pulses, thus changing the se-\nlected mode Â.\nThen, the QPG only selects the frac-\ntion of the probe that overlaps with Â. Consequently,\nthe converted output intensity is proportional to Iout ∝\n| R dω G(ω)A∗(ω)|.\nNote that, although the measured\nquantity is an intensity, our approach is inherently phase-\nsensitive, since the overlap integral contains the complex-\nvalued TFS mode spectra. In this way, it is possible to\nmap the selected mode Â by monitoring Iout for diﬀerent\nrealizations of the QPG. In contrast, the spectrum of the\nconverted output is given by C(ω) and thus grants direct\naccess to the output mode Ĉ†.\nOur experimental setup is shown in Fig. 2. The probe\nstate was prepared with an optical parametric oscilla-\ntor (APE Compact OPO) that generated ultrafast pulses\nwith a central wavelength of 1535 nm. These were sub-\nsequently ﬁltered to a spectral bandwidth of 12 nm, cor-\nresponding to a pulse duration of 287 fs, and attenuated\nto the single-photon level. The second part of the setup,\nthe actual QPG, consists of a titanium sapphire oscillator\n",
+  "tasks": [
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Time-frequency Schmidt (TFS) modes of ultrafast quantum states are naturally compatible with high-bit-rate integrated quantum communication networks. Thus they offer an attractive alternative for the realization of high-dimensional quantum optics. Here, we present a quantum pulse gate based on dispersion-engineered ultrafast frequency conversion in a nonlinear optical waveguide, which is a key element for harnessing the potential of TFS modes. We experimentally retrieve the modal spectral-temporal structure of our device and demonstrate a single-mode operation fidelity of 80%, which is limited by experimental shortcomings. In addition, we retrieve a conversion efficiency of 87.7% with a high signal-to-noise ratio of 8.8 when operating the quantum pulse gate at the single-photon level.",
+          "families": [
+            "copy",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "American Physical Society (APS)",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Brecht, Benjamin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Eckstein, Andreas",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Clarendon Laboratory, University of Oxford, Parks Road, Oxford OX1 3PU, United Kingdom",
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Ricken, Raimund",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Quiring, Viktor",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Suche, Hubertus",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Sansoni, Linda",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author7:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Silberhorn, Christine",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Eckstein, Andreas",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Ricken, Raimund",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0004-2738-8479",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Quiring, Viktor",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author5:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Suche, Hubertus",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "030302(R)",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "030302",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1103/physreva.90.030302"
+          ]
+        },
+        {
+          "value": "030302",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W1993834363"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "030302(R)",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "030302",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1103/physreva.90.030302"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "ris_id": "46401",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/2001576.2001690",
+          "source_url": "https://doi.org/10.1145/2001576.2001690",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/2001576.2001690",
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/2001576.2001690\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/2001576.2001690",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "openalex author ORCID 0000-0001-6002-6980"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6002-6980/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "openalex author ORCID 0000-0003-4681-1346"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4681-1346/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Weihs, Claus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Rudolph, Günter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "openalex author ORCID 0000-0002-7720-4939"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Weihs, Claus",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Rudolph, Günter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4223-5257",
+          "source_url": "https://api.openalex.org/works/W2150337126",
+          "evidence": "openalex author ORCID 0000-0003-4223-5257"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Exploratory Landscape Analysis",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Exploratory landscape analysis",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Exploratory landscape analysis",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2011",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2011,
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2011,
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Mersmann",
+        "Bischl",
+        "Trautmann",
+        "Preuss",
+        "Weihs",
+        "Rudolph"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Mersmann",
+            "Bischl",
+            "Trautmann",
+            "Preuss",
+            "Weihs",
+            "Rudolph"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Mersmann",
+            "Bischl",
+            "Trautmann",
+            "Preuß",
+            "Weihs",
+            "Rudolph"
+          ],
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/2001576.2001690",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/2001576.2001690",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/2001576.2001690",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the 13th Annual Conference on Genetic and Evolutionary Computation",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Proceedings of the 13th annual conference on Genetic and evolutionary computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Genetic and Evolutionary Computation Conference (GECCO)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2150337126"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_one_source",
+      "value": [
+        "9781450305570"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "829",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "829",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "829",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "836",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "836",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "836",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "review_disagreement",
+      "value": "Association for Computing Machinery",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "ACM",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/2001576.2001690"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "Exploratory Landscape Analysis subsumes a number of techniques employed to obtain knowledge about the properties of an unknown optimization problem, especially insofar as these properties are important for the performance of optimization algorithms. Where in a first attempt, one could rely on high-level features designed by experts, we approach the problem from a different angle here, namely by using relatively cheap low-level computer generated features. Interestingly, very few features are needed to separate the BBOB problem groups and also for relating a problem to high-level, expert designed features, paving the way for automatic algorithm selection.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Exploratory Landscape Analysis subsumes a number of techniques employed to obtain knowledge about the properties of an unknown optimization problem, especially insofar as these properties are important for the performance of optimization algorithms. Where in a first attempt, one could rely on high-level features designed by experts, we approach the problem from a different angle here, namely by using relatively cheap low-level computer generated features. Interestingly, very few features are needed to separate the BBOB problem groups and also for relating a problem to high-level, expert designed features, paving the way for automatic algorithm selection.",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Mersmann, Olaf",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Bischl, Bernd",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Preuss, Mike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mike Preuss",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mike Preuß",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Weihs, Claus",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Claus Weihs",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Claus Weihs",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Rudolph, Günter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.crossref.org/works/10.1145/2001576.2001690"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.openalex.org/works/W2150337126"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

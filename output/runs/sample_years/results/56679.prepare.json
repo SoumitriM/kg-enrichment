@@ -1,0 +1,600 @@
+{
+  "ris_id": "56679",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Despite the fundamental importance of radii of atoms in molecules for numerous applications in physics and chemistry, comprehensive methods for their theoretical evaluation are still scarce. Here, we present quantum chemistry-based approaches for evaluation of radii of atoms in molecules and assess their robustness by studying the agreement of van der Waals and solvent-excluded surfaces constructed by them with reference molecular surfaces. By studying a large data set of 1235 molecules, it is shown that estimation of radii via effective and free atomic volumes can accurately take the dependence of atomic radii on the chemical environment into account.",
+          "source_url": "https://api.openalex.org/works/W4401254792",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1021/acs.jpca.4c04529",
+          "source_url": "https://doi.org/10.1021/acs.jpca.4c04529",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1021/acs.jpca.4c04529",
+          "source_url": "https://api.openalex.org/works/W4401254792",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1021/acs.jpca.4c04529\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1021/acs.jpca.4c04529",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W4401254792",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://chemrxiv.org/engage/api-gateway/chemrxiv/assets/orp/resource/item/669597815101a2ffa87ac897/original/on-the-theoretical-quantification-of-radii-of-atoms-in-molecules.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Alibakhshi, Amin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-3880-5974",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529",
+          "evidence": "crossref author ORCID 0000-0003-3880-5974"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3880-5974",
+          "source_url": "https://api.openalex.org/works/W4401254792",
+          "evidence": "openalex author ORCID 0000-0003-3880-5974"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3880-5974",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3880-5974/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Alibakhshi, Amin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany",
+            "Lehrstuhl für Theoretische Chemie II, Ruhr University Bochum, Bochum 44780, Germany",
+            "Research Center Chemical Sciences and Sustainability, Research Alliance Ruhr, Bochum 44780, Germany",
+            "Research Center Trustworthy Data Science and Security, Technical University Dortmund, Dortmund 44227, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany",
+            "Research Center Chemical Sciences and Sustainability, Research Alliance Ruhr, Bochum 44780, Germany",
+            "Research Center Trustworthy Data Science and Security, Technical University Dortmund, Dortmund 44227, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4401254792",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            },
+            {
+              "ror": "https://ror.org/04tsk2644",
+              "name": "Ruhr University Bochum"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Schäfer, Lars V.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-8498-3061",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529",
+          "evidence": "crossref author ORCID 0000-0002-8498-3061"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8498-3061",
+          "source_url": "https://api.openalex.org/works/W4401254792",
+          "evidence": "openalex author ORCID 0000-0002-8498-3061"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8498-3061",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8498-3061/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Schäfer, Lars V.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4401254792",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04tsk2644",
+              "name": "Ruhr University Bochum"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "On the Theoretical Quantification of Radii of Atoms in Molecules",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "On the Theoretical Quantification of Radii of Atoms in Molecules",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "On the Theoretical Quantification of Radii of Atoms in Molecules",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2024",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2024,
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2024,
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Alibakhshi",
+        "Schäfer"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Alibakhshi",
+            "Schäfer"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Alibakhshi",
+            "Schäfer"
+          ],
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1021/acs.jpca.4c04529",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1021/acs.jpca.4c04529",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1021/acs.jpca.4c04529",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "The Journal of Physical Chemistry A",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "The Journal of Physical Chemistry A"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The Journal of Physical Chemistry A",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "1089-5639",
+        "1520-5215"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1089-5639",
+            "1520-5215"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1089-5639",
+            "1520-5215"
+          ],
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 128,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "128",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "128",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "32",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "32",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "32",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "6819",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "6819",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "6819",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "6823",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "6823",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "6823",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "American Chemical Society (ACS)",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "American Chemical Society (ACS)",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Alibakhshi, Amin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Amin Alibakhshi",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Amin Alibakhshi",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Schäfer, Lars V.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lars V. Schäfer",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpca.4c04529"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lars V. Schäfer",
+          "source_url": "https://api.openalex.org/works/W4401254792"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

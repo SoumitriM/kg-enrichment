@@ -1,0 +1,1165 @@
+{
+  "ris_id": "46316",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0894-4393",
+            "1552-8286"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "ISSN = ['0894-4393', '1552-8286'], issn-type = [{'value': '0894-4393', 'type': 'print'}, {'value': '1552-8286', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0894-4393",
+            "1552-8286"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "primary_location.source.issn = ['0894-4393', '1552-8286']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "SAGE Publications",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "publisher = \"SAGE Publications\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1177/08944393211012268",
+          "source_url": "https://doi.org/10.1177/08944393211012268",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1177/08944393211012268",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1177/08944393211012268\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1177/08944393211012268",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://journals.sagepub.com/doi/pdf/10.1177/08944393211012268"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Assenmacher, Dennis",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9219-1956",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "openalex author ORCID 0000-0001-9219-1956"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-9219-1956",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-9219-1956/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Assenmacher, Dennis",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany",
+            "Queensland University of Technology (QUT), Brisbane, Australia"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Queensland University of Technology (QUT), Brisbane, Australia",
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Weber, Derek",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Adelaide, South Australia, Australia",
+            "Defence Science and Technology Group, Department of Defence, Canberra, Australian Capital Territory, Australia"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Defence Science and Technology Group, Department of Defence, Canberra, Australian Capital Territory, Australia",
+            "University of Adelaide, South Australia, Australia"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Universiteit Leiden, the Netherlands"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Universiteit Leiden, the Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Valdez, André Calero",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "RWTH Aachen University, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "RWTH Aachen University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Bradshaw, Alison",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Alison Bradshaw Legal, Glenside, South Australia, Australia"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Alison Bradshaw Legal, Glenside, South Australia, Australia"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Ross, Björn",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2717-3705",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "openalex author ORCID 0000-0003-2717-3705"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2717-3705",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2717-3705/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Ross, Björn",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Edinburgh, United Kingdom"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Edinburgh, United Kingdom"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Cresci, Stefano",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Institute of Informatics and Telematics (IIT-CNR), Pisa, Italy"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Informatics and Telematics (IIT-CNR), Pisa, Italy"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Neumann, Frank",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Adelaide, South Australia, Australia"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Adelaide, South Australia, Australia"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author10:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 10,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Weber, Derek",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3830-9014",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "openalex author ORCID 0000-0003-3830-9014"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "openalex author ORCID 0000-0003-4681-1346"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Valdez, André Calero",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6214-1461",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "openalex author ORCID 0000-0002-6214-1461"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Bradshaw, Alison",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Cresci, Stefano",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-0170-2445",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "openalex author ORCID 0000-0003-0170-2445"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Neumann, Frank",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2721-3618",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "openalex author ORCID 0000-0002-2721-3618"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author10:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 10,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://api.openalex.org/works/W3164059432",
+          "evidence": "openalex author ORCID 0000-0002-8608-8773"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Benchmarking Crisis in Social Media Analytics: A Solution for the Data-Sharing Problem",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Benchmarking Crisis in Social Media Analytics: A Solution for the Data-Sharing Problem",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Benchmarking Crisis in Social Media Analytics: A Solution for the Data-Sharing Problem",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2022",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2022,
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Assenmacher",
+        "Weber",
+        "Preuss",
+        "Valdez",
+        "Bradshaw",
+        "Ross",
+        "Cresci",
+        "Trautmann",
+        "Neumann",
+        "Grimme"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Assenmacher",
+            "Weber",
+            "Preuss",
+            "Calero Valdez",
+            "Bradshaw",
+            "Ross",
+            "Cresci",
+            "Trautmann",
+            "Neumann",
+            "Grimme"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Assenmacher",
+            "Weber",
+            "Preuß",
+            "Valdez",
+            "Bradshaw",
+            "Roß",
+            "Cresci",
+            "Trautmann",
+            "Neumann",
+            "Grimme"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1177/08944393211012268",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1177/08944393211012268",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1177/08944393211012268",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Social Science Computer Review",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Social Science Computer Review"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Social Science Computer Review",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 40,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "40",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "40",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "6",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "6",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "6",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1496",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1496",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1496",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1522",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1522",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1522",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": " Computational social science uses computational and statistical methods in order to evaluate social interaction. The public availability of data sets is thus a necessary precondition for reliable and replicable research. These data allow researchers to benchmark the computational methods they develop, test the generalizability of their findings, and build confidence in their results. When social media data are concerned, data sharing is often restricted for legal or privacy reasons, which makes the comparison of methods and the replicability of research results infeasible. Social media analytics research, consequently, faces an integrity crisis. How is it possible to create trust in computational or statistical analyses, when they cannot be validated by third parties? In this work, we explore this well-known, yet little discussed, problem for social media analytics. We investigate how this problem can be solved by looking at related computational research areas. Moreover, we propose and implement a prototype to address the problem in the form of a new evaluation framework that enables the comparison of algorithms without the need to exchange data directly, while maintaining flexibility for the algorithm design. ",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Computational social science uses computational and statistical methods in order to evaluate social interaction. The public availability of data sets is thus a necessary precondition for reliable and replicable research. These data allow researchers to benchmark the computational methods they develop, test the generalizability of their findings, and build confidence in their results. When social media data are concerned, data sharing is often restricted for legal or privacy reasons, which makes the comparison of methods and the replicability of research results infeasible. Social media analytics research, consequently, faces an integrity crisis. How is it possible to create trust in computational or statistical analyses, when they cannot be validated by third parties? In this work, we explore this well-known, yet little discussed, problem for social media analytics. We investigate how this problem can be solved by looking at related computational research areas. Moreover, we propose and implement a prototype to address the problem in the form of a new evaluation framework that enables the comparison of algorithms without the need to exchange data directly, while maintaining flexibility for the algorithm design.",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Computational social science uses computational and statistical methods in order to evaluate social interaction. The public availability of data sets is thus a necessary precondition for reliable and replicable research. These data allow researchers to benchmark the computational methods they develop, test the generalizability of their findings, and build confidence in their results. When social media data are concerned, data sharing is often restricted for legal or privacy reasons, which makes the comparison of methods and the replicability of research results infeasible. Social media analytics research, consequently, faces an integrity crisis. How is it possible to create trust in computational or statistical analyses, when they cannot be validated by third parties? In this work, we explore this well-known, yet little discussed, problem for social media analytics. We investigate how this problem can be solved by looking at related computational research areas. Moreover, we propose and implement a prototype to address the problem in the form of a new evaluation framework that enables the comparison of algorithms without the need to exchange data directly, while maintaining flexibility for the algorithm design.",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Assenmacher, Dennis",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Dennis Assenmacher",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Dennis Assenmacher",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Weber, Derek",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Derek Weber",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Derek Weber",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Preuss, Mike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mike Preuss",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mike Preuß",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Valdez, André Calero",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "André Calero Valdez",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "André Sergej Calero Valdez",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Bradshaw, Alison",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Alison Bradshaw",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Alison Bradshaw",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Ross, Björn",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Björn Ross",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Björn Roß",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Cresci, Stefano",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Stefano Cresci",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Stefano Cresci",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_agreement",
+      "value": "Neumann, Frank",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Frank Neumann",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Frank Neumann",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author10:name": {
+      "status": "verified_agreement",
+      "value": "Grimme, Christian",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Grimme",
+          "source_url": "https://api.crossref.org/works/10.1177/08944393211012268"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Grimme",
+          "source_url": "https://api.openalex.org/works/W3164059432"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

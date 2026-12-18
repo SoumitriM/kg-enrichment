@@ -1,0 +1,984 @@
+{
+  "ris_id": "46364",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46364.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783319503486",
+            "9783319503493"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3",
+          "evidence": "ISBN = ['9783319503486', '9783319503493'], isbn-type = [{'value': '9783319503486', 'type': 'print'}, {'value': '9783319503493', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-319-50348-6",
+            "978-3-319-50349-3"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_3",
+          "evidence": "printIsbn = 978-3-319-50348-6, electronicIsbn = 978-3-319-50349-3"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-319-50349-3_3",
+          "source_url": "https://doi.org/10.1007/978-3-319-50349-3_3",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-319-50349-3_3",
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-319-50349-3_3\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-319-50349-3_3",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://hal.science/hal-01370392v1/file/moparamils_preprint.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Blot, A",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-0485-5279",
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "openalex author ORCID 0000-0003-0485-5279"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-0485-5279",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-0485-5279/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Blot, A",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of British Columbia, Vancouver, British Columbia, Canada",
+            "Université de Lille, Inria, CNRS, UMR 9189 – CRIStAL, Lille, France",
+            "École Normale Supérieure de Rennes, Rennes, France",
+            "DOLPHIN - Parallel Cooperative Multi-criteria Optimization (France)",
+            "ENS Rennes - École normale supérieure - Rennes (Campus de Ker Lann - avenue Robert Schuman - 35170 Bruz - France)",
+            "UBC - University of British Columbia [Canada] (Vancouver Campus, , 2329 West Mall, Vancouver, BC, V6T 1Z4 / Okanagan Campus, 3333 University Way, Kelowna, BC, V1V 1V7 - Canada)",
+            "Université de Lille (EPE Université de Lille. -- 42 rue Paul Duez, 59000 Lille - France)"
+          ],
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/02feahw73",
+              "name": "Centre National de la Recherche Scientifique"
+            },
+            {
+              "ror": "https://ror.org/02kvxyf05",
+              "name": "Institut national de recherche en sciences et technologies du numérique"
+            },
+            {
+              "ror": "https://ror.org/03rmrcq20",
+              "name": "University of British Columbia"
+            },
+            {
+              "ror": "https://ror.org/02kzqn938",
+              "name": "Université de Lille"
+            },
+            {
+              "ror": "https://ror.org/04eej9726",
+              "name": "Centre Inria de l'Université de Lille"
+            },
+            {
+              "ror": "https://ror.org/03rxtdc22",
+              "name": "École Normale Supérieure de Rennes"
+            },
+            {
+              "ror": "https://ror.org/05vrs3189",
+              "name": "Centre de Recherche en Informatique, Signal et Automatique de Lille"
+            },
+            {
+              "ror": "https://ror.org/04241wz75",
+              "name": "University of British Columbia, Okanagan Campus"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Hoos, H",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of British Columbia, Vancouver, British Columbia, Canada",
+            "UBC - University of British Columbia [Canada] (Vancouver Campus, , 2329 West Mall, Vancouver, BC, V6T 1Z4 / Okanagan Campus, 3333 University Way, Kelowna, BC, V1V 1V7 - Canada)"
+          ],
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/03rmrcq20",
+              "name": "University of British Columbia"
+            },
+            {
+              "ror": "https://ror.org/04241wz75",
+              "name": "University of British Columbia, Okanagan Campus"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Jourdan, L",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4170-6830",
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "openalex author ORCID 0000-0002-4170-6830"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-4170-6830",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-4170-6830/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Jourdan, L",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Université de Lille, Inria, CNRS, UMR 9189 – CRIStAL, Lille, France",
+            "DOLPHIN - Parallel Cooperative Multi-criteria Optimization (France)",
+            "Université de Lille (EPE Université de Lille. -- 42 rue Paul Duez, 59000 Lille - France)"
+          ],
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/02feahw73",
+              "name": "Centre National de la Recherche Scientifique"
+            },
+            {
+              "ror": "https://ror.org/02kvxyf05",
+              "name": "Institut national de recherche en sciences et technologies du numérique"
+            },
+            {
+              "ror": "https://ror.org/02kzqn938",
+              "name": "Université de Lille"
+            },
+            {
+              "ror": "https://ror.org/04eej9726",
+              "name": "Centre Inria de l'Université de Lille"
+            },
+            {
+              "ror": "https://ror.org/05vrs3189",
+              "name": "Centre de Recherche en Informatique, Signal et Automatique de Lille"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Münster, Germany",
+            "WWU - Westfälische Wilhelms-Universität Münster = University of Münster (Universität Münster Schlossplatz 2 48149 Münster - Germany)"
+          ],
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Algorithm configuration",
+            "Parameter tuning",
+            "Multiobjective optimisation",
+            "Local search algorithms"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Hoos, H",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-0629-0099",
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "openalex author ORCID 0000-0003-0629-0099"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Marmion, M",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4372-5162",
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "openalex author ORCID 0000-0002-4372-5162"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-4372-5162",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-4372-5162/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Marmion, M",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Université de Lille, Inria, CNRS, UMR 9189 – CRIStAL, Lille, France",
+            "DOLPHIN - Parallel Cooperative Multi-criteria Optimization (France)",
+            "Université de Lille (EPE Université de Lille. -- 42 rue Paul Duez, 59000 Lille - France)"
+          ],
+          "source_url": "https://api.openalex.org/works/W2468065612",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/02feahw73",
+              "name": "Centre National de la Recherche Scientifique"
+            },
+            {
+              "ror": "https://ror.org/02kvxyf05",
+              "name": "Institut national de recherche en sciences et technologies du numérique"
+            },
+            {
+              "ror": "https://ror.org/02kzqn938",
+              "name": "Université de Lille"
+            },
+            {
+              "ror": "https://ror.org/04eej9726",
+              "name": "Centre Inria de l'Université de Lille"
+            },
+            {
+              "ror": "https://ror.org/05vrs3189",
+              "name": "Centre de Recherche en Informatique, Signal et Automatique de Lille"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "MO-ParamILS: A Multi-objective Automatic Algorithm Configuration Framework",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "MO-ParamILS: A Multi-objective Automatic Algorithm Configuration Framework",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "MO-ParamILS: A Multi-objective Automatic Algorithm Configuration Framework",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "MO-ParamILS: A Multi-objective Automatic Algorithm Configuration Framework",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "MO-ParamILS: A Multi-objective Automatic Algorithm Configuration Framework",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2016",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2016,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2016,
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2016",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2016",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_paper_veto",
+      "value": [
+        "Blot",
+        "Hoos",
+        "Jourdan",
+        "Marmion",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Blot",
+            "Hoos",
+            "Jourdan",
+            "Kessaci-Marmion",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Blot",
+            "Hoos",
+            "Jourdan",
+            "Marmion",
+            "Trautmann"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "Blot",
+            "Hoos",
+            "Jourdan",
+            "Kessaci",
+            "Trautmann"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2468065612"
+          ]
+        }
+      ]
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-319-50349-3_3",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-319-50349-3_3",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-319-50349-3_3",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "LION 2016: Learning and Intelligent Optimization",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Learning and Intelligent Optimization",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-319-50349-3_3"
+          ]
+        },
+        {
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Learning and Intelligent Optimization"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "verified_with_vor",
+      "value": 10079,
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10079",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": 10079,
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "32",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "32",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "32",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "32",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "47",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "47",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "47",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "47",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer International Publishing",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Automated algorithm configuration procedures play an increasingly important role in the development and application of algorithms for a wide range of computationally challenging problems. Until very recently, these configuration procedures were limited to optimising a single performance objective, such as the running time or solution quality achieved by the algorithm being configured. However, in many applications there is more than one performance objective of interest. This gives rise to the multi-objective automatic algorithm configuration problem, which involves finding a Pareto set of configurations of a given target algorithm that characterises trade-offs between multiple performance objectives. In this work, we introduce MO-ParamILS, a multi-objective extension of the state-of-the-art single-objective algorithm configuration framework ParamILS, and demonstrate that it produces good results on several challenging bi-objective algorithm configuration scenarios compared to a base-line obtained from using a state-of-the-art single-objective algorithm configurator.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Automated algorithm configuration procedures play an increasingly important role in the development and application of algorithms for a wide range of computationally challenging problems. Until very recently, these configuration procedures were limited to optimising a single performance objective, such as the running time or solution quality achieved by the algorithm being configured. However, in many applications there is more than one performance objective of interest. This gives rise to the multi-objective automatic algorithm configuration problem, which involves finding a Pareto set of configurations of a given target algorithm that characterises trade-offs between multiple performance objectives. In this work, we introduce MO-ParamILS, a multi-objective extension of the state-of-the-art single-objective algorithm configuration framework ParamILS, and demonstrate that it produces good results on several challenging bi-objective algorithm configuration scenarios compared to a base-line obtained from using a state-of-the-art single-objective algorithm configurator.",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Automated algorithm configuration procedures play an increasingly important role in the development and application of algorithms for a wide range of computationally challenging problems. Until very recently, these configuration procedures were limited to optimising a single performance objective, such as the running time or solution quality achieved by the algorithm being configured. However, in many applications there is more than one performance objective of interest. This gives rise to the multi-objective automatic algorithm configuration problem, which involves finding a Pareto set of configurations of a given target algorithm that characterises trade-offs between multiple performance objectives. In this work, we introduce MO-ParamILS, a multi-objective extension of the state-of-the-art single-objective algorithm configuration framework ParamILS, and demonstrate that it produces good results on several challenging bi-objective algorithm configuration scenarios compared to a base-line obtained from using a state-of-the-art single-objective algorithm configurator.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Blot, A",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Aymeric Blot",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Aymeric Blot",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Hoos, H",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Holger H. Hoos",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Holger H. Hoos",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Hoos, H",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Jourdan, L",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Laetitia Jourdan",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Laëtitia Jourdan",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "review_disagreement",
+      "value": "Marmion, M",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Marie-Éléonore Kessaci-Marmion",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Marie‐Éléonore Kessaci",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2468065612"
+          ]
+        }
+      ]
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-50349-3_3"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-50349-3_3.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2468065612"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

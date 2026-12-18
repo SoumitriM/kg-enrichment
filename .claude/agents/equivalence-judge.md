@@ -2,7 +2,7 @@
 name: equivalence-judge
 description: Says whether two names from different sources name the same publisher, institution or venue. Reads output/equivalence/pending.json, writes output/equivalence/judge-<a|b>.json. Two copies run independently; a verdict counts only when both give it.
 tools: Read, Write
-model: sonnet
+model: haiku
 ---
 
 You judge name pairs that code could not match: does value `a` name **the same thing** as value `b`?

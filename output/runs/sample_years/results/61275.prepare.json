@@ -1,0 +1,426 @@
+{
+  "ris_id": "61275",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "67",
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9",
+          "evidence": "page = \"67-75\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "67",
+          "source_url": "https://api.openalex.org/works/W4413935650",
+          "evidence": "biblio.first_page = \"67\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "75",
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9",
+          "evidence": "page = \"67-75\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "75",
+          "source_url": "https://api.openalex.org/works/W4413935650",
+          "evidence": "biblio.last_page = \"75\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Du Châtelet's philosophical analysis of time as presented in her Institutions physiques (1742) challenges prevailing Newtonian and Wolffian theories, asserting that time is not an external, absolute entity nor solely based on a relativistic and mathematical perspective. It is presented to be a construct of the human mind, emerging through the interplay of unity and difference. Du Châtelet also introduces the concept of “ideal time,” a uniform abstraction that enables the measurement of succession. Her analysis critiques and integrates competing philosophical views, resolving their conflicts within her innovative framework. Du Châtelet is presented as a transformative thinker, whose insights bridge philosophical divides and offer a methodological foundation for science in metaphysics.",
+          "source_url": "https://api.openalex.org/works/W4413935650",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.4324/9781003495611-9",
+          "source_url": "https://doi.org/10.4324/9781003495611-9",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.4324/9781003495611-9",
+          "source_url": "https://api.openalex.org/works/W4413935650",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.4324/9781003495611-9\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.4324/9781003495611-9",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4413935650",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Hagengruber, Ruth Edith",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Émilie Du Châtelet on Time",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "éMilie Du Châtelet on Time",
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "éMilie Du Châtelet on Time",
+          "source_url": "https://api.openalex.org/works/W4413935650"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2025",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2025,
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2025,
+          "source_url": "https://api.openalex.org/works/W4413935650"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Hagengruber"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Hagengruber"
+          ],
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Hagengruber"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413935650"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.4324/9781003495611-9",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.4324/9781003495611-9",
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.4324/9781003495611-9",
+          "source_url": "https://api.openalex.org/works/W4413935650"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "The Routledge Companion to Philosophy of Time",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "The Routledge Companion to Philosophy of Time"
+          ],
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Routledge eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4413935650"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "9781003495611"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9781003495611"
+          ],
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Routledge",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Routledge",
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "review_disagreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "fr",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4413935650"
+          ]
+        }
+      ]
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W4413935650"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Hagengruber, Ruth Edith",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ruth Edith Hagengruber",
+          "source_url": "https://api.crossref.org/works/10.4324/9781003495611-9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ruth Edith Hagengruber",
+          "source_url": "https://api.openalex.org/works/W4413935650"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0003-3360-6335",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3360-6335",
+          "source_url": "https://api.openalex.org/works/W4413935650"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3360-6335",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3360-6335/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

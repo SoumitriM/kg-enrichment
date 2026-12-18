@@ -1,0 +1,922 @@
+{
+  "ris_id": "22146",
+  "pdf": "output/runs/sample100/review_pdfs/22146.pdf",
+  "pdf_source": "https://content.openalex.org/works/W2479578007.pdf",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1016/j.prostr.2016.06.380",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380",
+          "evidence": "DOI = \"10.1016/j.prostr.2016.06.380\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1016/j.prostr.2016.06.380",
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "doi = \"https://doi.org/10.1016/j.prostr.2016.06.380\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elsevier BV",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380",
+          "evidence": "publisher = \"Elsevier BV\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "language": {
+      "gap": {
+        "target": "paper",
+        "field": "language",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380",
+          "evidence": "language = \"en\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "language = \"en\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2452-3216"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380",
+          "evidence": "ISSN = ['2452-3216'], issn-type = [{'value': '2452-3216', 'type': 'print'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2452-3216"
+          ],
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "primary_location.source.issn = ['2452-3216']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380",
+          "evidence": "volume = \"2\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "2",
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "biblio.volume = \"2\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1016/j.prostr.2016.06.380",
+          "source_url": "https://doi.org/10.1016/j.prostr.2016.06.380",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1016/j.prostr.2016.06.380",
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1016/j.prostr.2016.06.380\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "diamond",
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "open_access.oa_status = \"diamond\", oa_url = https://www.sciencedirect.com/science/article/pii/S2452321616303985/pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Reschetnik, W.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Direct Manufacturing Research Center (DMRC), Mersinweg 3, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Brüggemann, J.P.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Direct Manufacturing Research Center (DMRC), Mersinweg 3, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Aydinöz, M.E.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Direct Manufacturing Research Center (DMRC), Mersinweg 3, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Grydin, O.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9683-5464",
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "openalex author ORCID 0000-0001-9683-5464"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-9683-5464",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-9683-5464/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Grydin, O.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Lehrstuhl für Werkstoffkunde (Materials Science), Warburger Straße 100, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Hoyer, K.P.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Lehrstuhl für Werkstoffkunde (Materials Science), Warburger Straße 100, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Kullmer, G.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Direct Manufacturing Research Center (DMRC), Mersinweg 3, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Richard, H.A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University, Direct Manufacturing Research Center (DMRC), Mersinweg 3, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Additive manufacturing",
+            "selective laser melting (SLM®)",
+            "aluminium alloy EN AW-7075",
+            "mechanical properties",
+            "fatigue crack growth behaviour"
+          ],
+          "source_url": "https://content.openalex.org/works/W2479578007.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Reschetnik, W.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Brüggemann, J.P.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Aydinöz, M.E.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Hoyer, K.P.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9582-1503",
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "openalex author ORCID 0000-0001-9582-1503"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Kullmer, G.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4858-9008",
+          "source_url": "https://api.openalex.org/works/W2479578007",
+          "evidence": "openalex author ORCID 0000-0002-4858-9008"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Richard, H.A.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Fatigue crack growth behavior and mechanical properties of additively processed EN AW-7075 aluminium alloy",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Fatigue crack growth behavior and mechanical properties of additively processed EN AW-7075 aluminium alloy",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Fatigue crack growth behavior and mechanical properties of additively processed EN AW-7075 aluminium alloy",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Fatigue crack growth behavior and mechanical properties of additively processed EN AW-7075 aluminium alloy",
+          "source_url": "https://content.openalex.org/works/W2479578007.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2016",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2016,
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2016,
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Reschetnik",
+        "Brüggemann",
+        "Aydinöz",
+        "Grydin",
+        "Hoyer",
+        "Kullmer",
+        "Richard"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Reschetnik",
+            "Brüggemann",
+            "Aydinöz",
+            "Grydin",
+            "Hoyer",
+            "Kullmer",
+            "Richard"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Reschetnik",
+            "Brüggemann",
+            "Aydinöz",
+            "Grydin",
+            "Hoyer",
+            "Kullmer",
+            "Richard"
+          ],
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Procedia Structural Integrity",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Procedia Structural Integrity"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Procedia Structural Integrity",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "3040",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3040",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3040",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "3048",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3048",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3048",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_disagreement",
+      "value": "manufacturing in electrical engineering applications.",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Selective Laser Melting (SLM ® ), an additive manufacturing (AM) technology, allows manufacturing of geometrically complex metallic parts directly. In the SLM technology, a high energy laser beam is applied to melt a thin layer of the metallic powder according to the information provided by CAD files. This layer-wise manufacturing offers the opportunity to create complex parts for application areas e.g., aerospace and automotive industries where the lightweight design has been and still is a priority for material development in recent years. Therefore, the materials such as aluminium alloys come into focus due to their low density and high mechanical characteristics. In view of these aspects, previously unused high strength aluminium alloy EN AW-7075 powder was produced by gas atomization and processed by SLM ® as presented in this paper. Initially, specimens were produced to examine monotonic and fracture mechanical properties in different building directions. The tensile tests and the fracture examinations show an anisotropic material behaviour. The fatigue crack growth curves have the double S shape, which is typical of aluminium. Mechanical characteristics obtained from the experiments are lower in comparison to the conventionally manufactured aluminium alloy properties.",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2479578007"
+          ]
+        }
+      ]
+    },
+    "publication type": {
+      "status": "review_disagreement",
+      "value": "conference",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "journal-article",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+          ]
+        },
+        {
+          "value": "article",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2479578007"
+          ]
+        }
+      ]
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Reschetnik, W.",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "W. Reschetnik",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Wadim Reschetnik",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Reschetnik, W.",
+          "source_url": "https://content.openalex.org/works/W2479578007.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Brüggemann, J.P.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "J.-P. Brüggemann",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jan-Peter Brüggemann",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Aydinöz, M.E.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M.E. Aydinöz",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "M.E. Aydinöz",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Grydin, O.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "O. Grydin",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Olexandr Grydin",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Hoyer, K.P.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "K.-P. Hoyer",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Kay‐Peter Hoyer",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Kullmer, G.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "G. Kullmer",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Gunter Kullmer",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Richard, H.A.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H.A. Richard",
+          "source_url": "https://api.crossref.org/works/10.1016/j.prostr.2016.06.380"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Hans Albert Richard",
+          "source_url": "https://api.openalex.org/works/W2479578007"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

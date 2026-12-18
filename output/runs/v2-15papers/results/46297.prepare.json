@@ -164,10 +164,25 @@
             "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4362725068",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-30229-9_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -186,10 +201,30 @@
             "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4362725068",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Data Management and Biometrics, University of Twente, Enschede, The Netherlands",
+            "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-30229-9_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -199,8 +234,20 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Exploratory Landscape Analysis",
+            "Invariance",
+            "Automated Algorithm Selection"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-30229-9_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "volume": {
       "gap": {
@@ -221,6 +268,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -235,6 +283,12 @@
           "source": "openalex",
           "value": "Nullifying the Inherent Bias of Non-invariant Exploratory Landscape Analysis Features",
           "source_url": "https://api.openalex.org/works/W4362725068"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Nullifying the Inherent Bias of Non-invariant Exploratory Landscape Analysis Features",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-30229-9_27"
         },
         {
           "family": "vor",
@@ -252,6 +306,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -266,6 +321,12 @@
           "source": "openalex",
           "value": 2023,
           "source_url": "https://api.openalex.org/works/W4362725068"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2023",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-30229-9_27"
         },
         {
           "family": "vor",
@@ -324,7 +385,8 @@
       "status": "verified_agreement",
       "value": "Applications of Evolutionary Computation",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -335,6 +397,12 @@
             "Applications of Evolutionary Computation"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-30229-9_27"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Applications of Evolutionary Computation",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-30229-9_27"
         }
       ],
       "alternatives": []
@@ -345,7 +413,8 @@
         "978-3-031-30229-9"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -356,6 +425,15 @@
             "9783031302299"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-30229-9_27"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-031-30228-2",
+            "978-3-031-30229-9"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-031-30229-9_27"
         }
       ],
       "alternatives": []
@@ -427,6 +505,7 @@
       "value": "Springer Nature Switzerland",
       "families": [
         "crossref",
+        "springer",
         "vor"
       ],
       "support": [
@@ -435,6 +514,12 @@
           "source": "crossref",
           "value": "Springer Nature Switzerland",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-30229-9_27"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Nature Switzerland",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-30229-9_27"
         },
         {
           "family": "vor",
@@ -475,9 +560,16 @@
       "status": "verified_with_vor",
       "value": "Exploratory landscape analysis (ELA) in single-objective black-box optimization relies on a comprehensive and large set of numerical features characterizing problem instances. Those foster problem understanding and serve as basis for constructing automated algorithm selection models choosing the best suited algorithm for a problem at hand based on the aforementioned features computed prior to optimization. This work specifically points to the sensitivity of a substantial proportion of these features to absolute objective values, i.e., we observe a lack of shift and scale invariance. We show that this unfortunately induces bias within automated algorithm selection models, an overfitting to specific benchmark problem sets used for training and thereby hinders generalization capabilities to unseen problems. We tackle these issues by presenting an appropriate objective normalization to be used prior to ELA feature computation and empirically illustrate the respective effectiveness focusing on the BBOB benchmark set.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Exploratory landscape analysis (ELA) in single-objective black-box optimization relies on a comprehensive and large set of numerical features characterizing problem instances. Those foster problem understanding and serve as basis for constructing automated algorithm selection models choosing the best suited algorithm for a problem at hand based on the aforementioned features computed prior to optimization. This work specifically points to the sensitivity of a substantial proportion of these features to absolute objective values, i.e., we observe a lack of shift and scale invariance. We show that this unfortunately induces bias within automated algorithm selection models, an overfitting to specific benchmark problem sets used for training and thereby hinders generalization capabilities to unseen problems. We tackle these issues by presenting an appropriate objective normalization to be used prior to ELA feature computation and empirically illustrate the respective effectiveness focusing on the BBOB benchmark set.",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-30229-9_27"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

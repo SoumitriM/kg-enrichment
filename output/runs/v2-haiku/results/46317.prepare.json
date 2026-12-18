@@ -1,0 +1,1295 @@
+{
+  "ris_id": "46317",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "102311",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "article-number = \"102311\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "102311",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "biblio.first_page = \"102311\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "102311",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "article-number = \"102311\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "102311",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "biblio.last_page = \"102311\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elsevier BV",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "publisher = \"Elsevier BV\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1016/j.ijinfomgt.2021.102311",
+          "source_url": "https://doi.org/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1016/j.ijinfomgt.2021.102311",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1016/j.ijinfomgt.2021.102311\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1016/j.ijinfomgt.2021.102311",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://doi.org/10.1016/j.ijinfomgt.2021.102311"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Coombs, Crispin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-4203-9291",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "crossref author ORCID 0000-0002-4203-9291"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4203-9291",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0002-4203-9291"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-4203-9291",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-4203-9291/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Coombs, Crispin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Centre for Information Management, School of Business and Economics, Loughborough University, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Stacey, Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7208-0295",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0002-7208-0295"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7208-0295",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7208-0295/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Stacey, Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Centre for Information Management, School of Business and Economics, Loughborough University, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Kawalek, Peter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Centre for Information Management, School of Business and Economics, Loughborough University, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Simeonova, Boyka",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Centre for Information Management, School of Business and Economics, Loughborough University, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Becker, Jörg",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems, University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Bergener, Katrin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-1193-7208",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "crossref author ORCID 0000-0002-1193-7208"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1193-7208",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0002-1193-7208"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-1193-7208",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-1193-7208/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Bergener, Katrin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems, University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Carvalho, João Álvaro",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-7223-1532",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "crossref author ORCID 0000-0002-7223-1532"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7223-1532",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0002-7223-1532"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7223-1532",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7223-1532/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Carvalho, João Álvaro",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Minho, Portugal"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Fantinato, Marcelo",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-6261-1497",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "crossref author ORCID 0000-0001-6261-1497"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6261-1497",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0001-6261-1497"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6261-1497",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6261-1497/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Fantinato, Marcelo",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Center for Artificial Intelligence, University of São Paulo, Brazil"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Garmann-Johnsen, Niels F.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-7011-7050",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0001-7011-7050"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-7011-7050",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-7011-7050/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Garmann-Johnsen, Niels F.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Dept. for Information Systems, University of Agder, Norway"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author10:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 10,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems, University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author11:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 11,
+        "author_name": "Stein, Armin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-2854-3018",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "crossref author ORCID 0000-0003-2854-3018"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2854-3018",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0003-2854-3018"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2854-3018",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2854-3018/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author11:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 11,
+        "author_name": "Stein, Armin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems, University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author12:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 12,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems, University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0268-4012"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "ISSN = ['0268-4012'], issn-type = [{'value': '0268-4012', 'type': 'print'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0268-4012",
+            "1873-4707"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "primary_location.source.issn = ['0268-4012', '1873-4707']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Kawalek, Peter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-6248-7745",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "crossref author ORCID 0000-0002-6248-7745"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6248-7745",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0002-6248-7745"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Simeonova, Boyka",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3896-0678",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0002-3896-0678"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Becker, Jörg",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-5690-439X",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311",
+          "evidence": "crossref author ORCID 0000-0001-5690-439X"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5690-439X",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0001-5690-439X"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author10:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 10,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://api.openalex.org/works/W3120212181",
+          "evidence": "openalex author ORCID 0000-0002-8608-8773"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "What Is It About Humanity That We Can’t Give Away To Intelligent Machines? A European Perspective",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "What is it about humanity that we can’t give away to intelligent machines? A European perspective",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "What is it about humanity that we can’t give away to intelligent machines? A European perspective",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2021",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2021,
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2021,
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Coombs",
+        "Stacey",
+        "Kawalek",
+        "Simeonova",
+        "Becker",
+        "Bergener",
+        "Carvalho",
+        "Fantinato",
+        "Garmann-Johnsen",
+        "Grimme",
+        "Stein",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Coombs",
+            "Stacey",
+            "Kawalek",
+            "Simeonova",
+            "Becker",
+            "Bergener",
+            "Carvalho",
+            "Fantinato",
+            "Garmann-Johnsen",
+            "Grimme",
+            "Stein",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Coombs",
+            "Stacey",
+            "Kawalek",
+            "Simeonova",
+            "Becker",
+            "Bergener",
+            "Carvalho",
+            "Fantinato",
+            "Garmann-Johnsen",
+            "Grimme",
+            "Stein",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1016/j.ijinfomgt.2021.102311",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1016/j.ijinfomgt.2021.102311",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1016/j.ijinfomgt.2021.102311",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "International Journal of Information Management",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "International Journal of Information Management"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "International Journal of Information Management",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 58,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "58",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "58",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "One of the most significant recent technological developments concerns the development and implementation of ‘intelligent machines’ that draw on recent advances in artificial intelligence (AI) and robotics. However, there are growing tensions between human freedoms and machine controls. This article reports the findings of a workshop that investigated the application of the principles of human freedom throughout intelligent machine development and use. Forty IS researchers from ten different countries discussed four contemporary AI and humanity issues and the most relevant IS domain challenges. This article summarizes their experiences and opinions regarding four AI and humanity themes: Crime & conflict, Jobs, Attention, and Wellbeing. The outcomes of the workshop discussions identify three attributes of humanity that need preservation: a critique of the design and application of AI, and the intelligent machines it can create; human involvement in the loop of intelligent machine decision-making processes; and the ability to interpret and explain intelligent machine decision-making processes. The article provides an agenda for future AI and humanity research.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "One of the most significant recent technological developments concerns the development and implementation of ‘intelligent machines’ that draw on recent advances in artificial intelligence (AI) and robotics. However, there are growing tensions between human freedoms and machine controls. This article reports the findings of a workshop that investigated the application of the principles of human freedom throughout intelligent machine development and use. Forty IS researchers from ten different countries discussed four contemporary AI and humanity issues and the most relevant IS domain challenges. This article summarizes their experiences and opinions regarding four AI and humanity themes: Crime & conflict, Jobs, Attention, and Wellbeing. The outcomes of the workshop discussions identify three attributes of humanity that need preservation: a critique of the design and application of AI, and the intelligent machines it can create; human involvement in the loop of intelligent machine decision-making processes; and the ability to interpret and explain intelligent machine decision-making processes. The article provides an agenda for future AI and humanity research.",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Coombs, Crispin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Crispin Coombs",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Crispin R. Coombs",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Stacey, Patrick",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Patrick Stacey",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "P Stacey",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Kawalek, Peter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Peter Kawalek",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Peter Kawalek",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Simeonova, Boyka",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Boyka Simeonova",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Boyka Simeonova",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Becker, Jörg",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Joerg Becker",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jörg Becker",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Bergener, Katrin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Katrin Bergener",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Katrin Bergener",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Carvalho, João Álvaro",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "João Álvaro Carvalho",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "João Álvaro Carvalho",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_agreement",
+      "value": "Fantinato, Marcelo",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Marcelo Fantinato",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Marcelo Fantinato",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_agreement",
+      "value": "Garmann-Johnsen, Niels F.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Niels F. Garmann-Johnsen",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Niels Frederik Garmann-Johnsen",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author10:name": {
+      "status": "verified_agreement",
+      "value": "Grimme, Christian",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Grimme",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Grimme",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author11:name": {
+      "status": "verified_agreement",
+      "value": "Stein, Armin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Armin Stein",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Armin Stein",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author12:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        }
+      ],
+      "alternatives": []
+    },
+    "author12:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1016/j.ijinfomgt.2021.102311"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W3120212181"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "ris_id": "46304",
+  "title": "Automated Algorithm Selection in Single-Objective Continuous Optimization: A Comparative Study of Deep Learning and Landscape Analysis Methods",
+  "year": "2022",
+  "authors": [
+    "Prager, Raphael Patrick",
+    "Seiler, Moritz",
+    "Trautmann, Heike",
+    "Kerschke, Pascal"
+  ],
+  "doi": "10.1007/978-3-031-14714-2_1",
+  "landing_url": "https://doi.org/10.1007/978-3-031-14714-2_1",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/46304.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-031-14714-2_1.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nAutomated Algorithm Selection\nin Single-Objective Continuous\nOptimization: A Comparative Study\nof Deep Learning and Landscape Analysis\nMethods\nRaphael Patrick Prager1(B)\n, Moritz Vinzent Seiler1\n,\nHeike Trautmann1,2\n, and Pascal Kerschke3\n1 Data Science: Statistics and Optimization, University of Münster,\nMünster, Germany\n{raphael.prager,moritz.seiler,heike.trautmann}@uni-muenster.de\n2 Data Management and Biometrics, University of Twente,\nEnschede, The Netherlands\n3 Big Data Analytics in Transportation, TU Dresden, Dresden, Germany\npascal.kerschke@tu-dresden.de\nAbstract. In recent years, feature-based automated algorithm selection\nusing exploratory landscape analysis has demonstrated its great potential\nin single-objective continuous black-box optimization. However, feature\ncomputation is problem-speciﬁc and can be costly in terms of computa-\ntional resources. This paper investigates feature-free approaches that rely\non state-of-the-art deep learning techniques operating on either images\nor point clouds. We show that point-cloud-based strategies, in particu-\nlar, are highly competitive and also substantially reduce the size of the\nrequired solver portfolio. Moreover, we highlight the eﬀect and impor-\ntance of cost-sensitive learning in automated algorithm selection models.\nKeywords: Automated algorithm selection · Exploratory landscape\nanalysis · Deep learning · Continuous optimization\n1\nIntroduction\nThe algorithm selection problem (ASP), nowadays, is a well-studied topic [12,31].\nEssentially, it boils down to the identiﬁcation of a mechanism m : I −→A,\nwhich selects an optimal algorithm a out of a collection of algorithms A for any\ngiven optimization problem i ∈I. Typically, this mechanism m is in need of a\nnumerical representation of a problem instance i to make an informed decision.\nIn the domain of single-objective continuous optimization, this role has largely\nbeen ﬁlled by exploratory landscape analysis (ELA) [21].\nVarious research endeavours have improved and evaluated ELA for auto-\nmated algorithm selection (AAS) [3,14,29]. In this paper, we oﬀer an alternative\nc\n⃝The Author(s), under exclusive license to Springer Nature Switzerland AG 2022\nG. Rudolph et al. (Eds.): PPSN 2022, LNCS 13398, pp. 3–17, 2022.\nhttps://doi.org/10.1007/978-3-031-14714-2_1\n\n--- page 2 ---\n4\nR. P. Prager et al.\nand conceptually very diﬀerent means to characterize a problem instance i in\nthe domain of AAS. We call this collection of methods ‘feature-free’. While these\nmethods still require a sample of the search space, they do not require any com-\nputation of numerical features. Instead, the initial sample of a search space is\nused to construct a 2D image (ﬁtness map) or a cloud of points (ﬁtness cloud),\nwhich assists in the algorithm selection process. In a recent publication, we eval-\nuated a few of these methods for AAS limited to 2D single-objective continuous\nproblems with promising results [28]. In a subsequent publication, we success-\nfully tested these methods for predicting a landscape’s general characteristics,\ne.g., the degree of multi-modality, without any dimensionality restrictions [33].\nThis paper combines the gained insights from both works by investigating the\nmethods’ potential for AAS while simultaneously bypassing the limiting factor\nthat 2D ﬁtness maps are inherently restricted to 2D problems. To compare\nour results with existing research, we mimic the algorithm selection scenario of\nKerschke and Trautmann [14]. Thereby, we will demonstrate the potential of\nour feature-free and deep learning (DL) based approaches for AAS and promote\nfurther research within this domain.\nThis paper is structured as follows. First, we brieﬂy introduce ELA as well\nas the construction of the ﬁtness maps and ﬁtness clouds in Sect. 2. Thereafter,\nwe describe our underlying data sets and the experimental setup in Sect. 3. This\nis followed by a discussion of the results in Sect. 4, as well as a summary of our\nﬁndings and an outlook on further research potential in Sect. 5.\n2\nBackground\n2.1\nExploratory Landscape Analysis\nELA features [15,20] numerically characterize the landscape of continuous,\nsingle-objective optimization problems which is crucial for problem understand-\ning and as input to automated algorithm selection models [12,23,24]. ELA fea-\ntures are required to be descriptive, fast to compute, and reasonably cheap, i.e.,\nthe size of the initial sample on which they are most commonly based, has to be\nsmall [4,13]. Over the years, a large variety of feature sets emerged, of which we\nspeciﬁcally consider the following:\nClassical ELA comprises 22 features of six categories. While the meta\nmodel, level set and y-distribution features are commonly used, the remaining\nones require additional function evaluations [21]. Six Fitness Distance Corre-\nlation features provide metrics describing the distances in decision and objective\nspace, and the relation of these distances in-between those two spaces [11]. The\n16 Dispersion features divide the initial sample into diﬀerent subsets w.r.t.\nsample quantiles and contrast homogeneity of both groups [18]. Five Informa-\ntion Content features rely on smoothness, ruggedness and neutrality measures\nof random walks over the initial sample [22]. Nearest Better Clustering (5\nfeatures) derives several metrics and ratios on nearest (better) neighbour dis-\ntances of the initial sample [13]. Moreover, the Miscellaneous feature group\nsummarizes 10 features of diﬀerent concepts, e.g. principal component analysis\nbased features or the problem dimensionality [15].\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    }
+  ]
+}

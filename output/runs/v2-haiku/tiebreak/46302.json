@@ -1,0 +1,68 @@
+{
+  "ris_id": "46302",
+  "title": "BBE: Basin-Based Evaluation of Multimodal Multi-objective Optimization Problems",
+  "year": "2022",
+  "authors": [
+    "Heins, J",
+    "Rook, J",
+    "Schäpermeier, L",
+    "Kerschke, P",
+    "Bossek, Jakob",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-031-14714-2_14",
+  "landing_url": "https://doi.org/10.1007/978-3-031-14714-2_14",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-haiku/review_pdfs/46302.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-031-14714-2_14.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nBBE: Basin-Based Evaluation\nof Multimodal Multi-objective\nOptimization Problems\nJonathan Heins1\n, Jeroen Rook2(B)\n, Lennart Schäpermeier1\n,\nPascal Kerschke1\n, Jakob Bossek3\n, and Heike Trautmann2,4\n1 Big Data Analytics in Transportation, TU Dresden, Dresden, Germany\n{jonathan.heins,lennart.schaepermeier,\npascal.kerschke}@tu-dresden.de\n2 Data Management and Biometrics, University of Twente,\nEnschede, The Netherlands\nj.g.rook@utwente.nl\n3 AI Methodology, RWTH Aachen University, Aachen, Germany\nbossek@aim.rwth-aachen.de\n4 Data Science: Statistics and Optimization, University of Münster,\nMünster, Germany\ntrautmann@wi.uni-muenster.de\nAbstract. In multimodal multi-objective optimization (MMMOO), the\nfocus is not solely on convergence in objective space, but rather also on\nexplicitly ensuring diversity in decision space. We illustrate why com-\nmonly used diversity measures are not entirely appropriate for this task\nand propose a sophisticated basin-based evaluation (BBE) method. Also,\nBBE variants are developed, capturing the anytime behavior of algo-\nrithms. The set of BBE measures is tested by means of an algorithm\nconﬁguration study. We show that these new measures also transfer prop-\nerties of the well-established hypervolume (HV) indicator to the domain\nof MMMOO, thus also accounting for objective space convergence. More-\nover, we advance MMMOO research by providing insights into the multi-\nmodal performance of the considered algorithms. Speciﬁcally, algorithms\nexploiting local structures are shown to outperform classical evolution-\nary multi-objective optimizers regarding the BBE variants and respective\ntrade-oﬀwith HV.\nKeywords: Multi-objective optimization · Multimodality ·\nPerformance metric · Benchmarking · Continuous optimization ·\nAnytime behavior\nJ Heins and J. Rook—Equal contributions.\nSupplementary Information The online version contains supplementary material\navailable at https://doi.org/10.1007/978-3-031-14714-2 14.\nc\n⃝The Author(s), under exclusive license to Springer Nature Switzerland AG 2022\nG. Rudolph et al. (Eds.): PPSN 2022, LNCS 13398, pp. 192–206, 2022.\nhttps://doi.org/10.1007/978-3-031-14714-2_14\n\n--- page 2 ---\nBBE: Basin-Based Evaluation of Multimodal MO Optimization Problems\n193\n1\nIntroduction\nMulti-objective optimization (MOO), i.e., the simultaneous optimization of mul-\ntiple (often competing) objectives, is challenging for both research and indus-\ntrial applications [19]. Despite the practical relevance of MOO and decades of\nresearch in this area, multi-objective optimization problems (MOPs) have long\nbeen treated as black boxes – probably due to their numerous dimensions in the\ndecision and objective space. This view made it very diﬃcult to study a MOP’s\nproperties or the algorithmic behavior on it. As a result, MOPs were often visu-\nalized only by their Pareto fronts (i.e., a representation of the non-dominated\nsolutions of the MOP in the objective space), algorithms were designed to con-\nverge to this Pareto front as fast as possible, and visualization of this search\nbehavior was often based on point clouds evolving towards the Pareto front.\nIn related domains, such as single-objective continuous optimization, knowl-\nedge of a problem’s characteristics has proven to be critical for a better problem\nunderstanding and for designing appropriate algorithms. For example, in single-\nobjective optimization (SOO), it is widely accepted that multimodality can pose\ndiﬃcult obstacles [21]. Despite the insights gained in SOO, research in MOO has\nonly recently begun to focus on multimodality [9]. Nevertheless, several visualiza-\ntion methods capable of revealing multimodal structures of MOPs [13,24,25,30],\ndeﬁnitions that provide a theoretical description of a MOP’s structural character-\nistics such as locally eﬃcient sets [15,16], a couple of benchmark suites consisting\nmainly of multimodal MOPs [8,12,17,34], and optimization algorithms with a\nparticular focus on (ﬁnding or at least exploiting local structures of) multimodal\nMOPs [10,18,26,29] have been proposed in recent years.\nAll these advances ultimately help to gain a better understanding of MOPs\nand to develop more eﬃcient algorithms. For example, combining visualizations\nand theoretical deﬁnitions helps categorize MOPs into four categories of multi-\nmodality: (1) Unimodal MOPs consist of a single locally eﬃcient set (i.e., the\nmulti-objective counterpart of a local optimum in single-objective optimization)\nthat naturally maps to the (single) Pareto front of the MOP; (2) Multiglobal\nMOPs contain multiple eﬃcient sets that are all mapped to the same Pareto\nfront; (3) Multilocal MOPs that contain multiple locally eﬃcient sets that map\nto diﬀerent fronts in the objective space; (4) (Truly) Multimodal MOPs, where\nsome eﬃcient sets map to the same (Pareto) front and others map to diﬀerent\nfronts. A schematic representation of multiglobal and multilocal MOPs is shown\nin Fig. 1. Note that due to space limitations, we refrain from showing unimodal\nand multimodal MOPs as those are special variants of the shown ones.\nMultimodal solutions may, e.g., be interesting to consider if the decision\nspace values of the optimal points are not feasible, but the values of only slightly\nworse non-optimal solutions are. The problem with assessing algorithm perfor-\nmance concerning multimodality is that classical evaluation methods like hyper-\nvolume (HV) [36] cannot account for dominated solutions. Therefore, measures\nthat consider decision space diversity like the Solow-Polasky (SP) indicator [28]\nare used to express to how distributed the solutions are over the eﬃcient sets. A\nrecent study on the two aforementioned indicators showed that these indicators\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    }
+  ]
+}

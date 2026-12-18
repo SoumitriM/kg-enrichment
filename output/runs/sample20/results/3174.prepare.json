@@ -1,0 +1,826 @@
+{
+  "ris_id": "3174",
+  "pdf": "output/runs/sample20/review_pdfs/3174.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-319-10181-1_14",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14",
+          "evidence": "DOI = \"10.1007/978-3-319-10181-1_14\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-319-10181-1_14",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "doi = \"https://doi.org/10.1007/978-3-319-10181-1_14\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "221",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14",
+          "evidence": "page = \"221-237\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "221",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "biblio.first_page = \"221\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "221",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "237",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14",
+          "evidence": "page = \"221-237\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "237",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "biblio.last_page = \"237\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "237",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "language": {
+      "gap": {
+        "target": "paper",
+        "field": "language",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14",
+          "evidence": "language = \"en\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "language = \"en\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Refinement in Event-B supports the development of systems via proof based step-wise refinement of events. This refinement approach ensures safety properties are preserved, but additional reasoning is required in order to establish liveness and fairness properties.In this paper we present results which allow a closer integration of two formal methods, Event-B and linear temporal logic. In particular we show how a class of temporal logic properties can carry through a refinement chain of machines. Refinement steps can include introduction of new events, event renaming and event splitting. We also identify a general liveness property that holds for the events of the initial system of a refinement chain. The approach will aid developers in enabling them to verify linear temporal logic properties at early stages of a development, knowing they will be preserved at later stages. We illustrate the results via a simple case study.",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10181-1_14",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Refinement in Event-B supports the development of systems via proof based step-wise refinement of events. This refinement approach ensures safety properties are preserved, but additional reasoning is required in order to establish liveness and fairness properties.In this paper we present results which allow a closer integration of two formal methods, Event-B and linear temporal logic. In particular we show how a class of temporal logic properties can carry through a refinement chain of machines. Refinement steps can include introduction of new events, event renaming and event splitting. We also identify a general liveness property that holds for the events of the initial system of a refinement chain. The approach will aid developers in enabling them to verify linear temporal logic properties at early stages of a development, knowing they will be preserved at later stages. We illustrate the results via a simple case study.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14",
+          "evidence": "publisher = \"Springer International Publishing\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10181-1_14",
+          "evidence": "publisherName = \"Springer International Publishing\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-319-10181-1_14",
+          "source_url": "https://doi.org/10.1007/978-3-319-10181-1_14",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-319-10181-1_14",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-319-10181-1_14\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12139616980002346/13140678670002346"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Schneider, Steve",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8365-6993",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "openalex author ORCID 0000-0001-8365-6993"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-8365-6993",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-8365-6993/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Schneider, Steve",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Surrey, Surrey, England, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00ks66431",
+              "name": "University of Surrey"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Treharne, Helen",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1835-4803",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "openalex author ORCID 0000-0003-1835-4803"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1835-4803",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1835-4803/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Treharne, Helen",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Surrey, Surrey, England, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00ks66431",
+              "name": "University of Surrey"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Wehrheim, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "M. Williams, David",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "VU University Amsterdam, Amsterdam, Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/008xxew50",
+              "name": "Vrije Universiteit Amsterdam"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Model Check",
+            "Linear Temporal Logic",
+            "Proof Obligation",
+            "Anticipate Event",
+            "Liveness Property"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10181-1_14",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Wehrheim, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2385-7512",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "openalex author ORCID 0000-0002-2385-7512"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "M. Williams, David",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0009-9137-1416",
+          "source_url": "https://api.openalex.org/works/W1595100066",
+          "evidence": "openalex author ORCID 0009-0009-9137-1416"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Managing {LTL} properties in Event-B refinement",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Managing LTL Properties in Event-B Refinement",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Managing LTL Properties in Event-B Refinement",
+          "source_url": "https://api.openalex.org/works/W1595100066"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Managing LTL Properties in Event-B Refinement",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10181-1_14"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Managing {LTL} properties in Event-B refinement",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2014",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2014,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2014,
+          "source_url": "https://api.openalex.org/works/W1595100066"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2014",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10181-1_14"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2014",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Schneider",
+        "Treharne",
+        "Wehrheim",
+        "M. Williams"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Schneider",
+            "Treharne",
+            "Wehrheim",
+            "Williams"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Schneider",
+            "Treharne",
+            "Wehrheim",
+            "Williams"
+          ],
+          "source_url": "https://api.openalex.org/works/W1595100066"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Schneider",
+            "Treharne",
+            "Wehrheim",
+            "M. Williams"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_paper_veto",
+      "value": "CoRR",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "CoRR",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Integrated Formal Methods"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14"
+          ]
+        },
+        {
+          "value": "Integrated Formal Methods",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-319-10181-1_14"
+          ]
+        }
+      ]
+    },
+    "publication type": {
+      "status": "review_disagreement",
+      "value": "journal_article",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "book-chapter",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14"
+          ]
+        },
+        {
+          "value": "conference-paper",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W1595100066"
+          ]
+        }
+      ]
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Schneider, Steve",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Steve Schneider",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Steve A. Schneider",
+          "source_url": "https://api.openalex.org/works/W1595100066"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Schneider, Steve",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Treharne, Helen",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Helen Treharne",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Helen Treharne",
+          "source_url": "https://api.openalex.org/works/W1595100066"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Treharne, Helen",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Wehrheim, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Wehrheim",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Wehrheim",
+          "source_url": "https://api.openalex.org/works/W1595100066"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Wehrheim, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "M. Williams, David",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "David M. Williams",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10181-1_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "David M. Williams",
+          "source_url": "https://api.openalex.org/works/W1595100066"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "M. Williams, David",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

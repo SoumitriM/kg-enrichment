@@ -1,0 +1,48 @@
+{
+ "title": "Hybridizing Target- and SHAP-Encoded Features for Algorithm Selection in Mixed-Variable Black-Box Optimization",
+ "year": "2024",
+ "authors": [
+  {
+   "name": "Konstantin Dietrich",
+   "affiliations": [
+    "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany",
+    "ScaDS.AI, Dresden, Germany"
+   ]
+  },
+  {
+   "name": "Raphael Patrick Prager",
+   "affiliations": [
+    "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
+   ]
+  },
+  {
+   "name": "Carola Doerr",
+   "affiliations": [
+    "Sorbonne Université, CNRS, LIP6, Paris, France"
+   ]
+  },
+  {
+   "name": "Heike Trautmann",
+   "affiliations": [
+    "Machine Learning and Optimisation, Paderborn University, Paderborn, Germany",
+    "Data Management and Biometrics Group, University of Twente, Enschede, Netherlands"
+   ]
+  }
+ ],
+ "doi": "10.1007/978-3-031-70068-2_10",
+ "venue": "PPSN 2024",
+ "volume": "15149",
+ "issue": null,
+ "first_page": "154",
+ "last_page": "169",
+ "publisher": "Springer Nature Switzerland AG",
+ "publisher_place": null,
+ "issn": [],
+ "isbn": [],
+ "keywords": [
+  "Mixed-Variable Optimisation",
+  "SHAP",
+  "Automated Algorithm Selection"
+ ],
+ "abstract": "Exploratory landscape analysis (ELA) is a well-established tool to characterize optimization problems via numerical features. ELA is used for problem comprehension, algorithm design, and applications such as automated algorithm selection and configuration. Until recently, however, ELA was limited to search spaces with either continuous or discrete variables, neglecting problems with mixed variable types. This gap was addressed in a recent study that uses an approach based on target-encoding to compute exploratory landscape features for mixed-variable problems.\nIn this work, we investigate an alternative encoding scheme based on SHAP values. While these features do not lead to better results in the algorithm selection setting considered in previous work, the two different encoding mechanisms exhibit complementary performance. Combining both feature sets into a hybrid approach outperforms each encoding mechanism individually. Finally, we experiment with two different ways of meta-selecting between the two feature sets. Both approaches are capable of taking advantage of the performance complementarity of the models trained on target-encoded and SHAP-encoded feature sets, respectively."
+}

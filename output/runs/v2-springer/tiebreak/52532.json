@@ -1,0 +1,136 @@
+{
+  "ris_id": "52532",
+  "title": "Estimation of component reliability from superposed renewal processes by means of latent variables",
+  "year": "2022",
+  "authors": [
+    "Rodrigues, Agatha S.",
+    "Kerschke, Pascal",
+    "Pereira, Carlos Alberto De Bragança",
+    "Trautmann, Heike",
+    "Wagner, Carolin",
+    "Hellingrath, Bernd",
+    "Polpo, Adriano"
+  ],
+  "doi": "10.1007/s00180-021-01124-0",
+  "landing_url": "https://doi.org/10.1007/s00180-021-01124-0",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-springer/review_pdfs/52532.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/s00180-021-01124-0.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nComputational Statistics (2022) 37:355–379\nhttps://doi.org/10.1007/s00180-021-01124-0\nORIGINAL PAPER\nEstimation of component reliability from superposed\nrenewal processes by means of latent variables\nAgatha Rodrigues1\n· Pascal Kerschke2 · Carlos Alberto de B. Pereira3,4 ·\nHeike Trautmann5 · Carolin Wagner5 · Bernd Hellingrath5 · Adriano Polpo6\nReceived: 2 July 2019 / Accepted: 23 June 2021 / Published online: 6 July 2021\n© The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, part of Springer Nature, corrected\npublication 2021\nAbstract\nWe present a new way to estimate the lifetime distribution of a reparable system\nconsisted of similar (equal) components. We consider as a reparable system, a system\nwhere we can replace a failed component by a new one. Assuming that the lifetime\ndistribution of all components (originals and replaced ones) are the same, the position\nof a single component can be represented as a renewal process. There is a considerable\namount of works related to estimation methods for this kind of problem. However,\nthe data has information only about the time of replacement. It was not recorded\nwhich component was replaced. That is, the replacement data are available in an\naggregate form. Using both Bayesian and a maximum likelihood function approaches,\nwe propose an estimation procedure for the lifetime distribution of components in\na repairable system with aggregate data. Based on a latent variables method, our\nproposed method out-perform the commonly used estimators for this problem. The\nproposed procedure is generic and can be used with any lifetime probability model.\nAside from point estimates, interval estimates are presented for both approaches.\nThe performances of the proposed methods are illustrated through several simulated\ndata, and their efﬁciency and applicability are shown based on the so-called cylinder\nproblem. The computational implementation is available in the R package srplv.\nB Agatha Rodrigues\nagatha.rodrigues@ufes.br\n1\nDepartment of Statistics, Federal University of Espírito Santo, Vitória, ES, Brazil\n2\nBig Data Analytics in Transportation, Technical University Dresden, 01062 Dresden, Germany\n3\nInstitute of Mathematics and Statistics, University of São Paulo, São Paulo, SP, Brazil\n4\nInstitute of Mathematics, Federal University of Mato Grosso do Sul, Campo Grande, MS, Brazil\n5\nInformation Systems and Statistics, University of Münster, 48149 Münster, Germany\n6\nWestern Australia University, Perth, Australia\n123\n\n--- page 2 ---\n356\nA. Rodrigues et al.\nKeywords Aggregate data · Bayesian paradigm · Component lifetime · Maximum\nlikelihood estimator · Parametric estimation · Repairable system\n1 Introduction\nA system is deﬁned as a set of working components performing a given task. A\nrepairable system is a system characterized by the replacement of a failed component\nby a new working component of the same kind, in each speciﬁc position. Assuming\nthat the new component lifetime distribution is the same as the replaced one, a single\ncomponent position can be represented by a renewal process (Rinne 2008). Under\nthis assumption, some works presented methods to analyze the renewal process data\n(Crowder et al. 1994; Crow 1990; Meeker and Escobar 2014; Nelson 2003).\nThe objective is to estimate the lifetime distribution of components that form the\nsystem. It is important for many purposes, such as collecting information for future\nsystem design and maintenance planning for individual units (Zhang et al. 2017).\nHowever, there are situations in which the information about the exact position the\nfailureoccurredisnotavailable(Miyakawa1984;Liuetal.2017;Rodriguesetal.2018,\n2019; Wang et al. 2015). As a reviewer of this manuscript pointed out, the reason that\nthe position information was not in the database is that such databases were designed\nto provide ﬁnancial information, and not engineering information. Such problems with\nwarranty and maintenance databases are common.\nFor repairable system when the event time for each replacement is available, but\nwe do not know which component underwent the replacement, data are available in\nan aggregate form. This aggregate data form a superposed renewal process (SRP)\n(Zhang et al. 2017). The scenario considered in this work is the following: a ﬂeet of\nindependent systems (sample) is observed. Within each system, there is a set of m\nidentical components, and when a component fails, it is replaced by a functioning\none in its position, which we will call as a socket. Although the number of failures r\nwithin the interval [0, τ], τ is the end-of-observation time, can be observed for a given\nsystem, this information is unknown for the single sockets.\nThe challenge is how to estimate the components’ lifetime distribution in a SRP\nscenario. In Fig. 1, an example is presented with m = 2 sockets and the observed\nfailures. The true failures occurred at socket 1 and socket 2 are shown in the ﬁrst two\nlines. These underlying failure times are unobserved at the two positions. What it is\nreally observed is the superposed failure times, which is shown in the third line. Once\nit is only observed the failure times without the information about the socket in which\neach failure occurs, it is unobserved the failure time of each component.\nThere are some studies that deal with SRP data. Peixoto (2009) propose assigning\nthe event times to sockets randomly, and then using simulation to correct for bias in\norder to estimate the components’ failure time distribution. Krivtsov et al. (2017) con-\nsider superposed recurrent data scenario, but their focus is of classiﬁcation nature, that\nis, to classify a second claim as a repeat failure in a socket in which a component has\nalready been replaced once, or as the ﬁrst failure occurred in another socket. Dewanji\net al. (2012) deal with the situation when the number of components is unknown, and\nthey propose a nonparametric estimator was proposed to estimate this unknown num-\n123\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": "Springer Science and Business Media LLC",
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": "Springer Berlin Heidelberg",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s00180-021-01124-0"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Pereira, Carlos Alberto De Bragança",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-6315-7484",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Wagner, Carolin",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Comput. Stat.",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Computational Statistics"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+          ]
+        },
+        {
+          "value": "Computational Statistics",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3180184150"
+          ]
+        },
+        {
+          "value": "Computational Statistics",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s00180-021-01124-0"
+          ]
+        }
+      ]
+    }
+  ]
+}

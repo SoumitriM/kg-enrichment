@@ -1,0 +1,90 @@
+{
+  "ris_id": "64985",
+  "title": "Numerical analysis of the robustness of self-pierce riveting with pre-formed joining partners",
+  "year": "2026",
+  "authors": [
+    "Ludwig, Jean-Patrick",
+    "Tolke, Emil",
+    "Schlichter, Malte Christian",
+    "Bobbert, Mathias",
+    "Meschut, Gerson"
+  ],
+  "doi": "10.1016/j.jajp.2026.100391",
+  "landing_url": "https://doi.org/10.1016/j.jajp.2026.100391",
+  "allowed_publisher_hosts": [
+    "linkinghub.elsevier.com",
+    "sciencedirect.com"
+  ],
+  "local_pdf": "output/runs/sample_years/review_pdfs/64985.pdf",
+  "local_pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nNumerical analysis of the robustness of self-pierce riveting with pre-formed \njoining partners\nJ.-P. Ludwig *\n, E. Tolke , M.C. Schlichter , M. Bobbert , G. Meschut\nLaboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany\nA R T I C L E I N F O\nKeywords:\nSelf-pierce riveting\nFE modelling\nPlastic pre-deformation\nMeta modelling\nA B S T R A C T\nModern industrial development has necessitated a wide range of joining technologies. Self-pierce riveting has \nbecome a prevalent technique for sheet metal assembly, especially in automotive applications. Achieving proper \njoint geometry and adequate load-bearing capacity depends on appropriate tool selection and precise process \ncontrol. Material properties and condition also play a significant role in process performance. To accommodate \nthe inevitable variations in component characteristics during production, a robust and stable joining process is \nessential. The study focuses on investigating the influence of preformed joining partners on the joining process \nand the joint's load capacity. An EN AW-6014 in T4 condition, as well as an HCT590X, are used as materials for \nthis study. For this purpose, an exemplary process chain consisting of the steps of performing, joining, and shear \nload testing is studied. Each process step is implemented using an FE model to predict the outcome of subsequent \nsteps. For analysis of the influence of pre-strain, an optimisation software is used to plan and execute variations \nof the process. These variations are used to create a meta-model that can describe the relationships between pre- \nforming and characteristic parameters of subsequent process steps. The resulting model is validated by \ncomparing simulation and experimental data. Finally, in a novel approach, the robustness of the presented \nprocess chain is analyzed in terms of a tolerable performance level for the joining partners.\nIntroduction\nDriven by regulatory standards and rising consumer demands, the \nautomotive sector faces pressure to reduce greenhouse gas emissions \nthrough new vehicle designs. A highly effective approach to meeting \nthese environmental objectives involves implementing multi-material \nassemblies, which enable optimized material use and maximize poten­\ntial weight savings (Meschut et al., 2014). Consequently, the ongoing \npursuit of lightweight materials and novel manufacturing techniques \ncreates significant challenges for connection technologies. Self-pierce \nriveting represents an effective joining method for connecting dissimi­\nlar sheet materials. The self-pierce riveting (SPR) process can be \ndescribed as follows. The joining partners are joined using a \nsemi-tubular rivet, as shown in Fig. 1. Two metal sheets are generally \nused as joining partners. These sheets are placed between a punch and a \ndie. In the first step, a blank holder holds the sheets between the punch \nand die sides without plastic deformation of the joining partners. Af­\nterwards, the punch drives the self-piercing rivet through the \npunch-sided sheet. Pressing the rivet towards the die causes the \ndie-sided sheet to expand in the die. The increased resistance of the \nexpanded material, as well as certain die geometries, promotes the \nspreading of the rivet foot, creating an interlock of the SPR and thus a \nform lock in the joint. For this joining operation, no pre-punched hole is \nnecessary. In addition, the joint is media-tight at least from the die side, \nas the rivet does not pierce the die-sided sheet in correctly joined parts. \nAn extensive overview of the process and mechanical performance is \ngiven by Li et al. (Li et al., 2017).\nThe quality of SPR joints is assessed by measuring the extension of \nthe interlock (f), the minimum remaining die-side material thickness \n(tr), and the rivet head position (Ph) (Meschut et al., 2014; Neuser). \nThese characteristic geometric values can be determined through mea­\nsurements on the cross-section of a joint’s micrograph. For different \ncombinations of material composition and sheet geometry (MGC) of the \njoining partners, various SPR geometries and tools are required to pro­\nduce joints of adequate quality. Optimisation of joint properties is a \ncurrent area of research. Zhao et al. investigated the joint-formation \nmechanisms for SPR, dependent on sheet thickness and rivet length \nand concluded that these variables had significant influence on the \n* Corresponding author.\nE-mail address: jean.patrick.ludwig@lwf.upb.de (J.-P. Ludwig). \nContents lists available at ScienceDirect\nJournal of Advanced Joining Processes\njournal homepage: www.sciencedirect.com/journal/journal-of-advanced-joining-processes\nhttps://doi.org/10.1016/j.jajp.2026.100391\nJournal of Advanced Joining Processes 13 (2026) 100391 \nAvailable online 10 March 2026 \n2666-3309/© 2026 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ). \n\n--- page 2 ---\ninterlock formation (Zhao et al., 2022). In a 2022 study, the influence of \nrivet and die parameters on joint quality in SPR was investigated (Wang \net al., 2022). The research team used a smooth particle Galerkin (SPG) \nalgorithm to model the top sheet and thus solving the problem of ma­\nterial failure. Similar research was carried out by Karathanasopoulos \net al. without the use of SPG particle algorithm (Karathanasopoulos \net al., 2021). They successfully derived discrete values for die depth and \nrivet leg thickness for the investigated material combinations. Further \nresearch was done on the influence of tip geometry in SPR aluminium \njoints (Li et al., 2013). While no influence on fatigue strength could be \ndetermined, sharper rivet tips showed an increased lap shear strength. \nXie et al. found that the sheet thickness ratio significantly affected the \nfailure mode of lap-shear-tested SPR joints in cold-formed thin-walled \nsteel structures (Xie et al., 2018). In a more recent investigation by Wang \net al., the influence of heat treatment on the joint characteristics of \nsteel-aluminium parts is researched (Wang et al., 2023). It is shown that \nenergy absorption can be improved by heat treatment, whereas peak \nforce is only slightly affected. Du et al. have shown the influence of rivet \ndesign on load-bearing capacity under quasi-static and dynamic loads \nand found similar mechanical responses of SPR joints to process pa­\nrameters in both load cases (Du et al., 2021).\nThroughout the life cycle of SPR-joined parts, various steps in the \nprocess chain influence joint characteristics. An entire life cycle includes \nthe construction and manufacturing of the joining partners, the joining \nprocess, the service phase of the joint, and the recycling of the part. In \nthis context, the load-bearing capacity is analyzed as a metric for the \nmechanical robustness of the joint during the service phase. This study \nfocuses on the influence of the manufacturing process on joint quality \nand load-bearing capacity. Precisely, a pre-rolling process is performed \non sheet materials, inducing stresses and strains. Rolling is a continuous \nor stepwise pressure forming process between parallel rollers that rotate \nin opposite directions. The resulting compressive stresses cause the \nmaterial to flow plastically, compressing it in the thickness direction \nbetween the rollers and stretching it in the rolling direction (Primer on \nFlat Rollin, 2014). In cold-rolling without spreading, plane strain con­\nditions apply, i.e., one of the main deformation rates is zero during the \nforming process. The available forming force is applied directly to the \nforming zone or rolling gap. Cold rolling can lead to work hardening and \nanisotropy. To determine the load-bearing capacity, shear load tests are \nconducted on the joints.\nThe influence of plastic pre-deformation on mechanical joints has \nbeen investigated in various studies. Bielak et al. have analysed the in­\nfluence of pre-strain on characteristic geometric values in clinch joints \nunder applied strains up to 0.6. By utilizing validated numerical models \nfor straining and joining, a sensitivity analysis revealed the influence of \npreforming on the joinability of the investigated materials (Bielak et al., \n2021). In a subsequent study, the process chain was expanded to include \na shear lap tensile test (Bielak et al., 2021). Furthermore, the influence \nof anisotropy on clinch joints is shown to be minimal (Friedlein et al., \n2023). In a recent review of the state of mechanical joint modelling, the \nauthors conclude that these processes are well understood, while noting \nissues with depicting deformation-based damage. Current methods for \ndescribing joinability rely on trial-and-error (Meschut et al., 2022).\nFor SPR joints, it is shown for aluminium and steel, respectively, that \npre-deformation of the joining sheets has a greater influence on the \njoint's characteristic geometrical values than on its load-bearing ca­\npacity (Hahn and Kurzok, 1998; Hahn and Kurzok, 1998). In a study by \nHan et al., an increase in pre-strain up to 3 % led to a higher shear \nstrength in SPR-joined aluminium specimens (Han et al., 2006). The \nauthors attributed this to work-hardening effects during pre-straining. \nMa et al. derived a mathematical relationship between lap shear \nstrength, top sheet thickness, and interlock (Ma et al., 2018). A simu­\nlation model incorporating sheet metal materials with pre-deformations \nup to 190 % was applied by Xue et al. to accurately represent the failure \nbehavior of SPR joints under different loading scenarios (Xue et al., \n2023). The simulations demonstrated accurate prediction of failure \nbehavior for pre-deformed SPR joints under lap shear conditions. \nHowever, damage initiation and failure preceding the SPR joining of \npre-deformed specimens remained unconsidered. In a 2024 study, Wang \net al. investigated the joinability of SPR joints across various sheet stack \ncombinations, focusing on optimised rivet geometries to improve join­\nability (Wang et al., 2024). In a recent study, the influence of \nrolling-induced sheet metal deformation on SPR joints was investigated \n(Schlichter et al., 2025). With the rise of artificial intelligence (A.I.), \ninterest in resource-efficient predictive models is growing. Zhao et al. \ntrained artificial neural networks (ANN) for prediction of key joint \nquality indicators in the joints’ cross-section (Zhao et al., 2021).\nThis study focuses on the influence of pre-rolled joining partners on \nthe geometrical characteristics and load-bearing capacity of SPR joints, \nwith effective plastic strain (εₚ) up to 0.4, for multi-material and pure \ncombinations. The study gains its novelty by the combination of the \nfollowing key elements: (1) The systematic use of optimisation software \ncoupled with meta-modelling to map the relationships between pre- \nforming parameters, joint characteristics and load-bearing capacity. \n(2) The determination of critical thresholds for tolerable performance \nlevels to assess process robustness.\nMaterial characterization and experimental details\nThis study was subject to various boundary conditions to investigate \njoint properties across the entire process chain. The materials used and \nthe experimental details are explained below. The numerical model \nproperties and process boundary conditions are described in the meth­\nodology section.\nFig. 1. Joining process for SPR based on (Meschut et al., 2014; Neuser).\nJ.-P. Ludwig et al.                                                                                                                                                                                                                              \nJournal of Advanced Joining Processes 13 (2026) 100391 \n2 \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "gold",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issue",
+      "field": "issue",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Tolke, Emil",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Schlichter, Malte Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0008-5131-5535",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Bobbert, Mathias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-8089-5059",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

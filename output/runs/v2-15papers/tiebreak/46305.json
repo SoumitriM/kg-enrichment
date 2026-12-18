@@ -13,24 +13,22 @@
   "allowed_publisher_hosts": [
     "dl.acm.org"
   ],
-  "local_pdf": null,
-  "local_pdf_source": null,
-  "local_pdf_kind": null,
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46305.pdf",
+  "local_pdf_source": "https://content.openalex.org/works/W4285805411.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nOn the Potential of Automated Algorithm Configuration on\nMulti-Modal Multi-Objective Optimization Problems\nJeroen Rook\nData Management and Biometrics\nUniversity of Twente, The Netherlands\nHeike Trautmann\nStatistics and Optimization, Univ. of Münster, Germany\nUniversity of Twente, The Netherlands\nJakob Bossek\nStatistics and Optimization\nUniversity of Münster, Germany\nChristian Grimme\nStatistics and Optimization\nUniversity of Münster, Germany\nABSTRACT\nHardness of Multi-Objective (MO) continuous optimization prob-\nlems results from an interplay of various problem characteristics,\ne. g. the degree of multi-modality. We present a benchmark study\nof classical and diversity focused optimizers on multi-modal MO\nproblems based on automated algorithm configuration. We show\nthe large effect of the latter and investigate the trade-off between\nconvergence in objective space and diversity in decision space.\nCCS CONCEPTS\n· Computing methodologies →Continuous space search.\nKEYWORDS\nMulti-objective optimization, multi-modality, configuration\nACM Reference Format:\nJeroen Rook, Heike Trautmann, Jakob Bossek, and Christian Grimme. 2022.\nOn the Potential of Automated Algorithm Configuration on Multi-Modal\nMulti-Objective Optimization Problems. In Genetic and Evolutionary Com-\nputation Conference Companion (GECCO ’22 Companion), July 9ś13, 2022,\nBoston, MA, USA. ACM, New York, NY, USA, 4 pages. https://doi.org/10.\n1145/3520304.3528998\n1\nINTRODUCTION\nIn (evolutionary) MO optimization the predominant goal is to ap-\nproximate the global set of trade-off solutions as good as possible\nw.r.t. convergence and diversity in objective space. Considering\nunconstrained multi-objective problems (MOP) [5], there may be\nmultiple solutions in decision space with equal performance in\nobjective space. These multi-modal MOPs impose specific chal-\nlenges on algorithms due to their characteristics in terms of lo-\ncally efficient sets, ridges and basin structures. Important is the\ndistinction between multi-global and multi-local scenarios [8]: di-\nverse solution sets in decision space map to the same images to\nthe Pareto-front in objective space or, alternatively, the former\nmight correspond to different local fronts in objective space. Of\nPermission to make digital or hard copies of part or all of this work for personal or\nclassroom use is granted without fee provided that copies are not made or distributed\nfor profit or commercial advantage and that copies bear this notice and the full citation\non the first page. Copyrights for third-party components of this work must be honored.\nFor all other uses, contact the owner/author(s).\nGECCO ’22 Companion, July 9ś13, 2022, Boston, MA, USA\n© 2022 Copyright held by the owner/author(s).\nACM ISBN 978-1-4503-9268-6/22/07.\nhttps://doi.org/10.1145/3520304.3528998\ncourse, there might also be combinations of both. Classical evolu-\ntionary MO algorithms (EMOAs) such as NSGA-II, SMS-EMOA and\nMOEA/D have proven their performance with established param-\neter settings. Thus they can be used in an out-of-the-box manner\nfor classical MOPs. For algorithms that address multi-modal MOPs\nthere is not even an intuition of the achievable potential under a\ngood configuration of their parameters, apart from a configura-\ntion study of MOEA/D on non-multi-modal MOPs [16]. This paper\ntakes a further step in this direction and brings together multi-\nmodal multi-objective evolutionary optimization with automated\nalgorithm configuration (AAC) [12].\nHere, we specifically investigate multi-global performance with\nthe additional challenge that algorithms have to overcome the risk\nof getting stuck in local structures, possibly induced by a multi-local\nscenario. We show that MO algorithm ranking heavily depends on\nparametrization. Experiments further reveal a strong need for con-\nfiguring for both maximum convergence in objective space as well\nas maximum solution diversity in decision space simultaneously in\norder to efficiently tackle multi-global optimization scenarios.\n2\nMETHODOLOGY\nAlgorithms. Classical EMOAs concentrate on solution conver-\ngence and diversity in objective space. They all neglect diversity in\ndecision space and thus may miss alternative global solutions of\nsimilar quality. Multi-modal MOPs have been tackled by integrating\narchiving, multiple populations, and niching techniques for pre-\nserving diverse solution sets in decision space [8]. Another stream\nof research exploit properties of landscape characteristics to move\nalong local structures [9, 10, 14, 19, 23] and preserve locally efficient\nsolutions [15]. Here, we pick representative approaches from each\nclass: NSGA-II, SMS-EMOA, MOEA/D as classical EMOAs, plus\nOmni-Optimizer [7], MOLE [19] as an advanced implementation\nof MOGSA [10], and HIGA-MO [23].\nInstances. We use a subset of well-known benchmark function\ncollections: ZDT [25] consists of 6 bi-objective functions, each\nhaving a specific property that hampers the capability of EMOAs\nto address convergence and / or diversity. DTLZ [6] is an extension\nof ZDT towards decision and objective space dimension scalability.\nWithin the MMF suite [24], the majority of problems is either uni-\nmodal or multi-global, but not multi-local. The bi-objective Black-\nBox Optimization Benchmark (BBOB) [22] contains 55 bi-objective\ntest functions which originate from combinations of a subset of the\nSO BBOB benchmark [11] and show a strong level of multimodality.\n356\n\n--- page 2 ---\nGECCO ’22 Companion, July 9ś13, 2022, Boston, MA, USA\nRook et al.\nIndicators. Researchers proposed many different indicators which\noften require a reference set [26]. In our setting we configure the\nalgorithms to maximize either a) the dominated hypervolume (HV),\ni. e., a very prominent measure which calculates the space enclosed\nby the approximation set and an anti-optimal reference point or\nb) the Solow-Polasky measure which was designed to measure the\namount of diversity between species in biology [21]. Both mea-\nsures do not require reference sets. While the former is defined in\nobjective space, the latter measures diversity in the decision space.\nAutomated algorithm configurators. Consider an algorithm 𝐴\nwith a corresponding parameter configuration space Θ, which holds\na list of parameters, respective domains and possible constraints on\ndifferent parameter combinations. Given a set of problem instances\n𝐼, the goal of AAC [12] is to find a optimal configuration 𝜃∗∈Θ\nthat w. l. o. g. maximizes a quality metric 𝑄on a problem set 𝐼, or\nformally defined as 𝜃∗= argmax𝜃∈Θ 𝑄(𝐴𝜃, 𝐼). In this work, the\nquality 𝑄over 𝐼is computed as the mean performance over all\ninstances 𝐼and an instance refers to a specific benchmark problem.\nThe number of distinct configurations in Θ is often very large\nand requires high-performing algorithm configurators. We will use\nSMAC [13], which is supported in Sparkle1, and successfully demon-\nstrated its performance in fields such as SAT and TSP (see [12] for\ndetails, also on alternative approaches such as irace or ParamILS).\n3\nEXPERIMENTS\nA benchmark study is conducted for a variety of MO algorithms\non a large set of, mainly multi-modal, MOPs of well-known bench-\nmark sets. We investigate the extent of performance improvement\ninduced by AAC w. r. t. both convergence in objective as well as\ndiversity in decision space.\nExperimental set-up. For all algorithms publicly available imple-\nmentations [1, 3, 4, 18, 20, 23] were used. The R package smoof [2]\nwas used to generate the problem instances. We compiled a set of 33\nbi-objective problems from the 4 benchmark set (see Section 2) with\n2-dimensional decision space. All problems from the ZDT, DTLZ\nand MMF benchmarks were selected, except ZDT5 and MMF13,\nsince their decision space is not continuous or 2-dimensional. The\nremaining 3 instances are the highly multi-modal problems 𝑓46, 𝑓47,\nand 𝑓50 from bi-objective BBOB.\nAAC experiments were conducted using SMAC with the Sparkle\nframework 2 Each configuration scenario consisted of 10 sequential\nconfiguration runs with each a limit of 250 algorithm calls and a\nwall clock time limit of 6 hours. Other configurator settings were\nset to their default. Each algorithm had a function call budget of\n20 000. One exception to the latter is MOGSA because it has no\ntermination criterion for budget. However, MOGSA often kept the\nnumber of function calls below the budget. The best configuration\nś based on the mean performance over all instances in the training\nset ś of a scenario is picked for further validation on test instances.\nEach configuration scenario maximized a single performance\nindicator (HV or SP). For HV calculation, in case of unknown ref-\nerence points, we derived it from the maximum values of the non-\ndominated set out of the union of runs of all algorithms on the\n1Accessible through ada.liacs.nl/projects/sparkle\n2All code is available at: github.com/jeroenrook/MMMOO-AAC-experiments\nrespective instance. During configuration, the HV metrics were nor-\nmalized against the instances’ maximum obtainable HV to assess\nthe effect on the mean performance of each instance comparably.\nFor SP the absolute scores were used, but to keep them aligned\nbetween algorithms and configurations, population sizes 𝜇were\nset to 100. MOLE and MOGSA do not have populations and occa-\nsionally return much larger solution sets than they started with.\nIn such cases, we reduced the solution sets by randomly sampling\n2 000 points to keep the SP score computation possible.\nDue to the limited number of instances we used leave-one-out\ncross validation for configuration. This implies that for each algo-\nrithm we ran 33 different configuration scenarios.\nTo validate the indicators’ score, we ran each algorithm 25 times.\nEach of the 25 runs has a fixed random seed (e. g., each first run\nalways had the same seed). The median over all runs was used to\nexpress each indicators’ score. In the rare occasion that an algo-\nrithm could not find any non-dominated points that fell below the\nreference point, resulting in a HV of 0, we imputed them by the\nworst non-zero HV found in all other runs on that instance.\nConfigurability. To gauge how susceptible the algorithms are\nto improving their performance for one indicator specifically, we\nlooked at both the indicator’s performance after configuring for\nHV and after configuring for SP.\nWhen configuring for HV, we observe a relative increase in HV\ncomparing to default configuration for all algorithms and, unex-\npectedly, no relative decrease for SP, except for a small proportion\nof runs. In fact, for MOGSA, MOLE and HIGA-MO the SP even\nimproves along with the HV. The amplitude of the relative improve-\nment on HV differs widely between the algorithms. For example,\nNSGA-II, SMS-EMOA and Omni-Optimizer show little to none im-\nprovements. This can be attributed to their limited parameter spaces\nor, more likely, because their default parameters were already set to\nperform well for HV. In contrast, MOLE occasionally shows large\nimprovements indicating that it can benefit from configured param-\neters significantly. The median value however is ≈0 , but MOLE\nalso shows the strongest potential in increasing the SP-measure.\nIn case of configuring for SP, for all algorithms the SP increases,\nalthough sometimes at the cost of HV. The latter is most domi-\nnant for MOEA/D and Omni-Optimizer. This suggests that these\nalgorithms might be over-fitted for optimizing HV. In general, we\nobserve considerable variability across repeated runs for HIGA-MO,\nMOGSA, and MOLE, which exploit local structures.\nThe resulting parameter configurations strengthen the aforemen-\ntioned findings. There is a tendency that parameters configured for\nSP tend to differ substantially more from the default settings com-\npared to parameter settings optimized for HV. For MOLE, however,\nparameters for both configurations largely differ from the default\nparameters. This indicates that these default parameters are likely\nnot targeted to perform well on the selected indicators and should\nbe adjusted in order to exhibit good convergence properties.\nCompetitiveness. We complement the perspective of configura-\nbility by an investigation of the competitiveness of the considered\nalgorithms before and after configuration. In that context, we focus\non six scenarios: two rankings w. r. t. HV and SP of unconfigured\nalgorithms as well as the rankings w. r. t. both HV and SP, when the\nalgorithms are either configured to maximize HV or SP, respectively.\n357\n",
   "tasks": [
     {
-      "key": "author1:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 1,
-      "author_name": "Rook, J",
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
       "why": "read from the paper",
       "values_so_far": [
         {
-          "value": [
-            "University of Twente, The Netherlands"
-          ],
+          "value": "green",
           "families": [
-            "crossref",
             "openalex"
           ]
         }
@@ -47,44 +45,6 @@
         {
           "value": [
             "Univ. of Münster, Germany and University of Twente, The Netherlands"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author3:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 3,
-      "author_name": "Bossek, Jakob",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "University of Münster, Germany"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author4:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 4,
-      "author_name": "Grimme, C",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "University of Münster, Germany"
           ],
           "families": [
             "crossref",
@@ -119,6 +79,23 @@
       "author_name": null,
       "why": "review_missing",
       "values_so_far": []
+    },
+    {
+      "key": "ris:isbn",
+      "field": "isbn",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "9781450392686"
+          ],
+          "families": [
+            "ris"
+          ]
+        }
+      ]
     },
     {
       "key": "ris:publisher",

@@ -1,0 +1,1591 @@
+{
+  "ris_id": "45005",
+  "pdf": "output/runs/sample100/review_pdfs/45005.pdf",
+  "pdf_source": "https://content.openalex.org/works/W3164695199.pdf",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1520-6106",
+            "1520-5207"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "ISSN = ['1520-6106', '1520-5207'], issn-type = [{'value': '1520-6106', 'type': 'print'}, {'value': '1520-5207', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1520-5207",
+            "1520-6106"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "primary_location.source.issn = ['1520-5207', '1520-6106']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "22",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "issue = \"22\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "22",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "biblio.issue = \"22\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "In this work, we resolve a long-standing issue concerning the local structure of molten MgCl2 by employing a multimodal approach, including X-ray scattering and Raman spectroscopy, along with the theoretical modeling of the experimental spectra based on ab initio molecular dynamics (AIMD) simulations utilizing several density functional theory (DFT) methods. We demonstrate the reliability of AIMD simulations in achieving excellent agreement between the experimental and simulated spectra for MgCl2 and 50 mol % MgCl2 + 50 mol % KCl, and ZnCl2, thus allowing structural insights not directly available from experiment alone. A thorough computational analysis using five DFT methods provides a convergent view that octahedrally coordinated magnesium in pure MgCl2 upon melting preferentially coordinates with five chloride anions to form distorted square pyramidal polyhedra that are connected via corners and to a lesser degree via edges. This is contrasted with the results for ZnCl2, which does not change its tetrahedral coordination on melting. Although the five-coordinate MgCl53- complex was not considered in the early literature, together with an increasing tendency to form a tetrahedrally coordinated complex with decreasing the MgCl2 content in the mixture with alkali metal chloride systems, current work reconciles the results of most previous seemingly contradictory experimental studies.",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "In this work, we resolve a long-standing issue concerning the local structure of molten MgCl2 by employing a multimodal approach, including X-ray scattering and Raman spectroscopy, along with the theoretical modeling of the experimental spectra based on ab initio molecular dynamics (AIMD) simulations utilizing several density functional theory (DFT) methods. We demonstrate the reliability of AIMD simulations in achieving excellent agreement between the experimental and simulated spectra for MgCl2 and 50 mol % MgCl2 + 50 mol % KCl, and ZnCl2, thus allowing structural insights not directly available from experiment alone. A thorough computational analysis using five DFT methods provides a convergent view that octahedrally coordinated magnesium in pure MgCl2 upon melting preferentially coordinates with five chloride anions to form distorted square pyramidal polyhedra that are connected via corners and to a lesser degree via edges. This is contrasted with the results for ZnCl2, which does not change its tetrahedral coordination on melting. Although the five-coordinate MgCl53- complex was not considered in the early literature, together with an increasing tendency to form a tetrahedrally coordinated complex with decreasing the MgCl2 content in the mixture with alkali metal chloride systems, current work reconciles the results of most previous seemingly contradictory experimental studies.",
+          "source_url": "https://content.openalex.org/works/W3164695199.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "American Chemical Society (ACS)",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "publisher = \"American Chemical Society (ACS)\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1021/acs.jpcb.1c03786",
+          "source_url": "https://doi.org/10.1021/acs.jpcb.1c03786",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1021/acs.jpcb.1c03786",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1021/acs.jpcb.1c03786\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1021/acs.jpcb.1c03786",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://pubs.acs.org/doi/pdf/10.1021/acs.jpcb.1c03786"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Roy, S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-6991-8205",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0001-6991-8205"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6991-8205",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0001-6991-8205"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6991-8205",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6991-8205/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Roy, S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01qz5mb56",
+              "name": "Oak Ridge National Laboratory"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Brehm, Martin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-6861-459X",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0002-6861-459X"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6861-459X",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0002-6861-459X"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-6861-459X",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-6861-459X/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Brehm, Martin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Institut für Chemie, Martin-Luther-Universität Halle-Wittenberg, Von-Danckelmann-Platz 4, 06120 Halle (Saale), Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institut für Chemie, Martin-Luther-Universität Halle-Wittenberg, Von-Danckelmann-Platz 4, 06120 Halle (Saale), Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05gqaka33",
+              "name": "Martin Luther University Halle-Wittenberg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Sharma, S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-5459-7215",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0002-5459-7215"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5459-7215",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0002-5459-7215"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-5459-7215",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-5459-7215/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Sharma, S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Chemistry, University of Iowa, Iowa City, Iowa 52242, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Chemistry, University of Iowa, Iowa City, Iowa 52242, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/036jqmy94",
+              "name": "University of Iowa"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Wu, F.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8068-3117",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0002-8068-3117"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8068-3117",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8068-3117/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Wu, F.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Chemistry, University of Iowa, Iowa City, Iowa 52242, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Chemistry, University of Iowa, Iowa City, Iowa 52242, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/036jqmy94",
+              "name": "University of Iowa"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Maltsev, D.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Chemistry, University of Tennessee, Knoxville, Tennessee 37996, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Chemistry, University of Tennessee, Knoxville, Tennessee 37996, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/020f3ap87",
+              "name": "University of Tennessee at Knoxville"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Halstenberg, P.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-6030-4503",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0002-6030-4503"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6030-4503",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0002-6030-4503"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-6030-4503",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-6030-4503/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Halstenberg, P.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States",
+            "Department of Chemistry, University of Tennessee, Knoxville, Tennessee 37996, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States",
+            "Department of Chemistry, University of Tennessee, Knoxville, Tennessee 37996, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01qz5mb56",
+              "name": "Oak Ridge National Laboratory"
+            },
+            {
+              "ror": "https://ror.org/020f3ap87",
+              "name": "University of Tennessee at Knoxville"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Gallington, L.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-0383-7522",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0002-0383-7522"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0383-7522",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0002-0383-7522"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-0383-7522",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-0383-7522/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Gallington, L.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "X-ray Science Division, Advanced Photon Source, Argonne National Laboratory, Argonne, Illinois 60439, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "X-ray Science Division, Advanced Photon Source, Argonne National Laboratory, Argonne, Illinois 60439, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05gvnxz63",
+              "name": "Argonne National Laboratory"
+            },
+            {
+              "ror": "https://ror.org/04qxsr837",
+              "name": "Advanced Photon Source"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Mahurin, S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-3792-1631",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0003-3792-1631"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3792-1631",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0003-3792-1631"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3792-1631",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3792-1631/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Mahurin, S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01qz5mb56",
+              "name": "Oak Ridge National Laboratory"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Dai, S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-8046-3931",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0002-8046-3931"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8046-3931",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0002-8046-3931"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8046-3931",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8046-3931/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Dai, S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States",
+            "Department of Chemistry, University of Tennessee, Knoxville, Tennessee 37996, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States",
+            "Department of Chemistry, University of Tennessee, Knoxville, Tennessee 37996, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01qz5mb56",
+              "name": "Oak Ridge National Laboratory"
+            },
+            {
+              "ror": "https://ror.org/020f3ap87",
+              "name": "University of Tennessee at Knoxville"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author10:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 10,
+        "author_name": "Ivanov, A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-8193-6673",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0002-8193-6673"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8193-6673",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0002-8193-6673"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8193-6673",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8193-6673/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author10:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 10,
+        "author_name": "Ivanov, A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01qz5mb56",
+              "name": "Oak Ridge National Laboratory"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author11:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 11,
+        "author_name": "Margulis, C.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-1671-9784",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0003-1671-9784"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1671-9784",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0003-1671-9784"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1671-9784",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1671-9784/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author11:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 11,
+        "author_name": "Margulis, C.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Chemistry, University of Iowa, Iowa City, Iowa 52242, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Chemistry, University of Iowa, Iowa City, Iowa 52242, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/036jqmy94",
+              "name": "University of Iowa"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author12:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 12,
+        "author_name": "Bryantsev, V.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-6501-6594",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "crossref author ORCID 0000-0002-6501-6594"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6501-6594",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0002-6501-6594"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author12:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 12,
+        "author_name": "Bryantsev, V.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01qz5mb56",
+              "name": "Oak Ridge National Laboratory"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Maltsev, D.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5678-1465",
+          "source_url": "https://api.openalex.org/works/W3164695199",
+          "evidence": "openalex author ORCID 0000-0001-5678-1465"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Unraveling Local Structure of Molten Salts via X-Ray Scattering, Raman Spectroscopy, and ab initio Molecular Dynamics",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Unraveling Local Structure of Molten Salts via X-ray Scattering, Raman Spectroscopy, and\n                    <i>Ab Initio</i>\n                    Molecular Dynamics",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Unraveling Local Structure of Molten Salts via X-ray Scattering, Raman Spectroscopy, and Ab Initio Molecular Dynamics",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Unraveling Local Structure of Molten Salts via X-Ray Scattering, Raman Spectroscopy, and ab initio Molecular Dynamics",
+          "source_url": "https://content.openalex.org/works/W3164695199.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2021",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2021,
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2021,
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Roy",
+        "Brehm",
+        "Sharma",
+        "Wu",
+        "Maltsev",
+        "Halstenberg",
+        "Gallington",
+        "Mahurin",
+        "Dai",
+        "Ivanov",
+        "Margulis",
+        "Bryantsev"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Roy",
+            "Brehm",
+            "Sharma",
+            "Wu",
+            "Maltsev",
+            "Halstenberg",
+            "Gallington",
+            "Mahurin",
+            "Dai",
+            "Ivanov",
+            "Margulis",
+            "Bryantsev"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Roy",
+            "Brehm",
+            "Sharma",
+            "Wu",
+            "Maltsev",
+            "Halstenberg",
+            "Gallington",
+            "Mahurin",
+            "Dai",
+            "Ivanov",
+            "Margulis",
+            "Bryantsev"
+          ],
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Roy",
+            "Brehm",
+            "Sharma",
+            "Wu",
+            "Maltsev",
+            "Halstenberg",
+            "Gallington",
+            "Mahurin",
+            "Dai",
+            "Ivanov",
+            "Margulis",
+            "Bryantsev"
+          ],
+          "source_url": "https://content.openalex.org/works/W3164695199.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1021/acs.jpcb.1c03786",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1021/acs.jpcb.1c03786",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1021/acs.jpcb.1c03786",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "J. Phys. Chem. B",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "The Journal of Physical Chemistry B"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+          ]
+        },
+        {
+          "value": "The Journal of Physical Chemistry B",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3164695199"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "review_disagreement",
+      "value": "125 (22)",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "125",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+          ]
+        },
+        {
+          "value": "125",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3164695199"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "5971",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "5971",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "5971",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "5982",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "5982",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "5982",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Roy, S.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Santanu Roy",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Santanu Roy",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Brehm, Martin",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Martin Brehm",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Martin Brehm",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Brehm, Martin",
+          "source_url": "https://content.openalex.org/works/W3164695199.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Sharma, S.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Shobha Sharma",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Shobha Sharma",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Wu, F.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Fei Wu",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Fei Peng Wu",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "review_disagreement",
+      "value": "Maltsev, D.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Dmitry S. Maltsev",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Dmitry S. Maltsev",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": [],
+      "vor_note": "the paper prints an initial that doesn't fit this first name"
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Halstenberg, P.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Phillip Halstenberg",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Phillip Halstenberg",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "review_disagreement",
+      "value": "Gallington, L.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Leighanne C. Gallington",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Leighanne C. Gallington",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": [],
+      "vor_note": "the paper prints an initial that doesn't fit this first name"
+    },
+    "author8:name": {
+      "status": "review_disagreement",
+      "value": "Mahurin, S.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Shannon M. Mahurin",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Shannon M. Mahurin",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": [],
+      "vor_note": "the paper prints an initial that doesn't fit this first name"
+    },
+    "author9:name": {
+      "status": "verified_agreement",
+      "value": "Dai, S.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Sheng Dai",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Sheng Dai",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": []
+    },
+    "author10:name": {
+      "status": "review_disagreement",
+      "value": "Ivanov, A.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Alexander S. Ivanov",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Alexander S. Ivanov",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": [],
+      "vor_note": "the paper prints an initial that doesn't fit this first name"
+    },
+    "author11:name": {
+      "status": "review_disagreement",
+      "value": "Margulis, C.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Claudio J. Margulis",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Claudio Javier Margulis",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": [],
+      "vor_note": "the paper prints an initial that doesn't fit this first name"
+    },
+    "author12:name": {
+      "status": "review_disagreement",
+      "value": "Bryantsev, V.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Vyacheslav S. Bryantsev",
+          "source_url": "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Vyacheslav S. Bryantsev",
+          "source_url": "https://api.openalex.org/works/W3164695199"
+        }
+      ],
+      "alternatives": [],
+      "vor_note": "the paper prints an initial that doesn't fit this first name"
+    }
+  }
+}

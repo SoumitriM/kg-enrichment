@@ -1,0 +1,163 @@
+{
+  "ris_id": "46417",
+  "ris_url": "https://ris.uni-paderborn.de/record/46417",
+  "type": "journal_article",
+  "year": "2009",
+  "title": "Preference-based Pareto optimization in certain and noisy environments",
+  "venue": "Engineering Optimization",
+  "ris_doi": "10.1080/03052150802347926",
+  "authors": [
+    {
+      "position": 1,
+      "first_name": "Heike",
+      "last_name": "Trautmann",
+      "orcid": "0000-0002-9788-8282"
+    },
+    {
+      "position": 2,
+      "first_name": "Jörn",
+      "last_name": "Mehnen",
+      "orcid": null
+    }
+  ],
+  "ris_values": {
+    "publication": "Engineering Optimization",
+    "publisher": "Taylor & Francis",
+    "page": "23-38",
+    "volume": 41,
+    "issue": "1"
+  },
+  "match": {
+    "status": "found",
+    "doi": "10.1080/03052150802347926",
+    "openalex_id": "https://openalex.org/W2090728190",
+    "crossref_doi": "10.1080/03052150802347926",
+    "canonical_link": "https://doi.org/10.1080/03052150802347926",
+    "identity": {
+      "openalex": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      },
+      "crossref": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      }
+    },
+    "api_record_urls": {
+      "crossref": "https://api.crossref.org/works/10.1080/03052150802347926",
+      "openalex": "https://api.openalex.org/works/W2090728190",
+      "doi": "https://doi.org/10.1080/03052150802347926"
+    },
+    "container_title": [
+      "Engineering Optimization"
+    ]
+  },
+  "api_candidates": [
+    {
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "level": "optional",
+      "value": "https://doi.org/10.1080/03052150802347926",
+      "source": "doi",
+      "source_url": "https://doi.org/10.1080/03052150802347926",
+      "evidence": "canonical DOI link",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "open-access status",
+      "level": "optional",
+      "value": "closed",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2090728190",
+      "evidence": "open_access.oa_status = \"closed\", oa_url = None",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Trautmann, Heike",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "TU Dortmund University"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1080/03052150802347926",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Mehnen, Jörn",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0001-6625-436X",
+      "source": "orcid",
+      "source_url": "https://pub.orcid.org/v3.0/0000-0001-6625-436X/works",
+      "evidence": "ORCID works list contains this paper",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Mehnen, Jörn",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Decision Engineering Centre, Cranfield University"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1080/03052150802347926",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    }
+  ],
+  "web_gaps": [
+    {
+      "target": "paper",
+      "field": "issn",
+      "level": "required",
+      "reason": "conflict",
+      "api_values": {
+        "crossref": [
+          "0305-215X",
+          "1029-0273"
+        ],
+        "openalex": [
+          "0305-215X",
+          "1026-745X",
+          "1029-0273"
+        ]
+      }
+    },
+    {
+      "target": "paper",
+      "field": "keywords",
+      "level": "required",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "peer-reviewed flag",
+      "level": "optional",
+      "reason": "unreliable_for_field"
+    }
+  ],
+  "not_searched": []
+}

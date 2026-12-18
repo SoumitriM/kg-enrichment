@@ -1,0 +1,351 @@
+{
+  "ris_id": "13021",
+  "pdf": "output/runs/sample100/review_pdfs/13021.pdf",
+  "pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=5294",
+  "pdf_note": "scanned PDF, identity from the DOI link",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE Comput. Soc. Press",
+          "source_url": "https://api.crossref.org/works/10.1109/ftcs.1988.5294",
+          "evidence": "publisher = \"IEEE Comput. Soc. Press\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/ftcs.1988.5294",
+          "source_url": "https://doi.org/10.1109/ftcs.1988.5294",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/ftcs.1988.5294",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "semanticscholar",
+          "source": "semanticscholar",
+          "value": "A method based on linear feedback shift registers over finite fields is presented to generate for a natural number n a pattern sequence with minimal length detecting each m-multiple stuck-open faults for M<or=n. A hardware architecture is discussed generating this sequence, and for n=1 a built-in self-test (BIST) approach is presented that detects all combinations of multiple combinational and single stuck-open faults. The sequences are of minimum length, and can be produced either by software, by an external chip, or be a BIST-structure. Using the latter, the hardware overhead would be of the same magnitude as a conventional pseudorandom architecture.<<ETX>>",
+          "evidence": "abstract",
+          "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/ftcs.1988.5294"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Wunderlich, Hans-Joachim",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Wunderlich, Hans-Joachim",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Hellebrand, Sybille",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Generating Pattern Sequences for the Pseudo-Exhaustive Test of MOS-Circuits",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Generating pattern sequences for the pseudo-exhaustive test of MOS-circuits",
+          "source_url": "https://api.crossref.org/works/10.1109/ftcs.1988.5294"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_one_source",
+      "value": "1988",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Wunderlich",
+        "Hellebrand"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Wunderlich",
+            "Hellebrand"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/ftcs.1988.5294"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1109/ftcs.1988.5294",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/ftcs.1988.5294",
+          "source_url": "https://api.crossref.org/works/10.1109/ftcs.1988.5294"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "18th International Symposium on Fault-Tolerant Computing, FTCS-18",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "[1988] The Eighteenth International Symposium on Fault-Tolerant Computing. Digest of Papers"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/ftcs.1988.5294"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "36",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "36",
+          "source_url": "https://api.crossref.org/works/10.1109/ftcs.1988.5294"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "review_disagreement",
+      "value": "45",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "41",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/ftcs.1988.5294"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_one_source",
+      "value": [
+        "eng"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1109/ftcs.1988.5294"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Wunderlich, Hans-Joachim",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H.-J. Wunderlich",
+          "source_url": "https://api.crossref.org/works/10.1109/ftcs.1988.5294"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Hellebrand, Sybille",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "S. Hellebrand",
+          "source_url": "https://api.crossref.org/works/10.1109/ftcs.1988.5294"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_one_source",
+      "value": "0000-0002-3717-3939",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    }
+  }
+}

@@ -81,6 +81,22 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12",
       "evidence": "publisher = \"Springer International Publishing\"",
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "editors",
+      "level": "optional",
+      "value": [
+        "Cellier, Peggy",
+        "Driessens, Kurt"
+      ],
+      "source": "springer",
+      "source_url": null,
+      "evidence": "bookEditors = ['Cellier, Peggy', 'Driessens, Kurt']",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -136,7 +152,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W2964050266",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -151,7 +167,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W2964050266",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -181,7 +197,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W2964050266",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -196,7 +212,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W2964050266",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
@@ -207,12 +223,6 @@
       "field": "keywords",
       "level": "required",
       "reason": "unreliable_for_field"
-    },
-    {
-      "target": "paper",
-      "field": "editors",
-      "level": "optional",
-      "reason": "empty"
     },
     {
       "target": "paper",

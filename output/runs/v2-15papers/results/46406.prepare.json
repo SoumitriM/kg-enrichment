@@ -81,9 +81,19 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-13800-3_34",
           "evidence": "ISBN = ['9783642137990', '9783642138003'], isbn-type = [{'value': '9783642137990', 'type': 'print'}, {'value': '9783642138003', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-642-13799-0",
+            "978-3-642-13800-3"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-13800-3_34",
+          "evidence": "printIsbn = 978-3-642-13799-0, electronicIsbn = 978-3-642-13800-3"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "publisher place": {
       "gap": {
@@ -198,10 +208,25 @@
             "Statistics Faculty, TU Dortmund University, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1557737099",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-13800-3_34.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -219,10 +244,25 @@
             "Statistics Faculty, TU Dortmund University, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1557737099",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-13800-3_34.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:orcid": {
       "gap": {
@@ -267,9 +307,18 @@
           ],
           "source_url": "https://api.openalex.org/works/W1557737099",
           "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Log!n GmbH, Schwelm, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-13800-3_34.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author4:affiliation at time of publication": {
       "gap": {
@@ -287,10 +336,25 @@
             "Statistics Faculty, TU Dortmund University, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1557737099",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-13800-3_34.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -300,8 +364,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Evolutionary Computation",
+            "Kernel Density Estimate",
+            "Function Evaluation",
+            "Multi Criterion Optimization",
+            "Parallel Coordinate Plot"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-13800-3_34",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
     },
     "author4:orcid": {
       "gap": {
@@ -322,6 +400,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -336,6 +415,12 @@
           "source": "openalex",
           "value": "On the Distribution of EMOA Hypervolumes",
           "source_url": "https://api.openalex.org/works/W1557737099"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "On the Distribution of EMOA Hypervolumes",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-13800-3_34"
         },
         {
           "family": "vor",
@@ -353,6 +438,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -367,6 +453,12 @@
           "source": "openalex",
           "value": 2010,
           "source_url": "https://api.openalex.org/works/W1557737099"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2010",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-13800-3_34"
         },
         {
           "family": "vor",
@@ -435,6 +527,15 @@
       "families": [],
       "support": [],
       "alternatives": [
+        {
+          "value": "Learning and Intelligent Optimization",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-642-13800-3_34"
+          ]
+        },
         {
           "value": [
             "Lecture Notes in Computer Science",
@@ -533,6 +634,7 @@
       "value": "Springer",
       "families": [
         "crossref",
+        "springer",
         "vor"
       ],
       "support": [
@@ -541,6 +643,12 @@
           "source": "crossref",
           "value": "Springer Berlin Heidelberg",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-13800-3_34"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-13800-3_34"
         },
         {
           "family": "vor",
@@ -571,11 +679,21 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "verified_one_source",
+      "status": "review_disagreement",
       "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the 'best' one? and the second one: which algorithm should I use for my real world problem? Both are connected and neither is easy to answer. We present methods which can be used to analyse the raw data of a benchmark experiment and derive some insight regarding the answers to these questions. We employ the presented methods to analyse the BBOB'09 benchmark results and present some initial findings.",
       "families": [],
       "support": [],
-      "alternatives": []
+      "alternatives": [
+        {
+          "value": "In recent years, new approaches for multi-modal and multiobjective stochastic optimisation have been developed. It is a rather normal process that these experimental fields develop independently from other scientific areas. However, the connection between stochastic optimisation and statistics is obvious and highly appreciated. Recent works, such as sequential parameter optimisation (SPO, cf. Bartz-Beielstein [1]) or online convergence detection (OCD, cf. Trautmann et al [2]), have combined methods from evolutionary computation and statistics. One important aspect in statistics is the analysis of stochastic outcomes of experiments and optimization methods, respectively. To this end, the optimisation runs of different evolutionary multi-objective optimisation algorithms (EMOA, cf. Deb [3] or Coello Coello et al. [4]) are treated as experiments to analyse the stochastic behavior of the results and to approximate the distribution of the performance of the EMOA. To combine the outcome of an EMOA and receive a single performance indicator value, the hypervolume (HV) indicator is considered, which is the only known unary quality indicator in this field (cf. Zitzler et al. [5]). The paper at hand investigates and compares the HV indicator outcome of multiple runs of two EMOA on different mathematical test cases.",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-642-13800-3_34"
+          ]
+        }
+      ]
     },
     "publication type": {
       "status": "verified_agreement",

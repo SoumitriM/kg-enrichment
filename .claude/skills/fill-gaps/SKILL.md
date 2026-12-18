@@ -27,11 +27,17 @@ Resolve `--limit N` to the first N `ris_id`s of `output/ris/missing_metadata.jso
 uv run ris-fill apis --ids <comma-separated ids> [--required-only]
 ```
 
+For Springer papers (DOI 10.1007/…) `prepare` also reads Springer Nature's Meta API if `SPRINGER_META_KEY` is in
+`.env` (D52): keywords, abstract, book/journal title, ISBN, editors, year, publisher. Without the publisher's PDF it
+stands in for the paper; with it, it is one more source. Never print or log the key.
+
 ## 2. PDFs (Python, free)
 
 ```bash
 uv run --group reports ris-fill fetch-pdfs <ids…>
 ```
+
+The `apis` step also asks Scopus for author affiliations (same key, D65; Scopus confirms, never overrules). Elsevier PDFs (DOI 10.1016/…) come from Elsevier's article API with `ELSEVIER_API_KEY` from `.env` (D63), on the VPN only. Never print or log the key.
 
 If it prints "UPB network / VPN: NO", tell the user that only free copies will download and that turning on
 the UPB VPN gets the publishers' PDFs (no credentials; never ask for them). Continue either way. A PDF the user
@@ -85,7 +91,7 @@ the workflow's value.
 
 Launch **two** `equivalence-judge` agents at the same time (Agent tool, `subagent_type: "equivalence-judge"`), one
 with the prompt "You are judge a. Follow .claude/agents/equivalence-judge.md exactly." and one with "judge b".
-(If the agent type isn't registered yet, use `general-purpose` with `model: "sonnet"` and the same instruction file,
+(If the agent type isn't registered yet, use `general-purpose` with `model: "haiku"` and the same instruction file,
 Read/Write only.) Then:
 
 ```bash

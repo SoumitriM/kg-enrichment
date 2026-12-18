@@ -1,0 +1,206 @@
+{
+  "ris_id": "58338",
+  "pdf": "output/runs/v2-springer/review_pdfs/58338.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-031-70071-2.pdf",
+  "pdf_note": "scanned PDF, identity from the DOI link",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-031-70071-2",
+          "source_url": "https://doi.org/10.1007/978-3-031-70071-2",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-031-70071-2",
+          "source_url": "https://api.openalex.org/works/W4402289338",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-031-70071-2\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-031-70071-2",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4402289338",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "number of pages": {
+      "gap": {
+        "target": "paper",
+        "field": "number of pages",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Parallel Problem Solving from Nature - PPSN XVIII - 18th International Conference, PPSN 2024, Hagenberg, Austria, September 14-18, 2024, Proceedings, Part III",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Parallel Problem Solving from Nature – PPSN XVIII: 18th International Conference, PPSN 2024, Hagenberg, Austria, September 14–18, 2024, Proceedings, Part III",
+          "source_url": "https://api.openalex.org/works/W4402289338"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2024",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2024,
+          "source_url": "https://api.openalex.org/works/W4402289338"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-031-70071-2",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-031-70071-2",
+          "source_url": "https://api.openalex.org/works/W4402289338"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_one_source",
+      "value": [
+        "978-3-031-70070-5"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_one_source",
+      "value": "Springer",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4402289338"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "review_disagreement",
+      "value": "conference_editor",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "conference-paper",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4402289338"
+          ]
+        }
+      ]
+    }
+  }
+}

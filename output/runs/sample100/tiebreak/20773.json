@@ -1,0 +1,294 @@
+{
+  "ris_id": "20773",
+  "title": "Accurate photon echo timing by optical freezing of exciton dephasing and rephasing in quantum dots",
+  "year": "2020",
+  "authors": [
+    "Kosarev, Alexander N.",
+    "Rose, Hendrik",
+    "Poltavtsev, Sergey V.",
+    "Reichelt, Matthias",
+    "Schneider, Christian",
+    "Kamp, Martin",
+    "Höfling, Sven",
+    "Bayer, Manfred",
+    "Meier, Torsten",
+    "Akimov, Ilya A."
+  ],
+  "doi": "10.1038/s42005-020-00491-2",
+  "landing_url": "https://doi.org/10.1038/s42005-020-00491-2",
+  "allowed_publisher_hosts": [
+    "nature.com"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/20773.pdf",
+  "local_pdf_source": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nARTICLE\nAccurate photon echo timing by optical freezing of\nexciton dephasing and rephasing in quantum dots\nAlexander N. Kosarev1,2, Hendrik Rose\n3, Sergey V. Poltavtsev1,4, Matthias Reichelt3, Christian Schneider\n5,6,\nMartin Kamp5, Sven Höﬂing\n5, Manfred Bayer\n1,2, Torsten Meier\n3✉& Ilya A. Akimov\n1,2✉\nSemiconductor quantum dots are excellent candidates for ultrafast coherent manipulation of\nqubits by laser pulses on picosecond timescales or even faster. In inhomogeneous ensembles\na macroscopic optical polarization decays rapidly due to dephasing, which, however, is\nreversible in photon echoes carrying complete information about the coherent ensemble\ndynamics. Control of the echo emission time is mandatory for applications. Here, we propose\na concept to reach this goal. In a two-pulse photon echo sequence, we apply an additional\nresonant control pulse with multiple of 2π area. Depending on its arrival time, the control\nslows down dephasing or rephasing of the exciton ensemble during its action. We demon-\nstrate for self-assembled (In,Ga)As quantum dots that the photon echo emission time can be\nretarded or advanced by up to 5 ps relative to its nominal appearance time without control.\nThis versatile protocol may be used to obtain signiﬁcantly longer temporal shifts for suitably\ntailored control pulses.\nhttps://doi.org/10.1038/s42005-020-00491-2\nOPEN\n1 Experimentelle Physik 2, Technische Universität Dortmund, 44221 Dortmund, Germany. 2 Ioffe Institute, Russian Academy of Sciences, 194021 St.\nPetersburg, Russia. 3 Department Physik & CeOPP, Universität Paderborn, D-33098 Paderborn, Germany. 4 Spin Optics Laboratory, St. Petersburg State\nUniversity, 198504 St. Petersburg, Russia. 5 Technische Physik, Universität Würzburg, D-97074 Würzburg, Germany. 6 Institute of Physics, University of\nOldenburg, D-26129 Oldenburg, Germany. ✉email: torsten.meier@uni-paderborn.de; ilja.akimov@tu-dortmund.de\nCOMMUNICATIONS PHYSICS | (2020) 3:228 | https://doi.org/10.1038/s42005-020-00491-2 | www.nature.com/commsphys\n1\n1234567890():,;\n\n--- page 2 ---\nC\noherent nonlinear optics involving quantum emitters is an\nexcellent playground for investigating advanced quantum\nmechanical phenomena1. Ensembles of quantum emitters\nin solids typically possess signiﬁcant inhomogeneous broadening\nof the optical transition frequency. This might be considered as a\ndrawback, as it leads to rapid dephasing of a macroscopic\npolarization in the medium. However, the ensemble may also be\nused to establish a unique collective phenomena in the coherent\nevolution of the system such as superradiance or entanglement2,3.\nMoreover, ultrafast optical control of quantum emitters in solid-\nstate systems is possible on picosecond timescales, which is\nattractive for applications in quantum technologies4, where the\nuse of an ensemble is advantageous for establishing efﬁcient\ncoupling with light5,6.\nSemiconductor quantum dots (QDs) are outstanding quantum\nemitters7,8, showing a discrete energy level spectrum due to the\nthree-dimensional carrier conﬁnement. The transition to the\nelementary optical excitation of an exciton (electron-hole pair)\ncan often be well approximated by a two-level system (TLS), for\nwhich the strong Coulomb attraction in QDs leads to a high\nspectral selectivity for resonant excitation. QD excitons possess a\nlarge oscillator strength, well deﬁned optical selection rules, and\nlong coherence times, which are limited by the radiative decay\ntime of about 1 ns at low temperatures9. This allows one to\nperform their ultrafast initialization and coherent control with\nps- or even sub-ps-optical pulses10,11. Rabi oscillations12–16 and\nadiabatic rapid passage17,18 were successfully demonstrated on\nQD excitons. Ramsey fringes and their control by time-\ndependent electric ﬁelds were implemented on single QD level,\ndemonstrating the possibility of optical phase manipulation19,20.\nIn contrast, phase control in an ensemble of emitters has\nremained difﬁcult because of inhomogeneous broadening of the\noptical transitions due to ﬂuctuations of QD size, composition,\netc. In particular, it was shown that rapid dephasing has sig-\nniﬁcant impact even during excitation with ps-pulses, leading\nto a complex temporal evolution of the coherent optical\nresponse21,22.\nThe inhomogeneous broadening of optical transitions in a TLS\nensemble leads to decay of the macroscopic polarization. However,\noften the optical coherence on the microscopic level is preserved and\nthe dephasing is reversible. Deterministic delayed emission of light by\nthe QD ensemble can be achieved by the implementation of photon\necho (PE) protocols9,21. In the simplest case of a primary two-pulse\nPE, the second excitation pulse is used to invert the phase distribution\nof the TLS ensemble, which leads to a subsequent rephasing: the\nappearance of macroscopic polarization and the emission of the PE.\nTherefore, modiﬁcation of the TLS phase evolution during dephasing\nor rephasing must inﬂuence the temporal PE proﬁle23. In nuclear\nmagnetic resonance or electron spin resonance, a large variety of\nprotocols involving complex pulse sequences has been established to\nshape the dephasing and observe multiple spin echoes on a long\ntimescale24. The most prominent examples are dynamic decoupling\n(Carr–Purcell and Carr–Purcell–Meiboom–Gill sequences)25,26 and\nspin locking27. The latter requires elaborate control of the phase in\nthe pulse sequence, which is hard to achieve for optical pulses.\nNevertheless, inhibition of dephasing has been also demonstrated for\natoms through locking of the macroscopic polarization and the PE\nshape28–30. Deterministic control of PE timing has been recently\ndemonstrated in a rare-earth nanophotonic crystal using symme-\ntrically detuned ac Stark pulses, which result in compression of the\natomic frequency comb and subsequent delay of the emitted PE\npulse31. However, optical control of the PE timing using resonant\noptical ﬁelds has not been considered yet. Moreover, the short\nduration of the PE pulses in semiconductor QDs enables us to extend\nthe timing control into the picosecond range which is signiﬁcantly\nfaster as compared to previous studies.\nIn this work, we propose a simple approach to this problem and\nperform a proof of principle demonstration of resonant optical\ncontrol of the PE timing in self-assembled semiconductor QDs,\nleveraging concepts of multi-wave mixing in TLS32. First, we show\nthat exciton dephasing and rephasing in a QD ensemble can be\nefﬁciently slowed down by resonant excitation with a 2π optical\ncontrol pulse on picosecond timescales. Moreover, we show that the\nfreezing takes place even when the ensemble has lost its macro-\nscopic polarization at the time of control pulse action. Second, we\ndemonstrate that the application of the control pulse can be used to\nsigniﬁcantly alter the time of PE emission. Interestingly, this pro-\ncedure is very robust as there is no need to adjust precisely the\noptical phase and exact timing of the control pulse. Therefore, our\nresults pave the way to a versatile PE control in ensembles of TLS.\nResults\nPE timing via dephasing freezing. Here we describe the main\nprinciples underlying the control of PE emission time. Let us\nconsider a TLS ensemble with optically allowed transition\nbetween the ground state 1j ii with energy E1,i and the excited\nstate 2j ii with energy E2,i. In a semiconductor QD, these states\ncorrespond to the crystal ground state and the lowest energy\nexciton. The energy of this transition is ℏωi = E2,i −E1,i for the i-\nth QD, which varies due to QD ﬂuctuations. For simplicity, we\nassume a Gaussian distribution with central frequency ω0 and\ninhomogeneous broadening Δ0. We note that in spite of the\nstrong inhomogeneous broadening of the ensemble, i.e., Δ0 ≫1/\nT2, where T2 is the exciton coherence time in a single QD, the\nresonance frequency ω0 is well deﬁned, because Δ0 ≪ω0.\nIn the following, we concentrate on the primary two-pulse PE,\nresulting from resonant excitation of the ensemble with a\nsequence of two short optical pulses with areas π/2 and π,\nrespectively. The pulse area is deﬁned as\nΘ ¼\nZ þ1\n\u00021\nΩRðtÞdt;\nð1Þ\nwhere ΩRðtÞ ¼ d12EðtÞ=_ is the Rabi frequency with EðtÞ being the\ntime-dependent electric ﬁeld amplitude of an optical pulse and d12\nis the dipole matrix element of the optical transition. In addition, a\ncontrol pulse with area 2πn (n is an integer) is applied, to freeze the\ndephasing. The central photon energy ℏω is the same for all pulses\nand corresponds to resonant excitation, i.e., ω = ω0. First, let us\nconsider a simpliﬁed picture, where the excitation pulses are very\nshort (δ-pulses), whereas the control pulse has a rectangular shape\nwith duration tC. In this case, the ensemble dephasing during\nexcitation by the ﬁrst and second pulses can be neglected,\nsimplifying the descriptive analysis. In addition, we neglect\nprimarily any decoherence during PE formation and use the Bloch\nsphere presentation to describe the coherent dynamics of the TLS\nensemble in the rotating frame.\nThe quantum mechanical state of each QD is given by the\ncoherent superposition of 1j ii and 2j ii, and described by the Bloch\nvector U ¼ ðu; v; wÞ ¼ ðsin θ sin ϕ; sin θ cos ϕ; \u0002 cos θÞ as shown\nin Fig. 1a–c. The colatitude θ gives the population difference\nbetween the excited and ground state, and the longitude ϕ\ndetermines the phase of the quantum state (see Fig. 1a). Initially,\nall QDs are in the ground state (θ = 0). At time t = 0, the π/2-pulse\nexcitation leads to rotation of the Bloch vectors around the u-axis to\nthe equator (θ = π/2). Then dephasing of the TLS kicks in. Excitons\nwith frequency ω0 remain at the same point of the Bloch sphere\n(ϕ = 0), whereas for other excitons with detuning Δ = ωi −ω0,\nthe phase evolves linearly with time ϕ = tΔ as shown in Fig. 1d. The\nBloch vectors of the excited QDs get evenly distributed along the\nequator (see Fig. 1a). The second π-pulse, exciting the ensemble at\nt = τ12, inverts the phase distribution and leads subsequently to\nARTICLE\nCOMMUNICATIONS PHYSICS | https://doi.org/10.1038/s42005-020-00491-2\n2\nCOMMUNICATIONS PHYSICS | (2020) 3:228 | https://doi.org/10.1038/s42005-020-00491-2 | www.nature.com/commsphys\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Springer Science and Business Media LLC",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "gold",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Kosarev, Alexander N.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Experimentelle Physik 2, Technische Universität Dortmund, 44221, Dortmund, Germany",
+            "Ioffe Institute, Russian Academy of Sciences, 194021, St. Petersburg, Russia",
+            "Experimentelle Physik 2, Technische Universität Dortmund, Dortmund, Germany",
+            "Ioffe Institute, Russian Academy of Sciences, St. Petersburg, Russia"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Rose, Hendrik",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department Physik & CeOPP, Universität Paderborn, D-33098, Paderborn, Germany",
+            "Department Physik & CeOPP, Universität Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Poltavtsev, Sergey V.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Experimentelle Physik 2, Technische Universität Dortmund, 44221, Dortmund, Germany",
+            "Spin Optics Laboratory, St. Petersburg State University, 198504, St. Petersburg, Russia",
+            "Experimentelle Physik 2, Technische Universität Dortmund, Dortmund, Germany",
+            "Spin Optics Laboratory, St. Petersburg State University, St. Petersburg, Russia"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Reichelt, Matthias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department Physik & CeOPP, Universität Paderborn, D-33098, Paderborn, Germany",
+            "Department Physik & CeOPP, Universität Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Schneider, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institute of Physics, University of Oldenburg, D-26129, Oldenburg, Germany",
+            "Technische Physik, Universität Würzburg, D-97074, Würzburg, Germany",
+            "Institute of Physics, University of Oldenburg, Oldenburg, Germany",
+            "Technische Physik, Universität Würzburg, Würzburg, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Kamp, Martin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Technische Physik, Universität Würzburg, D-97074, Würzburg, Germany",
+            "Technische Physik, Universität Würzburg, Würzburg, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author7:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Höfling, Sven",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Technische Physik, Universität Würzburg, D-97074, Würzburg, Germany",
+            "Technische Physik, Universität Würzburg, Würzburg, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author8:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 8,
+      "author_name": "Bayer, Manfred",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Experimentelle Physik 2, Technische Universität Dortmund, 44221, Dortmund, Germany",
+            "Ioffe Institute, Russian Academy of Sciences, 194021, St. Petersburg, Russia",
+            "Experimentelle Physik 2, Technische Universität Dortmund, Dortmund, Germany",
+            "Ioffe Institute, Russian Academy of Sciences, St. Petersburg, Russia"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author9:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 9,
+      "author_name": "Meier, Torsten",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department Physik & CeOPP, Universität Paderborn, D-33098, Paderborn, Germany",
+            "Department Physik & CeOPP, Universität Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author10:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 10,
+      "author_name": "Akimov, Ilya A.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Experimentelle Physik 2, Technische Universität Dortmund, 44221, Dortmund, Germany",
+            "Ioffe Institute, Russian Academy of Sciences, 194021, St. Petersburg, Russia",
+            "Experimentelle Physik 2, Technische Universität Dortmund, Dortmund, Germany",
+            "Ioffe Institute, Russian Academy of Sciences, St. Petersburg, Russia"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Kosarev, Alexander N.",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Reichelt, Matthias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-8425-8118",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

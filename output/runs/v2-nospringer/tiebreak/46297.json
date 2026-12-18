@@ -1,0 +1,46 @@
+{
+  "ris_id": "46297",
+  "title": "Nullifying the Inherent Bias of Non-invariant Exploratory Landscape Analysis Features",
+  "year": "2023",
+  "authors": [
+    "Prager, Raphael Patrick",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-031-30229-9_27",
+  "landing_url": "https://doi.org/10.1007/978-3-031-30229-9_27",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/46297.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-031-30229-9_27.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nNullifying the Inherent Bias\nof Non-invariant Exploratory Landscape\nAnalysis Features\nRaphael Patrick Prager1(B)\nand Heike Trautmann1,2\n1 Data Science: Statistics and Optimization, University of Münster, Münster,\nGermany\n{raphael.prager,heike.trautmann}@uni-muenster.de\n2 Data Management and Biometrics, University of Twente, Enschede,\nThe Netherlands\nAbstract. Exploratory landscape analysis (ELA) in single-objective\nblack-box optimization relies on a comprehensive and large set of numer-\nical features characterizing problem instances. Those foster problem\nunderstanding and serve as basis for constructing automated algorithm\nselection models choosing the best suited algorithm for a problem at hand\nbased on the aforementioned features computed prior to optimization.\nThis work speciﬁcally points to the sensitivity of a substantial proportion\nof these features to absolute objective values, i.e., we observe a lack of\nshift and scale invariance. We show that this unfortunately induces bias\nwithin automated algorithm selection models, an overﬁtting to speciﬁc\nbenchmark problem sets used for training and thereby hinders generaliza-\ntion capabilities to unseen problems. We tackle these issues by presenting\nan appropriate objective normalization to be used prior to ELA feature\ncomputation and empirically illustrate the respective eﬀectiveness focus-\ning on the BBOB benchmark set.\nKeywords: Exploratory Landscape Analysis · Invariance · Automated\nAlgorithm Selection\n1\nIntroduction\nExploratory landscape analysis (ELA) [11] is a powerful tool for numerically\ncharacterizing landscape properties of single-objective black-box optimization\nproblems f : RD →R of unknown structure with exclusively real-valued param-\neters x ∈RD and a single, also real-valued objective value f(x) ∈R. Apart from\nfostering problem understanding, leading to improvements in analyzing prob-\nlem hardness and algorithm design, the respective numerical features [9,15] are\ncrucial input to automated algorithm selection (AAS) [6] models. AAS relies on\nmachine learning techniques to model the interaction of algorithm performances\nand problem features, with the purpose to recommend the best suited algorithm\nfor a problem instance at hand out of a pre-deﬁned algorithm portfolio.\nELA research has ﬂourished in recent years, ranging from introducing inno-\nvative feature sets (e.g. [7,10,12]), over AAS studies [8,13,16], the inﬂuence of\nc\n⃝The Author(s), under exclusive license to Springer Nature Switzerland AG 2023\nJ. Correia et al. (Eds.): EvoApplications 2023, LNCS 13989, pp. 411–425, 2023.\nhttps://doi.org/10.1007/978-3-031-30229-9_27\n\n--- page 2 ---\n412\nR. P. Prager and H. Trautmann\nthe underlying sampling strategy of objective values based on which ELA fea-\ntures are computed prior to optimization [1,17] up to feature importance studies\ninvestigating expressiveness [18]. The latter also brought attention to the lack\nof invariance of a subset of ELA features, i.e., sensitivity to absolute objective\nvalues and thereby a lack of robustness regarding shift and scaling. Interestingly\nand precariously, some of these features which are not invariant turned out to\nbe most expressive in terms of characterizing the underlying problem landscape.\nRenau et al. [19] build on this work, conﬁrm respective ﬁndings and investi-\ngate explainability of models classifying speciﬁc BBOB benchmark problems [4],\nthereby acknowledging that oftentimes a carefully selected very small subset of\nexpressive features is suﬃcient to yield a very high model accuracy.\nIn this work, we classify state-of-the art ELA features w.r.t. invariance to\nshifts and scale of the objective function which might arise due to diﬀerent scales\nof measurement in real-world applications or in artiﬁcial benchmark sets via\ncreating slightly varying instances of a problem class (as e.g. in BBOB). We point\nto some misconceptions of invariance of speciﬁc BBOB problems in previous\nworks [19,20] and suggest an appropriate normalization procedure to be applied\nto the objective values of the initial sample used for ELA feature computation\nto overcome a potential lack of invariance. Via an empirical study on BBOB,\nstrong eﬀectiveness is demonstrated in terms of enabling problem discrimination\nvia ELA features for the correct reasons, i.e., landscape properties in contrast to\nobjective value ranges. Also, we illustrate a substantially positive eﬀect on AAS\nstudies by increasing generalization capability while simultaneously keeping the\nmodel accuracy at a similar level.\nSection 2 provides relevant background on ELA, followed by a detailed dis-\ncussion of invariance properties of ELA features in Sect. 3 and insights into the\nBBOB benchmark set in Sect. 4. Our suggested transformation function is pro-\nvided in Sect. 5 and the respective positive eﬀects on BBOB problem prediction\nand AAS models are presented in Sects. 6 and 7. Overall conclusions together\nwith further research potential are discussed in Sect. 8.\n2\nExploratory Landscape Analysis\nFitness landscape analysis is a popular tool to get insight into an optimization\nproblem and its inherent properties. In general, this is done by diﬀerent means\nof visualization as well as the calculation of certain numeric values. These values\ncan act as information proxies about certain high-level properties such as the\ndegree of multi-modality. These values or features have been developed and\nare used in many diﬀerent optimization domains. Prevalent in the continuous\nsingle-objective area are the so called exploratory landscape analysis features.\nELA serves as an umbrella term to cover various proposed feature sets over the\nlast decade. The R package flacco [9] and the Python package pflacco [15]\nimplement them respectively.\nMandatory for any given ELA feature is a small sample of the search space\n{x(1), ..., x(n)} ∈Xn×D, where n describes the sample size and D the problem\ndimension. This sample is evaluated on an objective function f : X →R such that\neach individual observation x(1) has its corresponding objective value f(x(1)).\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    }
+  ]
+}

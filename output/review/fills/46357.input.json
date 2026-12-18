@@ -1,0 +1,36 @@
+{
+ "ris_id": "46357",
+ "title": "Multi-objective Optimization for Liner Shipping Fleet Repositioning",
+ "doi": "10.1007/978-3-319-54157-0_42",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46357.pdf",
+ "rows": [
+  {
+   "row_id": "46357|Volume|",
+   "field": "Volume",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "10173",
+   "sources": "paper (PDF)"
+  },
+  {
+   "row_id": "46357|ORCID|3",
+   "field": "ORCID",
+   "author_position": 3,
+   "author_name": "Grimme, C",
+   "kg_before": "",
+   "after": "0000-0002-8608-8773",
+   "sources": "openalex"
+  },
+  {
+   "row_id": "46357|Affiliation at publication|3",
+   "field": "Affiliation at publication",
+   "author_position": 3,
+   "author_name": "Grimme, C",
+   "kg_before": "",
+   "after": "Information Systems and Statistics Group, University of Münster, Münster, Germany",
+   "sources": "openalex, paper (PDF)"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nMulti-objective Optimization for Liner Shipping\nFleet Repositioning\nKevin Tierney1(B), Joshua Handali2, Christian Grimme2,\nand Heike Trautmann2\n1 Decision Support and Operations Research Lab,\nUniversity of Paderborn, Paderborn, Germany\ntierney@dsor.de\n2 Information Systems and Statistics Group,\nUniversity of Münster, Münster, Germany\nj hand02@uni-muenster.de,\n{christian.grimme,heike.trautmann}@wi.uni-muenster.de\nAbstract. The liner shipping ﬂeet repositioning problem (LSFRP) is\na central optimization problem within the container shipping industry.\nSeveral approaches exist for solving this problem using exact and heuris-\ntic techniques, however all of them use a single objective function for\ndetermining an optimal solution. We propose a multi-objective approach\nbased on a simulated annealing heuristic so that repositioning coordina-\ntors can better balance proﬁt making with cost-savings and environmen-\ntal sustainability. As the ﬁrst multi-objective approach in the area of liner\nshipping routing, we show that giving more options to decision makers\nneed not be costly. Indeed, our approach requires no extra runtime than\na weighted objective heuristic and provides a rich set of solutions along\nthe Pareto front.\n1\nIntroduction\nLiner shipping networks form the backbone of world trade, providing eﬃcient,\ncheap and secure transportation of containerized goods. The container shipping\nindustry carried over 171 million twenty foot equivalent units (TEU)1 in 2015\non over 5,000 ships [18]. As container volumes steadily increase each year, the\nchallenge of maintaining liner shipping networks becomes ever more diﬃcult for\nliner carriers to handle.\nLiner shipping networks consist of regularly scheduled, cyclical routes\nbetween ports, called services. Services are regularly added, removed and mod-\niﬁed in a network to adapt to seasonal cargo demands and macro economic\nchanges. To carry out such changes, ships must be moved, or repositioned,\nbetween services. Liner carriers must balance the conﬂicting objectives of min-\nimizing their sailing costs and maximizing their cargo intake (proﬁt). Carriers\n1 A single TEU represents one twenty foot container, with two TEU representing the\ncommonly found forty foot container.\nc\n⃝Springer International Publishing AG 2017\nH. Trautmann et al. (Eds.): EMO 2017, LNCS 10173, pp. 622–638, 2017.\nDOI: 10.1007/978-3-319-54157-0 42\n\n--- page 2 ---\nMulti-objective Optimization for Liner Shipping Fleet Repositioning\n623\nare particularly interested in reducing their carbon footprint through improved\nrouting and slow-steaming (see, e.g., [9]), which also results in reduced costs due\nto lower fuel consumption.\nExperienced planners create repositioning plans often with little to no deci-\nsion support [17]. Recently, however, several algorithms have been developed for\nsolving the liner shipping ﬂeet repositioning problem (LSFRP), both to optimal-\nity [12,13,15] and heuristically [12,14]. In addition, a decision support system\n(DSS) with an integrated repositioning visualization has been developed [10]\nto assist planners making repositioning decisions. However, all of the research\nin this area is based on a single objective function consisting of weighted costs\nand revenues. The solutions found with this function may not be desirable for\nliner carriers. Moreover, trade-oﬀs between objectives are ignored and cannot be\nadequately assessed by the decision maker.\nWe propose a multi-objective simulated annealing (MOSA) algorithm for the\nLSFRP that allows repositioning coordinators to ﬁnd LSFRP solutions under\nvarying sailing costs, cargo proﬁt and empty container transports. Our algo-\nrithm provides solutions across a wide expanse of the Pareto front, ensuring\nthat coordinators can easily choose the solution that best ﬁts the current busi-\nness environment. We provide experimental results and a brief case study on\nLSFRP instances based on data from Maersk Line, the world’s largest liner\ncarrier.\nThis paper is organized as follows. We ﬁrst brieﬂy describe ﬂeet repositioning\nin Sect. 2, followed by an overview of related work in Sect. 3. Next, we describe\nMOSA for the LSFRP in Sect. 4 along with detailed experimental results in\nSect. 5. Finally, we conclude and discuss future work in Sect. 6.\n2\nLiner Shipping Fleet Repositioning\nWe brieﬂy describe the LSFRP and provide a mathematical model, referring\nreaders to [17] for a more detailed description of the problem and the liner\nshipping domain.\nThe process of repositioning a set of container ships has several phases. Before\na repositioning begins, ships sail along their regularly scheduled route(s). In\ncontrast to other forms of shipping, such as tramp or industrial, liner shipping\nis completely schedule based, like a bus or train, with ships arriving at ports on\na periodic (usually weekly or bi-weekly) basis. At a time point determined by\nthe repositioning coordinator the vessel phases out from its service and begins\nrepositioning towards its new service, called the goal service. During this time,\nthe vessel may undertake any number of activities to complete its repositioning\nas described below. Once the vessel reaches its goal service, it phases in, which\nindicates the start of regular service.\nVessel repositioning is expensive due to the cost of fuel (on the order of hun-\ndreds of thousands of dollars) and the revenue lost due to cargo ﬂow disruptions.\nLiner carriers reposition hundreds of vessels each year, meaning that optimizing\nvessel movements can signiﬁcantly reduce the economic and environmental bur-\ndens of containerized shipping, and furthermore allow shippers to better utilize\n"
+}

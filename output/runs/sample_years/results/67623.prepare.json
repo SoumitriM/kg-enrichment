@@ -1,0 +1,959 @@
+{
+  "ris_id": "67623",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1063/5.0240012",
+          "source_url": "https://doi.org/10.1063/5.0240012",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1063/5.0240012",
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1063/5.0240012\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1063/5.0240012",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Jana, Subrata",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-3736-1948",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "crossref author ORCID 0000-0002-3736-1948"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3736-1948",
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "openalex author ORCID 0000-0002-3736-1948"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-3736-1948",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-3736-1948/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Jana, Subrata",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Institute of Physics, Faculty of Physics, Astronomy and Informatics, Nicolaus Copernicus University in Toruń 1 , ul. Grudziądzka 5, 87-100 Toruń"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Physics, Faculty of Physics, Astronomy and Informatics, Nicolaus Copernicus University in Toruń 1 , ul. Grudziądzka 5, 87-100 Toruń, Poland"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/0102mm775",
+              "name": "Nicolaus Copernicus University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Ghosh, Arghya",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Physics, Indian Institute of Technology 2 , Hyderabad"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Physics, Indian Institute of Technology 2 , Hyderabad"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01j4v3x97",
+              "name": "Indian Institute of Technology Hyderabad"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Bhattacharjee, Abhishek",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0001-8903-2871",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "crossref author ORCID 0009-0001-8903-2871"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0001-8903-2871",
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "openalex author ORCID 0009-0001-8903-2871"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0001-8903-2871",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0001-8903-2871/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Bhattacharjee, Abhishek",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar, India"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02r2k1c68",
+              "name": "National Institute of Science Education and Research"
+            },
+            {
+              "ror": "https://ror.org/02bv3zr67",
+              "name": "Homi Bhabha National Institute"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Rani, Dimple",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0004-7953-5549",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "crossref author ORCID 0009-0004-7953-5549"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0004-7953-5549",
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "openalex author ORCID 0009-0004-7953-5549"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0004-7953-5549",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0004-7953-5549/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Rani, Dimple",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar, India"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02r2k1c68",
+              "name": "National Institute of Science Education and Research"
+            },
+            {
+              "ror": "https://ror.org/02bv3zr67",
+              "name": "Homi Bhabha National Institute"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Hossain, Manoar",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-0737-7981",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "crossref author ORCID 0000-0002-0737-7981"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0737-7981",
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "openalex author ORCID 0000-0002-0737-7981"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-0737-7981",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-0737-7981/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Hossain, Manoar",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Institut für Physik and IRIS Adlershof, Humboldt-Universität zu Berlin 4 , Zum Groen Windkanal 2, 12489 Berlin"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institut für Physik and IRIS Adlershof, Humboldt-Universität zu Berlin 4 , Zum Groen Windkanal 2, 12489 Berlin, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01hcx6992",
+              "name": "Humboldt-Universität zu Berlin"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Samal, Prasanjit",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-0234-8831",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "crossref author ORCID 0000-0002-0234-8831"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0234-8831",
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "openalex author ORCID 0000-0002-0234-8831"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-0234-8831",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-0234-8831/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Samal, Prasanjit",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar, India"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407340004",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02r2k1c68",
+              "name": "National Institute of Science Education and Research"
+            },
+            {
+              "ror": "https://ror.org/02bv3zr67",
+              "name": "Homi Bhabha National Institute"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Ghosh, Arghya",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot <i>G</i>0<i>W</i>0 calculation of chalcopyrite semiconductors",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot <i>G</i>0<i>W</i>0 calculation of chalcopyrite semiconductors",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot G0W0 calculation of chalcopyrite semiconductors",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2025",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2025,
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2025,
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Jana",
+        "Ghosh",
+        "Bhattacharjee",
+        "Rani",
+        "Hossain",
+        "Samal"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Jana",
+            "Ghosh",
+            "Bhattacharjee",
+            "Rani",
+            "Hossain",
+            "Samal"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Jana",
+            "Ghosh",
+            "Bhattacharjee",
+            "Rani",
+            "Hossain",
+            "Samal"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1063/5.0240012",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1063/5.0240012",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1063/5.0240012",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "The Journal of Chemical Physics",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "The Journal of Chemical Physics"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The Journal of Chemical Physics",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0021-9606",
+        "1089-7690"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0021-9606",
+            "1089-7690"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0021-9606",
+            "1089-7690",
+            "1520-9032"
+          ],
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 162,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "162",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "162",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "6",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "6",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "6",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "064104",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "064104",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "064104",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "064104",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "064104",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "AIP Publishing",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "AIP Publishing",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "<jats:p>The accuracy of quasiparticle corrections in a single-shot G0W0 calculation relies heavily on the preceding eigensystem of density functional theory (DFT). An incorrect energy spectrum obtained from the DFT calculation can result in an inaccurate quasiparticle G0W0 bandgap. This study explicitly investigates the bandgaps of chalcopyrite semiconductors within G0W0, considering various DFT approximations, including semilocal, hybrid, and nonempirical screened dielectric-dependent hybrid (DDH) as the starting point for G0W0 calculation. The superiority of G0W0 on top of screened DDH is evident in achieving highly accurate bandgaps for chalcopyrite semiconductors. In addition, when the Bethe–Salpeter equation is solved, the optical absorption spectra derived from these calculations are remarkably precise. This study demonstrates that nonempirical G0W0@DDH serves as a cost-effective and precise tool for various applications related to chalcopyrite semiconductors, particularly in cases where a self-consistent GW (scGW) calculation is challenging.</jats:p>",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "The accuracy of quasiparticle corrections in a single-shot G0W0 calculation relies heavily on the preceding eigensystem of density functional theory (DFT). An incorrect energy spectrum obtained from the DFT calculation can result in an inaccurate quasiparticle G0W0 bandgap. This study explicitly investigates the bandgaps of chalcopyrite semiconductors within G0W0, considering various DFT approximations, including semilocal, hybrid, and nonempirical screened dielectric-dependent hybrid (DDH) as the starting point for G0W0 calculation. The superiority of G0W0 on top of screened DDH is evident in achieving highly accurate bandgaps for chalcopyrite semiconductors. In addition, when the Bethe–Salpeter equation is solved, the optical absorption spectra derived from these calculations are remarkably precise. This study demonstrates that nonempirical G0W0@DDH serves as a cost-effective and precise tool for various applications related to chalcopyrite semiconductors, particularly in cases where a self-consistent GW (scGW) calculation is challenging.",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The accuracy of quasiparticle corrections in a single-shot G0W0 calculation relies heavily on the preceding eigensystem of density functional theory (DFT). An incorrect energy spectrum obtained from the DFT calculation can result in an inaccurate quasiparticle G0W0 bandgap. This study explicitly investigates the bandgaps of chalcopyrite semiconductors within G0W0, considering various DFT approximations, including semilocal, hybrid, and nonempirical screened dielectric-dependent hybrid (DDH) as the starting point for G0W0 calculation. The superiority of G0W0 on top of screened DDH is evident in achieving highly accurate bandgaps for chalcopyrite semiconductors. In addition, when the Bethe-Salpeter equation is solved, the optical absorption spectra derived from these calculations are remarkably precise. This study demonstrates that nonempirical G0W0@DDH serves as a cost-effective and precise tool for various applications related to chalcopyrite semiconductors, particularly in cases where a self-consistent GW (scGW) calculation is challenging.",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Jana, Subrata",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Subrata Jana",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Subrata Jana",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Ghosh, Arghya",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Arghya Ghosh",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Arghya Ghosh",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Bhattacharjee, Abhishek",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Abhishek Bhattacharjee",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Abhishek Bhattacharjee",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Rani, Dimple",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Dimple Rani",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Dimple Rani",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Hossain, Manoar",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Manoar Hossain",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Manoar Hossain",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Samal, Prasanjit",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Prasanjit Samal",
+          "source_url": "https://api.crossref.org/works/10.1063/5.0240012"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Prasanjit Samal",
+          "source_url": "https://api.openalex.org/works/W4407340004"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

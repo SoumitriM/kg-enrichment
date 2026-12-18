@@ -1,0 +1,188 @@
+{
+  "ris_id": "54419",
+  "title": "Natural near field coupled leaky-mode resonant anti-reflection structures: the setae of Cataglyphis bombycina",
+  "year": "2024",
+  "authors": [
+    "Schwind, Bertram",
+    "Wu, Xia",
+    "Tiemann, Michael",
+    "Fabritius, Helge-Otto"
+  ],
+  "doi": "10.3389/fphy.2024.1393279",
+  "landing_url": "https://doi.org/10.3389/fphy.2024.1393279",
+  "allowed_publisher_hosts": [
+    "frontiersin.org"
+  ],
+  "local_pdf": "output/runs/sample_years/review_pdfs/54419.pdf",
+  "local_pdf_source": "https://www.frontiersin.org/articles/10.3389/fphy.2024.1393279/pdf?isPublishedV2=False",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nNatural near ﬁeld coupled\nleaky-mode resonant\nanti-reﬂection structures: the\nsetae of Cataglyphis bombycina\nBertram Schwind1,2*, Xia Wu1,3, Michael Tiemann1 and\nHelge-Otto Fabritius2,4\n1Department of Chemistry, Paderborn University, Paderborn, Germany, 2Bionics and Materials\nDevelopment, Department Lippstadt 1, Hamm-Lippstadt University of Applied Sciences, Hamm,\nGermany, 3Bruker Optik GmbH, Ettlingen, Germany, 4Department Microstructure Physics and Alloy\nDesign, Max-Planck-Institut für Eisenforschung GmbH, Düsseldorf, Germany\nLeaky mode resonances of the setae of Cataglyphis bombycina are found to\nenhance the thermal emission of the animals by near ﬁeld coupling to the\nchitinous exoskeleton. This is remarkable, as the setae are also an adaption to\nenhance the reﬂectivity in the visible wavelength range. Both effects are\ndependent\non\nmorphology,\ndimensions\nand\nspatial\narrangement.\nThese\nparameters\nwere\nexperimentally\ncharacterized\nand\nsimulated\nby\nﬁnite\ndifference time domain simulations to elucidate the optical impact of the\nsetae\nin\nthe\nmid\ninfrared\nrange\nand\nthe\ncontribution\nof\nleaky\nmode\nresonances. This mode of action and the setae’s optical properties in the\nvisible range explain evolutionary strains that led to the actual morphology\nand size of the setae.\nKEYWORDS\nCataglyphis bombycina, leaky mode resonance, near ﬁeld coupling, thermal emission\nenhancement, low refractive index materials, anti-reﬂection structures, FDTD\n1 Introduction\nCataglyphis bombycina is a highly heat-tolerant ant species living in desert areas with\nextreme insolation. Since they forage during the hottest hours of the day, they have to\nsustain temperatures that are close to their critical thermal limit [1]. For survival, this\nspecies has evolved several traits, including long legs, heat shock proteins, visual orientation,\nand a dense coverage with hair-like setae [1–3]. These setae have been shown to have\namazing optical properties, helping the ant to deal with a wide spectrum of electromagnetic\nwaves from sunlight. Nano-ribs on their upper surface in combination with a central canal\nefﬁciently scatter ultraviolet (UV) light [4]. The setae have cross sections in the shape of an\nisosceles right triangle with a hypothenuse of (3.4 ± 0.4) μm [4]. Because of this cross-\nsectional shape, they reﬂect visible light by total internal reﬂection [5, 6] and scatter light in\nthe visible range by higher order Mie-resonances [4, 6]. In the mid infrared (MIR) the setae\nare suggested to form an antireﬂection layer, which enhances the radiative cooling of their\nbody [6]. However, the size of the setae in that wavelength range is large enough to cause\nscattering due to low-order Mie-resonances [4]. Since the setae have an elongated shape,\nthese resonances resemble resonances in optical wires. In optical wires these resonances are\neigenmodes, that can be perfectly linked with Mie-resonances in dielectric structures [7].\nThese eigenmodes are also named leaky mode resonances (LMRs), since their electric ﬁeld\nOPEN ACCESS\nEDITED BY\nSébastien Robert Mouchet,\nUniversity of Exeter, United Kingdom\nREVIEWED BY\nBranko Kolaric,\nUniversity of Mons, Belgium\nDiana Skigin,\nUniversity of Buenos Aires, Argentina\n*CORRESPONDENCE\nBertram Schwind,\nbertram.schwind@hshl.de\nRECEIVED 28 February 2024\nACCEPTED 23 April 2024\nPUBLISHED 22 May 2024\nCITATION\nSchwind B, Wu X, Tiemann M and Fabritius H-O\n(2024), Natural near ﬁeld coupled leaky-mode\nresonant anti-reﬂection structures: the setae of\nCataglyphis bombycina.\nFront. Phys. 12:1393279.\ndoi: 10.3389/fphy.2024.1393279\nCOPYRIGHT\n© 2024 Schwind, Wu, Tiemann and Fabritius.\nThis is an open-access article distributed under\nthe terms of the Creative Commons Attribution\nLicense (CC BY). The use, distribution or\nreproduction in other forums is permitted,\nprovided the original author(s) and the\ncopyright owner(s) are credited and that the\noriginal publication in this journal is cited, in\naccordance with accepted academic practice.\nNo use, distribution or reproduction is\npermitted which does not comply with these\nterms.\nFrontiers in Physics\nfrontiersin.org\n01\nTYPE Original Research\nPUBLISHED 22 May 2024\nDOI 10.3389/fphy.2024.1393279\n\n--- page 2 ---\ndecays in the surrounding of the structure. Leaky modes determine\noptical properties of dielectric structures including absorption,\nscattering and emission. These properties can be engineered by\nchanging, e.g., morphological details as well as substrate and\nsuperstrate [7]. In the natural system represented by the ant’s\nintegument, the distances between the setae and the cuticle are\nsmall compared to the wavelength of the thermal radiation. In this\ncase, near ﬁeld effects may play a role for radiative cooling [8, 9].\nReid et al. showed that the radiative heat transfer between patterned\nand between un-patterned slabs increases by orders of magnitude if\nthey are brought in close proximity, where d < λT \u0001 -c/kT [9]. For\nthis thermal radiation region, Shi et al. suggested that the reﬂectivity\nof the ant body is reduced by a refractive index gradient of an\neffective medium layer formed by the setae, which enhances the\nemissivity according to Kirchhoff’s law, and thus enhances the\nradiative cooling of the ant body [6]. Since the setae, however,\nare spatially arranged with a deﬁned distance from the underlying\ncuticle, the question can be raised whether effective medium theory\nis sufﬁcient to explain the effects observed by [6]. Therefore, we\nexperimentally characterized the arrangement of the setae and\ndirectly simulated the hemispherical emission of the system as a\nwhole with ﬁnite difference time domain simulations (FDTD).\n2 Materials and methods\n2.1 Measurements of the distances between\nsetae and cuticle\nThe spatial arrangement of the setae of the ants was investigated on\ncross-sectional samples of the cuticle. For this, small parts of the\nabdominal tergites were dissected and ﬁxed in a mixture of 2.5%\nglutaraldehyde and 2% paraformaldehyde in H2O (pH 7.8). After\nwashing the cuticle pieces 3 times in bi-distilled water (10 min) they\nwere post-ﬁxed for 60 min in an aqueous solution of 1% OsO4 and 0.8%\nK4 [Fe(CN)6]. Subsequently, the samples were washed a second time in\nbi-distilled water and dehydrated in a series of isopropanol solutions.\nAfter a ﬁnal washing step in 100% acetone (4 min), the cuticle pieces\nwere embedded in EPON-resin. Cross-sectional block faces of the resin\nembedded cuticle were polished using a Leica RM 2155 Ultramicrotome\nand a diamond knife (Diatome, Switzerland). The polished cross sections\nwere analyzed using a confocal laser scanning microscope (Olympus\nLEXT OLS3100) with a MPLAPON ×10 plan apochromat objective lens.\n2.2 Estimating emission via FDTD\nreﬂectance simulations of the setae-\ncovered cuticle\nThe emissivity can be investigated via simulations of the\nreﬂection R. Since the absorption A and the emission E are\ncorrelated via Kirchhoff’s Law, the following holds for an\nopaque body:\nA + R \u0001 1\n(1)\nThe reﬂection of the ant’s setae-cuticle system at an angle of\nincidence of 90° was simulated with a classical 2D-FDTD approach\nusing Meep [10] to investigate the inﬂuence of the setae in the MIR.\nThe simulations were carried out with both TE and TM polarization.\nTE represents the case where the electric ﬁeld is transversal to the\nlong axis of the setae, while TM represents the case where the\nmagnetic ﬁeld is transversal to the long axis of the setae. The\nsimulations were reduced to two dimensions with the assumption\nthat the dimension of the setae’s cross section is much smaller\ncompared to its length. Therefore, the results represent the case of\ninﬁnitely long setae.\nThree scenarios were compared by simulating a plane wave\npulse incident perpendicular to the cuticle surface to obtain the\nreﬂection. As ﬁrst reference, the pulse was simulated in empty space\nfor normalization purposes. As second reference, the pulse was\ndirected towards a plain cuticle surface without setae. The reﬂection\nof the cuticle was calculated by the ratio of the results of these two\nsimulations. The third scenario includes a layer of setae on top of the\ncuticle to simulate the reﬂection of the entire setae-cuticle system.\nComparing these results with the plain cuticle can be used to\ninvestigate the inﬂuence of the setae on the reﬂection.\nTo investigate the inﬂuence of the gap between setae and cuticle\nas accurately as possible, randomized setups with 40 setae at ﬁve\ndifferent mean distances dmean to the cuticle were created (0 μm,\n0.38 µm, 0.63 µm, 1.0 µm, and 2.5 µm). The simulation results of\n32 arrangements for each mean distance were averaged. The\nsimulation parameters are summarized after the next section.\n2.3 Simulation of the angle resolved\nemission of the setae covered cuticle\nThe emissive properties were additionally investigated by\ndirectly simulating the black body radiation of the ant with\nFDTD following the approach in [11]. The thermal radiation was\nsimulated as a random noise⃗K(t) in the polarization (Eq. 2) for\ndispersive materials [11].\nd2⃗P\ndt2 + γ d⃗P\ndt + ω2\n0⃗P \u0001 σ⃗E +⃗K t\n( )\n(2)\nIn Meep, the random noise in the polarization is realized via a\nnoisy Lorentzian susceptibility. Therefore, the complex material\ndispersion must be considered. For this, the absorption of chitin\nwas experimentally determined and ﬁtted with a Lorentzian\ndispersion function (see Supplementary Material). The results are\nsummarized in Table 1 together with additional noise amplitudes\nsimulating the respective emission temperature. These have been\nweighted by the Planck radiation of a black body at 53°C. The\nelectrical ﬁelds are created by the random material polarization.\nTherefore, no other electro-magnetic source was speciﬁed in these\nsimulations.\nThe electric ﬁeld⃗E(x, t) of the thermal radiation emitted by the\nant was then monitored in space and time above the setae-cuticle\nsystem. To obtain the dependence on wavevector and frequency of\nthe electric ﬁeld according to [12], it was transformed by a 2-D\nFourier-transformation:⃗\nE kx, k\u0001c\n\u0003\n\u0004 \u0001⃗E kx, ω\n(\n) \u0001 \u0005\np/2\n−p/2\n\u0005\ntmax\n0⃗\nE x, t\n(\n) · e−iωt dt · e−ikxx dx (3)\nFrontiers in Physics\nfrontiersin.org\n02\nSchwind et al.\n10.3389/fphy.2024.1393279\n",
+  "tasks": [
+    {
+      "key": "last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "1393279",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Frontiers Media SA",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Schwind, Bertram",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Bionics and Materials Development, Department Lippstadt 1, Hamm-Lippstadt University of Applied Sciences, Hamm, Germany",
+            "Department of Chemistry, Paderborn University, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Wu, Xia",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Bruker Optik GmbH, Ettlingen, Germany",
+            "Department of Chemistry, Paderborn University, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Tiemann, Michael",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Chemistry, Paderborn University, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Fabritius, Helge-Otto",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Bionics and Materials Development, Department Lippstadt 1, Hamm-Lippstadt University of Applied Sciences, Hamm, Germany",
+            "Department Microstructure Physics and Alloy Design, Max-Planck-Institut für Eisenforschung GmbH, Düsseldorf, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issue",
+      "field": "issue",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Schwind, Bertram",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-0771-9216",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Wu, Xia",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-6577-9305",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Fabritius, Helge-Otto",
+      "why": "review_missing",
+      "values_so_far": []
+    }
+  ]
+}

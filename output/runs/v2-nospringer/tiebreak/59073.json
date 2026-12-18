@@ -1,0 +1,186 @@
+{
+  "ris_id": "59073",
+  "title": "MO-SMAC: Multi-objective Sequential Model-based Algorithm Configuration",
+  "year": "2025",
+  "authors": [
+    "Rook, Jeroen G.",
+    "Benjamins, Carolin",
+    "Bossek, Jakob",
+    "Trautmann, Heike",
+    "Hoos, Holger H.",
+    "Lindauer, Marius"
+  ],
+  "doi": "10.1162/evco_a_00371",
+  "landing_url": "https://doi.org/10.1162/evco_a_00371",
+  "allowed_publisher_hosts": [
+    "direct.mit.edu",
+    "mitpressjournals.org"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/59073.pdf",
+  "local_pdf_source": "https://ris.utwente.nl/ws/files/566642851/evco_a_00371.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nMO-SMAC: Multiobjective Sequential\nModel-Based Algorithm Configuration\nJeroen G. Rook\nj.g.rook@utwente.nl\nData Management & Biometrics, University of Twente, The Netherlands\nCarolin Benjamins\nc.benjamins@ai.uni-hannover.de\nInstitute of Artificial Intelligence, Leibniz University Hannover, Germany\nJakob Bossek\njakob.bossek@uni-paderborn.de\nMachine Learning and Optimisation, Paderborn University, Germany\nHeike Trautmann\nheike.trautmann@uni-paderborn.de\nMachine Learning and Optimisation, Paderborn University, Germany; Data\nManagement & Biometrics, University of Twente, The Netherlands\nHolger H. Hoos\nhh@aim.rwth-aachen.de\nArtificial Intelligence Methodology, RTWH Aachen University, Germany; ADA\nResearch Group, Leiden University, The Netherlands; University of British Columbia,\nCanada\nMarius Lindauer\nm.lindauer@ai.uni-hannover.de\nInstitute of Artificial Intelligence, L3S Research Center Leibniz University Hannover,\nGermany\nhttps://doi.org/10.1162/evco_a_00371\nAbstract\nAutomated algorithm configuration aims at finding well-performing parameter con-\nfigurations for a given problem, and it has proven to be effective within many AI do-\nmains, including evolutionary computation. Initially, the focus was on excelling in one\nperformance objective, but, in reality, most tasks have a variety of (conflicting) objec-\ntives. The surging demand for trustworthy and resource-efficient AI systems makes this\nmultiobjective perspective even more prevalent. We propose a new general-purpose\nmultiobjective automated algorithm configurator by extending the widely-used SMAC\nframework. Instead of finding a single configuration, we search for a nondominated\nset that approximates the actual Pareto set. We propose a pure multiobjective Bayesian\noptimization approach for obtaining promising configurations by using the predicted\nhypervolume improvement as acquisition function. We also present a novel intensifica-\ntion procedure to efficiently handle the selection of configurations in a multiobjective\ncontext. Our approach is empirically validated and compared across various config-\nuration scenarios in four AI domains, demonstrating superiority over baseline meth-\nods, competitiveness with MO-ParamILS on individual scenarios, and an overall best\nperformance.\nKeywords\nAutomated algorithm configuration, multiobjective optimization, Bayesian\noptimization.\nCorrespondence to j.g.rook@utwente.nl.\nManuscript received: 28 June 2024; revised: 24 December 2024 and 3 March 2025; accepted: 3 March 2025.\n© 2025 Massachusetts Institute of Technology\nEvolutionary Computation 34(1): 29–52\nDownloaded from direct.​mit.​edu/​evco/​article-pdf/​34/​1/​29/​2507559/​evco_a_00371.​pdf by UNIVERSITEIT TWENTE user on 22 September 2026\n\n--- page 2 ---\nJ. G. Rook et al.\n1\nIntroduction\nAlgorithm parameters often have substantial influence on the performance achieved\non a given task (see, e.g., Schede et al., 2022). However, exhaustive evaluation of all pa-\nrameter settings is often infeasible, due to the large number of distinct configurations.\nAutomated algorithm configuration (AAC) aims to automatically find well-performing\nparameter configurations for a set of tasks and substantially advance the state of the\nart for a broad range of AI problems, for example, SAT (Hutter et al., 2017), mixed\ninteger programming (MIP) (Hutter et al., 2010), local search heuristics (Mascia et al.,\n2014), AI planning (Vallati et al., 2015), and machine learning (ML) (Thornton et al.,\n2013).1 Although various AAC methods exist, only a few can efficiently handle mixed\nparameter spaces, that is, simultaneously optimize over continuous and categorical\nparameters, with conditional dependencies between them, whilst considering a set of\n(reasonably homogeneous) problem instances. Two such well-known general-purpose\nAAC methods are ParamILS (Hutter et al., 2009) and SMAC (Hutter et al., 2011;\nLindauer et al., 2022).\nOften algorithm performance is quantified using a single metric; for example, AAC\ncan improve the running time of SAT solvers by up to three orders of magnitude (Hut-\nter et al., 2017). However, this rarely reflects the often (conflicting) multiple objectives\narising in practical situations (Rook et al., 2022), for example, running time and memory\nrequirements. Also, there is a surging demand to achieve explainability and resource-\nefficiency in ML alongside low model error (Molnar et al., 2019; Benmeziane et al., 2021;\nKarl et al., 2023). Within evolutionary computation a plethora of (conflicting) measures\nexist to quantify the performance of an evolutionary optimizer, for example, the trade-\noff between convergence in objective and diversity in decision space (Preuß et al., 2024).\nThus, AAC methods providing a trade-off between multiple performance objec-\ntives are urgently needed. Without preferences on objectives, multiobjective (MO)-AAC\nmethods find configurations as part of the a-priori unknown set of trade-off solutions.\nUnfortunately, few general-purpose MO-AAC methods exist. Previously, Blot et al.\n(2016) have extended the local-search-based ParamILS (Hutter et al., 2009) into an MO\napproach dubbed MO-ParamILS. However, considering the substantial performance\nimprovements of SMAC over ParamILS (Hutter et al., 2011), it is reasonable to expect\ngains from an MO variant of SMAC.\nContributions. To this end, we propose the new multiobjective variant of SMAC,\nMO-SMAC, by adapting two key components of SMAC. Firstly, two options for sam-\npling new configurations are evaluated: ParEGO (Knowles, 2006) together with any\nsingle-objective acquisition function (AF) and our suggested AF predicted hypervol-\nume improvement (PHVI) maintaining a set of nondominated configurations. Secondly,\nour sophisticated intensification routine MO-Intensify efficiently evaluates configura-\ntions on different instances and determines which ones to finally return. In this paper,\nwe first formulate the multiobjective algorithm configuration problem after which we\ndiscuss related work. Then we detail our approach for MO-SMAC, followed by an em-\npirical evaluation of MO-SMAC against other configurators on six different scenarios,\nshowing state-of-the-art performance of MO-SMAC. We conclude with a discussion and\npointers for future work.\n1In ML, algorithm parameters are called hyperparameters.\n30\nEvolutionary Computation\nVolume 34, Number 1\nDownloaded from direct.​mit.​edu/​evco/​article-pdf/​34/​1/​29/​2507559/​evco_a_00371.​pdf by UNIVERSITEIT TWENTE user on 22 September 2026\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "MIT Press",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Hoos, Holger H.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Artificial Intelligence Methodology, RTWH Aachen University, Germany",
+            "ADA Research Group, Leiden University, The Netherlands",
+            "University of British Columbia, Canada"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2025",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": 2026,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00371"
+          ]
+        },
+        {
+          "value": 2026,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4408508783"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "1",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "29",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00371"
+          ]
+        },
+        {
+          "value": "29",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4408508783"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "25",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "52",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00371"
+          ]
+        },
+        {
+          "value": "52",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4408508783"
+          ]
+        }
+      ]
+    }
+  ]
+}

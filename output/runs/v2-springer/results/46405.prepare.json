@@ -1,0 +1,729 @@
+{
+  "ris_id": "46405",
+  "pdf": "output/runs/v2-springer/review_pdfs/46405.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-642-15844-5_8",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8",
+          "evidence": "DOI = \"10.1007/978-3-642-15844-5_8\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-642-15844-5_8",
+          "source_url": "https://api.openalex.org/works/W2127143521",
+          "evidence": "doi = \"https://doi.org/10.1007/978-3-642-15844-5_8\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-642-15844-5_8",
+          "source_url": "https://doi.org/10.1007/978-3-642-15844-5_8",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-642-15844-5_8",
+          "source_url": "https://api.openalex.org/works/W2127143521",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-642-15844-5_8\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2127143521",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://eldorado.tu-dortmund.de/bitstreams/b0b848fa-66fa-43c8-93f3-1fd2a530970b/download"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://api.openalex.org/works/W2127143521",
+          "evidence": "openalex author ORCID 0000-0002-7720-4939"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7720-4939/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2127143521",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2127143521",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2127143521",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Schaefer, Robert",
+            "Cotta, Carlos",
+            "Kołodziej, Joanna",
+            "Rudolph, Günter"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8",
+          "evidence": "bookEditors = ['Schaefer, Robert', 'Cotta, Carlos', 'Kołodziej, Joanna', 'Rudolph, Günter']"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Preuss, Mike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://api.openalex.org/works/W2127143521",
+          "evidence": "openalex author ORCID 0000-0003-4681-1346"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Benchmarking Evolutionary Algorithms: Towards Exploratory Landscape Analysis",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Benchmarking Evolutionary Algorithms: Towards Exploratory Landscape Analysis",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Benchmarking Evolutionary Algorithms: Towards Exploratory Landscape Analysis",
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Benchmarking Evolutionary Algorithms: Towards Exploratory Landscape Analysis",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Benchmarking Evolutionary Algorithms: Towards Exploratory Landscape Analysis",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2010",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2010,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2010,
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2010",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2010",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Mersmann",
+        "Preuss",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Mersmann",
+            "Preuss",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Mersmann",
+            "Preuß",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Mersmann",
+            "Preuss",
+            "Trautmann"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the 11th International Conference on Parallel Problem Solving from Nature: Part I",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Parallel Problem Solving from Nature, PPSN XI"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Parallel Problem Solving from Nature, PPSN XI",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Springer eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2127143521"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "review_disagreement",
+      "value": [
+        "3642158439"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "9783642158438",
+            "9783642158445"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+          ]
+        },
+        {
+          "value": [
+            "978-3-642-15843-8",
+            "978-3-642-15844-5"
+          ],
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-642-15844-5_8"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "73",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "73",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "73",
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "73",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "82",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "82",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "82",
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "82",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer-Verlag",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer-Verlag",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the ’best’ one? and the second one: which algorithm should I use for my real world problem? Both are connected and neither is easy to answer. We present methods which can be used to analyse the raw data of a benchmark experiment and derive some insight regarding the answers to these questions. We employ the presented methods to analyse the BBOB’09 benchmark results and present some initial findings.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the ‘best’ one? and the second one: which algorithm should I use for my real world problem? Both are connected and neither is easy to answer. We present methods which can be used to analyse the raw data of a benchmark experiment and derive some insight regarding the answers to these questions. We employ the presented methods to analyse the BBOB’09 benchmark results and present some initial findings.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the ’best’ one? and the second one: which algorithm should I use for my real world problem? Both are connected and neither is easy to answer. We present methods which can be used to analyse the raw data of a benchmark experiment and derive some insight regarding the answers to these questions. We employ the presented methods to analyse the BBOB’09 benchmark results and present some initial findings.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Mersmann, Olaf",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Mersmann, Olaf",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Preuss, Mike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mike Preuss",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mike Preuß",
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Preuss, Mike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

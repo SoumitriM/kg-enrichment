@@ -77,6 +77,17 @@
   "api_candidates": [
     {
       "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "Automated algorithm selection has proven to be effective to improve optimization performance by using machine learning to select the best-performing algorithm for the particular problem being solved. However, doing so requires the ability to describe the landscape of optimization problems using numerical features, which is a difficult task. In this work, we analyze the synergies and complementarity of recently proposed feature sets TransOpt and Deep ELA, which are based on deep-learning, and compare them to the commonly used classical ELA features. We analyze the correlation between the feature sets as well as how well one set can predict the other. We show that while the feature sets contain some shared information, each also contains important unique information. Further, we compare and benchmark the different feature sets for the task of automated algorithm selection on the recently proposed affine black-box optimization problems. We find that while classical ELA is the best-performing feature set by itself, using selected features from a combination of all three feature sets provides superior performance, and all three sets individually substantially outperform the single best solver.",
+      "source": "springer",
+      "source_url": null,
+      "evidence": "abstract",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
       "field": "issn",
       "level": "optional",
       "value": [
@@ -102,8 +113,10 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-031-70068-2_9",
       "evidence": "ISBN = ['9783031700675', '9783031700682'], isbn-type = [{'value': '9783031700675', 'type': 'print'}, {'value': '9783031700682', 'type': 'electronic'}]",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -148,12 +161,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
-        "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)"
+        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4402289654",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -183,7 +195,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4402289654",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -214,7 +226,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4402289654",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -245,7 +257,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4402289654",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -257,24 +269,16 @@
       "level": "author",
       "value": [
         "DMB Group, University of Twente, Enschede, Netherlands",
-        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
-        "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)",
-        "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Netherlands)"
+        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4402289654",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
   ],
   "web_gaps": [
-    {
-      "target": "paper",
-      "field": "abstract",
-      "level": "required",
-      "reason": "empty"
-    },
     {
       "target": "paper",
       "field": "keywords",

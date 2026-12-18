@@ -1,0 +1,120 @@
+{
+  "ris_id": "46341",
+  "title": "Customer Segmentation Based on Transactional Data Using Stream Clustering",
+  "year": "2019",
+  "authors": [
+    "Carnein, Matthias",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-030-16148-4_22",
+  "landing_url": "https://doi.org/10.1007/978-3-030-16148-4_22",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46341.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nCustomer Segmentation Based\non Transactional Data Using Stream\nClustering\nMatthias Carnein(B) and Heike Trautmann\nUniversity of Münster, Münster, Germany\nmatthias.carnein@uni-muenster.de, trautmann@wi.uni-muenster.de\nAbstract. Customer Segmentation aims to identify groups of customers\nthat share similar interest or behaviour. It is an essential tool in market-\ning and can be used to target customer segments with tailored market-\ning strategies. Customer segmentation is often based on clustering tech-\nniques. This analysis is typically performed as a snapshot analysis where\nsegments are identiﬁed at a speciﬁc point in time. However, this ignores\nthe fact that customer segments are highly volatile and segments change\nover time. Once segments change, the entire analysis needs to be repeated\nand strategies adapted. In this paper we explore stream clustering as a\ntool to alleviate this problem. We propose a new stream clustering algo-\nrithm which allows to identify and track customer segments over time.\nThe biggest challenge is that customer segmentation often relies on the\ntransaction history of a customer. Since this data changes over time, it\nis necessary to update customers which have already been incorporated\ninto the clustering. We show how to perform this step incrementally,\nwithout the need for periodic re-computations. As a result, customer\nsegmentation can be performed continuously, faster and is more scal-\nable. We demonstrate the performance of our algorithm using a large\nreal-life case study.\nKeywords: Customer segmentation · Market segmentation ·\nStream clustering · Data streams · Machine learning\n1\nIntroduction\nCustomer Segmentation is one of the most important tools in marketing. It\ndivides a market of potential customers into distinct subsets with common char-\nacteristics. This allows to select the most attractive and proﬁtable segments and\ntarget them with tailored marketing strategies [13]. Virtually every marketing\ndepartment uses some form of customer segmentation, either based on intu-\nition and experience or based on cluster analysis. The biggest drawback of these\nmethods is that they require that segments are stable over time. Once segments\nchange, the entire process needs to be repeated. Stream clustering [3,7] is an\nextension of traditional clustering which handles a continuous stream of new\nc\n⃝Springer Nature Switzerland AG 2019\nQ. Yang et al. (Eds.): PAKDD 2019, LNAI 11439, pp. 280–292, 2019.\nhttps://doi.org/10.1007/978-3-030-16148-4_22\n\n--- page 2 ---\nCustomer Segmentation Using Stream Clustering\n281\nobservations. It updates the underlying clustering over time without the need to\nrecompute the entire model.\nWhile it seems promising to apply stream clustering for customer segmenta-\ntion, there are several challenges that come with it. Most importantly, customer\nsegmentation often uses aggregated customer data such as the number of pur-\nchases or revenue of customers. When processing a stream, these values change\nover time, e.g. when a customer makes another purchase. This makes it necessary\nto update existing observations and adjust the clustering accordingly, even when\nthe observation has already been incorporated into the model. In this paper we\nshow how to apply stream clustering for customer segmentation. Our strategy\nﬁrst removes the existing observations from the clustering before re-adding it\nwith the updated values. Neither of these steps requires a recomputation of the\nmodel or repeated analysis of all data points. We term our algorithm userStream\nsince we apply it for the segmentation of users.\nThe remainder of this paper is structured as follows: Sect. 2 introduces the\nconcepts of Customer Segmentation and Stream Clustering. In Sect. 3, we pro-\npose a new stream clustering algorithm which allows to identify and track cus-\ntomer segments over time. Section 4 evaluates the proposed algorithm on more\nthan 1.7 million real-life transactions. Finally, Sect. 5 concludes with a summary\nof the results and gives and outlook on future research.\n2\nBackground\n2.1\nCustomer Segmentation\nThe early days of marketing were characterised by mass-marketing strategies\nwhich use a single marketing strategy to address all customers [13]. However,\nthis is hardly applicable for today’s businesses who address customers globally\nwith diverse preferences, values and behaviour. For example, younger customers\nare far more susceptible to social media marketing rather than television adver-\ntisements. Therefore, it is necessary to acknowledge and identify the diﬀerent\npreferences and sub-markets and cater suitable products to them accordingly.\nCustomer Segmentation aims to divide a market into distinct groups of cus-\ntomers such that individuals within a group share similar behaviour or inter-\nest. The acknowledgement of customer segments allows to target each group of\ncustomers individually with distinct marketing and communication strategies,\nproducts, prices, packaging or method of distribution [13]. Nowadays, customer\nsegmentation exists in virtually every marketing department. At the very least,\nit is performed informally and marketers identify segments based on experience\nand intuition [4]. More mature marketing departments will rely on data-driven\napproaches for better results, often based on clustering techniques, in order to\nidentify segments.\nDesirable segments should have diverse characteristics, be easily identiﬁable\nand have suﬃcient size [13,14]. In addition, segments are typically required to\nbe stable:\n",
+  "tasks": [
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Yang, Qiang",
+            "Zhou, Zhi-Hua",
+            "Gong, Zhiguo",
+            "Zhang, Min-Ling",
+            "Huang, Sheng-Jun"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Carnein, Matthias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-6117-626X",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Proceedings of the 23$^rd$ Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD ’19)",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Advances in Knowledge Discovery and Data Mining"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+          ]
+        },
+        {
+          "value": "Advances in Knowledge Discovery and Data Mining",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-030-16148-4_22"
+          ]
+        }
+      ]
+    }
+  ]
+}

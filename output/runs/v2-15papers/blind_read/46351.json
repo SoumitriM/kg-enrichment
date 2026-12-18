@@ -1,0 +1,37 @@
+{
+ "title": "evoStream – Evolutionary Stream Clustering Utilizing Idle Times",
+ "year": "2018",
+ "authors": [
+  {
+   "name": "Matthias Carnein",
+   "affiliations": [
+    "Leonardo-Campus 3, 48149 Münster, Germany"
+   ]
+  },
+  {
+   "name": "Heike Trautmann",
+   "affiliations": [
+    "Leonardo-Campus 3, 48149 Münster, Germany"
+   ]
+  }
+ ],
+ "doi": "10.1016/j.bdr.2018.05.005",
+ "venue": "Big Data Research",
+ "volume": "14",
+ "issue": null,
+ "first_page": "101",
+ "last_page": "111",
+ "publisher": "Elsevier Inc.",
+ "publisher_place": null,
+ "issn": [
+  "2214-5796"
+ ],
+ "isbn": [],
+ "keywords": [
+  "Stream clustering",
+  "Data streams",
+  "Evolutionary optimization",
+  "Machine learning"
+ ],
+ "abstract": "Clustering is an important ﬁeld in data mining that aims to reveal hidden patterns in data sets. It is widely popular in marketing or medical applications and used to identify groups of similar objects. Clustering possibly unbounded and evolving data streams is of particular interest due to the widespread deployment of large and fast data sources such as sensors. The vast majority of stream clustering algorithms employ a two-phase approach where the stream is ﬁrst summarized in an online phase. Upon request, an oﬄine phase reclusters the aggregations into the ﬁnal clusters. In this setup, the online component will idle and wait for the next observation in times where the stream is slow. This paper proposes a new stream clustering algorithm called evoStream which performs evolutionary optimization in the idle times of the online phase to incrementally build and reﬁne the ﬁnal clusters. Since the online phase would idle otherwise, our approach does not reduce the processing speed while effectively removing the computational overhead of the oﬄine phase. In extensive experiments on real data streams we show that the proposed algorithm allows to output clusters of high quality at any time within the stream without the need for additional computational resources."
+}

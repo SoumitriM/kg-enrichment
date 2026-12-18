@@ -1,0 +1,511 @@
+{
+  "ris_id": "17526",
+  "pdf": "output/runs/sample100/review_pdfs/17526.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-94-015-9399-1_8.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-94-015-9399-1_8",
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8",
+          "evidence": "DOI = \"10.1007/978-94-015-9399-1_8\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-94-015-9399-1_8",
+          "source_url": "https://api.openalex.org/works/W89046536",
+          "evidence": "doi = \"https://doi.org/10.1007/978-94-015-9399-1_8\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9789048153909",
+            "9789401593991"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8",
+          "evidence": "ISBN = ['9789048153909', '9789401593991'], isbn-type = [{'value': '9789048153909', 'type': 'print'}, {'value': '9789401593991', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-90-481-5390-9",
+            "978-94-015-9399-1"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-94-015-9399-1_8",
+          "evidence": "printIsbn = 978-90-481-5390-9, electronicIsbn = 978-94-015-9399-1"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Martin Kusch has called his book Psychologism (1995) ‘a case study in the sociology of philosophical knowledge’ (subtitle); elsewhere (1996) he refers to it as an attempt to carry out the sociology of philosophical knowledge. In his book he deals with the debate between philosophy and psychology by stressing socio-political factors in Germany between 1880 and 1920. He not only considers the philosophical arguments, ‘but also professional interests, struggles over professorial chairs, wars, and mentalities’ (ibid., 83). The aim of this paper is to introduce a historical perspective into the discussion on the sociology of philosophical knowledge. The leading idea is that the sociology of philosophical knowledge presupposes a suitable historiography of philosophy to provide the data for its sociological analyses. This historiography is supposedly based on an open view of philosophy. Philosophy ought to be regarded not only as a sum of eternal truths, but also as the result of human activity in time. The philosopher as an acting human being is a member of society, and as such, he is the object of personal, political, scientific and cultural influences. All these influences are relevant to the emergence of his philosophical ideas, concepts and conclusions. Considering these influences helps to explain, e.g., particular choices of philosophical topics at certain times, or the form of specific arguments. An important aspect for the hermeneutical interpretation of a text is the diagnosis of gaps in an author’s insight, perhaps because of a lack in knowledge.",
+          "source_url": "https://link.springer.com/10.1007/978-94-015-9399-1_8",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Martin Kusch has called his book Psychologism (1995) ‘a case study in the sociology of philosophical knowledge’ (subtitle); elsewhere (1996) he refers to it as an attempt to carry out the sociology of philosophical knowledge. In his book he deals with the debate between philosophy and psychology by stressing socio-political factors in Germany between 1880 and 1920. He not only considers the philosophical arguments, ‘but also professional interests, struggles over professorial chairs, wars, and mentalities’ (ibid., 83). The aim of this paper is to introduce a historical perspective into the discussion on the sociology of philosophical knowledge. The leading idea is that the sociology of philosophical knowledge presupposes a suitable historiography of philosophy to provide the data for its sociological analyses. This historiography is supposedly based on an open view of philosophy. Philosophy ought to be regarded not only as a sum of eternal truths, but also as the result of human activity in time. The philosopher as an acting human being is a member of society, and as such, he is the object of personal, political, scientific and cultural influences. All these influences are relevant to the emergence of his philosophical ideas, concepts and conclusions. Considering these influences helps to explain, e.g., particular choices of philosophical topics at certain times, or the form of specific arguments. An important aspect for the hermeneutical interpretation of a text is the diagnosis of gaps in an author’s insight, perhaps because of a lack in knowledge.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-94-015-9399-1_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W89046536",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Peckhaus, Volker",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Erlangen-Nuremberg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W89046536",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00f7hpc57",
+              "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Philosophical Problem",
+            "Historical Approach",
+            "Philosophical Work",
+            "Historical Method",
+            "Philosophical Idea"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-94-015-9399-1_8",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Peckhaus, Volker",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "The Contextualism of Philosophy",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "The Contextualism of Philosophy",
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The Contextualism of Philosophy",
+          "source_url": "https://api.openalex.org/works/W89046536"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The Contextualism of Philosophy",
+          "source_url": "https://link.springer.com/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The Contextualism of Philosophy",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-94-015-9399-1_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2000",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2000,
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2000,
+          "source_url": "https://api.openalex.org/works/W89046536"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2000",
+          "source_url": "https://link.springer.com/10.1007/978-94-015-9399-1_8"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Peckhaus"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Peckhaus"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Peckhaus"
+          ],
+          "source_url": "https://api.openalex.org/works/W89046536"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Peckhaus"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-94-015-9399-1_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_paper_veto",
+      "value": "The Sociology of Philosophical Knowledge",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "The Sociology of Philosophical Knowledge"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The Sociology of Philosophical Knowledge",
+          "source_url": "https://link.springer.com/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The Sociology of Philosophical Knowledge",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-94-015-9399-1_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Springer eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W89046536"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "verified_one_source",
+      "value": 48,
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "179",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "179",
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "179",
+          "source_url": "https://api.openalex.org/works/W89046536"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "179",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-94-015-9399-1_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "191",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "191",
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "191",
+          "source_url": "https://api.openalex.org/works/W89046536"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "191",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-94-015-9399-1_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_paper_veto",
+      "value": "Kluwer Academic Publishers",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kluwer Academic Publishers",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-94-015-9399-1_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Springer Netherlands",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+          ]
+        },
+        {
+          "value": "Springer Netherlands",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-94-015-9399-1_8"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W89046536"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W89046536"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Peckhaus, Volker",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Volker Peckhaus",
+          "source_url": "https://api.crossref.org/works/10.1007/978-94-015-9399-1_8"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Volker Peckhaus",
+          "source_url": "https://api.openalex.org/works/W89046536"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Peckhaus, Volker",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-94-015-9399-1_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

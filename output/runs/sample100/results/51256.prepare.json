@@ -1,0 +1,539 @@
+{
+  "ris_id": "51256",
+  "pdf": "output/runs/sample100/review_pdfs/51256.pdf",
+  "pdf_source": "https://budrich-journals.de/index.php/zrex/article/download/41734/35662/43964",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Haker, Christoph",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Hochschulen zu untersuchen",
+            "Wissenschaftist aufgrundseiner Ausrichtung auf Bildungsprozesse sowie als Ort der Wissensproduktion und Qualifikation ein",
+            "Wissenschaftsbezogener Rechtspopulismus an Hochschulen"
+          ],
+          "source_url": "https://api.openalex.org/works/W4365447724",
+          "evidence": "authorships[].affiliations, one per institution"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Otterspeer, Lukas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4217-6867",
+          "source_url": "https://api.openalex.org/works/W4365447724",
+          "evidence": "openalex author ORCID 0000-0003-4217-6867"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4217-6867",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4217-6867/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Otterspeer, Lukas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Technische Universität Dortmund"
+          ],
+          "source_url": "https://api.openalex.org/works/W4365447724",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "interview",
+            "right-wing populism",
+            "right-wing extremism",
+            "science",
+            "academic freedom",
+            "hostility to science"
+          ],
+          "source_url": "https://budrich-journals.de/index.php/zrex/article/download/41734/35662/43964",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Haker, Christoph",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Wissenschaftsbezogener Rechtspopulismus/-extremismus an Hochschulen – Perspektiven von Betroffenen",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Wissenschaftsbezogener Rechtspopulismus/-extremismus an Hochschulen – Perspektiven von Betroffenen",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Wissenschaftsbezogener Rechtspopulismus/-extremismus an Hochschulen – Perspektiven von Betroffenen",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Wissenschaftsbezogener Rechtspopulismus/-extremismus an Hochschulen – Perspektiven von Betroffenen",
+          "source_url": "https://budrich-journals.de/index.php/zrex/article/download/41734/35662/43964",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2023",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2023,
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2023,
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Haker",
+        "Otterspeer"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Haker",
+            "Otterspeer"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Haker",
+            "Otterspeer"
+          ],
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Haker",
+            "Otterspeer"
+          ],
+          "source_url": "https://budrich-journals.de/index.php/zrex/article/download/41734/35662/43964",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.3224/zrex.v3i1.07",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.3224/zrex.v3i1.07",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.3224/zrex.v3i1.07",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "ZRex – Zeitschrift für Rechtsextremismusforschung",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "ZRex – Zeitschrift für Rechtsextremismusforschung"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "ZRex – Zeitschrift für Rechtsextremismusforschung",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "2701-9624",
+        "2701-9632"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2701-9624",
+            "2701-9632"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2701-9624",
+            "2701-9632"
+          ],
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 3,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "1",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "102",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "102",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "102",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "117",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "117",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "117",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Verlag Barbara Budrich GmbH",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Verlag Barbara Budrich GmbH",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "review_disagreement",
+      "value": [
+        "eng"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "de",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4365447724"
+          ]
+        }
+      ]
+    },
+    "abstract": {
+      "status": "review_disagreement",
+      "value": "<jats:p>Mit dem Begriff wissenschaftsbezogener Rechtspopulismus/-extremismus fokussiert der Beitrag solche (extrem) rechten Organisationen, Praktiken und Diskursstrategien, die sich auf das Feld der Wissenschaft beziehen. Dabei rückt in einer qualitativen Interview-Studie die Betroffenenperspektive in den Mittelpunkt, die ein blinder Fleck der Forschung ist: Wie nehmen Betroffene wissenschaftsbezogenen Rechtspopulismus/-extremismus wahr und welche Umgangsweisen finden sie? Präsentiert werden Ergebnisse zur widersprüchlichen Erscheinungsform von wissenschaftsbezogenem Rechtspopulismus/-extremismus. Neben erwartbaren Phänomenen (zum Beispiel (kultur-)rassistischen, misogynen, antidemokratischen und verschwörungstheoretischen Positionierungen) zeigt sich dieser insofern widersprüchlich, als dass er zwischen Inanspruchnahme von Wissenschaftlichkeit sowie Wissenschaftsfreiheit auf der einen Seite und Wissenschaftsfeindlichkeit auf der anderen Seite oszilliert. Er trifft mit Hochschulen auf Institutionen, deren Strukturen einen kritischen Umgang erschweren, und er wirkt weit über die jeweils konkreten Situationen seines Erscheinens hinaus. Unsere Analysen untermauern die Notwendigkeit, die Bedeutung von wissenschaftsbezogenem Rechtspopulismus/-extremismus in seiner Widersprüchlichkeit über die jeweiligen Situationen hinaus zu erkennen und wissenschaftsspezifische Antworten zu finden, die dieser Widersprüchlichkeit Rechnung tragen – und sind damit eine Aufforderung an Hochschulen und alle dort tätigen Personen.</jats:p>",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Mit dem Begriff wissenschaftsbezogener Rechtspopulismus/-extremismus fokussiert der Beitrag solche (extrem) rechten Organisationen, Praktiken und Diskursstrategien, die sich auf das Feld der Wissenschaft beziehen. Dabei rückt in einer qualitativen Interview-Studie die Betroffenenperspektive in den Mittelpunkt, die ein blinder Fleck der Forschung ist: Wie nehmen Betroffene wissenschaftsbezogenen Rechtspopulismus/-extremismus wahr und welche Umgangsweisen finden sie? Präsentiert werden Ergebnisse zur widersprüchlichen Erscheinungsform von wissenschaftsbezogenem Rechtspopulismus/-extremismus. Neben erwartbaren Phänomenen (zum Beispiel (kultur-)rassistischen, misogynen, antidemokratischen und verschwörungstheoretischen Positionierungen) zeigt sich dieser insofern widersprüchlich, als dass er zwischen Inanspruchnahme von Wissenschaftlichkeit sowie Wissenschaftsfreiheit auf der einen Seite und Wissenschaftsfeindlichkeit auf der anderen Seite oszilliert. Er trifft mit Hochschulen auf Institutionen, deren Strukturen einen kritischen Umgang erschweren, und er wirkt weit über die jeweils konkreten Situationen seines Erscheinens hinaus. Unsere Analysen untermauern die Notwendigkeit, die Bedeutung von wissenschaftsbezogenem Rechtspopulismus/-extremismus in seiner Widersprüchlichkeit über die jeweiligen Situationen hinaus zu erkennen und wissenschaftsspezifische Antworten zu finden, die dieser Widersprüchlichkeit Rechnung tragen – und sind damit eine Aufforderung an Hochschulen und alle dort tätigen Personen.",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+          ]
+        },
+        {
+          "value": "Mit dem Begriff wissenschaftsbezogener Rechtspopulismus/-extremismus fokussiert der Beitrag solche (extrem) rechten Organisationen, Praktiken und Diskursstrategien, die sich auf das Feld der Wissenschaft beziehen. Dabei rückt in einer qualitativen Interview-Studie die Betroffenenperspektive in den Mittelpunkt, die ein blinder Fleck der Forschung ist: Wie nehmen Betroffene wissenschaftsbezogenen Rechtspopulismus/-extremismus wahr und welche Umgangsweisen finden sie? Präsentiert werden Ergebnisse zur widersprüchlichen Erscheinungsform von wissenschaftsbezogenem Rechtspopulismus/-extremismus. Neben erwartbaren Phänomenen (zum Beispiel (kultur-)rassistischen, misogynen, antidemokratischen und verschwörungstheoretischen Positionierungen) zeigt sich dieser insofern widersprüchlich, als dass er zwischen Inanspruchnahme von Wissenschaftlichkeit sowie Wissenschaftsfreiheit auf der einen Seite und Wissenschaftsfeindlichkeit auf der anderen Seite oszilliert. Er trifft mit Hochschulen auf Institutionen, deren Strukturen einen kritischen Umgang erschweren, und er wirkt weit über die jeweils konkreten Situationen seines Erscheinens hinaus. Unsere Analysen untermauern die Notwendigkeit, die Bedeutung von wissenschaftsbezogenem Rechtspopulismus/-extremismus in seiner Widersprüchlichkeit über die jeweiligen Situationen hinaus zu erkennen und wissenschaftsspezifische Antworten zu finden, die dieser Widersprüchlichkeit Rechnung tragen – und sind damit eine Aufforderung an Hochschulen und alle dort tätigen Personen.",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4365447724"
+          ]
+        }
+      ]
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Haker, Christoph",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christoph Haker",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christoph Haker",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Haker, Christoph",
+          "source_url": "https://budrich-journals.de/index.php/zrex/article/download/41734/35662/43964",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Otterspeer, Lukas",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lukas Otterspeer",
+          "source_url": "https://api.crossref.org/works/10.3224/zrex.v3i1.07"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lukas Otterspeer",
+          "source_url": "https://api.openalex.org/works/W4365447724"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Otterspeer, Lukas",
+          "source_url": "https://budrich-journals.de/index.php/zrex/article/download/41734/35662/43964",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

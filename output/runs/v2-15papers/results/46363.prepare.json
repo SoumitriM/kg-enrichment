@@ -1,0 +1,703 @@
+{
+  "ris_id": "46363",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46363.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-319-31153-1_4",
+          "source_url": "https://doi.org/10.1007/978-3-319-31153-1_4",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-319-31153-1_4",
+          "source_url": "https://api.openalex.org/works/W2346105224",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-319-31153-1_4\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-319-31153-1_4",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2346105224",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computer Science, TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2346105224",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Computer Science, TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://api.openalex.org/works/W2346105224",
+          "evidence": "openalex author ORCID 0000-0003-4970-9574"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4970-9574/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computer Science, CINVESTAV, Mexico City, Mexico"
+          ],
+          "source_url": "https://api.openalex.org/works/W2346105224",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/009eqmr18",
+              "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Computer Science, CINVESTAV, Mexico City, Mexico"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2346105224",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Information Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Multi-objective optimization",
+            "Averaged hausdorffdistance",
+            "Convex front",
+            "Optimal archives"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4223-5257",
+          "source_url": "https://api.openalex.org/works/W2346105224",
+          "evidence": "openalex author ORCID 0000-0003-4223-5257"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "On the Closest Averaged Hausdorff Archive for a Circularly Convex Pareto Front",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "On the Closest Averaged Hausdorff Archive for a Circularly Convex Pareto Front",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "On the Closest Averaged Hausdorff Archive for a Circularly Convex Pareto Front",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "On the Closest Averaged Hausdorff Archive for a Circularly Convex Pareto Front",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "On the Closest Averaged Hausdorff Archive for a Circularly Convex Pareto Front",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2016",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2016,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2016,
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2016",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2016",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Rudolph",
+        "Schütze",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Rudolph",
+            "Schütze",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Rudolph",
+            "Schütze",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-319-31153-1_4",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-319-31153-1_4",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-319-31153-1_4",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Applications of Evolutionary Computation: 19$^th$ European Conference, EvoApplications 2016, Porto, Portugal, March 30 — April 1, 2016, Proceedings, Part II",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Applications of Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Applications of Evolutionary Computation",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-319-31153-1_4"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-319-31153-1"
+      ],
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783319311524",
+            "9783319311531"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-319-31152-4",
+            "978-3-319-31153-1"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-31153-1_4"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "42",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "42",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "42",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "42",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "55",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "55",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "55",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "55",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer International Publishing",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "The averaged Hausdorff distance has been proposed as an indicator for assessing the quality of finitely sized approximations of the Pareto front of a multiobjective problem. Since many set-based, iterative optimization algorithms store their currently best approximation in an internal archive these approximations are also termed archives. In case of two objectives and continuous variables it is known that the best approximations in terms of averaged Hausdorff distance are subsets of the Pareto front if it is concave. If it is linear or circularly concave the points of the best approximation are equally spaced.\r\n\r\nHere, it is proven that the optimal averaged Hausdorff approximation and the Pareto front have an empty intersection if the Pareto front is circularly convex. But the points of the best approximation are equally spaced and they rapidly approach the Pareto front for increasing size of the approximation.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The averaged Hausdorff distance has been proposed as an indicator for assessing the quality of finitely sized approximations of the Pareto front of a multiobjective problem. Since many set-based, iterative optimization algorithms store their currently best approximation in an internal archive these approximations are also termed archives. In case of two objectives and continuous variables it is known that the best approximations in terms of averaged Hausdorff distance are subsets of the Pareto front if it is concave. If it is linear or circularly concave the points of the best approximation are equally spaced. Here, it is proven that the optimal averaged Hausdorff approximation and the Pareto front have an empty intersection if the Pareto front is circularly convex. But the points of the best approximation are equally spaced and they rapidly approach the Pareto front for increasing size of the approximation.",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The averaged Hausdorff distance has been proposed as an indicator for assessing the quality of finitely sized approximations of the Pareto front of a multiobjective problem. Since many set-based, iterative optimization algorithms store their currently best approximation in an internal archive these approximations are also termed archives. In case of two objectives and continuous variables it is known that the best approximations in terms of averaged Hausdorff distance are subsets of the Pareto front if it is concave. If it is linear or circularly concave the points of the best approximation are equally spaced.\r\n\r\nHere, it is proven that the optimal averaged Hausdorff approximation and the Pareto front have an empty intersection if the Pareto front is circularly convex. But the points of the best approximation are equally spaced and they rapidly approach the Pareto front for increasing size of the approximation.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Rudolph, G",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Schütze, O",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-31153-1_4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2346105224"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

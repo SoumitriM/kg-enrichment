@@ -1,0 +1,122 @@
+{
+  "ris_id": "46345",
+  "title": "Automated Algorithm Selection: Survey and Perspectives",
+  "year": "2019",
+  "authors": [
+    "Kerschke, Pascal",
+    "Hoos, Holger H",
+    "Neumann, Frank",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1162/evco_a_00242",
+  "landing_url": "https://doi.org/10.1162/evco_a_00242",
+  "allowed_publisher_hosts": [
+    "direct.mit.edu",
+    "mitpressjournals.org"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46345.pdf",
+  "local_pdf_source": "https://arxiv.org/pdf/1811.11597",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nAutomated Algorithm Selection:\nSurvey and Perspectives\nPascal Kerschke\nkerschke@uni-muenster.de\nInformation Systems and Statistics, University of Münster, 48149 Münster, Germany\nHolger H. Hoos\nhh@liacs.nl\nLeiden Institute of Advanced Computer Science, Leiden University, 2333 CA Leiden,\nThe Netherlands\nFrank Neumann\nfrank.neumann@adelaide.edu.au\nOptimisation and Logistics, The University of Adelaide, Adelaide, SA 5005, Australia\nHeike Trautmann\ntrautmann@uni-muenster.de\nInformation Systems and Statistics, University of Münster, 48149 Münster, Germany\nAbstract\nIt has long been observed that for practically any computational problem that has been\nintensely studied, different instances are best solved using different algorithms. This is\nparticularly pronounced for computationally hard problems, where in most cases, no\nsingle algorithm deﬁnes the state of the art; instead, there is a set of algorithms with\ncomplementary strengths. This performance complementarity can be exploited in var-\nious ways, one of which is based on the idea of selecting, from a set of given algorithms,\nfor each problem instance to be solved the one expected to perform best. The task of\nautomatically selecting an algorithm from a given set is known as the per-instance al-\ngorithm selection problem and has been intensely studied over the past 15 years, leading\nto major improvements in the state of the art in solving a growing number of discrete\ncombinatorial problems, including propositional satisﬁability and AI planning. Per-\ninstance algorithm selection also shows much promise for boosting performance in\nsolving continuous and mixed discrete/continuous optimisation problems.\nThis survey provides an overview of research in automated algorithm selection, rang-\ning from early and seminal works to recent and promising application areas. Differ-\nent from earlier work, it covers applications to discrete and continuous problems,\nand discusses algorithm selection in context with conceptually related approaches,\nsuch as algorithm conﬁguration, scheduling or portfolio selection. Since informative\nand cheaply computable problem instance features provide the basis for effective per-\ninstance algorithm selection systems, we also provide an overview of such features for\ndiscrete and continuous problems. Finally, we provide perspectives on future work in\nthe area and discuss a number of open research challenges.\nKeywords\nAutomated algorithm selection, automated algorithm conﬁguration, combinatorial op-\ntimisation, continuous optimisation, machine learning, meta-learning, feature-based\napproaches, exploratory landscape analysis, data streams\n1\nIntroduction\nIt has long been observed that for well-studied computational problems for which sev-\neral high-performance algorithms are available, there is typically no single algorithm\nc⃝201X by the Massachusetts Institute of Technology\nEvolutionary Computation x(x): xxx-xxx\narXiv:1811.11597v1  [cs.LG]  28 Nov 2018\n\n--- page 2 ---\nP. Kerschke, H. H. Hoos, F. Neumann, H. Trautmann\nthat dominates all others on all problem instances. Instead, different algorithms per-\nform best on different types of problem instances – a phenomenon also known as perfor-\nmance complementarity, which is often incorrectly attributed to an interesting theoretical\nresult known as the no-free-lunch (NFL) theorem (Wolpert and Macready, 1995, 1997). In\nthe context of search problems, the NFL theorem strictly only applies if arbitrary search\nlandscapes are considered, while the instances of basically any search problem of inter-\nest have compact descriptions and therefore cannot give rise to arbitrary search land-\nscapes (Culberson, 1998). Performance complementarity has been observed for prac-\ntically all NP-hard decision and optimisation problems; these include propositional\nsatisﬁability, constraint satisfaction, a wide range of planning and scheduling prob-\nlems, mixed integer programming and the travelling salesperson problem, as well as a\nbroad range of continuous optimisation, machine learning and important polynomial-\ntime-solvable problems (e.g., sorting and shortest path ﬁnding). For these and many\nother problems, theoretical results stating which algorithmic strategies work best are\nrestricted to very limited classes of problem instances, so that it is generally unknown\na priori which of several algorithms should be used to solve a given instance.\nThis gives rise to the increasingly prominent per-instance algorithm selection problem:\ngiven a computational problem, a set of algorithms for solving this problem, and a\nspeciﬁc instance that needs to be solved, determine which of the algorithms can be\nexpected to perform best on that instance. This problem has already been considered\nin the seminal work by Rice (1976), but it took several decades before practical per-\ninstance algorithm selection methods became available (see, e.g., Cook and Varnell,\n1997; Leyton-Brown et al., 2003; Xu et al., 2008). Since then, the problem and algorithms\nfor solving it have steadily gained prominence, and by now have given rise to a large\nbody of literature. Indeed, per-instance algorithm selection techniques have produced\nsubstantial improvements in the state of the art in solving a large range of prominent\ncomputational problems, including propositional satisﬁability (SAT) and the travelling\nsalesperson problems (TSP) (Xu et al., 2008, 2012; Kerschke et al., 2017).\nIt is important to note that there are several concepts that are quite closely related\nto that of per-instance algorithm selection, notably, per-set algorithm selection, algo-\nrithm conﬁguration, algorithm schedules and parallel algorithm portfolios, which are\nall discussed in further detail in Section 2. Unfortunately, there is some potential for\nconfusion, especially between per-instance algorithm selection and parallel algorithm\nportfolios, since in the literature, the term portfolio is sometimes used to refer to algo-\nrithm selectors. Furthermore, some of the most prominent and successful algorithm\nselection approaches from the literature, such as SATZILLA (Xu et al., 2008) and AUTO-\nFOLIO (Lindauer et al., 2015b), implement combinations of algorithm scheduling and\nper-instance selection. While we will brieﬂy discuss these more complex systems, along\nwith approaches that select more than one algorithm to be run on a given problem in-\nstance, the focus of this survey is on pure per-instance algorithm selection, as outlined\nabove and deﬁned formally in Section 2.\nWe note that per-instance algorithm selection can be applied to optimisation prob-\nlems, where the goal is to ﬁnd an optimal (or best possible) solution according to a given\nobjective function, as well as to decision problems, where one wants to determine, as\nquickly as possible, whether a solution satisfying certain conditions exists. Further-\nmore, it is useful to distinguish between continuous problems, where the components\nof a possible solution are real numbers (possibly constrained to a given interval), and\ndiscrete problems, where candidate solutions are discrete objects, such as graphs, per-\nmutations or vectors of integers.\n2\nEvolutionary Computation\nVolume x, Number x\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "MIT Press",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "Automated algorithm selection",
+            "automated algorithm configuration",
+            "combinatorial optimisation",
+            "continuous optimisation",
+            "machine learning",
+            "meta-learning",
+            "feature-based approaches",
+            "exploratory landscape analysis",
+            "data streams"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Hoos, Holger H",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-0629-0099",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2019",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": 2018,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2898873842"
+          ]
+        }
+      ]
+    }
+  ]
+}

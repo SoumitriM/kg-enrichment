@@ -1,0 +1,1140 @@
+{
+  "ris_id": "46360",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46360.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-319-70625-2_7",
+          "source_url": "https://doi.org/10.1007/978-3-319-70625-2_7",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-319-70625-2_7",
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-319-70625-2_7\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-319-70625-2_7",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Carnein, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/032a28f65",
+              "name": "European Research Center for Information Systems"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Heuchert, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/032a28f65",
+              "name": "European Research Center for Information Systems"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Homann, Leschek",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/032a28f65",
+              "name": "European Research Center for Information Systems"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/032a28f65",
+              "name": "European Research Center for Information Systems"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Vossen, Gottfried",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/032a28f65",
+              "name": "European Research Center for Information Systems"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Becker, Jörg",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5690-439X",
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "openalex author ORCID 0000-0001-5690-439X"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-5690-439X",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-5690-439X/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Becker, Jörg",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/032a28f65",
+              "name": "European Research Center for Information Systems"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Kraume, Karsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/032a28f65",
+              "name": "European Research Center for Information Systems"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "European Research Center for Information Systems (ERCIS), University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Omni-channel CRM",
+            "Big data analytics",
+            "Customer segmentation",
+            "Data architecture"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Carnein, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6117-626X",
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "openalex author ORCID 0000-0001-6117-626X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Heuchert, Markus",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Homann, Leschek",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Vossen, Gottfried",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1478-2838",
+          "source_url": "https://api.openalex.org/works/W2752395268",
+          "evidence": "openalex author ORCID 0000-0002-1478-2838"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Kraume, Karsten",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Towards Efficient and Informative Omni-Channel Customer Relationship Management",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Towards Efficient and Informative Omni-Channel Customer Relationship Management",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Towards Efficient and Informative Omni-Channel Customer Relationship Management",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Towards Efficient and Informative Omni-Channel Customer Relationship Management",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Towards Efficient and Informative Omni-Channel Customer Relationship Management",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2017",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2017,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2017,
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2017",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2017",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Carnein",
+        "Heuchert",
+        "Homann",
+        "Trautmann",
+        "Vossen",
+        "Becker",
+        "Kraume"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Carnein",
+            "Heuchert",
+            "Homann",
+            "Trautmann",
+            "Vossen",
+            "Becker",
+            "Kraume"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Carnein",
+            "Heuchert",
+            "Homann",
+            "Trautmann",
+            "Vossen",
+            "Becker",
+            "Kraume"
+          ],
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Carnein",
+            "Heuchert",
+            "Homann",
+            "Trautmann",
+            "Vossen",
+            "Becker",
+            "Kraume"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/978-3-319-70625-2_7",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-319-70625-2_7",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-319-70625-2_7",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/978-3-319-70625-2_7",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the 36$^th$ International Conference on Conceptual Modeling (ER’17)",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Advances in Conceptual Modeling"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Advances in Conceptual Modeling",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-319-70625-2_7"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-319-70625-2"
+      ],
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783319706245",
+            "9783319706252"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-319-70624-5",
+            "978-3-319-70625-2"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-70625-2_7"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_with_vor",
+      "value": 10651,
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": 10651,
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "69",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "69",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "69",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "69",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "78",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "78",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "78",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "78",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer International Publishing",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Nowadays customers expect a seamless interaction with companies throughout all available communication channels. However, many companies rely on different software solutions to handle each channel, which leads to heterogeneous IT infrastructures and isolated data sources. Omni-Channel CRM is a holistic approach towards a unified view on the customer across all channels. This paper introduces three case studies which demonstrate challenges of omni-channel CRM and the value it can provide. The first case study shows how to integrate and visualise data from different sources which can support operational and strategic decision. In the second case study, a social media analysis approach is discussed which provides benefits by offering reports of service performance across channels. The third case study applies customer segmentation to an online fashion retailer in order to identify customer profiles.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Nowadays customers expect a seamless interaction with companies throughout all available communication channels. However, many companies rely on different software solutions to handle each channel, which leads to heterogeneous IT infrastructures and isolated data sources. Omni-Channel CRM is a holistic approach towards a unified view on the customer across all channels. This paper introduces three case studies which demonstrate challenges of omni-channel CRM and the value it can provide. The first case study shows how to integrate and visualise data from different sources which can support operational and strategic decision. In the second case study, a social media analysis approach is discussed which provides benefits by offering reports of service performance across channels. The third case study applies customer segmentation to an online fashion retailer in order to identify customer profiles.",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Nowadays customers expect a seamless interaction with companies throughout all available communication channels. However, many companies rely on different software solutions to handle each channel, which leads to heterogeneous IT infrastructures and isolated data sources. Omni-Channel CRM is a holistic approach towards a unified view on the customer across all channels. This paper introduces three case studies which demonstrate challenges of omni-channel CRM and the value it can provide. The first case study shows how to integrate and visualise data from different sources which can support operational and strategic decision. In the second case study, a social media analysis approach is discussed which provides benefits by offering reports of service performance across channels. The third case study applies customer segmentation to an online fashion retailer in order to identify customer profiles.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Carnein, Matthias",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Matthias Carnein",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Matthias Carnein",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Carnein, Matthias",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Heuchert, Markus",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Markus Heuchert",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Markus Heuchert",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Heuchert, Markus",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Homann, Leschek",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Leschek Homann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Leschek Homann",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Homann, Leschek",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Vossen, Gottfried",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Gottfried Vossen",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Gottfried Vossen",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Vossen, Gottfried",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Becker, Jörg",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jörg Becker",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jörg Becker",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_with_vor",
+      "value": "Kraume, Karsten",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Karsten Kraume",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-70625-2_7"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Karsten Kraume",
+          "source_url": "https://api.openalex.org/works/W2752395268"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kraume, Karsten",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-70625-2_7.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

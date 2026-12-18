@@ -1,0 +1,99 @@
+{
+  "ris_id": "11890",
+  "title": "Investigations into Bluetooth Low Energy Localization Precision Limits",
+  "year": "2016",
+  "authors": [
+    "Schmalenstroeer, Joerg",
+    "Haeb-Umbach, Reinhold"
+  ],
+  "doi": "10.1109/eusipco.2016.7760329",
+  "landing_url": "https://doi.org/10.1109/eusipco.2016.7760329",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/11890.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=7760329",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nInvestigations into Bluetooth Low Energy\nLocalization Precision Limits\nJoerg Schmalenstroeer, Reinhold Haeb-Umbach\nDepartment of Communications Engineering, University of Paderborn, Germany\n{schmalen,haeb}@nt.uni-paderborn.de\nAbstract—In this paper we study the inﬂuence of directional\nradio patterns of Bluetooth low energy (BLE) beacons on\nsmartphone localization accuracy and beacon network planning.\nA two-dimensional model of the power emission characteristic\nis derived from measurements of the radiation pattern of BLE\nbeacons carried out in an RF chamber. The Cramer-Rao lower\nbound (CRLB) for position estimation is then derived for this\ndirectional power emission model. With this lower bound on the\nRMS positioning error the coverage of different beacon network\nconﬁgurations can be evaluated. For near-optimal network plan-\ning an evolutionary optimization algorithm for ﬁnding the best\nbeacon placement is presented.\nIndex Terms: BLE, localization precision, CRLB, evolution-\nary algorithm\nI. INTRODUCTION\nLocation-based services show promise in a variety of appli-\ncation ﬁelds. Among them is the scenario of the so-called\nindustry 4.0, where in production facilities the location of\ntools, workers and goods has to be tracked [1]. Another\nexample is the support of customers during their shopping\nsprees [2]: Guidance to the requested product, promotion of\nspecial offers, or information on ingredients are only a small\nselection of conceivable applications.\nAll these services hinge on the availability of precise loca-\ntion information. The task of position estimation can be solved\nin various ways. Known approaches use visual (barcode, object\nidentiﬁcation) or acoustic (ultrasound) information, magnetic\nﬁelds [3], data encoded in light (ceiling lights), radio signals\n(WLAN, RFID, NFC, BLE) [4], dead reckoning [5] (inertial\nmeasurement units), or combinations of the aforementioned\nmodalities [6], [7], [8].\nBluetooth low energy (BLE) based positioning has recently\nreceived remarkable attention due to its low installation costs,\nbroad support by mobile end devices (smartphones) and low\nenergy consumption, both on the beacon and on the mobile\ndevice side [9]. However, localization based only on BLE\nusually suffers from low accuracy [10].\nIn this paper we study the inﬂuence of directional radio\npatterns of BLE beacons on localization precision. Preliminary\nwork has been published by Patwari et al. in [11], where\nthe Cramér-Rao lower bound (CRLB) for omnidirectional\ncharacteristics was discussed. Hossain et al. derived the CRLB\nfor a signal strength difference based localization system\n[12], and the authors of [13] investigated the fundamental\nperformance limitations of a linear fusion approach where\nmultiple measurements from different information sources\nwere combined.\nBLE localization is closely coupled with the task of network\nplaning, i.e., deciding where to place the beacons to achieve a\nminimal localization error. In [14] an overview about common\nnetwork planing strategies for WiFi systems is presented.\nOptimal strategies, however, have a computational issue. They\ntend to be NP-hard because the computational effort grows\nrapidly with the number of transmitters and the size of space.\nIntroducing a new variable, i.e., the orientation of the beacons,\nwill increase the computational demands even further.\nThe paper is organized as follows. In Sec. II a 2D-model for\nthe power radiation of the beacons is given, which is based on\nlaboratory measurements. The CRLB on the positioning error\nis derived in Sec. III using this directional radiation model.\nSubsequently, the inﬂuence of the direction dependency on\nthe RMS error is discussed in the experimental Sec. IV, where\nthe performance of a Maximum Likelihood (ML) estimator is\ncompared with the CRLB. In Sec. V an evolutionary algorithm\nfor near-optimal beacon network planning is presented, and we\nend up with some conclusions in Sec. VI.\nII. RSSI MODEL\nEach beacon emits periodically an advertisement package\nwith a predeﬁned signal strength. Devices receiving these\nadvertisement packages measure the signal strength in terms of\nthe “Received Signal Strength Indicator” (RSSI). The received\nsignal power can be modeled in the logarithmic domain by the\nfollowing log-normal fading model [8], [12]\nP = P0 −10η ln (d/d0) + n = P + n.\n(1)\nHere, P0 is the RSSI level at reference distance d0, measured\nin dB, η is a room speciﬁc constant which controls how\nfast the power decays with the distance from the transmitter,\nd is the distance between the beacon and the position of\nthe sensing device, and P denotes the mean RSSI value at\ndistance d. Further, n is a zero-mean normally distributed\nrandom variable, which we call measurement noise in the\nfollowing. From experimental data the values of P0 and η\ncan be estimated via a least-squares ﬁtting of equation (1) to\nmeasurements.\nA. Laboratory experiments\nExperimental results show that in realistic scenarios the\nmodel of equation (1) is not fulﬁlled. Especially the assump-\ntion of a constant reference power P0 is usually violated by\n2016 24th European Signal Processing Conference (EUSIPCO)\n978-0-9928-6265-7/16/$31.00 ©2016 IEEE\n652\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:50:15 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nAzimuth [Deg]\nElevation [Deg]\n \n \n0\n50\n100\n150\n200\n250\n300\n0\n20\n40\n60\n80\n−74\n−72\n−70\n−68\n−66\n−64\n−62\n−60\nFig. 1.\nMeasured RSSI values in dB at 1 m distance in antenna lab for\ndifferent azimuth and elevation angles.\na factor of up to ±10 dB and thus should be replaced by an\nangular dependent reference power P0(α).\nWe measured the average emitted power of a beacon as\na function of the azimuth and the elevation angle in our\nantenna laboratory using an Android smartphone. The results\nare depicted in Fig. 1. While these particular results certainly\ndepend on the beacon and smartphone used, and will be\ndifferent if other devices are employed, it can be observed\nin general that the radiation pattern of BLE beacons is not\nomnidirecional. This fact will have a signiﬁcant impact on the\nlocalization accuracy, as we will show.\nTo simplify our model we reduce the 3D-measurements\nto a 2D-problem in the following, by selecting the data at\n90-degree elevation. This equals a setup where the beacons\nand the smartphone are placed in the same horizontal plane.\nHowever, the derivation of the CRLB in section III should in\nprinciple be possible also for 3D-models.\n  −75\n  −70\n  −65\n  −60\n30\n210\n60\n240\n90\n270\n120\n300\n150\n330\n180\n0\n \n \nMeasurement\nOmnidirection.\n(a) Measurements\n0\n50\n100\n150\n200\n250\n300\n−75\n−70\n−65\n−60\nAngle\nRSSI\n \n \nMeasurement\nFourier Polynomial\n(b) Fourier polynomial\nFig. 2.\nComparison between omnidirectional radiation characteristic ((a)\ngreen line), and laboratory measurements ((a) and (b), red curve); approx-\nimation of measured radiation pattern by Fourier polynomial of order m = 6\n((b) blue curve).\nB. Angular dependent RSSI model\nThe Fig. 2(a)) shows a polar plot of the beacon radiation\npattern and compares it with an omnidirectional pattern.\nThe pattern P(α) is measured at M discrete angles α =\n[α1, . . . , αM]. Since it is a 2π-periodic function we model\nit as a Fourier polynomial P0(α) of order m:\nP0(α) = a0 + am\n2\n+\nm\nX\nk=1\nak cos (kα) + bk sin (kα) ,\n(2)\nwhere ak = 2\nM\nM\nX\ni=1\nP(αi) · cos (kαi)\n(3)\nand bk = 2\nM\nM\nX\ni=1\nP(αi) · sin (kαi) .\n(4)\nThe function P0(α) ﬁts exactly the experimental data at the\nmeasured points α if m = M/2. However, a fairly small value\nof m (i.e., m ≪M/2) is already a good approximation to the\nmeasurements, as can be seen in Fig. 2(b).\nC. Beacon network setup\nAssume N Bluetooth low energy beacons placed at differ-\nent positions in an environment. The i-th beacon is placed\nat position Si\n= [sx,i, sy,i]T , while the position of the\nuser (smartphone) at a certain point in time is given by\nUj\n=\n[ux,j, uy,j]T . Thus it holds for the distance be-\ntween the i-th beacon and the j-th smartphone’s position\ndij =\np\n(sx,i −ux,j)2 + (sy,i −uy,j)2, and the angle αij\nfrom the beacon towards the smartphone is given by αij =\narctan((sy,i −uy,j)/(sx,i −ux,j)).\nIII. CRAMÉR-RAO LOWER BOUND\nAccording to the log-normal fading model of Eq. (1), the\nmeasurement noise is normally distributed: n ∼N\n\u00000, σ2\nn\n\u0001\n.\nWith the beacon positions assumed to be known, the proba-\nbility density function (PDF) of the received signal strength\nat user position Uj is given by\npP |U(Pi,j|Uj) =\n1\n√\n2πσn\nexp\n\u0012 −1\n2σ2n\n\u0000Pi,j −P i,j\n\u00012\u0013\n(5)\nwith\nP i,j =P0(αi,j) −10η ln (di,j)\n(6)\n=a0 + am\n2\n+\nm\nX\nk=1\nak cos (k αi,j) + bk sin (k αi,j)\n−5η ln\n\u0000(sx,i −ux,j)2 + (sy,i −uy,j)2\u0001\n(7)\nwhere we have set the reference distance to d0 = 1 [m]. Here,\nP i,j is the expected mean RSSI value of the i-th beacon at\nposition Uj. Assuming that we have N i.i.d. observations we\nget for the log likelihood\nlUj = −\nN\nX\ni=1\nln\nn√\n2πσn\no\n−\n1\n2σn2\nN\nX\ni=1\n\u0000Pi,j −P i,j\n\u00012.\n(8)\nFor the Cramér-Rao lower bound we calculate the derivatives\nof (8) with respect to ux,j and uy,j up to the second order.\nFor the ﬁrst oder derivative we get\n∂lUj\n∂ux,j\n= 1\nσ2n\nN\nX\ni=1\n\u0000Pi,j −P i,j\n\u0001\n·\n∂\n∂ux,j\n\u0000P i,j\n\u0001\n(9)\n2016 24th European Signal Processing Conference (EUSIPCO)\n653\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:50:15 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Schmalenstroeer, Joerg",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "24th European Signal Processing Conference (EUSIPCO 2016)",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": "European Signal Processing Conference (EUSIPCO)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2561775625"
+          ]
+        }
+      ]
+    }
+  ]
+}

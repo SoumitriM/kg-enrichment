@@ -1,0 +1,1233 @@
+{
+  "ris_id": "63659",
+  "pdf": "output/runs/sample100/review_pdfs/63659.pdf",
+  "pdf_source": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1136/bmjsem-2025-002636",
+          "source_url": "https://doi.org/10.1136/bmjsem-2025-002636",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1136/bmjsem-2025-002636",
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1136/bmjsem-2025-002636\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1136/bmjsem-2025-002636",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "gold",
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "open_access.oa_status = \"gold\", oa_url = https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Mund, Franziska Katharina",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Faculty of Science, Department of Exercise & Health, Institute of Sports Medicine, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Science, Department of Exercise & Health, Institute of Sports Medicine, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Feddermann-Demont, Nina",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "BrainCare, Zurich, Switzerland",
+            "Zurich University Hospital Department of Neurology, Zürich, ZH, Switzerland"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "BrainCare, Zurich, Switzerland",
+            "Zurich University Hospital Department of Neurology, Zürich, ZH, Switzerland"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01462r250",
+              "name": "University Hospital Zurich"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Welsch, Goetz H",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-0757-9233",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "crossref author ORCID 0000-0002-0757-9233"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0757-9233",
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "openalex author ORCID 0000-0002-0757-9233"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-0757-9233",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-0757-9233/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Welsch, Goetz H",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Athleticum, Orthopedic Sports Medicine, Department of Trauma and Orthopedic Surgery, University Medical Center Hamburg-Eppendorf, Hamburg, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Athleticum, Orthopedic Sports Medicine, Department of Trauma and Orthopedic Surgery, University Medical Center Hamburg-Eppendorf, Hamburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01zgy1s35",
+              "name": "University Medical Center Hamburg-Eppendorf"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Schuenemann, Carsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Hamburger Sport-Verein, Hamburg, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Hamburger Sport-Verein, Hamburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "authorships[].affiliations, one per institution"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Fiehler, Jens",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University Medical Center Hamburg-Eppendorf Center for Radiology and Endoscopy, Hamburg, HH, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University Medical Center Hamburg-Eppendorf Center for Radiology and Endoscopy, Hamburg, HH, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01zgy1s35",
+              "name": "University Medical Center Hamburg-Eppendorf"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Thaler, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University Medical Center Hamburg-Eppendorf Center for Radiology and Endoscopy, Hamburg, HH, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University Medical Center Hamburg-Eppendorf Center for Radiology and Endoscopy, Hamburg, HH, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01zgy1s35",
+              "name": "University Medical Center Hamburg-Eppendorf"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Meyer, Lukas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University Medical Center Hamburg-Eppendorf Center for Radiology and Endoscopy, Hamburg, HH, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University Medical Center Hamburg-Eppendorf Center for Radiology and Endoscopy, Hamburg, HH, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01zgy1s35",
+              "name": "University Medical Center Hamburg-Eppendorf"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Reeschke, Rebecca",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Faculty of Science, Department of Exercise & Health, Institute of Sports Medicine, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Science, Department of Exercise & Health, Institute of Sports Medicine, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Reinsberger, Claus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Faculty of Science, Department of Exercise & Health, Institute of Sports Medicine, Paderborn University, Paderborn, Germany",
+            "Division of Sports Neurology & Neurosciences, Department of Neurology, Mass General Brigham, Boston, Massachusetts, USA"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Division of Sports Neurology & Neurosciences, Department of Neurology, Mass General Brigham, Boston, Massachusetts, USA",
+            "Faculty of Science, Department of Exercise & Health, Institute of Sports Medicine, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/04py2rh25",
+              "name": "Mass General Brigham"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Mund, Franziska Katharina",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-8127-8458",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636",
+          "evidence": "crossref author ORCID 0000-0001-8127-8458"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Feddermann-Demont, Nina",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9632-0601",
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "openalex author ORCID 0000-0002-9632-0601"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Schuenemann, Carsten",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Fiehler, Jens",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8533-7478",
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "openalex author ORCID 0000-0001-8533-7478"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Thaler, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7102-9316",
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "openalex author ORCID 0000-0002-7102-9316"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Meyer, Lukas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3776-638X",
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "openalex author ORCID 0000-0002-3776-638X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Reeschke, Rebecca",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8180-4419",
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "openalex author ORCID 0000-0002-8180-4419"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Reinsberger, Claus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0283-5963",
+          "source_url": "https://api.openalex.org/works/W7116943941",
+          "evidence": "openalex author ORCID 0000-0002-0283-5963"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "High-magnitude headers are not associated with structural and functional brain changes in active high-level football (soccer) players",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "High-magnitude headers are not associated with structural and functional brain changes in active high-level football (soccer) players",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "High-magnitude headers are not associated with structural and functional brain changes in active high-level football (soccer) players",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "High-magnitude headers are not associated with structural and functional brain changes in active high-level football (soccer) players",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2025",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2025,
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2025,
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Mund",
+        "Feddermann-Demont",
+        "Welsch",
+        "Schuenemann",
+        "Fiehler",
+        "Thaler",
+        "Meyer",
+        "Reeschke",
+        "Reinsberger"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Mund",
+            "Feddermann-Demont",
+            "Welsch",
+            "Schuenemann",
+            "Fiehler",
+            "Thaler",
+            "Meyer",
+            "Reeschke",
+            "Reinsberger"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Mund",
+            "Feddermann‐Demont",
+            "Welsch",
+            "Schuenemann",
+            "Fiehler",
+            "Thaler",
+            "Meyer",
+            "Reeschke",
+            "Reinsberger"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Mund",
+            "Feddermann-Demont",
+            "Welsch",
+            "Schuenemann",
+            "Fiehler",
+            "Thaler",
+            "Meyer",
+            "Reeschke",
+            "Reinsberger"
+          ],
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1136/bmjsem-2025-002636",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1136/bmjsem-2025-002636",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1136/bmjsem-2025-002636",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "BMJ Open Sport &amp; Exercise Medicine",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "BMJ Open Sport &amp; Exercise Medicine"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "BMJ Open Sport & Exercise Medicine",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "2055-7647"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2055-7647"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2055-7647"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 11,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "11",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "11",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "4",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "e002636",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "e002636",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "e002636",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "e002636",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "e002636",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "BMJ",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "BMJ",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_disagreement",
+      "value": "<jats:sec>\r\n                    <jats:title>Objectives</jats:title>\r\n                    <jats:p>To date, consistent evidence for consequences of heading in football (soccer) on the structure and function of the brain is lacking, but first studies indicate a potential effect of specific high-magnitude headers. The purpose of this longitudinal, prospective study was to investigate whether potential structural and/or functional alterations within the brain were associated with (high-magnitude) heading.</jats:p>\r\n                  </jats:sec>\r\n                  <jats:sec>\r\n                    <jats:title>Methods</jats:title>\r\n                    <jats:p>3T MRI sequences were obtained from active high-level male players before and after an observation period of 17.2 months (median). Cortical thickness and grey matter (GM) volume were investigated on a whole-brain level. Functional connectivity (FC) was analysed in the default mode network (DMN) and salience network (SN). During the observation period, each training and each match was videotaped and evaluated regarding the heading exposure. Significant structural and functional findings were subsequently correlated with specific header characteristics.</jats:p>\r\n                  </jats:sec>\r\n                  <jats:sec>\r\n                    <jats:title>Results</jats:title>\r\n                    <jats:p>14 included participants (mean age: 20.36±3.34 years) played 5822 headers. GM volume remained unchanged, whereas cortical thickness decreased minimally from pre-measurement to post-measurement in a left precentral region (mean change: 0.048±0.128 mm; clusterwise p=0.0416). Within the SN, FC increased in one cluster (false discovery rate corrected p=0.026). FC remained stable within the DMN and between DMN and SN. Change from pre-measurement to post-measurement for the significant results did not correlate with heading variables.</jats:p>\r\n                  </jats:sec>\r\n                  <jats:sec>\r\n                    <jats:title>Conclusion</jats:title>\r\n                    <jats:p>Our findings may indicate no cumulative effect of heading during the observation period. As these results contrast with cross-sectional findings, more longitudinal, prospective studies with a greater sample size are urgently needed to understand potential heading effects.</jats:p>\r\n                  </jats:sec>",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Objectives: To date, consistent evidence for consequences of heading in football (soccer) on the structure and function of the brain is lacking, but first studies indicate a potential effect of specific high-magnitude headers. The purpose of this longitudinal, prospective study was to investigate whether potential structural and/or functional alterations within the brain were associated with (high-magnitude) heading. Methods: 3T MRI sequences were obtained from active high-level male players before and after an observation period of 17.2 months (median). Cortical thickness and grey matter (GM) volume were investigated on a whole-brain level. Functional connectivity (FC) was analysed in the default mode network (DMN) and salience network (SN). During the observation period, each training and each match was videotaped and evaluated regarding the heading exposure. Significant structural and functional findings were subsequently correlated with specific header characteristics. Results: 14 included participants (mean age: 20.36±3.34 years) played 5822 headers. GM volume remained unchanged, whereas cortical thickness decreased minimally from pre-measurement to post-measurement in a left precentral region (mean change: 0.048±0.128 mm; clusterwise p=0.0416). Within the SN, FC increased in one cluster (false discovery rate corrected p=0.026). FC remained stable within the DMN and between DMN and SN. Change from pre-measurement to post-measurement for the significant results did not correlate with heading variables. Conclusion: Our findings may indicate no cumulative effect of heading during the observation period. As these results contrast with cross-sectional findings, more longitudinal, prospective studies with a greater sample size are urgently needed to understand potential heading effects.",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "To date, consistent evidence for consequences of heading in football (soccer) on the structure and function of the brain is lacking, but first studies indicate a potential effect of specific high-magnitude headers. The purpose of this longitudinal, prospective study was to investigate whether potential structural and/or functional alterations within the brain were associated with (high-magnitude) heading. 3T MRI sequences were obtained from active high-level male players before and after an observation period of 17.2 months (median). Cortical thickness and grey matter (GM) volume were investigated on a whole-brain level. Functional connectivity (FC) was analysed in the default mode network (DMN) and salience network (SN). During the observation period, each training and each match was videotaped and evaluated regarding the heading exposure. Significant structural and functional findings were subsequently correlated with specific header characteristics. 14 included participants (mean age: 20.36±3.34 years) played 5822 headers. GM volume remained unchanged, whereas cortical thickness decreased minimally from pre-measurement to post-measurement in a left precentral region (mean change: 0.048±0.128 mm; clusterwise p=0.0416). Within the SN, FC increased in one cluster (false discovery rate corrected p=0.026). FC remained stable within the DMN and between DMN and SN. Change from pre-measurement to post-measurement for the significant results did not correlate with heading variables. Our findings may indicate no cumulative effect of heading during the observation period. As these results contrast with cross-sectional findings, more longitudinal, prospective studies with a greater sample size are urgently needed to understand potential heading effects.",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+          ]
+        }
+      ]
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Mund, Franziska Katharina",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Franziska Katharina Mund",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Franziska Katharina Mund",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Mund, Franziska Katharina",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Feddermann-Demont, Nina",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Nina Feddermann-Demont",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Nina Feddermann‐Demont",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Feddermann-Demont, Nina",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Welsch, Goetz H",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Goetz H Welsch",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Goetz Hannes Welsch",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Welsch, Goetz H",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Schuenemann, Carsten",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Carsten Schuenemann",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Carsten Schuenemann",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Schuenemann, Carsten",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Fiehler, Jens",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jens Fiehler",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jens Fiehler",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Fiehler, Jens",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Thaler, Christian",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Thaler",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Philip Thaler",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Thaler, Christian",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Meyer, Lukas",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lukas Meyer",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lukas Meyer",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Meyer, Lukas",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_agreement",
+      "value": "Reeschke, Rebecca",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Rebecca Reeschke",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Rebecca Reeschke",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Reeschke, Rebecca",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_agreement",
+      "value": "Reinsberger, Claus",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Claus Reinsberger",
+          "source_url": "https://api.crossref.org/works/10.1136/bmjsem-2025-002636"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Claus Reinsberger",
+          "source_url": "https://api.openalex.org/works/W7116943941"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Reinsberger, Claus",
+          "source_url": "https://bmjopensem.bmj.com/content/11/4/e002636.full.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

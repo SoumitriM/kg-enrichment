@@ -1,0 +1,939 @@
+{
+  "ris_id": "62670",
+  "pdf": "output/runs/sample100/review_pdfs/62670.pdf",
+  "pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heteroatom-doped carbonaceous materials have garnered significant attention in the fields of catalysis, energy conversion and storage, and pollutant recovery. However, accurately determining the doping extent remains a delicate task in a number of cases (e.g. phosphorus, boron, selenium), often leading to conflicting data from different characterization techniques. Inductively Coupled Plasma (ICP) spectroscopy stands out as a routine technique; nevertheless, reliable results necessitate appropriate digestion protocols. In this study, we demonstrate on a series of P-doped samples, with P contents ranging from 2 to 14 wt.%, how the choice of acids (HCl, HNO3, H2SO4) and oxidizing compounds (H2O2) for digestion drastically affects the results, with variations of up to 620 %. Though commonly used, aqua regia proved highly unreliable, particularly for P-doped carbon nitrides, while piranha solution appeared as a promising alternative, with a precision, i.e. a coefficient of variation, ca. 5.0 %. The contents deriving from piranha solution digestion were subsequently comforted through X-ray Photoelectron Spectroscopy. We finally put in perspective the use of ICP in terms of sensitivity and accuracy with the main analytical techniques employed in literature to determine the element composition of carbon materials.",
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Heteroatom-doped carbonaceous materials have garnered significant attention in the fields of catalysis, energy conversion and storage, and pollutant recovery. However, accurately determining the doping extent remains a delicate task in a number of cases (e.g. phosphorus, boron, selenium), often leading to conflicting data from different characterization techniques. Inductively Coupled Plasma (ICP) spectroscopy stands out as a routine technique; nevertheless, reliable results necessitate appropriate digestion protocols. In this study, we demonstrate on a series of P-doped samples, with P contents ranging from 2 to 14 wt.%, how the choice of acids (HCl, HNO3, H2SO4) and oxidizing compounds (H2O2) for digestion drastically affects the results, with variations of up to 620 %. Though commonly used, aqua regia proved highly unreliable, particularly for P-doped carbon nitrides, while piranha solution appeared as a promising alternative, with a precision, i.e. a coefficient of variation, ca. 5.0 %. The contents deriving from piranha solution digestion were subsequently comforted through X-ray Photoelectron Spectroscopy. We finally put in perspective the use of ICP in terms of sensitivity and accuracy with the main analytical techniques employed in literature to determine the element composition of carbon materials.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1016/j.carbon.2024.118946",
+          "source_url": "https://doi.org/10.1016/j.carbon.2024.118946",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1016/j.carbon.2024.118946",
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1016/j.carbon.2024.118946\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1016/j.carbon.2024.118946",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://doi.org/10.1016/j.carbon.2024.118946"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "André, Rémi F.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-7555-1726",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946",
+          "evidence": "crossref author ORCID 0000-0002-7555-1726"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7555-1726",
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "openalex author ORCID 0000-0002-7555-1726"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7555-1726",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7555-1726/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "André, Rémi F.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Colloid Chemistry Department, Max Planck Institute of Colloids and Interfaces, 14476, Potsdam, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pwgnh47",
+              "name": "Max Planck Institute of Colloids and Interfaces"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Brandt, Jessica",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Colloid Chemistry Department, Max Planck Institute of Colloids and Interfaces, 14476, Potsdam, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pwgnh47",
+              "name": "Max Planck Institute of Colloids and Interfaces"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Schmidt, Johannes",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0001-0780-1025",
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "openalex author ORCID 0009-0001-0780-1025"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0001-0780-1025",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0001-0780-1025/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Schmidt, Johannes",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Chemistry, Functional Materials Technische Universität Berlin, 10623, Berlin, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03v4gjf40",
+              "name": "Technische Universität Berlin"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "López-Salas, Nieves",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-8438-9548",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946",
+          "evidence": "crossref author ORCID 0000-0002-8438-9548"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8438-9548",
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "openalex author ORCID 0000-0002-8438-9548"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8438-9548",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8438-9548/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "López-Salas, Nieves",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Sustainable Materials Chemistry, Paderborn University, Warburger Strass 100, 33098, Paderborn, Germany",
+            "Colloid Chemistry Department, Max Planck Institute of Colloids and Interfaces, 14476, Potsdam, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/00pwgnh47",
+              "name": "Max Planck Institute of Colloids and Interfaces"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Odziomek, Mateusz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2734-1839",
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "openalex author ORCID 0000-0002-2734-1839"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-2734-1839",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-2734-1839/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Odziomek, Mateusz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Colloid Chemistry Department, Max Planck Institute of Colloids and Interfaces, 14476, Potsdam, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pwgnh47",
+              "name": "Max Planck Institute of Colloids and Interfaces"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Antonietti, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Colloid Chemistry Department, Max Planck Institute of Colloids and Interfaces, 14476, Potsdam, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pwgnh47",
+              "name": "Max Planck Institute of Colloids and Interfaces"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Brandt, Jessica",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Antonietti, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8395-7558",
+          "source_url": "https://api.openalex.org/works/W4392204079",
+          "evidence": "openalex author ORCID 0000-0002-8395-7558"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Inductively coupled plasma spectroscopy for heteroatom-doped carbonaceous materials: Limitations and acid choice for digestion",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Inductively coupled plasma spectroscopy for heteroatom-doped carbonaceous materials: Limitations and acid choice for digestion",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Inductively coupled plasma spectroscopy for heteroatom-doped carbonaceous materials: Limitations and acid choice for digestion",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Inductively coupled plasma spectroscopy for heteroatom-doped carbonaceous materials: Limitations and acid choice for digestion",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2024",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2024,
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2024,
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2024",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "André",
+        "Brandt",
+        "Schmidt",
+        "López-Salas",
+        "Odziomek",
+        "Antonietti"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "André",
+            "Brandt",
+            "Schmidt",
+            "López-Salas",
+            "Odziomek",
+            "Antonietti"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "André",
+            "Brandt",
+            "Schmidt",
+            "López‐Salas",
+            "Odziomek",
+            "Antonietti"
+          ],
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1016/j.carbon.2024.118946",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1016/j.carbon.2024.118946",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1016/j.carbon.2024.118946",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1016/j.carbon.2024.118946",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Carbon",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Carbon"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Carbon",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Carbon",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_with_vor",
+      "value": [
+        "0008-6223"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0008-6223"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0008-6223",
+            "1873-3891"
+          ],
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "0008-6223"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 223,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "223",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "223",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "118946",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "118946",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "118946",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "118946",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "118946",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "118946",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Elsevier BV",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elsevier BV",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "André, Rémi F.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Rémi F. André",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Rémi F. André",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Brandt, Jessica",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jessica Brandt",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jessica Brandt",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Brandt, Jessica",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Schmidt, Johannes",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Johannes Schmidt",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Johannes Schmidt",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Schmidt, Johannes",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "López-Salas, Nieves",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Nieves López-Salas",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Nieves López‐Salas",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Odziomek, Mateusz",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mateusz Odziomek",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mateusz Odziomek",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Odziomek, Mateusz",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Antonietti, Markus",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Markus Antonietti",
+          "source_url": "https://api.crossref.org/works/10.1016/j.carbon.2024.118946"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Markus Antonietti",
+          "source_url": "https://api.openalex.org/works/W4392204079"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Antonietti, Markus",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.carbon.2024.118946?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

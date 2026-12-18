@@ -1,0 +1,72 @@
+{
+  "ris_id": "46414",
+  "title": "OCD: Online Convergence Detection for Evolutionary Multi-Objective Algorithms Based on Statistical Testing",
+  "year": "2009",
+  "authors": [
+    "Wagner, Tobias",
+    "Trautmann, Heike",
+    "Naujoks, Boris"
+  ],
+  "doi": "10.1007/978-3-642-01020-0_19",
+  "landing_url": "https://doi.org/10.1007/978-3-642-01020-0_19",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/46414.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nOCD: Online Convergence Detection for\nEvolutionary Multi-Objective Algorithms\nBased on Statistical Testing\nTobias Wagner1, Heike Trautmann2, and Boris Naujoks3\n1 Institute of Machining Technology (ISF), TU Dortmund University, Germany\nwagner@isf.de\n2 Faculty of Statistics, TU Dortmund University, Germany\ntrautmann@statistik.tu-dortmund.de\n3 Chair of Algorithm Engineering, TU Dortmund University, Germany\nboris.naujoks@tu-dortmund.de\nAbstract. Over the last decades, evolutionary algorithms (EA) have\nproven their applicability to hard and complex industrial optimization\nproblems in many cases. However, especially in cases with high computa-\ntional demands for ﬁtness evaluations (FE), the number of required FE is\noften seen as a drawback of these techniques. This is partly due to lacking\nrobust and reliable methods to determine convergence, which would stop\nthe algorithm before useless evaluations are carried out. To overcome this\ndrawback, we deﬁne a method for online convergence detection (OCD)\nbased on statistical tests, which invokes a number of performance indi-\ncators and which can be applied on a stand-alone basis (no predeﬁned\nPareto fronts, ideal and reference points). Our experiments show the gen-\neral applicability of OCD by analyzing its performance for diﬀerent algo-\nrithmic setups and on diﬀerent classes of test functions. Furthermore, we\nshow that the number of FE can be reduced considerably – compared to\ncommon suggestions from literature – without signiﬁcantly deteriorating\napproximation accuracy.\n1\nIntroduction\nIn real-world industrial problems and engineering applications, improvements,\ne.g., in simulation techniques, machines, tools, and materials, constantly oﬀer\nincreasing productivity. However, in order to completely exploit these poten-\ntials, an appropriate setup of the inherent parameters is necessary. Due to the\nnumerous requirements of modern processes, these problems are mainly multi-\nobjective, which supports the application of evolutionary multi-objective algo-\nrithms (EMOA). Nevertheless, their applicability is still put into question, even\nthough EMOA have already been successfully applied to these kinds of problems.\nA possible reason, for instance when compared to mathematical programming\nmethods, may be the lack of convergence criteria for EMOA. More speciﬁc, the\nperformance of an a-posteriori multi-objective optimization algorithm can be\nexpressed in simple terms by two objectives:\nM. Ehrgott et al. (Eds.): EMO 2009, LNCS 5467, pp. 198–215, 2009.\nc\n⃝Springer-Verlag Berlin Heidelberg 2009\n\n--- page 2 ---\nOCD: Online Convergence Detection for EMOAs\n199\n1. maximize the quality of the Pareto-front approximation and\n2. minimize\nthe\nnumber\nof\nfunction\nevaluations\nor\ncomputation\ntime,\nrespectively.\nIn the last decade, many EMOAs have been introduced to achieve one or both\nof the above objectives. For instance, the use of performance indicators [1,2,3],\nwhich evaluate the quality of the current Pareto-front approximation, has turned\nout to be successful in achieving the ﬁrst objective [4]. The second objective\nhas recently been approached by integrating modeling methods into the EMOA\nframework [5,6,7]. However, in the evaluation of all these methods, the num-\nber of allowed function evaluations (FE) is ﬁxed at a predeﬁned level, which is\nhigh (30k-500k FE [8,9]) when the main objective is a good approximation and\nlow for model-assisted approaches (130-250 FE [6,7]). In order to perform the\noptimization in an eﬃcient manner, the EMOA should be stopped when\n1. no improvement can be gained by further iterations or\n2. the approximation quality has reached the desired level.\nRight now, these stopping criteria are only applied for single-objective approaches.\nNevertheless, the detection of convergence is an equally important issue for EMOA\nsince further evaluations are a waste of computational resources and may lead to\na loss of diversity by means of genetic drift [10]. Multi-objective performance indi-\ncators allow the reduction of a multi-objective optimization (MOO) problem to a\nsingle-objective problem on sets [3]. Thereby, the above criteria can be transferred\nto MOO. Furthermore, multiple indicators can be used to reliably detect diﬀerent\nkinds of improvement in the set.\nIn this paper, an approach for online convergence detection (OCD) is intro-\nduced. Due to the stochastic nature of evolutionary algorithms, OCD is based on\nsystematic statistical testing. The number of parameters is low, it can be com-\nbined with any set-based EMOA, and the selection of the considered preference\nindicators is up to the user. Thus, OCD is an intuitive, yet ﬂexible tool to guar-\nantee an eﬀective use of EMOA, which may promote the industrial application\nof these methods.\nIn section 2, the state of the art in multi-objective convergence detection is\nsummarized. Afterwards, OCD is detailed, and the algorithmic steps are pre-\nsented (section 3). The applicability of OCD is demonstrated by comprehensive\nexperiments, which are described and analyzed in section 4. Finally, conclusions\nare drawn and the results are summarized in section 5.\n2\nState of the Art\nFor the application of EMOA on new industrial problems, where no suﬃcient\na-priori knowledge exists, it is generally hard to ﬁnd a suitable termination cri-\nterion. Therefore, the most frequently used limit is the maximum number of\ngenerations or FE. Hybrid EMOA using quadratic programming methods have\nbeen developed to guarantee (local) optimality of solutions [11,12]. These ap-\nproaches are formally converged as soon as Karush-Kuhn-Tucker (KKT) points\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Wagner, Tobias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-5064-0960",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

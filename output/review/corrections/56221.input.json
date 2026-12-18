@@ -5,69 +5,6 @@
  "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/56221.pdf",
  "rows": [
   {
-   "row_id": "56221|Year|",
-   "field": "Year",
-   "author_position": null,
-   "author_name": null,
-   "kg_before": "2024",
-   "after": "2025",
-   "sources": "crossref, paper (PDF)"
-  },
-  {
-   "row_id": "56221|First page|",
-   "field": "First page",
-   "author_position": null,
-   "author_name": null,
-   "kg_before": "1",
-   "after": "2019",
-   "sources": "openalex, crossref, paper (PDF)"
-  },
-  {
-   "row_id": "56221|Last page|",
-   "field": "Last page",
-   "author_position": null,
-   "author_name": null,
-   "kg_before": "1",
-   "after": "2031",
-   "sources": "openalex, crossref, paper (PDF)"
-  },
-  {
-   "row_id": "56221|Author names|2",
-   "field": "Author names",
-   "author_position": 2,
-   "author_name": "Schäpermeier, Lennart",
-   "kg_before": "Schäpermeier, L",
-   "after": "Schäpermeier, Lennart",
-   "sources": "openalex, crossref, paper (PDF)"
-  },
-  {
-   "row_id": "56221|Author names|4",
-   "field": "Author names",
-   "author_position": 4,
-   "author_name": "Kerschke, Pascal",
-   "kg_before": "Kerschke, P",
-   "after": "Kerschke, Pascal",
-   "sources": "openalex, crossref, paper (PDF)"
-  },
-  {
-   "row_id": "56221|Author names|6",
-   "field": "Author names",
-   "author_position": 6,
-   "author_name": "Schütze, Oliver",
-   "kg_before": "Schütze, O",
-   "after": "Schütze, Oliver",
-   "sources": "openalex, crossref, paper (PDF)"
-  },
-  {
-   "row_id": "56221|ORCID|6",
-   "field": "ORCID",
-   "author_position": 6,
-   "author_name": "Schütze, Oliver",
-   "kg_before": "0000-0002-8867-6878",
-   "after": "0000-0003-4970-9574",
-   "sources": "openalex, orcid"
-  },
-  {
    "row_id": "56221|Affiliation at publication|1",
    "field": "Affiliation at publication",
    "author_position": 1,
@@ -85,5 +22,6 @@
    "after": "Big Data Analytics in Transportation, Technische Universitat Dresde, 01062 Dresden, Germany",
    "sources": "openalex, crossref, paper (PDF)"
   }
- ]
+ ],
+ "pdf_text": "\n--- page 1 ---\nIEEE TRANSACTIONS ON EVOLUTIONARY COMPUTATION, VOL. 29, NO. 5, OCTOBER 2025\n2019\nFinding ϵ-Locally Optimal Solutions for\nMultiobjective Multimodal Optimization\nAngel E. Rodriguez-Fernandez\n, Lennart Schäpermeier\n, Carlos Hernández\n,\nPascal Kerschke\n, Member, IEEE, Heike Trautmann\n, Member, IEEE, and Oliver Schütze\nAbstract—In this article, we address the problem of computing\nall locally optimal solutions of a given multiobjective problem\nwhose images are sufﬁciently close to the Pareto front. Such\nϵ-locally optimal solutions are particularly interesting in the\ncontext of multiobjective multimodal optimization (MMO). To\naccomplish this task, we ﬁrst deﬁne a new set of interest,\nLQ,ϵ, that is strongly related to the recently proposed set of\nϵ-acceptable solutions. Next, we propose a new unbounded\narchiver, ArchiveUpdateLQ,ϵ, aiming to capture LQ,ϵ in the limit.\nThis archiver can in principle be used in combination with\nany multiobjective evolutionary algorithm (MOEA). Further, we\nequip numerous MOEAs with ArchiveUpdateLQ,ϵ, investigate\ntheir performances across several benchmark functions, and\ncompare the enhanced MOEAs with their archive-free coun-\nterparts. For our experiments, we utilize the well-established\nmetrics HV, IGDX, and \u0003p. Additionally, we propose and use a\nnew performance indicator, IEDR, which results in comparable\nperformances but which is applicable to problems deﬁned in\nhigher dimensions (in particular in decision variable space).\nIndex\nTerms—Evolutionary\ncomputation,\nlocal\nsolutions,\nmultimodal optimization (MMO), multiobjective optimization.\nI. INTRODUCTION\nM\nULTIOBJECTIVE optimization problems (MOPs), i.e.,\nproblems where several objectives have to be opti-\nmized concurrently, arise in many applications. One important\nReceived 19 November 2023; revised 24 April 2024 and 9 July 2024;\naccepted 3 September 2024. Date of publication 11 September 2024; date\nof current version 8 October 2025. This work was supported by the\nEuropean Research Center for Information Systems (ERCIS). The work\nof Angel E. Rodriguez-Fernandez was supported by the CONAHCYT\nto pursue his Postdoc Fellowship at the CINVESTAV-IPN. The work\nof Lennart Schäpermeier and Pascal Kerschke was supported by the\nCenter for Scalable Data Analytics and Artiﬁcial Intelligence (ScaDS.AI)\nDresden/Leipzig. The work of Carlos Hernández was supported by the\nfunding for this Research Provided by UNAM’s Project PAPIIT under Grant\nIA102923. The work of Oliver Schütze was supported by the CONAHCYT\nProject under Grant CBF2023-2024-1463. (Angel E. Rodriguez-Fernandez,\nLennart Schäpermeier, and Carlos Hernández contributed equally to this\nwork.) This article was approved by Associate Editor J. E. Fieldsend.\n(Corresponding author: Carlos Hernández.)\nAngel E. Rodriguez-Fernandez and Oliver Schütze are with the Department\nof Computer Science, CINVESTAV-IPN, Ciudad de Mexico 07360, Mexico.\nLennart Schäpermeier and Pascal Kerschke are with the Big Data Analytics\nin Transportation, Technische Universitat Dresde, 01062 Dresden, Germany.\nCarlos Hernández is with the Ciencias de la computación, Universidad\nNacional Autonoma de Mexico Instituto de Investigaciones en Matematicas\nAplicadas y Sistemas, Ciudad de Mexico 04510, Mexico (e-mail: car-\nlos.hernandez@iimas.unam.mx).\nHeike Trautmann is with the Department of Machine Learning and\nOptimisation, University of Paderborn, 33098 Paderborn, Germany, and also\nwith the Data Management and Biometrics Group, University of Twente, 7500\nAE Enschede, The Netherlands.\nDigital Object Identiﬁer 10.1109/TEVC.2024.3458855\ncharacteristic of such problems is that the solution set – the\nso-called Pareto set (PS)– forms in the continuous case and\nunder certain (mild) assumptions on the model, at least locally,\na manifold of dimension k −1, where k is the number of\nobjectives considered in the MOP.\nFor the numerical treatment of MOPs, multiobjective evolu-\ntionary algorithms (MOEAs) have caught the interest of many\nresearchers and practitioners during the last three decades.\nReasons for this include that MOEAs are applicable to a wide\nrange of problems, require minimal assumptions on the model,\nand are of a global nature. Further, their set-based approach\nallows them to compute a ﬁnite-size representation of the\nentire solution set in one algorithm run. Hereby, however, most\nMOEAs focus on the approximation of the Pareto front (PF),\nwhich is the image of the PS.\nOn the one hand, this makes sense since the PF represents\nthe set of optimal options for the decision maker (DM)\nmeasured by the individual objectives of the given MOP. On\nthe other hand, the possible realizations of these options are,\nin certain cases, not fully considered. It may happen that for\nan element y of the PF, there exist two (or more) solutions\nx1 and x2 that map both to y (i.e., F(x1) = F(x2) = y,\nwhere F denotes the multiobjective map). For such problems,\nmost MOEAs only store one of these solutions. This could\nrepresent a shortcoming since x1 and x2 could be very distinct\nand represent essentially different realizations, which is useful\ninformation for the DM.\nThe situation is essentially the same if F(x1) ≈F(x2),\neven if, say, x2 is dominated by x1 (but by small amounts in\nterms of the objective function values). Analogously, all of\nsuch ϵ-efﬁcient or nearly optimal solutions are of potential\ninterest for the DM which has been studied in [1], [2], [3],\n[4], and [5]. One major issue with these sets is that they are\nof dimension n (n being the number of decision variables)\nwhile the dimension of the PS/front is k −1, and n is\nin most applications much larger than k −1. Recently, Li\nat al. [6] proposed the set of ϵ-acceptable solutions in the\ncontext of multimodal optimization (MMO) which can be\nseen as a particular discretization of the set of nearly optimal\nsolutions. More precisely, the authors consider a feasible point\nϵ-acceptable if it is locally optimal and ϵ-efﬁcient. One can\nhence expect that these points form a set of dimension k −1\n(i.e., the same as the PS/front).\nIn this work, we address the computation of such locally\noptimal ϵ-efﬁcient solutions. To this end, we will ﬁrst deﬁne\na set of interest, LQ,ϵ, that is highly related to the set of\nϵ-acceptable solutions (but which uses a slightly different\n1089-778X c⃝2024 IEEE. Personal use is permitted, but republication/redistribution requires IEEE permission.\nSee https://www.ieee.org/publications/rights/index.html for more information.\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 09:39:41 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\n2020\nIEEE TRANSACTIONS ON EVOLUTIONARY COMPUTATION, VOL. 29, NO. 5, OCTOBER 2025\nway to deﬁne ϵ-efﬁciency). In the next step, we propose a\nnew unbounded archiver that aims to approximate this set.\nFurther, we will discuss how to use this archiver within\nexisting MOEAs and propose a new performance indicator.\nThis indicator, IEDR, is considering the “essentially different\nrealizations” for points y on the PF and, hence, is highly\nrelated to LQ,ϵ. Opposed to existing indicators in MMO, this\none is applicable to problems deﬁned in higher dimensions (in\nparticular in decision variable space).\nThe remainder of this work is organized as follows.\nIn Section II, we brieﬂy present the required background\nto understand this work and discuss the related work. In\nSection III, we deﬁne and discuss the set of interest, LQ,ϵ.\nIn Section IV, we present the archiver ArchiveUpdateLQ,ϵ\nthat aims to capture all promising solutions. In Section V,\nwe shortly discuss how this archiver can be integrated into\nMOEAs, and propose in Section VI a new performance\nindicator, IEDR, related to LQ,ϵ. In Section VII, we present\nsome numerical results, and ﬁnally, we draw our conclusion\nand discuss possible paths of future work in Section VIII.\nII. BACKGROUND AND RELATED WORK\nThroughout this work, we consider continuous MOPs that\ncan be expressed as\nmin\nx∈Q F(x).\n(MOP)\nHereby, F denotes the map consisting of k individual\nobjectives fi, i = 1, . . . , k\nF : Q →Rk,\nF(x) = (f1(x), . . . , fk(x))T\n(1)\nwhich is deﬁned on a domain Q ⊂Rn. Given v, w ∈Rk, we\nsay that v is less than w (v <p w), if vi < wi for all i ∈\n{1, . . . , k} (analog for the relation ≤p). y ∈Q is dominated by\na point x ∈Q (x ≺y) with respect to (MOP) if F(x) ≤p F(y)\nand F(x)̸ = F(y). x ∈Q is called a Pareto optimal point if\nthere exists no y ∈Q that dominates x. The set of all Pareto\noptimal points is called the PS, denoted by PQ, and its image\nF(PQ) is called the PF.\nGiven a vector ϵ = (ϵ1, . . . , ϵk)T ∈Rk\n+ and x, y ∈Q, we\nsay that x ϵ-dominates y (x ≺ϵ y) with respect to (MOP) if\nF(x) −ϵ ≤p F(y) and F(x) −ϵ̸ = F(y).\nFor the performance evaluations we will use several\nperformance indicators. One of them is the averaged Hausdorff\ndistance [7], [8].\nDeﬁnition 1: Let A, B ⊂Rm be ﬁnite sets. The value\n\u0003p(A, B) = max\n\u0002\nDp(A, B), IDp(A, B)\n\u0003\n(2)\nwhere\nDp(A, B) =\n\u0004\n1\n|A|\n\u0005\na∈A\nd(a, B)p\n\u00061/p\nIDp(A, B) =\n\u0004\n1\n|B|\n\u0005\nb∈B\nd(b, A)p\n\u00061/p\n.\n(3)\np ∈N and d(a, B) = min\nb∈B(∥a −b∥2), is called the averaged\nHausdorff distance between A and B.\nFor p = ∞, the indicator coincides with the Hausdorff\ndistance dH. As opposed to dH, the values of \u0003p are for ﬁnite\nvalues of p not entirely determined by single outliers in the\ncandidate set. \u0003p is well understood in the context of PF\napproximations (i.e., m = k and B an approximation of the\nPF). In that case, \u0003p prefers evenly spread solutions of the\nimages of the candidate solutions along the PF [9]. Based\non the deﬁnition of \u0003p and our prior observations we expect\n\u0003p to behave very similarily for the sets we consider in this\nwork: we will measure the approximation quality of a given\narchive A toward LQ,ϵ (decision variable space), respectively,\nF(A) toward F(LQ,ϵ) (objective space). Since the latter does\nnot have to be identical to the PF of the given MOP, we are\nhence not dealing with (classical) PF approximations. We will\nfurther use the indicators IGDX ([10], in decision variable\nspace) and HV ([11], in objective space).\nOver the last three decades, many different MOEAs have\nbeen proposed [12], which can be roughly divided into\nthree main classes: 1) MOEAs based on the dominance\nrelation [13], [14]; 2) on decompositions [15], [16]; and 3) on\nindicator functions [17], [18]. Since the sets of interest–mainly\nthe PS/front, but also other ones, such as all locally optimal or\nnearly optimal solutions – typically consist of inﬁnitely many\nelements, all of these MOEAs are equipped with particular\nselection strategies (i.e., strategies that decide which of the\npromising candidate solutions to keep during the run of the\nalgorithm, and which ones to discard). Next to these selection\nstrategies, several archiving strategies have been proposed\nduring the last years, mainly intended to be used as external\narchivers to the base MOEA in order to obtain a more com-\nplete representation of the given set of interest. There exist, for\ninstance, several bounded archivers, i.e., selection strategies\nthat maintain archives whose magnitudes do not exceed a\npredescribed threshold. For instance, in [19] and [20], several\nsuch archiving strategies are presented and discussed that are\nbased on adaptive grid selections. In [21], bounded archivers\nare presented and analyzed, aiming for hypervolume approx-\nimations of the PF. While López-Ibáñez et al., [22] analyzed\nthe properties of several archiving techniques widely used in\nthe literature.\nNext, several archiving strategies have been proposed that\nutilize the concept of ϵ-dominance [23], [24], [25], [26].\nIn these works, this concept is used to gather ﬁnite-size\nPF approximations. All of these archivers yield ﬁnite-size\napproximations of the PF with certain approximation qualities\nin the limit. However, the ﬁnal magnitudes can not be adjusted\na priori (since they mainly depend on the size of the PF, which\nis not known beforehand). Laumanns and Zenklusen [27]\nproposed an algorithm that converges to an ϵ-PS of size k with\nsmallest possible value of ϵ. Schütze et al. [4] proposed an\narchiver that aims to represent the entire set of approximate\nsolutions of a given MOP.\nFinally, some researchers proposed to store all the non-\ndominated solutions found during the run of the algorithm\n(e.g., [28], [29], [30], [31], and [32]). Since such archivers are\nunbounded by nature and since many DMs prefer to consider\nmoderately sized representations of the solution sets after the\nrun of the algorithm, specialized subset selection techniques\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 09:39:41 UTC from IEEE Xplore.  Restrictions apply. \n"
 }

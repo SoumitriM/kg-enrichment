@@ -1,0 +1,88 @@
+{
+  "ris_id": "46363",
+  "title": "On the Closest Averaged Hausdorff Archive for a Circularly Convex Pareto Front",
+  "year": "2016",
+  "authors": [
+    "Rudolph, G",
+    "Schütze, O",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-319-31153-1_4",
+  "landing_url": "https://doi.org/10.1007/978-3-319-31153-1_4",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46363.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-31153-1_4.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nOn the Closest Averaged HausdorﬀArchive\nfor a Circularly Convex Pareto Front\nGünter Rudolph1(B), Oliver Schütze2, and Heike Trautmann3\n1 Department of Computer Science, TU Dortmund University, Dortmund, Germany\nguenter.rudolph@tu-dortmund.de\n2 Department of Computer Science, CINVESTAV, Mexico City, Mexico\nschuetze@cs.cinvestav.mx\n3 Department of Information Systems, University of Münster, Münster, Germany\ntrautmann@uni-muenster.de\nAbstract. The averaged Hausdorﬀdistance has been proposed as an\nindicator for assessing the quality of ﬁnitely sized approximations of the\nPareto front of a multiobjective problem. Since many set-based, iterative\noptimization algorithms store their currently best approximation in an\ninternal archive these approximations are also termed archives. In case\nof two objectives and continuous variables it is known that the best\napproximations in terms of averaged Hausdorﬀdistance are subsets of\nthe Pareto front if it is concave. If it is linear or circularly concave the\npoints of the best approximation are equally spaced.\nHere, it is proven that the optimal averaged Hausdorﬀapproximation\nand the Pareto front have an empty intersection if the Pareto front is\ncircularly convex. But the points of the best approximation are equally\nspaced and they rapidly approach the Pareto front for increasing size of\nthe approximation.\nKeywords: Multi-objective optimization · Averaged hausdorﬀdis-\ntance · Convex front · Optimal archives\n1\nIntroduction\nThe goal in the a posteriori approach of multiobjective optimization is a ﬁnitely\nsized approximation of the Pareto front which itself is innumerable for continu-\nous problems in general. The quality of the approximation is typically measured\nby scalar-valued quality indicators which are largely based on some notion of dis-\ntance between approximation set and Pareto front. Popular indicators in the ﬁeld\nof multiobjective evolutionary algorithms are the dominated hypervolume [1],\ngenerational distance [2], (inverted) generational distance [3], the ε-indicator [4],\nthe R2-indicator [5] and others. Besides measuring the quality of an approxima-\ntion, these indicators can also be used as a selection operator that drives a set-\nbased optimization algorithm like an evolutionary algorithm towards the Pareto\nfront (see e.g. [6–8]).\nWhen used as quality indicator for assessing the approximation found by some\nset-based algorithm the indicator implicitly determines the characteristics of opti-\nmal approximations (like the distribution of solutions on the Pareto front). Since\nc\n⃝Springer International Publishing Switzerland 2016\nG. Squillero and P. Burelli (Eds.): EvoApplications 2016, Part II, LNCS 9598, pp. 42–55, 2016.\nDOI: 10.1007/978-3-319-31153-1 4\n\n--- page 2 ---\nOn the Closest Averaged HausdorﬀArchive\n43\nthe Pareto front is typically known analytically in case of constructed benchmark\nproblems, it is often possible to calculate the optimal approximation (or optimal\narchive of points) for the given indicator. As a consequence, it is then possible to\nassess the quality of the approximation during the optimization run by the dif-\nference between optimal approximation and current solution of the evolutionary\nalgorithm or other set-based metaheuristics. For example, this has been achieved\nfor the dominated hypervolume indicator in case of two objectives [9].\nHere, we consider optimal approximations/archives for the recently proposed\nΔp-indicator which is based on the averaged Hausdorﬀdistance between two sets\n[10]. In case of two objectives it is known that the optimal archives are subsets\nof the Pareto front if it is concave (which includes linear fronts) [11]. In addition,\noptimal archives and Δp-indicator values have been determined for linear and cir-\ncularly concave Pareto fronts. The appealing feature of optimal Δp-archives is the\nuniform spacing between the archive points. Moreover, the Δp-indicator can be\neﬃciently used for expert knowledge based multiobjective optimization using a\nspeciﬁc archive technique approximating a predeﬁned aspiration set [12].\nBut numerical experiments have revealed that the optimal Δp-archive for\nconvex Pareto fronts is not a subset of the Pareto front which questioned the\ndeployment of the Δp-indicator for quality assessments of multiobjective evo-\nlutionary algorithms in case of (at least piecewise) continuous Pareto fronts.\nActually, we prove in case of a circularly convex Pareto front that the optimal\nΔp-archive and the Pareto front have an empty intersection. This seemingly dis-\nappointing result, however, does not discredit the Δp-indicator as a measuring\ndevice in benchmarks since we prove that the Euclidean distance of each archive\npoint to the Pareto front decreases rapidly for increasing archive size. As a con-\nsequence, already for moderately sized archives the deviation from the Pareto\nfront is irrelevant from a measuring point of view.\nIn Sect. 2 we present some mathematical results that exempt the proofs in\nsubsequent sections from disturbing excursions. Section 3 introduces the aver-\naged Hausdorﬀinframetric and its properties. The main results regarding opti-\nmal Hausdorﬀarchives for circularly convex fronts can be found on Sect. 4.\nFinally, we draw conclusions in Sect. 5.\n2\nMathematical Preliminaries\nTheresultspresentedinthissectionwillbehelpfulinSect. 4.Neitheroftheseresults\nis new; the proofs are supplied only for making this work more self-contained.\nA square matrix A of size n × n is termed positive semideﬁnite (p.s.d.) if\nx′Ax ≥0 for all x ∈Rn and positive deﬁnite (p.d.) if x′Ax > 0 for all x ∈\nRn \\ {0}. Here, x′ denotes the transpose of vector x.\nLemma 1. If A is a p.d. and B a p.s.d. n × n-matrix then A + B is p.d.\nProof.\n∀x ∈Rn \\ {0} : x′(A + B)x = x′Ax\n\u0002 \u0003\u0004 \u0005\n>0\n+ x′Bx\n\u0002 \u0003\u0004 \u0005\n≥0\n> 0.\n⊓⊔\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Rudolph, G",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-4223-5257",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Applications of Evolutionary Computation: 19$^th$ European Conference, EvoApplications 2016, Porto, Portugal, March 30 — April 1, 2016, Proceedings, Part II",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": "Applications of Evolutionary Computation",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-319-31153-1_4"
+          ]
+        }
+      ]
+    }
+  ]
+}

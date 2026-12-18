@@ -1,0 +1,893 @@
+{
+  "ris_id": "8703",
+  "pdf": "output/runs/sample100/review_pdfs/8703.pdf",
+  "pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.physe.2003.11.244?httpAccept=application/pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "22",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244",
+          "evidence": "volume = \"22\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "22",
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "biblio.volume = \"22\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1-3",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244",
+          "evidence": "issue = \"1-3\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1-3",
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "biblio.issue = \"1-3\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elsevier BV",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244",
+          "evidence": "publisher = \"Elsevier BV\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Elsevier BV",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.physe.2003.11.244?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1016/j.physe.2003.11.244",
+          "source_url": "https://doi.org/10.1016/j.physe.2003.11.244",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1016/j.physe.2003.11.244",
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1016/j.physe.2003.11.244\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1016/j.physe.2003.11.244",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Würtz, A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Solid State Physics, University Duisburg-Essen, Lotharstr. 1, Duisburg 47048, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04mz5ra38",
+              "name": "University of Duisburg-Essen"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Deviatov, E.V.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Solid State Physics, Chernogolovka, Moscow District 142432, Russia"
+          ],
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00ezjkn15",
+              "name": "Osipyan Institute of Solid State Physics RAS"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Lorke, A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0405-7720",
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "openalex author ORCID 0000-0002-0405-7720"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-0405-7720",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-0405-7720/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Lorke, A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Solid State Physics, University Duisburg-Essen, Lotharstr. 1, Duisburg 47048, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04mz5ra38",
+              "name": "University of Duisburg-Essen"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Dolgopolov, V.T.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Solid State Physics, Chernogolovka, Moscow District 142432, Russia"
+          ],
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00ezjkn15",
+              "name": "Osipyan Institute of Solid State Physics RAS"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Reuter, Dirk",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Solid State Physics, Ruhr-University Bochum, Universitätsstr. 150, Bochum 44780, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04tsk2644",
+              "name": "Ruhr University Bochum"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Wieck, A.D.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9776-2922",
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "openalex author ORCID 0000-0001-9776-2922"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-9776-2922",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-9776-2922/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Wieck, A.D.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Solid State Physics, Ruhr-University Bochum, Universitätsstr. 150, Bochum 44780, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04tsk2644",
+              "name": "Ruhr University Bochum"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Fractional quantum Hall e>ect",
+            "Edge states",
+            "Corbino",
+            "Equilibration",
+            "I–V spectroscopy"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.physe.2003.11.244?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Würtz, A.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Deviatov, E.V.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Dolgopolov, V.T.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Reuter, Dirk",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4512-8895",
+          "source_url": "https://api.openalex.org/works/W1977089800",
+          "evidence": "openalex author ORCID 0000-0003-4512-8895"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Separately contacted edge states in the fractional quantum Hall regime",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Separately contacted edge states in the fractional quantum Hall regime",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Separately contacted edge states in the fractional quantum Hall regime",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Separately contacted edge states in the fractional quantum Hall regime",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.physe.2003.11.244?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2004",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2004,
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2004,
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2004",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.physe.2003.11.244?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Würtz",
+        "Deviatov",
+        "Lorke",
+        "Dolgopolov",
+        "Reuter",
+        "Wieck"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Würtz",
+            "Deviatov",
+            "Lorke",
+            "Dolgopolov",
+            "Reuter",
+            "Wieck"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Würtz",
+            "Deviatov",
+            "Lorke",
+            "Dolgopolov",
+            "Reuter",
+            "Wieck"
+          ],
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1016/j.physe.2003.11.244",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1016/j.physe.2003.11.244",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1016/j.physe.2003.11.244",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1016/j.physe.2003.11.244",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.physe.2003.11.244?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Physica E: Low-dimensional Systems and Nanostructures",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Physica E: Low-dimensional Systems and Nanostructures"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Physica E Low-dimensional Systems and Nanostructures",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_with_vor",
+      "value": [
+        "1386-9477"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1386-9477"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1386-9477",
+            "1873-1759"
+          ],
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "1386-9477"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.physe.2003.11.244?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "177",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "177",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "177",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "177",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.physe.2003.11.244?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "180",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "180",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "180",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "180",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.physe.2003.11.244?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Würtz, A.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "A. Würtz",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A. Würtz",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Deviatov, E.V.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "E.V. Deviatov",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Eduard V. Deviatov",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Lorke, A.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "A. Lorke",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A. Lorke",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Dolgopolov, V.T.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "V.T. Dolgopolov",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Valerii T. Dolgopolov",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Reuter, Dirk",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "D. Reuter",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "D. Reuter",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Wieck, A.D.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "A.D. Wieck",
+          "source_url": "https://api.crossref.org/works/10.1016/j.physe.2003.11.244"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Andreas Dirk Wieck",
+          "source_url": "https://api.openalex.org/works/W1977089800"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

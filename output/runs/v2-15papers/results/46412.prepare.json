@@ -93,7 +93,13 @@
             "Inst. of Machining Technol., Tech. Univ. Dortmund, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2108264152",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -115,7 +121,13 @@
             "Dept. of Comput. Stat., Tech. Univ. Dortmund, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2108264152",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -128,8 +140,21 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Desirability function",
+            "hypervolume indicator",
+            "preferences",
+            "SMS-EMOA"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=5575414",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "author1:orcid": {
       "gap": {

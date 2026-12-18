@@ -82,8 +82,11 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-030-58112-1_4",
       "evidence": "publisher = \"Springer International Publishing\"",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
     },
     {
       "target": "paper",
@@ -112,8 +115,10 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-030-58112-1_4",
       "evidence": "ISBN = ['9783030581114', '9783030581121'], isbn-type = [{'value': '9783030581114', 'type': 'print'}, {'value': '9783030581121', 'type': 'electronic'}]",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -126,8 +131,7 @@
       "agreeing_sources": [
         "openalex"
       ],
-      "skip_verifier": true,
-      "spot_check": true
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -151,7 +155,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3029372092",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -166,7 +170,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3029372092",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -181,7 +185,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3029372092",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -211,7 +215,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3029372092",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -226,7 +230,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3029372092",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }

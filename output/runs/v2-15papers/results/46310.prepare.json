@@ -1,9 +1,9 @@
 {
   "ris_id": "46310",
-  "pdf": null,
-  "pdf_source": null,
-  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
-  "pdf_kind": null,
+  "pdf": "output/runs/v2-15papers/review_pdfs/46310.pdf",
+  "pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
   "gaps": {
     "publisher": {
       "gap": {
@@ -20,9 +20,16 @@
           "value": "Elsevier BV",
           "source_url": "https://api.crossref.org/works/10.1016/j.tcs.2022.10.019",
           "evidence": "publisher = \"Elsevier BV\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Elsevier BV",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "full-text / landing-page url": {
       "gap": {
@@ -125,7 +132,13 @@
             "Big Data Analytics in Transportation TU Dresden, Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4306889144",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -146,7 +159,13 @@
             "AI Methodology, RWTH Aachen University, Aachen, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4306889144",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04xfq0f34",
+              "name": "RWTH Aachen University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -167,7 +186,13 @@
             "Statistics and Optimization, University of Muenster, Muenster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4306889144",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -188,7 +213,13 @@
             "Statistics and Optimization, University of Muenster, Muenster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4306889144",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -209,7 +240,13 @@
             "Statistics and Optimization, University of Muenster, Muenster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4306889144",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -256,7 +293,13 @@
             "Big Data Analytics in Transportation TU Dresden, Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4306889144",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -305,11 +348,12 @@
   },
   "ris_checks": {
     "title": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "A study on the effects of normalized TSP features for automated algorithm selection",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -323,15 +367,23 @@
           "source": "openalex",
           "value": "A study on the effects of normalized TSP features for automated algorithm selection",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "A study on the effects of normalized TSP features for automated algorithm selection",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "year": {
-      "status": "review_disagreement",
+      "status": "verified_paper_veto",
       "value": "2023",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -339,6 +391,13 @@
           "source": "crossref",
           "value": 2023,
           "source_url": "https://api.crossref.org/works/10.1016/j.tcs.2022.10.019"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2023",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": [
@@ -354,7 +413,7 @@
       ]
     },
     "authors": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": [
         "Heins",
         "Bossek",
@@ -365,7 +424,8 @@
       ],
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -393,16 +453,31 @@
             "Kerschke"
           ],
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Heins",
+            "Bossek",
+            "Pohl",
+            "Seiler",
+            "Trautmann",
+            "Kerschke"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "doi": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "https://doi.org/10.1016/j.tcs.2022.10.019",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -416,16 +491,24 @@
           "source": "openalex",
           "value": "10.1016/j.tcs.2022.10.019",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "https://doi.org/10.1016/j.tcs.2022.10.019",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Theoretical Computer Science",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -441,18 +524,26 @@
           "source": "openalex",
           "value": "Theoretical Computer Science",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Theoretical Computer Science",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "issn": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": [
         "0304-3975"
       ],
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -471,6 +562,15 @@
             "1879-2294"
           ],
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "0304-3975"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -499,11 +599,12 @@
       "alternatives": []
     },
     "first page (or article number)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "123",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -517,16 +618,24 @@
           "source": "openalex",
           "value": "123",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "123",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "last page (or article number)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "145",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -540,6 +649,13 @@
           "source": "openalex",
           "value": "145",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "145",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -570,10 +686,20 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "verified_one_source",
+      "status": "verified_with_vor",
       "value": "Classic automated algorithm selection (AS) for (combinatorial) optimization problems heavily relies on so-called instance features, i.e., numerical characteristics of the problem at hand ideally extracted with computationally low-demanding routines. For the traveling salesperson problem (TSP) a plethora of features have been suggested. Most of these features are, if at all, only normalized imprecisely raising the issue of feature values being strongly affected by the instance size. Such artifacts may have detrimental effects on algorithm selection models. We propose a normalization for two feature groups which stood out in multiple AS studies on the TSP: (a) features based on a minimum spanning tree (MST) and (b) nearest neighbor relationships of the input instance. To this end we theoretically derive minimum and maximum values for properties of MSTs and k-nearest neighbor graphs (NNG) of Euclidean graphs. We analyze the differences in feature space between normalized versions of these features and their unnormalized counterparts. Our empirical investigations on various TSP benchmark sets point out that the feature scaling succeeds in eliminating the effect of the instance size. A proof-of-concept AS-study shows promising results: models trained with normalized features tend to outperform those trained with the respective vanilla features.",
-      "families": [],
-      "support": [],
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Classic automated algorithm selection (AS) for (combinatorial) optimization problems heavily relies on so-called instance features, i.e., numerical characteristics of the problem at hand ideally extracted with computationally low-demanding routines. For the traveling salesperson problem (TSP) a plethora of features have been suggested. Most of these features are, if at all, only normalized imprecisely raising the issue of feature values being strongly affected by the instance size. Such artifacts may have detrimental effects on algorithm selection models. We propose a normalization for two feature groups which stood out in multiple AS studies on the TSP: (a) features based on a minimum spanning tree (MST) and (b) nearest neighbor relationships of the input instance. To this end we theoretically derive minimum and maximum values for properties of MSTs and k-nearest neighbor graphs (NNG) of Euclidean graphs. We analyze the differences in feature space between normalized versions of these features and their unnormalized counterparts. Our empirical investigations on various TSP benchmark sets point out that the feature scaling succeeds in eliminating the effect of the instance size. A proof-of-concept AS-study shows promising results: models trained with normalized features tend to outperform those trained with the respective vanilla features.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
       "alternatives": []
     },
     "publication type": {
@@ -600,11 +726,12 @@
       "alternatives": []
     },
     "author1:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Heins, Jonathan",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -618,16 +745,24 @@
           "source": "openalex",
           "value": "Jonathan Heins",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Heins, Jonathan",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "author2:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Bossek, Jakob",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -641,6 +776,13 @@
           "source": "openalex",
           "value": "Jakob Bossek",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Bossek, Jakob",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -662,11 +804,12 @@
       "alternatives": []
     },
     "author3:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Pohl, Janina",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -680,16 +823,24 @@
           "source": "openalex",
           "value": "Janina Pohl",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Pohl, Janina",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "author4:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Seiler, Moritz",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -703,16 +854,24 @@
           "source": "openalex",
           "value": "Moritz Vinzent Seiler",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Seiler, Moritz",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "author5:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Trautmann, Heike",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -726,6 +885,13 @@
           "source": "openalex",
           "value": "Heike Trautmann",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -754,11 +920,12 @@
       "alternatives": []
     },
     "author6:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Kerschke, Pascal",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -772,6 +939,13 @@
           "source": "openalex",
           "value": "Pascal Kerschke",
           "source_url": "https://api.openalex.org/works/W4306889144"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kerschke, Pascal",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tcs.2022.10.019?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []

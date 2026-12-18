@@ -1,0 +1,338 @@
+{
+  "ris_id": "59073",
+  "ris_url": "https://ris.uni-paderborn.de/record/59073",
+  "type": "journal_article",
+  "year": "2025",
+  "title": "MO-SMAC: Multi-objective Sequential Model-based Algorithm Configuration",
+  "venue": "Evolutionary Computation",
+  "ris_doi": "10.1162/evco_a_00371",
+  "authors": [
+    {
+      "position": 1,
+      "first_name": "Jeroen G.",
+      "last_name": "Rook",
+      "orcid": null
+    },
+    {
+      "position": 2,
+      "first_name": "Carolin",
+      "last_name": "Benjamins",
+      "orcid": null
+    },
+    {
+      "position": 3,
+      "first_name": "Jakob",
+      "last_name": "Bossek",
+      "orcid": "0000-0002-4121-4668"
+    },
+    {
+      "position": 4,
+      "first_name": "Heike",
+      "last_name": "Trautmann",
+      "orcid": "0000-0002-9788-8282"
+    },
+    {
+      "position": 5,
+      "first_name": "Holger H.",
+      "last_name": "Hoos",
+      "orcid": null
+    },
+    {
+      "position": 6,
+      "first_name": "Marius",
+      "last_name": "Lindauer",
+      "orcid": null
+    }
+  ],
+  "ris_values": {
+    "publication": "Evolutionary Computation",
+    "page": "1-25",
+    "publication_identifier": {
+      "issn": [
+        "1063-6560"
+      ]
+    }
+  },
+  "match": {
+    "status": "found",
+    "doi": "10.1162/evco_a_00371",
+    "openalex_id": "https://openalex.org/W4408508783",
+    "crossref_doi": "10.1162/evco_a_00371",
+    "canonical_link": "https://doi.org/10.1162/evco_a_00371",
+    "identity": {
+      "openalex": {
+        "title_ratio": 0.993,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      },
+      "crossref": {
+        "title_ratio": 0.993,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      }
+    },
+    "api_record_urls": {
+      "crossref": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "openalex": "https://api.openalex.org/works/W4408508783",
+      "doi": "https://doi.org/10.1162/evco_a_00371"
+    },
+    "container_title": [
+      "Evolutionary Computation"
+    ]
+  },
+  "api_candidates": [
+    {
+      "target": "paper",
+      "field": "volume",
+      "level": "required",
+      "value": "34",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "volume = \"34\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "issue",
+      "level": "required",
+      "value": "1",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "issue = \"1\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "Automated algorithm configuration aims at finding well-performing parameter configurations for a given problem, and it has proven to be effective within many AI domains, including evolutionary computation. Initially, the focus was on excelling in one performance objective, but, in reality, most tasks have a variety of (conflicting) objectives. The surging demand for trustworthy and resource-efficient AI systems makes this multiobjective perspective even more prevalent. We propose a new general-purpose multiobjective automated algorithm configurator by extending the widely-used SMAC framework. Instead of finding a single configuration, we search for a nondominated set that approximates the actual Pareto set. We propose a pure multiobjective Bayesian optimization approach for obtaining promising configurations by using the predicted hypervolume improvement as acquisition function. We also present a novel intensification procedure to efficiently handle the selection of configurations in a multiobjective context. Our approach is empirically validated and compared across various configuration scenarios in four AI domains, demonstrating superiority over baseline methods, competitiveness with MO-ParamILS on individual scenarios, and an overall best performance.",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "abstract (JATS)",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "publisher",
+      "level": "optional",
+      "value": "MIT Press",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "publisher = \"MIT Press\"",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "level": "optional",
+      "value": "https://doi.org/10.1162/evco_a_00371",
+      "source": "doi",
+      "source_url": "https://doi.org/10.1162/evco_a_00371",
+      "evidence": "canonical DOI link",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "open-access status",
+      "level": "optional",
+      "value": "green",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W4408508783",
+      "evidence": "open_access.oa_status = \"green\", oa_url = https://ris.utwente.nl/ws/files/566642851/evco_a_00371.pdf",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Rook, Jeroen G.",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0002-3921-0107",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[1].ORCID = https://orcid.org/0000-0002-3921-0107 (authenticated)",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Rook, Jeroen G.",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Data Management & Biometrics, University of Twente, The Netherlands"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Benjamins, Carolin",
+      "field": "orcid",
+      "level": "author",
+      "value": "0009-0007-4643-3564",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[2].ORCID = https://orcid.org/0009-0007-4643-3564 (authenticated)",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Benjamins, Carolin",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Institute of Artificial Intelligence, Leibniz University Hannover, Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Bossek, Jakob",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Machine Learning and Optimisation, Paderborn University, Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Trautmann, Heike",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Machine Learning and Optimisation, Paderborn University, Germany",
+        "Data Management & Biometrics, University of Twente, The Netherlands"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Hoos, Holger H.",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0003-0629-0099",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[5].ORCID = https://orcid.org/0000-0003-0629-0099 (authenticated)",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Hoos, Holger H.",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Artificial Intelligence Methodology, RTWH Aachen University, Germany",
+        "ADA Research Group, Leiden University, The Netherlands",
+        "University of British Columbia, Canada"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Lindauer, Marius",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0002-9675-3175",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[6].ORCID = https://orcid.org/0000-0002-9675-3175 (authenticated)",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Lindauer, Marius",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Institute of Artificial Intelligence, L3S Research Center Leibniz University Hannover, Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1162/evco_a_00371",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    }
+  ],
+  "web_gaps": [
+    {
+      "target": "paper",
+      "field": "keywords",
+      "level": "required",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "peer-reviewed flag",
+      "level": "optional",
+      "reason": "unreliable_for_field"
+    }
+  ],
+  "not_searched": []
+}

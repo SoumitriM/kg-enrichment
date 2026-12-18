@@ -99,10 +99,25 @@
             "Statistics and Optimization, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3107783396",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -120,10 +135,25 @@
             "Statistics and Optimization, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3107783396",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:affiliation at time of publication": {
       "gap": {
@@ -141,10 +171,29 @@
             "LIP6 Sorbonne Université, Paris, France"
           ],
           "source_url": "https://api.openalex.org/works/W3107783396",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/02en5vm52",
+              "name": "Sorbonne Université"
+            },
+            {
+              "ror": "https://ror.org/05krcen59",
+              "name": "LIP6"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "LIP6 Sorbonne Université, Paris, France"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author4:orcid": {
       "gap": {
@@ -188,10 +237,25 @@
             "Leiden Institute of Advanced Computer Science University of Leiden, Leiden, The Netherlands"
           ],
           "source_url": "https://api.openalex.org/works/W3107783396",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Leiden Institute of Advanced Computer Science University of Leiden, Leiden, The Netherlands"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author5:orcid": {
       "gap": {
@@ -235,10 +299,25 @@
             "Statistics and Optimization, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3107783396",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics and Optimization, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -248,8 +327,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Single-Objective Continuous Optimization",
+            "Algorithm Configuration",
+            "Exploratory Landscape Analysis",
+            "Modularized CMA-ES",
+            "Classifier Chains"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9308510",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "editors": {
       "gap": {
@@ -464,18 +557,18 @@
     "venue (journal / proceedings / book title)": {
       "status": "review_disagreement",
       "value": "Proceedings of the IEEE Symposium Series on Computational Intelligence (SSCI)",
-      "families": [],
-      "support": [],
-      "alternatives": [
+      "families": [
+        "openalex"
+      ],
+      "support": [
         {
+          "family": "openalex",
+          "source": "openalex",
           "value": "IEEE Symposium Series on Computational Intelligence (SSCI)",
-          "families": [
-            "openalex"
-          ],
-          "sources": [
-            "https://api.openalex.org/works/W3107783396"
-          ]
-        },
+          "source_url": "https://api.openalex.org/works/W3107783396"
+        }
+      ],
+      "alternatives": [
         {
           "value": [
             "2020 IEEE Symposium Series on Computational Intelligence (SSCI)"

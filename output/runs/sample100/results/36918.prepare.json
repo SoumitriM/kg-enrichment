@@ -1,0 +1,547 @@
+{
+  "ris_id": "36918",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "213",
+          "source_url": "https://api.crossref.org/works/10.1109/iccps.2014.6843726",
+          "evidence": "page = \"213-213\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "213",
+          "source_url": "https://api.openalex.org/works/W2031378704",
+          "evidence": "biblio.first_page = \"213\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "213",
+          "source_url": "https://api.crossref.org/works/10.1109/iccps.2014.6843726",
+          "evidence": "page = \"213-213\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "213",
+          "source_url": "https://api.openalex.org/works/W2031378704",
+          "evidence": "biblio.last_page = \"213\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/iccps.2014.6843726",
+          "source_url": "https://doi.org/10.1109/iccps.2014.6843726",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1109/iccps.2014.6843726",
+          "source_url": "https://api.openalex.org/works/W2031378704",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1109/iccps.2014.6843726\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/iccps.2014.6843726",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2031378704",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Becker, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn/C-LAB, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031378704",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Kuznik, Christoph",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn/C-LAB, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031378704",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Müller, Wolfgang",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn/C-LAB, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031378704",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "venue (journal / proceedings / book title)": {
+      "gap": {
+        "target": "paper",
+        "field": "venue (journal / proceedings / book title)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Becker, Markus",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Kuznik, Christoph",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Müller, Wolfgang",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6474-3733",
+          "source_url": "https://api.openalex.org/works/W2031378704",
+          "evidence": "openalex author ORCID 0000-0001-6474-3733"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "review_disagreement",
+      "value": "Fault Effect Modeling in a Heterogeneous SystemC Based Virtual Platform Framework for Cyber Physical Systems",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "WiP abstract: Fault effect modeling in a heterogeneous SystemC virtual platform framework for cyber-physical systems",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/iccps.2014.6843726"
+          ]
+        },
+        {
+          "value": "WiP abstract: Fault effect modeling in a heterogeneous SystemC virtual platform framework for cyber-physical systems",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2031378704"
+          ]
+        }
+      ]
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2014",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2014,
+          "source_url": "https://api.crossref.org/works/10.1109/iccps.2014.6843726"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2014,
+          "source_url": "https://api.openalex.org/works/W2031378704"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "review_disagreement",
+      "value": [
+        "Becker",
+        "Kuznik",
+        "Müller"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Becker",
+            "Kuznik",
+            "Müller"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031378704"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "Becker",
+            "Kuznik",
+            "Mueller"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/iccps.2014.6843726"
+          ]
+        }
+      ]
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1109/ICCPS.2014.6843726",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/iccps.2014.6843726",
+          "source_url": "https://api.crossref.org/works/10.1109/iccps.2014.6843726"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/iccps.2014.6843726",
+          "source_url": "https://api.openalex.org/works/W2031378704"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "IEEE",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE",
+          "source_url": "https://api.crossref.org/works/10.1109/iccps.2014.6843726"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2031378704"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "This paper presents an advanced eight levels spanning SystemC based virtual platform methodology and framework - referred to as HeroeS 3 - providing smooth application to platform mapping and continuous co-refinement of a virtual prototype with its physical environment model. For heterogeneity support, various SystemC extensions are combined covering continuous/discrete models of computation and different communication abstractions, such as analog mixed-signal models, abstract RTOS/HAL/middleware models, TLM bus models, and QEMU wrappers. We enable dependability assessment by Fault Effect Modeling (FEM) at the virtual prototype in order to avoid risking physical injury or damage. Also, simulation results are deterministic and can be evaluated interactively or offline. We apply FEM to both the physical environment model and the different abstractions of the virtual prototype. Currently, we focus on sensor failures and application control flow errors.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "This paper presents an advanced eight levels spanning SystemC based virtual platform methodology and framework - referred to as HeroeS3- providing smooth application to platform mapping and continuous co-refinement of a virtual prototype with its physical environment model. For heterogeneity support, various SystemC extensions are combined covering continuous/discrete models of computation and different communication abstractions, such as analog mixed-signal models, abstract RTOS/HAL/middleware models, TLM bus models, and QEMU wrappers. We enable dependability assessment by Fault Effect Modeling (FEM) at the virtual prototype in order to avoid risking physical injury or damage. Also, simulation results are deterministic and can be evaluated interactively or offline. We apply FEM to both the physical environment model and the different abstractions of the virtual prototype. Currently, we focus on sensor failures and application control flow errors.",
+          "source_url": "https://api.openalex.org/works/W2031378704"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1109/iccps.2014.6843726"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2031378704"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Becker, Markus",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Markus Becker",
+          "source_url": "https://api.crossref.org/works/10.1109/iccps.2014.6843726"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Markus Becker",
+          "source_url": "https://api.openalex.org/works/W2031378704"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Kuznik, Christoph",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christoph Kuznik",
+          "source_url": "https://api.crossref.org/works/10.1109/iccps.2014.6843726"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christoph Kuznik",
+          "source_url": "https://api.openalex.org/works/W2031378704"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "review_disagreement",
+      "value": "Müller, Wolfgang",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Wolfgang Müller",
+          "source_url": "https://api.openalex.org/works/W2031378704"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Wolfgang Mueller",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/iccps.2014.6843726"
+          ]
+        }
+      ]
+    }
+  }
+}

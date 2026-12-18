@@ -1,0 +1,841 @@
+{
+  "ris_id": "66972",
+  "pdf": "output/runs/sample_years/review_pdfs/66972.pdf",
+  "pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "426",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164",
+          "evidence": "page = \"426-431\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "426",
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "biblio.first_page = \"426\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "431",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164",
+          "evidence": "page = \"426-431\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "431",
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "biblio.last_page = \"431\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mega-constellations of small satellites have evolved into a source of massive amount of valuable data. To manage this data efficiently, on-board federated learning (FL) enables satellites to train a machine learning (ML) model collaboratively without having to share the raw data. This paper introduces a scheme for scheduling on-board FL for constellations connected with intra-orbit inter-satellite links. The proposed scheme utilizes the predictable visibility pattern between satellites and ground station (GS), both at the individual satellite level and cumulatively within the entire orbit, to mitigate intermittent connectivity and best use of available time. To this end, two distinct schedulers are employed: one for coordinating the FL procedures among orbits, and the other for controlling those within each orbit. These two schedulers cooperatively determine the appropriate time to perform global updates in GS and then allocate suitable duration to satellites within each orbit for local training, proportional to usable time until next global update. This scheme leads to improved test accuracy within a shorter time.",
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Mega-constellations of small satellites have evolved into a source of massive amount of valuable data. To manage this data efficiently, on-board federated learning (FL) enables satellites to train a machine learning (ML) model collaboratively without having to share the raw data. This paper introduces a scheme for scheduling on-board FL for constellations connected with intra-orbit inter-satellite links. The proposed scheme utilizes the predictable visibility pattern between satellites and ground station (GS), both at the individual satellite level and cumulatively within the entire orbit, to mitigate intermittent connectivity and best use of available time. To this end, two distinct schedulers are employed: one for coordinating the FL procedures among orbits, and the other for controlling those within each orbit. These two schedulers cooperatively determine the appropriate time to perform global updates in GS and then allocate suitable duration to satellites within each orbit for local training, proportional to usable time until next global update. This scheme leads to improved test accuracy within a shorter time.",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/gcwkshps58843.2023.10465164",
+          "source_url": "https://doi.org/10.1109/gcwkshps58843.2023.10465164",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1109/gcwkshps58843.2023.10465164",
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1109/gcwkshps58843.2023.10465164\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/gcwkshps58843.2023.10465164",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/2402.09105"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Razmi, Nasrin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Bremen, Dept. of Communications Engineering, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Gauss-Olbers Space Technology Transfer Center, University of Bremen, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04ers2y35",
+              "name": "University of Bremen"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Gauss-Olbers Space Technology Transfer Center, University of Bremen, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Matthiesen, Bho",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Bremen, Dept. of Communications Engineering, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Gauss-Olbers Space Technology Transfer Center, University of Bremen, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04ers2y35",
+              "name": "University of Bremen"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Gauss-Olbers Space Technology Transfer Center, University of Bremen, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Dekorsy, Armin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Bremen, Dept. of Communications Engineering, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Gauss-Olbers Space Technology Transfer Center, University of Bremen, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04ers2y35",
+              "name": "University of Bremen"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Gauss-Olbers Space Technology Transfer Center, University of Bremen, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Popovski, Petar",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6195-4797",
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "openalex author ORCID 0000-0001-6195-4797"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6195-4797",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6195-4797/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Popovski, Petar",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Bremen, Dept. of Communications Engineering, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Dept. of Electronic Systems, Aalborg University, Denmark",
+            "University of Bremen, Dept. of Communications Engineering, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04ers2y35",
+              "name": "University of Bremen"
+            },
+            {
+              "ror": "https://ror.org/04m5j1k67",
+              "name": "Aalborg University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Satellite constellations",
+            "low Earth orbit",
+            "federated learning",
+            "intra-orbit inter-satellite links",
+            "scheduling"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Razmi, Nasrin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3486-1672",
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "openalex author ORCID 0000-0002-3486-1672"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Dekorsy, Armin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5790-1470",
+          "source_url": "https://api.openalex.org/works/W4393028626",
+          "evidence": "openalex author ORCID 0000-0002-5790-1470"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Scheduling for On-Board Federated Learning with Satellite Clusters",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Scheduling for On-Board Federated Learning with Satellite Clusters",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Scheduling for On-Board Federated Learning with Satellite Clusters",
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Scheduling for On-Board Federated Learning with Satellite Clusters",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2024",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": 2023,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+          ]
+        },
+        {
+          "value": 2023,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4393028626"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Razmi",
+        "Matthiesen",
+        "Dekorsy",
+        "Popovski"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Razmi",
+            "Matthiesen",
+            "Dekorsy",
+            "Popovski"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Razmi",
+            "Matthiesen",
+            "Dekorsy",
+            "Popovski"
+          ],
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Razmi",
+            "Matthiesen",
+            "Dekorsy",
+            "Popovski"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1109/gcwkshps58843.2023.10465164",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/gcwkshps58843.2023.10465164",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/gcwkshps58843.2023.10465164",
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1109/gcwkshps58843.2023.10465164",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_paper_veto",
+      "value": "2023 IEEE Globecom Workshops (GC Wkshps)",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2023 IEEE Globecom Workshops (GC Wkshps)"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2023 IEEE Globecom Workshops (GC Wkshps)",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "IEEE Globecom Workshops (GC Wkshps)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4393028626"
+          ]
+        }
+      ]
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "IEEE",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "IEEE",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Razmi, Nasrin",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Nasrin Razmi",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Nasrin Razmi",
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Razmi, Nasrin",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Matthiesen, Bho",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bho Matthiesen",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bho Matthiesen",
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Matthiesen, Bho",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-4582-3938",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4582-3938",
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Dekorsy, Armin",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Armin Dekorsy",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Armin Dekorsy",
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Dekorsy, Armin",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Popovski, Petar",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Petar Popovski",
+          "source_url": "https://api.crossref.org/works/10.1109/gcwkshps58843.2023.10465164"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Petar Popovski",
+          "source_url": "https://api.openalex.org/works/W4393028626"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Popovski, Petar",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10465164",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

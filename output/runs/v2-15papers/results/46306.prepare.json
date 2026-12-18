@@ -138,7 +138,13 @@
             "Chair of Statistical Learning and Data Science, LMU Munich, Munich, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4291270683",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/05591te55",
+              "name": "Ludwig-Maximilians-Universität München"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -192,7 +198,13 @@
             "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4291270683",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -246,7 +258,13 @@
             "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4291270683",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -300,7 +318,13 @@
             "Chair of Statistical Learning and Data Science, LMU Munich, Munich, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4291270683",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/05591te55",
+              "name": "Ludwig-Maximilians-Universität München"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -322,7 +346,17 @@
             "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4291270683",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -376,7 +410,13 @@
             "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4291270683",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -389,8 +429,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "Hyperparameter optimization",
+            "Exploratory landscape analysis",
+            "Machine learning",
+            "Black-box optimization",
+            "Benchmarking"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-031-14714-2_40",
+          "evidence": "keyword (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "volume": {
       "gap": {
@@ -406,11 +460,12 @@
   },
   "ris_checks": {
     "title": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "HPO x ELA: Investigating Hyperparameter Optimization Landscapes by Means of Exploratory Landscape Analysis",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -424,16 +479,24 @@
           "source": "openalex",
           "value": "HPO $$\\times $$ ELA: Investigating Hyperparameter Optimization Landscapes by Means of Exploratory Landscape Analysis",
           "source_url": "https://api.openalex.org/works/W4291270683"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "HPO \n              \n                \n              \n              $$\\times $$\n              \n                ×\n              \n             ELA: Investigating Hyperparameter Optimization Landscapes by Means of Exploratory Landscape Analysis",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-14714-2_40",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
     },
     "year": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "2022",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -447,6 +510,13 @@
           "source": "openalex",
           "value": 2022,
           "source_url": "https://api.openalex.org/works/W4291270683"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "2022",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-14714-2_40",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
@@ -519,10 +589,11 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Parallel Problem Solving from Nature — PPSN XVII",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -533,17 +604,25 @@
             "Parallel Problem Solving from Nature – PPSN XVII"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Parallel Problem Solving from Nature – PPSN XVII",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-14714-2_40",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
     },
     "isbn": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": [
         "978-3-031-14714-2"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -554,6 +633,16 @@
             "9783031147142"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "978-3-031-14713-5",
+            "978-3-031-14714-2"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-031-14714-2_40",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
@@ -605,10 +694,11 @@
       "alternatives": []
     },
     "publisher": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Springer International Publishing",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -616,6 +706,13 @@
           "source": "crossref",
           "value": "Springer International Publishing",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-14714-2_40"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-14714-2_40",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
@@ -646,11 +743,12 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Hyperparameter optimization (HPO) is a key component of machine learning models for achieving peak predictive performance. While numerous methods and algorithms for HPO have been proposed over the last years, little progress has been made in illuminating and examining the actual structure of these black-box optimization problems. Exploratory landscape analysis (ELA) subsumes a set of techniques that can be used to gain knowledge about properties of unknown optimization problems. In this paper, we evaluate the performance of five different black-box optimizers on 30 HPO problems, which consist of two-, three- and five-dimensional continuous search spaces of the XGBoost learner trained on 10 different data sets. This is contrasted with the performance of the same optimizers evaluated on 360 problem instances from the black-box optimization benchmark (BBOB). We then compute ELA features on the HPO and BBOB problems and examine similarities and differences. A cluster analysis of the HPO and BBOB problems in ELA feature space allows us to identify how the HPO problems compare to the BBOB problems on a structural meta-level. We identify a subset of BBOB problems that are close to the HPO problems in ELA feature space and show that optimizer performance is comparably similar on these two sets of benchmark problems. We highlight open challenges of ELA for HPO and discuss potential directions of future research and applications.",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -664,6 +762,13 @@
           "source": "openalex",
           "value": "Hyperparameter optimization (HPO) is a key component of machine learning models for achieving peak predictive performance. While numerous methods and algorithms for HPO have been proposed over the last years, little progress has been made in illuminating and examining the actual structure of these black-box optimization problems. Exploratory landscape analysis (ELA) subsumes a set of techniques that can be used to gain knowledge about properties of unknown optimization problems. In this paper, we evaluate the performance of five different black-box optimizers on 30 HPO problems, which consist of two-, three- and five-dimensional continuous search spaces of the XGBoost learner trained on 10 different data sets. This is contrasted with the performance of the same optimizers evaluated on 360 problem instances from the black-box optimization benchmark (BBOB). We then compute ELA features on the HPO and BBOB problems and examine similarities and differences. A cluster analysis of the HPO and BBOB problems in ELA feature space allows us to identify how the HPO problems compare to the BBOB problems on a structural meta-level. We identify a subset of BBOB problems that are close to the HPO problems in ELA feature space and show that optimizer performance is comparably similar on these two sets of benchmark problems. We highlight open challenges of ELA for HPO and discuss potential directions of future research and applications.",
           "source_url": "https://api.openalex.org/works/W4291270683"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Hyperparameter optimization (HPO) is a key component of machine learning models for achieving peak predictive performance. While numerous methods and algorithms for HPO have been proposed over the last years, little progress has been made in illuminating and examining the actual structure of these black-box optimization problems. Exploratory landscape analysis (ELA) subsumes a set of techniques that can be used to gain knowledge about properties of unknown optimization problems. In this paper, we evaluate the performance of five different black-box optimizers on 30 HPO problems, which consist of two-, three- and five-dimensional continuous search spaces of the XGBoost learner trained on 10 different data sets. This is contrasted with the performance of the same optimizers evaluated on 360 problem instances from the black-box optimization benchmark (BBOB). We then compute ELA features on the HPO and BBOB problems and examine similarities and differences. A cluster analysis of the HPO and BBOB problems in ELA feature space allows us to identify how the HPO problems compare to the BBOB problems on a structural meta-level. We identify a subset of BBOB problems that are close to the HPO problems in ELA feature space and show that optimizer performance is comparably similar on these two sets of benchmark problems. We highlight open challenges of ELA for HPO and discuss potential directions of future research and applications.",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-14714-2_40",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []

@@ -1,0 +1,191 @@
+{
+  "ris_id": "54450",
+  "title": "Beyond One-Shot Explanations: A Systematic Literature Review of Dialogue-Based XAI Approaches",
+  "year": "2025",
+  "authors": [
+    "Mindlin, Dimitry",
+    "Beer, Fabian",
+    "Sieger, Leonie Nora",
+    "Heindorf, Stefan",
+    "Cimiano, Philipp",
+    "Esposito, Elena",
+    "Ngonga Ngomo, Axel-Cyrille"
+  ],
+  "doi": "10.1007/s10462-024-11007-7",
+  "landing_url": "https://doi.org/10.1007/s10462-024-11007-7",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/sample_years/review_pdfs/54450.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/s10462-024-11007-7.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nAccepted: 12 October 2024 / Published online: 6 January 2025\n© The Author(s) 2024\n\t\n Dimitry Mindlin\ndimitry.mindlin@uni-bielefeld.de\n1\t\nComputer Science, Bielefeld University, Universitätsstraße 25, 33615 Bielefeld, NRW, \nGermany\n2\t\nComputer Science, Paderborn University, Warburger Str. 100, 33098 Paderborn, NRW, \nGermany\nBeyond one-shot explanations: a systematic literature review \nof dialogue-based xAI approaches\nDimitry Mindlin1 · Fabian Beer1 · Leonie Nora Sieger2 · Stefan Heindorf2 · \nElena Esposito1 · Axel-Cyrille Ngonga Ngomo2 · Philipp Cimiano1\nArtificial Intelligence Review (2025) 58:81\nhttps://doi.org/10.1007/s10462-024-11007-7\nAbstract\nIn the last decade, there has been increasing interest in allowing users to understand \nhow the predictions of machine-learned models come about, thus increasing transparency \nand empowering users to understand and potentially contest those decisions. Dialogue-\nbased approaches, in contrast to traditional one-shot eXplainable Artificial Intelligence \n(xAI) methods, facilitate interactive, in-depth exploration through multi-turn dialogues, \nsimulating human-like interactions, allowing for a dynamic exchange where users can ask \nquestions and receive tailored, relevant explanations in real-time. This paper reviews the \ncurrent state of dialogue-based xAI, presenting a systematic review of 1339 publications, \nnarrowed down to 15 based on inclusion criteria. We explore theoretical foundations of \nthe systems, propose key dimensions along which different solutions to dialogue-based \nxAI differ, and identify key use cases, target audiences, system components, and the types \nof supported queries and responses. Furthermore, we investigate the current paradigms \nby which systems are evaluated and highlight their key limitations. Key findings include \nidentifying the main use cases, objectives, and audiences targeted by dialogue-based xAI \nmethods, in addition to an overview of the main types of questions and information needs. \nBeyond discussing avenues for future work, we present a meta-architecture for these sys­\ntems from existing literature and outlined prevalent theoretical frameworks.\nKeywords  Systematic literature review · Dialogue-based xAI · Explainable AI · XAI \nchatbot comparison\n1 3\n\n--- page 2 ---\nD. Mindlin et al.\n1  Introduction\nMachine learning and AI algorithms are pervasive, underlying many services we consume, \nsuch as recommender systems, voice assistants, driving assistants and smart homes. In some \nhigh-stakes application fields, predictions of AI systems can have important consequences \nfor our lives, such as in medical diagnosis and credit scoring. In this context, explainable \nAI (xAI) becomes vital as it seeks to make ML models and ML-based decision-making pro­\ncesses transparent and understandable, thus enhancing trust, accountability, and fairness in \nAI outcomes. By clarifying the behavior of otherwise opaque AI systems, xAI promotes bet­\nter understanding and acceptance by different stakeholders (Gunning and Aha 2019; Meske \net al. 2022). For instance, this is important to allow consumers to act on their rights and be \nable to contest or challenge an automated decision (Wachter et al. 2017).\nRecently, research in xAI has gained significant interest and focuses on elucidating the \ndecision-making processes of AI algorithms (Xu et al. 2019; Guidotti et al. 2019; Arrieta \net al. 2020). While traditional xAI approaches often provide static, one-shot explanations, \nthere is a growing interest in interactive, dialogue-based systems (Lakkaraju et al. 2022). \nThis approach frames explanation as a conversation (Hilton 1990) and simulates human-like \ninteractions, allowing for a dynamic exchange where users can ask questions and receive \ntailored, relevant explanations in real-time (Miller 2019).\nDialogue-based approaches to xAI have been recognized as having the following advan­\ntages over static, one-shot xAI systems: \n1.\t They can effectively address user queries by tailoring responses to the specific question \nand user. This targeted approach prevents information overload, ensuring that users \nreceive relevant and concise answers (Kuźba and Biecek 2020).\n2.\t They can leverage the conversational context to provide the most relevant information \nand let the user guide the explanation process (Sokol and Flach 2018).\n3.\t Dialogue systems can be rooted in argumentation and demonstrate a marked improve­\nment in user comprehension of scientific topics. By engaging users in structured, logical \ndiscussions, these systems enhance the depth and clarity of understanding in complex \nsubjects (De Vries et al. 2002; Shaheen et al. 2020).\n4.\t They enable information to be presented in a layered approach, beginning with less \ncomplex details and offering users the flexibility to delve deeper into the subject mat­\nter, thus facilitating a tailored learning experience (Finzel et al. 2021).Although these \nimportant benefits make dialogue-based approaches an interesting paradigm to explore, \nthere is a lack of a systematic review to identify strengths, guide research, and optimize \nperformance and user satisfaction.\nTo close this gap, we provide a systematic review that aims to answer the following key \nquestions: \nQ1\t What are the main targeted user groups?\nQ2\t What are the main use cases?\nQ3\t What are the objectives of the systems?\nQ4\t What dialogue capabilities do these systems posses?\nQ5\t Which questions do they address and how do they answer them?\n1 3\n81 \nPage 2 of 37\n",
+  "tasks": [
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Beer, Fabian",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Sieger, Leonie Nora",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-5137-725X",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Esposito, Elena",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-3075-292X",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author7:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Ngonga Ngomo, Axel-Cyrille",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-7112-3516",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:authors",
+      "field": "authors",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "Mindlin",
+            "Beer",
+            "Sieger",
+            "Heindorf",
+            "Cimiano",
+            "Esposito",
+            "Ngonga Ngomo"
+          ],
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Mindlin",
+            "Beer",
+            "Sieger",
+            "Heindorf",
+            "Esposito",
+            "Ngonga Ngomo",
+            "Cimiano"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s10462-024-11007-7"
+          ]
+        },
+        {
+          "value": [
+            "Mindlin",
+            "Beer",
+            "Sieger",
+            "Heindorf",
+            "Esposito",
+            "Ngomo",
+            "Cimiano"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4406081052"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "81",
+          "families": [
+            "ris",
+            "crossref",
+            "openalex"
+          ]
+        },
+        {
+          "value": "1",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s10462-024-11007-7"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "81",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": "37",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s10462-024-11007-7"
+          ]
+        }
+      ]
+    }
+  ]
+}

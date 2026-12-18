@@ -1,0 +1,966 @@
+{
+  "ris_id": "46321",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46321.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-030-39627-5_9",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9",
+          "evidence": "DOI = \"10.1007/978-3-030-39627-5_9\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-030-39627-5_9",
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "doi = \"https://doi.org/10.1007/978-3-030-39627-5_9\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/978-3-030-39627-5_9",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783030396268",
+            "9783030396275"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9",
+          "evidence": "ISBN = ['9783030396268', '9783030396275'], isbn-type = [{'value': '9783030396268', 'type': 'print'}, {'value': '9783030396275', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-030-39626-8",
+            "978-3-030-39627-5"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-39627-5_9",
+          "evidence": "printIsbn = 978-3-030-39626-8, electronicIsbn = 978-3-030-39627-5"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "12021",
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "biblio.volume = \"12021\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "12021",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-030-39627-5_9",
+          "source_url": "https://doi.org/10.1007/978-3-030-39627-5_9",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-030-39627-5_9",
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-030-39627-5_9\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Assenmacher, Dennis",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-9219-1956",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9",
+          "evidence": "crossref author ORCID 0000-0001-9219-1956"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9219-1956",
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "openalex author ORCID 0000-0001-9219-1956"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-9219-1956",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-9219-1956/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Assenmacher, Dennis",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Frischlich , Lena",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-5039-5301",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9",
+          "evidence": "crossref author ORCID 0000-0001-5039-5301"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5039-5301",
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "openalex author ORCID 0000-0001-5039-5301"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-5039-5301",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-5039-5301/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Frischlich , Lena",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Communication, University of Münster, Bispinghof 9-14, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9",
+          "evidence": "crossref author ORCID 0000-0002-8608-8773"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "openalex author ORCID 0000-0002-8608-8773"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8608-8773/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Adam, Lena",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-0926-6326",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9",
+          "evidence": "crossref author ORCID 0000-0003-0926-6326"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-0926-6326",
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "openalex author ORCID 0000-0003-0926-6326"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-0926-6326",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-0926-6326/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Adam, Lena",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3003616742",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Social bots",
+            "Implementation",
+            "Code sharing",
+            "Data analysis"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Inside the tool set of automation: Free social bot code revisited",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Inside the Tool Set of Automation: Free Social Bot Code Revisited",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Inside the Tool Set of Automation: Free Social Bot Code Revisited",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Inside the Tool Set of Automation: Free Social Bot Code Revisited",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Inside the tool set of automation: Free social bot code revisited",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2020",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2020,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2020,
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2020",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2020",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "review_disagreement",
+      "value": [
+        "Assenmacher",
+        "Frischlich ",
+        "Trautmann",
+        "Grimme",
+        "Adam"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Assenmacher",
+            "Adam",
+            "Frischlich",
+            "Trautmann",
+            "Grimme"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+          ]
+        },
+        {
+          "value": [
+            "Assenmacher",
+            "Adam",
+            "Frischlich",
+            "Trautmann",
+            "Grimme"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3003616742"
+          ]
+        }
+      ]
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Disinformation in open online media",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Disinformation in Open Online Media"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Disinformation in Open Online Media",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-39627-5_9"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "101",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "101",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "101",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "101",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "114",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "114",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "114",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "114",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Social bots have recently gained attention in the context of public opinion manipulation on social media platforms. While a lot of research effort has been put into the classification and detection of such automated programs, it is still unclear how technically sophisticated those bots are, which platforms they target, and where they originate from. To answer these questions, we gathered repository data from open source collaboration platforms to identify the status-quo of social bot development as well as first insights into the overall skills of publicly available bot code.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Social bots have recently gained attention in the context of public opinion manipulation on social media platforms. While a lot of research effort has been put into the classification and detection of such automated programs, it is still unclear how technically sophisticated those bots are, which platforms they target, and where they originate from. To answer these questions, we gathered repository data from open source collaboration platforms to identify the status-quo of social bot development as well as first insights into the overall skills of publicly available bot code.",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Social bots have recently gained attention in the context of public opinion manipulation on social media platforms. While a lot of research effort has been put into the classification and detection of such automated programs, it is still unclear how technically sophisticated those bots are, which platforms they target, and where they originate from. To answer these questions, we gathered repository data from open source collaboration platforms to identify the status-quo of social bot development as well as first insights into the overall skills of publicly available bot code.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Assenmacher, Dennis",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Dennis Assenmacher",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Dennis Assenmacher",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Assenmacher, Dennis",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Frischlich , Lena",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lena Frischlich",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lena Frischlich",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Frischlich , Lena",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Grimme, Christian",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Grimme",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Grimme",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Grimme, Christian",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Adam, Lena",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lena Adam",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lena Adam",
+          "source_url": "https://api.openalex.org/works/W3003616742"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Adam, Lena",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

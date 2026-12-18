@@ -1,0 +1,609 @@
+{
+  "ris_id": "46400",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2196-677X",
+            "0178-2312"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033",
+          "evidence": "ISSN = ['2196-677X', '0178-2312'], issn-type = [{'type': 'electronic', 'value': '2196-677X'}, {'type': 'print', 'value': '0178-2312'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0178-2312",
+            "2196-677X"
+          ],
+          "source_url": "https://api.openalex.org/works/W1988841268",
+          "evidence": "primary_location.source.issn = ['0178-2312', '2196-677X']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033",
+          "evidence": "issue = \"10\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10",
+          "source_url": "https://api.openalex.org/works/W1988841268",
+          "evidence": "biblio.issue = \"10\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Walter de Gruyter GmbH",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033",
+          "evidence": "publisher = \"Walter de Gruyter GmbH\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1524/auto.2012.1033",
+          "source_url": "https://doi.org/10.1524/auto.2012.1033",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1524/auto.2012.1033",
+          "source_url": "https://api.openalex.org/works/W1988841268",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1524/auto.2012.1033\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1524/auto.2012.1033",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W1988841268",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4223-5257",
+          "source_url": "https://api.openalex.org/works/W1988841268",
+          "evidence": "openalex author ORCID 0000-0003-4223-5257"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4223-5257",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4223-5257/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://api.openalex.org/works/W1988841268",
+          "evidence": "openalex author ORCID 0000-0003-4970-9574"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4970-9574/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Homogene Approximation der Paretofront bei mehrkriteriellen Kontrollproblemen",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Homogene Approximation der Paretofront bei mehrkriteriellen Kontrollproblemen",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Homogene Approximation der Paretofront bei mehrkriteriellen Kontrollproblemen",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2012",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2012,
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2012,
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Rudolph",
+        "Trautmann",
+        "Schütze"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Rudolph",
+            "Trautmann",
+            "Schütze"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Rudolph",
+            "Trautmann",
+            "Schütze"
+          ],
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1524/auto.2012.1033",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1524/auto.2012.1033",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1524/auto.2012.1033",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "at-Automatisierungstechnik",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "at - Automatisierungstechnik",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "auto"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1524/auto.2012.1033"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 60,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "60",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "60",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": "610",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "612",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1524/auto.2012.1033"
+          ]
+        },
+        {
+          "value": "612",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W1988841268"
+          ]
+        }
+      ]
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "621",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "621",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "621",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "review_disagreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "de",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W1988841268"
+          ]
+        }
+      ]
+    },
+    "abstract": {
+      "status": "review_disagreement",
+      "value": "Es   werden   mehrkriterielle   evolutio-näre   Algorithmen   (EMOA)   für   zwei-   und   höherdimensio-nale   Probleme   vorgestellt,   die   gleichmäßig   verteilte   Lö-sungen   entlang   der   wahren   Paretofront   generieren.   Diesist   insbesondere   wichtig   im   Kontext   mehrkriterieller   Kon-trollprobleme.   Die   Methodik   beruht   auf   der   Minimierungdes   gemittelten   Hausdorff-Abstandes in   Bezug   aufdie  Paretofront.  Die  EMOA-Varianten  werden  vergleichendzu  aktuellen   Verfahren  auf  Benchmarkproblemen   getestet.",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Es werden mehrkriterielle evolutionäre Algorithmen (EMOA) für zwei- und höherdimensionale Probleme vorgestellt, die gleichmäßig verteilte Lösungen entlang der wahren Paretofront generieren. Dies ist insbesondere wichtig im Kontext mehrkriterieller Kontrollprobleme. Die Methodik beruht auf der Minimierung des gemittelten Hausdorff-Abstandes Δ p in Bezug auf die Paretofront. Die EMOA-Varianten werden vergleichend zu aktuellen Verfahren auf Benchmarkproblemen getestet.",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1524/auto.2012.1033"
+          ]
+        },
+        {
+          "value": "Zusammenfassung Es werden mehrkriterielle evolutionäre Algorithmen (EMOA) für zwei- und höherdimensionale Probleme vorgestellt, die gleichmäßig verteilte Lösungen entlang der wahren Paretofront generieren. Dies ist insbesondere wichtig im Kontext mehrkriterieller Kontrollprobleme. Die Methodik beruht auf der Minimierung des gemittelten Hausdorff-Abstandes Δ p in Bezug auf die Paretofront. Die EMOA-Varianten werden vergleichend zu aktuellen Verfahren auf Benchmarkproblemen getestet.",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W1988841268"
+          ]
+        }
+      ]
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Rudolph, G",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Schütze, O",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.crossref.org/works/10.1524/auto.2012.1033"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.openalex.org/works/W1988841268"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

@@ -1,0 +1,730 @@
+{
+  "ris_id": "46344",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46344.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s12599-019-00576-5",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5",
+          "evidence": "DOI = \"10.1007/s12599-019-00576-5\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s12599-019-00576-5",
+          "source_url": "https://api.openalex.org/works/W2897310364",
+          "evidence": "doi = \"https://doi.org/10.1007/s12599-019-00576-5\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/s12599-019-00576-5",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2363-7005",
+            "1867-0202"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5",
+          "evidence": "ISSN = ['2363-7005', '1867-0202'], issn-type = [{'value': '2363-7005', 'type': 'print'}, {'value': '1867-0202', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1867-0202",
+            "2363-7005"
+          ],
+          "source_url": "https://api.openalex.org/works/W2897310364",
+          "evidence": "primary_location.source.issn = ['1867-0202', '2363-7005']"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "2363-7005",
+            "1867-0202"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s12599-019-00576-5",
+          "evidence": "issn = 2363-7005, eIssn = 1867-0202"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s12599-019-00576-5",
+          "source_url": "https://doi.org/10.1007/s12599-019-00576-5",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s12599-019-00576-5",
+          "source_url": "https://api.openalex.org/works/W2897310364",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s12599-019-00576-5\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2897310364",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1517&context=bise"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Carnein, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2897310364",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2897310364",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Stream clustering",
+            "Data streams",
+            "Online clustering",
+            "Pattern recognition",
+            "Decision support",
+            "Data representation"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5",
+          "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Fachmedien Wiesbaden",
+          "source_url": "https://link.springer.com/10.1007/s12599-019-00576-5",
+          "evidence": "publisherName = \"Springer Fachmedien Wiesbaden\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer Fachmedien Wiesbaden",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Carnein, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6117-626X",
+          "source_url": "https://api.openalex.org/works/W2897310364",
+          "evidence": "openalex author ORCID 0000-0001-6117-626X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Optimizing Data Stream Representation: An Extensive Survey on Stream Clustering Algorithms",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Optimizing Data Stream Representation: An Extensive Survey on Stream Clustering Algorithms",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Optimizing Data Stream Representation: An Extensive Survey on Stream Clustering Algorithms",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Optimizing Data Stream Representation: An Extensive Survey on Stream Clustering Algorithms",
+          "source_url": "https://link.springer.com/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Optimizing Data Stream Representation: An Extensive Survey on Stream Clustering Algorithms",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2019",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2019,
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2019,
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2019",
+          "source_url": "https://link.springer.com/10.1007/s12599-019-00576-5"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Carnein",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Carnein",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Carnein",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Carnein",
+            "Trautmann"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Business and Information Systems Engineering (BISE)",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Business &amp; Information Systems Engineering"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+          ]
+        },
+        {
+          "value": "Business & Information Systems Engineering",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2897310364"
+          ]
+        },
+        {
+          "value": "Business & Information Systems Engineering",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s12599-019-00576-5"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 61,
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "61",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "61",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "61",
+          "source_url": "https://link.springer.com/10.1007/s12599-019-00576-5"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_with_vor",
+      "value": "3",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "3",
+          "source_url": "https://link.springer.com/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "3",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "277",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "277",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "277",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "277",
+          "source_url": "https://link.springer.com/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "277",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "297",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "297",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "297",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "297",
+          "source_url": "https://link.springer.com/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "297",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Analyzing data streams has received considerable attention over the past decades due to the widespread usage of sensors, social media and other streaming data sources. A core research area in this field is stream clustering which aims to recognize patterns in an unordered, infinite and evolving stream of observations. Clustering can be a crucial support in decision making, since it aims for an optimized aggregated representation of a continuous data stream over time and allows to identify patterns in large and high-dimensional data. A multitude of algorithms and approaches has been developed that are able to find and maintain clusters over time in the challenging streaming scenario. This survey explores, summarizes and categorizes a total of 51 stream clustering algorithms and identifies core research threads over the past decades. In particular, it identifies categories of algorithms based on distance thresholds, density grids and statistical models as well as algorithms for high dimensional data. Furthermore, it discusses applications scenarios, available software and how to configure stream clustering algorithms. This survey is considerably more extensive than comparable studies, more up-to-date and highlights how concepts are interrelated and have been developed over time.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Analyzing data streams has received considerable attention over the past decades due to the widespread usage of sensors, social media and other streaming data sources. A core research area in this field is stream clustering which aims to recognize patterns in an unordered, infinite and evolving stream of observations. Clustering can be a crucial support in decision making, since it aims for an optimized aggregated representation of a continuous data stream over time and allows to identify patterns in large and high-dimensional data. A multitude of algorithms and approaches has been developed that are able to find and maintain clusters over time in the challenging streaming scenario. This survey explores, summarizes and categorizes a total of 51 stream clustering algorithms and identifies core research threads over the past decades. In particular, it identifies categories of algorithms based on distance thresholds, density grids and statistical models as well as algorithms for high dimensional data. Furthermore, it discusses applications scenarios, available software and how to configure stream clustering algorithms. This survey is considerably more extensive than comparable studies, more up-to-date and highlights how concepts are interrelated and have been developed over time.",
+          "source_url": "https://link.springer.com/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Analyzing data streams has received considerable attention over the past decades due to the widespread usage of sensors, social media and other streaming data sources. A core research area in this field is stream clustering which aims to recognize patterns in an unordered, infinite and evolving stream of observations. Clustering can be a crucial support in decision making, since it aims for an optimized aggregated representation of a continuous data stream over time and allows to identify patterns in large and high-dimensional data. A multitude of algorithms and approaches has been developed that are able to find and maintain clusters over time in the challenging streaming scenario. This survey explores, summarizes and categorizes a total of 51 stream clustering algorithms and identifies core research threads over the past decades. In particular, it identifies categories of algorithms based on distance thresholds, density grids and statistical models as well as algorithms for high dimensional data. Furthermore, it discusses applications scenarios, available software and how to configure stream clustering algorithms. This survey is considerably more extensive than comparable studies, more up-to-date and highlights how concepts are interrelated and have been developed over time.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Carnein, Matthias",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Matthias Carnein",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Matthias Carnein",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Carnein, Matthias",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2897310364"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

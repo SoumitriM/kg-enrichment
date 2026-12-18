@@ -76,6 +76,23 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-030-53552-0_10",
       "evidence": "publisher = \"Springer International Publishing\"",
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "editors",
+      "level": "optional",
+      "value": [
+        "Kotsireas, Ilias S.",
+        "Pardalos, Panos M."
+      ],
+      "source": "springer",
+      "source_url": null,
+      "evidence": "bookEditors = ['Kotsireas, Ilias S.', 'Pardalos, Panos M.']",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -106,8 +123,10 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-030-53552-0_10",
       "evidence": "ISBN = ['9783030535513', '9783030535520'], isbn-type = [{'value': '9783030535513', 'type': 'print'}, {'value': '9783030535520', 'type': 'electronic'}]",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -131,8 +150,7 @@
       "agreeing_sources": [
         "openalex"
       ],
-      "skip_verifier": true,
-      "spot_check": true
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -156,7 +174,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3015626561",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -171,7 +189,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3015626561",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -201,7 +219,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3015626561",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -216,7 +234,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3015626561",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
@@ -227,12 +245,6 @@
       "field": "keywords",
       "level": "required",
       "reason": "unreliable_for_field"
-    },
-    {
-      "target": "paper",
-      "field": "editors",
-      "level": "optional",
-      "reason": "empty"
     },
     {
       "target": "paper",

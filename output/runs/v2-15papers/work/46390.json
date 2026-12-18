@@ -96,8 +96,10 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_34",
       "evidence": "ISBN = ['9783642371394', '9783642371400'], isbn-type = [{'value': '9783642371394', 'type': 'print'}, {'value': '9783642371400', 'type': 'electronic'}]",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -142,12 +144,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Fakultät für Informatik, Technische Universität Dortmund, Germany",
-        "Technische Universität, Dortmund"
+        "Fakultät für Informatik, Technische Universität Dortmund, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W1137530",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -158,12 +159,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Fakultät Statistik, Technische Universität Dortmund, Germany",
-        "Technische Universität, Dortmund"
+        "Fakultät Statistik, Technische Universität Dortmund, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W1137530",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -174,12 +174,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Jadavpur University, Kolkata, India",
-        "Jadavpur university"
+        "Jadavpur University, Kolkata, India"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W1137530",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -210,7 +209,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W1137530",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }

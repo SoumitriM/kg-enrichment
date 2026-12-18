@@ -1,0 +1,97 @@
+{
+  "ris_id": "46344",
+  "title": "Optimizing Data Stream Representation: An Extensive Survey on Stream Clustering Algorithms",
+  "year": "2019",
+  "authors": [
+    "Carnein, Matthias",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/s12599-019-00576-5",
+  "landing_url": "https://doi.org/10.1007/s12599-019-00576-5",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46344.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/s12599-019-00576-5.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nSTATE OF THE ART\nOptimizing Data Stream Representation: An Extensive Survey\non Stream Clustering Algorithms\nMatthias Carnein • Heike Trautmann\nReceived: 20 June 2018 / Accepted: 13 November 2018 / Published online: 21 January 2019\n\u0002 Springer Fachmedien Wiesbaden GmbH, ein Teil von Springer Nature 2019\nAbstract Analyzing data streams has received consider-\nable attention over the past decades due to the widespread\nusage of sensors, social media and other streaming data\nsources. A core research area in this ﬁeld is stream clus-\ntering which aims to recognize patterns in an unordered,\ninﬁnite and evolving stream of observations. Clustering can\nbe a crucial support in decision making, since it aims for an\noptimized aggregated representation of a continuous data\nstream over time and allows to identify patterns in large\nand high-dimensional data. A multitude of algorithms and\napproaches has been developed that are able to ﬁnd and\nmaintain clusters over time in the challenging streaming\nscenario. This survey explores, summarizes and categorizes\na total of 51 stream clustering algorithms and identiﬁes\ncore research threads over the past decades. In particular, it\nidentiﬁes categories of algorithms based on distance\nthresholds, density grids and statistical models as well as\nalgorithms for high dimensional data. Furthermore, it dis-\ncusses applications scenarios, available software and how\nto conﬁgure stream clustering algorithms. This survey is\nconsiderably more extensive than comparable studies,\nmore up-to-date and highlights how concepts are interre-\nlated and have been developed over time.\nKeywords Stream clustering \u0002 Data streams \u0002 Online\nclustering \u0002 Pattern recognition \u0002 Decision support \u0002 Data\nrepresentation\n1 Introduction\nCluster analysis is an unsupervised learning technique\nwhich aims to ﬁnd groups of similar objects. It is a com-\nmon tool to support decision makers by structuring the\nlarge and high-dimensional data into manageable groups\nand thus generating an optimized data representation.\nCommon application scenarios include identifying prof-\nitable market segments, anomaly and fraud detection or\nsensor analysis. Most clustering algorithms require a ﬁxed\nset of data and evaluate each point multiple times to gen-\nerate the clusters. In practice, however, many systems are\ncontinuously generating new observations. As an example,\nsensors generate thousands of observations each second\nand countless of interactions happen every day in social\nnetworks. In order to account for new data points and the\npossible shift in cluster structures, classical clustering\nalgorithms need to be run periodically. This is computa-\ntionally expensive and requires that all relevant data is\nstored for periodic re-evaluation. A more suitable approach\nis to update existing clusters and integrate new observa-\ntions into the existing model by identifying emerging\nstructures and removing outdated structures incrementally.\nThis is the goal of stream clustering where data points are\nassumed to arrive as a continuous stream of new obser-\nvations where the order cannot be inﬂuenced. This stream\nis possibly unbounded which makes unlimited storage and\nre-evaluation of data points infeasible (Silva et al. 2013).\nIn this scenario, the main task is to optimize the number\nand location of clusters in order to represent the underlying\ndata best and to extract the relevant information from a\nstream without storing and re-evaluating all observations.\nThe underlying optimization task of these algorithms is\nto ﬁnd clusters such that the within-cluster similarity is\nhigh.\nAt\nthe\nsame\ntime,\nsimilarity\nbetween-cluster\nAccepted after one revision by the editors of the special issue.\nM. Carnein (&) \u0002 H. Trautmann\nInformation Systems and Statistics, University of Mun̈ster,\nLeonardo-Campus 3, 48149 Mun̈ster, Germany\ne-mail: matthias.carnein@uni-muenster.de\n123\nBus Inf Syst Eng 61(3):277–297 (2019)\nhttps://doi.org/10.1007/s12599-019-00576-5\n\n--- page 2 ---\nsimilarity should be low. In the stream clustering scenario,\nthese two optimization tasks are subject to restrictions with\nregard to the availability, order, speed and volume of the\ndata as well as limitation regarding available memory and\ncomputational power. In the following we discuss algo-\nrithms which are able to deal with these restrictions. The\nmain contribution of our survey is as follows: We provide\nan overview of available algorithms for stream clustering.\nOur survey is much more extensive and up-to-date than\ncomparable studies and includes all algorithms applicable\nto numerical data that we are aware of. The only category\nwhich we consider out of scope for this paper are stream\nclustering algorithms for textual data since they usually\nrely on considerably different approaches. In addition, we\nidentify different research threads and highlight interrela-\ntions between algorithms making it easier to understand\nhow the ﬁeld developed and what kind of trends exist.\nFurthermore, we discuss problems when applying stream\nclustering in practice. In particular, we see that most\nalgorithms require numerous parameters which are unin-\ntuitive and difﬁcult to choose appropriately. We discuss\nautomatic algorithm conﬁguration as one approach on how\nto tackle this problem. As an accompanying document to\nthis paper we also provide a website1 which compiles\nrelevant information about stream clustering such as\ncommon datasets, available implementations and a curated\nlist of algorithms and corresponding publications in the\nﬁeld.\nThe remainder of this paper is organized as follows:\nSect. 2 introduces the basic concepts of stream clustering.\nThen, Sect. 3 gives an overview of related work and\nintroduces a number of related surveys. Next, four different\ncategories of algorithms are identiﬁed and a total of 51\nalgorithms presented. First, Sect. 4 introduces algorithms\nthat use a distance threshold to build clusters. Next, Sect. 5\npresents algorithms that utilize density-grids to map\nobservations into a discrete space. Then, Sect. 6 presents\nalgorithms that rely on statistical models and Sect. 7 dis-\ncusses algorithms that deal with high dimensional data\nstreams. Section 8 presents available software tools and\nimplementations of the algorithms and also discusses\ncommon problems during application and how to over-\ncome them. Finally, Sect. 9 concludes with a summary of\nthe ﬁndings.\n2 Methodological Background\nIn this section, we introduce the basics of stream clustering.\nMost importantly, we describe how data streams are typi-\ncally aggregated and how algorithms adapt to changes over\ntime. For a consistent notation, we denote vectors by\nboldface symbols and formally deﬁne a data stream as an\ninﬁnite sequence X ¼ ðx1; x1; . . .; xNÞ where xt is a single\nobservation with d dimensions at time t. To calculate the\ndistance between clusters, an appropriate distance measure\nneeds to be used. For numerical data, the Euclidean dis-\ntance between the centroids of the clusters is common.\nHowever, for binary, ordinal, nominal or text data, appro-\npriate distance measures such as the Jaccard index, simple\nmatching coefﬁcient or Cosine similarity could be used.\nIn general, ﬁnding a good clustering solution is deﬁned\nas an optimization task. The underlying goal is to maxi-\nmize\nintra-cluster\nhomogeneity\nwhile\nsimultaneously\nmaximizing inter-cluster heterogeneity. This ensures that\nobjects within the same cluster are similar but different\nclusters are well separated. There are various strategies that\naim to achieve this task. Popular strategies include mini-\nmizing intra-cluster distances, minimizing radii of clusters\nor ﬁnding maximum likelihood estimates. A popular\nexample is the k-means algorithm which minimizes the\nwithin-cluster sum of squares, i.e., the distance from data\npoints to their cluster centroids.\nIn a streaming scenario, these optimization objectives\nare subject to several restrictions regarding availability and\norder of the data as well as resource and time limitations.\nFor example, the large volume of data makes it undesirable\nor infeasible to store all observations of the stream. Typi-\ncally, observations can only evaluated once and are dis-\ncarded afterwards. This requires to extract sufﬁcient\ninformation from observations before discarding them.\nSimilarly, the order of observations cannot be inﬂuenced.\nAs an illustrative example, let us consider the case of eye\ntracking which is typically used in order to analyze how\npeople perceive content such as websites or advertise-\nments. It records the movement of the eye and detects\nwhere a person is looking. An example of a stream of eye\ntracking data is visualized in Fig. 1, showing the pupil\npositions at three different points in times (grey points) (-\nSteil et al. 2018). In this context, stream clustering can be\napplied in order to ﬁnd the areas of interest or subjects that\nthe person is looking at.\nThroughout this paper, we discuss common strategies\nthat can be used to identify clusters under the streaming\nrestrictions. For example, we could use similarity thresh-\nolds in order to decide whether an observation ﬁts into an\nexisting cluster (Fig. 2a). Alternatively, we could split the\ndata space into a grid and only store the location of densely\npopulated cells (Fig. 2b). Other approaches include ﬁtting\na model to represent the observed data (Fig. 2c) or pro-\njecting high-dimensional data to a lower dimensional space\n(Fig. 2d).\nGenerally, these strategies allow to capture the location\nof dense areas in the data space. These regions can be\n1 http://www.matthias-carnein.de/streamClustering.\n123\n278\nM. Carnein, H. Trautmann: Optimizing Data Stream Representation, Bus Inf Syst Eng 61(3):277–297 (2019)\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Carnein, Matthias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-6117-626X",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Business and Information Systems Engineering (BISE)",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Business &amp; Information Systems Engineering"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s12599-019-00576-5"
+          ]
+        },
+        {
+          "value": "Business & Information Systems Engineering",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2897310364"
+          ]
+        },
+        {
+          "value": "Business & Information Systems Engineering",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s12599-019-00576-5"
+          ]
+        }
+      ]
+    }
+  ]
+}

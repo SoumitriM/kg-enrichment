@@ -74,7 +74,13 @@
             "Institut für Neuroinformatik, Ruhr-Universität Bochum, Germany#TAB#"
           ],
           "source_url": "https://api.openalex.org/works/W1543317465",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/04tsk2644",
+              "name": "Ruhr University Bochum"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -95,10 +101,25 @@
             "TU Dortmund University, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1543317465",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:affiliation at time of publication": {
       "gap": {
@@ -117,7 +138,13 @@
             "Institut für Neuroinformatik, Ruhr-Universität Bochum, Germany#TAB#"
           ],
           "source_url": "https://api.openalex.org/works/W1543317465",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/04tsk2644",
+              "name": "Ruhr University Bochum"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -130,8 +157,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Noisy Environment",
+            "Nondominated Solution",
+            "Wire Feed Speed",
+            "Weld Bead Geometry",
+            "Noise Handling"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_27",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
     },
     "issn": {
       "gap": {
@@ -193,6 +234,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -207,6 +249,12 @@
           "source": "openalex",
           "value": "New Uncertainty Handling Strategies in Multi-objective Evolutionary Optimization",
           "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "New Uncertainty Handling Strategies in Multi-objective Evolutionary Optimization",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_27"
         },
         {
           "family": "vor",
@@ -224,6 +272,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -238,6 +287,12 @@
           "source": "openalex",
           "value": 2010,
           "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2010",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_27"
         },
         {
           "family": "vor",
@@ -323,7 +378,8 @@
       "status": "review_disagreement",
       "value": "Parallel Problem Solving from Nature, PPSN XI",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -333,6 +389,12 @@
             "Parallel Problem Solving from Nature, PPSN XI"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Parallel Problem Solving from Nature, PPSN XI",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_27"
         }
       ],
       "alternatives": [
@@ -353,7 +415,8 @@
         "978-3-642-15871-1"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -364,6 +427,15 @@
             "9783642158711"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-642-15870-4",
+            "978-3-642-15871-1"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_27"
         }
       ],
       "alternatives": []
@@ -434,7 +506,8 @@
       "status": "verified_agreement",
       "value": "Springer Berlin Heidelberg",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -442,6 +515,12 @@
           "source": "crossref",
           "value": "Springer Berlin Heidelberg",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_27"
         }
       ],
       "alternatives": []
@@ -468,9 +547,16 @@
       "status": "verified_with_vor",
       "value": "Since many real-world optimization problems are noisy, vector optimization algorithms that can cope with noise and uncertainty are required. We propose new, robust selection strategies for evolutionary multi-objective optimization in the presence of noise. We apply new measures of uncertainty for estimating the recently introduced Pareto-dominance for uncertain and noisy environments (PDU). The first measure is the inter-quartile range of the outcomes of repeated function evaluations. The second is based on axis-aligned bounding boxes around the upper and lower quantiles of the sampled fitness values in objective space. Experiments on real and artificial problems show promising results.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Since many real-world optimization problems are noisy, vector optimization algorithms that can cope with noise and uncertainty are required. We propose new, robust selection strategies for evolutionary multi-objective optimization in the presence of noise. We apply new measures of uncertainty for estimating the recently introduced Pareto-dominance for uncertain and noisy environments (PDU). The first measure is the inter-quartile range of the outcomes of repeated function evaluations. The second is based on axis-aligned bounding boxes around the upper and lower quantiles of the sampled fitness values in objective space. Experiments on real and artificial problems show promising results.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_27"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

@@ -1,0 +1,200 @@
+{
+  "ris_id": "41965",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "http://deposit.dnb.de/cgi-bin/dokserv?id=3707756&prov=M&dok_var=1&dok_ext=htm",
+          "source_url": "https://api.openalex.org/works/W3106990059",
+          "evidence": "primary_location.landing_page_url = \"http://deposit.dnb.de/cgi-bin/dokserv?id=3707756&prov=M&dok_var=1&dok_ext=htm\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W3106990059",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "number of pages": {
+      "gap": {
+        "target": "paper",
+        "field": "number of pages",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "edition": {
+      "gap": {
+        "target": "paper",
+        "field": "edition",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Lernprozesse professionell begleiten. Beiträge des Paderborner Grundschultages 2009 zu Diagnose und Förderung",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lernprozesse professionell begleiten: Beiträge des Paderborner Grundschultages 2009 zu Diagnose und Förderung",
+          "source_url": "https://api.openalex.org/works/W3106990059"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2011",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2011,
+          "source_url": "https://api.openalex.org/works/W3106990059"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_one_source",
+      "value": "LiT Verlag",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "ger"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "de",
+          "source_url": "https://api.openalex.org/works/W3106990059"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "review_disagreement",
+      "value": "book_editor",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "book",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3106990059"
+          ]
+        }
+      ]
+    }
+  }
+}

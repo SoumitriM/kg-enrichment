@@ -1,0 +1,119 @@
+{
+  "ris_id": "38477",
+  "title": "Analysis of Partial Pilot Filling Phase Noise Compensation for CO-OFDM Systems",
+  "year": "2013",
+  "authors": [
+    "Hussin, Saleh",
+    "Puntsri, Kidsanapong",
+    "Noé, Reinhold"
+  ],
+  "doi": "10.1109/lpt.2013.2258332",
+  "landing_url": "https://doi.org/10.1109/lpt.2013.2258332",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/sample20/review_pdfs/38477.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=6502657",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nIEEE PHOTONICS TECHNOLOGY LETTERS, VOL. 25, NO. 12, JUNE 15, 2013\n1099\nAnalysis of Partial Pilot Filling Phase Noise\nCompensation for CO-OFDM Systems\nSaleh Hussin, Kidsanapong Puntsri, and Reinhold Noé\nAbstract—In coherent optical orthogonal frequency division\nmultiplexing (CO-OFDM) systems, phase noise of transmitter\nand local oscillator lasers has an important impact on system\nperformance. In this letter, a partial pilot ﬁlling compensation\nscheme is analyzed and compared to conventional common phase\nerror compensation and RF-pilot-based phase noise compensa-\ntion. The effects of phase noise for various laser linewidths and\nof received optical power on system performance are evaluated.\nA CO-OFDM transmission system with 4-QAM is simulated with\nVPI transmissionMaker V8.7.\nIndex\nTerms—Optical\nﬁber\ncommunication,\northogonal\nfrequency division multiplexing (OFDM), phase noise, quadra-\nture amplitude modulation (QAM).\nI. INTRODUCTION\nO\nRTHOGONAL\nfrequency\ndivision\nmultiplexing\n(OFDM) is a modulation technology which is used in\nmany broadband wired and wireless communication systems\nto combat multipath fading. CO-OFDM systems have recently\nbeen proven to be an appropriate modulation format for high\nspeed optical communication [1]. It has been proposed for\nmitigation of chromatic dispersion (CD) [2] and polarization\nmode dispersion (PMD) [3]. The most important drawback\nof CO-OFDM is the high sensitivity to phase noise induced\nby transmitter and local oscillator (LO) lasers. Laser phase\nnoise causes a common phase error (CPE) which affects\neach subcarrier phase and rotates the constellation points.\nInter-carrier interference (ICI) is a complex value generated\nfrom laser phase drift which is added to each subcarrier\nsample and appears as a Gaussian noise [4], [5].\nTo compensate laser phase noise, the CPE (pilot-aided)\nand data-aided phase estimation methods have been studied\n[6], [7] with a small-sized fast Fourier transformation (FFT).\nThe RF-pilot (RFP) based phase noise compensation is another\ntechnique [8] which was proposed for a CO-OFDM transmis-\nsion system with laser linewidth 100 kHz and 256 FFT. With\nthis method, the RFP is used to avoid phase noise impairments\nat the receiver. To separate the RF tone completely from the\nOFDM spectrum, it is required to generate a guard band\nbetween the RFP signal and the OFDM sidebands. A per-\nformance analysis for the CPE and the RFP phase estimation\nManuscript received January 11, 2013; revised April 10, 2013; accepted\nApril 11, 2013. Date of publication April 16, 2013; date of current version\nMay 24, 2013.\nThe authors are with the Department of Optical Communication and High-\nFrequency Engineering, Institute of Electrical Engineering and Information\nTechnology, University of Paderborn, Paderborn 33098, Germany (e-mail:\nhussin@ont.upb.de; puntsri@ont.upb.de; noe@upb.de).\nColor versions of one or more of the ﬁgures in this letter are available\nonline at http://ieeexplore.ieee.org.\nDigital Object Identiﬁer 10.1109/LPT.2013.2258332\nmethods have been compared [9]. Different RFP schemes to\nrecover a clear RFP and improve the performance of the\nCO-OFDM system have been studied and compared [10].\nThe pilot-based compensation has been studied to estimate\nthe channel response by interpolation in wireless OFDM [11].\nThe authors in [12] used the linear interpolation method to\nmitigate the ICI effects in time domain, to mitigate ICI by cal-\nculating the deterministic crosstalk from adjacent subcarriers\nfrom the variation of the CPE of following OFDM-symbols.\nPartial pilot ﬁlling (PPF) for phase noise compensation in\nCO-OFDM transmission systems is investigated in [13].\nThe PPF scheme uses constant pilot frequencies for phase\nestimation to compensate laser phase noise based on linear\ninterpolation. In this letter, a detailed comparison among the\nPPF based on linear interpolation, the CPE method and the\nRFP phase noise compensation is given. We present simulation\nresults of a CO-OFDM transmission system at 40 Gbps\nwith 4-QAM format and 1024-point FFT. Furthermore, the\nphase noise effect for various laser linewidths on the system\nperformance is reported.\nII. SIMULATION SETUP\nThe generation and analysis of the OFDM signal and\nsystem performance are simulated using VPItransmission-\nMaker™V8.7. Fig. 1 shows the schematic of a CO-OFDM\nback-to-back transmission system using PPF phase noise com-\npensation method. An OFDM signal with a nominal data rate\nof 40 Gbps is generated. This bit stream is converted from\nserial to parallel and then mapped with 4-QAM. The IFFT/FFT\nsize is 1024, with 64 zeros for oversampling and 954 for\nthe modulated data subcarriers. For phase noise compensation,\n6 pilots are reserved in the PPF and the CPE schemes. In case\nof the RFP, a spectral gap of 6 zeros is inserted around the RFP\ntone. The information symbols are serialized and converted\nto analog electrical signals by DACs at a sampling rate of\n25 GS/s. A low-pass ﬁlter (LPF) is utilized to remove the\naliasing. A laser with 100 kHz linewidth is modeled to\ngenerate a continuous signal at 193.1 THz. This is modu-\nlated with the OFDM signal in a null-biased IQ-MZM for\nCO-OFDM. To evaluate an optical signal to noise ratio\n(OSNR) performance, an ampliﬁed spontaneous emission\n(ASE) noise is added to control the received OSNR. We\nassume equal linewidths for transmitter and LO lasers. The\nLO power is assumed to be 0 dBm.\nAt the receiver, a homodyne detector is implemented. The\nOFDM signals from the balanced detectors are ﬁltered by\na LPF and then sampled with ADCs at a sampling rate\n1041-1135/$31.00 © 2013 IEEE\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 09,2026 at 18:49:30 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\n1100\nIEEE PHOTONICS TECHNOLOGY LETTERS, VOL. 25, NO. 12, JUNE 15, 2013\nS/P\nIFFT\nP/S\nDAC\nLD\n90° Optical Hybird\nLO\nBalanced Detector\nFFT\nS/P\nPhase Noise Comp.\nADC\nADC\nP/S\nIQ\nMZM\nSerial Data\nSerial Data\nI\nQ\nI\nQ\nDAC\nAdding Pilots\nQAM mapping\nExtract PPF &\nInterpolation\nRemove Pilots\nQAM demapping\nFig. 1.\nSchematic for a CO-OFDM transmission system.\nof 25 GS/s. The serial digital signal is converted to complex\nparallel data blocks by an S/P converter. An FFT demodulates\nthe OFDM signal. Phase noise is compensated in the applied\nPPF schemes by separating pilots from the OFDM signal and\nthen interpolating between two consecutive pilots to estimate\nthe phase for OFDM subcarriers that are located between\nthem. After a complex conjugation it multiplies with the\nrecovered OFDM signal. After removal of the pilots each\nQAM symbol is decoded by QAM de-mapping to produce\nparallel data. They can be converted to serial data by P/S\nconversion.\nIn the PPF scheme, we assign redundant pilots to certain\nOFDM subcarriers. We deﬁne a ﬁlling factor (FF) as the\nnumber of pilots divided by total number of the subcarriers in\neach OFDM symbol which equal to OFDM subcarriers plus\npilots [14].\nIn the CPE estimation [6] Np uniformly distributed pilots\nare transmitted with the Nsc data subcarriers of OFDM\nspectrum. At the receiver, the estimated laser phase drift is\ncalculated by computing the average of the difference between\nthe received and the transmitted pilots for each symbol in\nfrequency domain. The main drawbacks of this method are\nthat OFDM frames must be short to set that the phase error\neffect is common for all subcarriers within an OFDM symbol.\nThe RFP phase noise compensation technique is able to\ncompensate the laser phase noise by inserting an RFP tone\nin the middle of the transmitted OFDM signal. This can be\ndone by setting the ﬁrst element on the OFDM frame to 0\nand applying a small DC offset at the I/Q components. At the\nreceiver, the received RFP is selected by LPF. After a complex\nconjugation it is multiplied with the received OFDM signal\nto compensate for phase distortion. The zeros are padded to\nshift the alias which is generated by the sampling process\naway from the OFDM signal. It is important to optimize\nthe pilot-to-signal ratio (PSR). The PSR is the power ratio\nbetween electrical RFP signal and OFDM signal. For low\nPSR, the ﬁltered RFP is not accurate for estimating phase\ndistortion due to the dominating ASE on the RFP tone. For\nhigh PSR, the OSNR between OFDM data and noise becomes\nsmall, which leads to worse performance. In [9], the authors\nanalyzed and compared the CPE and the RFP phase estimation\nmethods. They found that the RFP is more suitable for large\nlaser linewidths and provided a fast phase dynamic. Moreover,\nit can compensate ICI. The main disadvantage of this method\nis that the residual received RFP is distorted by the received\nOFDM sidebands. To separate the RF tone completely from\nthe OFDM spectrum, zeros are inserted also at both edges of\nIFFT input sequence which generate a guard band between\nthe RFP signal and the OFDM sidebands. This scheme is\ncalled enhancement-RFP (E-RFP) model. The LPF can simply\nseparate a clear, undistorted RFP [10]. The performance of the\nsystem depends on the bandwidth of the LPF, the power of\nthe pilot tone and the number of padded zeros as the more\nzeros are added, the more spectral efﬁciency and bit rate will\ndecrease.\nIII. SIMULATION RESULTS AND DISCUSSION\nIn this section, the performances of the phase noise miti-\ngation schemes are simulated and compared for CO-OFDM\nback-to-back transmission systems. An OFDM signal with a\nnominal data rate of 40 Gbps is generated. An IFFT/FFT size\nof 1024 is used with 954 OFDM data subcarriers and 0% of\na cyclic preﬁx. A bit error ratio (BER) is simulated for each\nlaser having a linewidth of 100 kHz and a received optical\npower (ROP) of 0 dBm. The E-RFP phase noise compensation\nmodels use the optimal PSR value of −15.2 dB. A 4th order\n35 MHz Butterworth LPF is used at the receiver side to extract\nthe RFP signal.\nFig. 2 presents the BER performance as a function of\nOSNR. The required OSNR for BER of 10−3 is 9.6 dB,\n10.0 dB and 10.7 dB for the PPF, the CPE and the E-RFP\nphase noise compensation algorithms, respectively. The PPF\ncan improve OSNR at a BER of 10−3 by 1.1 dB compared to\nthe E-RFP and about 0.4 dB compared the CPE method.\nFig. 3 shows the system Q factor of the received data as a\nfunction of individual laser linewidth at 10 dB of OSNR and\n0 dBm ROP. The system Q factor for a linewidth of 100 kHz\nis 10.06 dB, 9.76 dB and 9.3 dB for the PPF, the CPE and\nthe E-RFP phase noise compensation algorithms, respectively.\nIn all schemes, Q factor decreases for laser linewidths beyond\n100 kHz. The PPF with FF = 1/160 can improve the Q factor\nby 0.3 dB and 0.76 dB compared to the CPE and the E-RFP\nschemes, respectively. Increasing the laser linewidth up to\n1 MHz brings the CPE performance close to that of the E-RFP\nmodel while the PPF method still has the best performance.\nThe PPF scheme performs better than the CPE and the RFP\nschemes.\nIn Fig. 4, the inﬂuence of ROP on the system Q factor\nis shown for 40 Gbps CO-OFDM transmission systems with\n10 dB of OSNR and 100 kHz laser linewidth for the E-RFP\nschemes, the CPE method and the PPF model. The ROP is\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 09,2026 at 18:49:30 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Hussin, Saleh",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Optical Communication and High Frequency Engineering, Institute of Electrical Engineering and Information Technology, University of Paderborn, Paderborn, Germany",
+            "Dept. of Opt. Commun. & High-Freq. Eng., Univ. of Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Puntsri, Kidsanapong",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Optical Communication and High Frequency Engineering, Institute of Electrical Engineering and Information Technology, University of Paderborn, Paderborn, Germany",
+            "Dept. of Opt. Commun. & High-Freq. Eng., Univ. of Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Noé, Reinhold",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Optical Communication and High Frequency Engineering, Institute of Electrical Engineering and Information Technology, University of Paderborn, Paderborn, Germany",
+            "Dept. of Opt. Commun. & High-Freq. Eng., Univ. of Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    }
+  ]
+}

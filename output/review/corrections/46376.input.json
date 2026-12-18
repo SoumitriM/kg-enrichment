@@ -1,0 +1,45 @@
+{
+ "ris_id": "46376",
+ "title": "Improving the State of the Art in Inexact TSP Solving Using Per-Instance Algorithm Selection",
+ "doi": "10.1007/978-3-319-19084-6_18",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46376.pdf",
+ "rows": [
+  {
+   "row_id": "46376|ISSN|",
+   "field": "ISSN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "31919084",
+   "after": "delete 31919084 (not a valid ISSN)",
+   "sources": "ISSN check digit"
+  },
+  {
+   "row_id": "46376|Affiliation at publication|1",
+   "field": "Affiliation at publication",
+   "author_position": 1,
+   "author_name": "Kotthoff, Lars",
+   "kg_before": "University of Wyoming",
+   "after": "Insight Centre for Data Analytics, Cork, Ireland",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46376|Affiliation at publication|2",
+   "field": "Affiliation at publication",
+   "author_position": 2,
+   "author_name": "Kerschke, Pascal",
+   "kg_before": "Technische Universität Dresden",
+   "after": "University of Münster, Münster, Germany",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46376|Affiliation at publication|3",
+   "field": "Affiliation at publication",
+   "author_position": 3,
+   "author_name": "Hoos, Holger",
+   "kg_before": "University of Rome Tor Vergata",
+   "after": "University of British Columbia, Vancouver, Canada",
+   "sources": "openalex, paper (PDF)"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nImproving the State of the Art in Inexact TSP\nSolving Using Per-Instance Algorithm Selection\nLars Kotthoﬀ1(B), Pascal Kerschke2, Holger H. Hoos3, and Heike Trautmann2\n1 Insight Centre for Data Analytics, Cork, Ireland\nlars.kotthoff@insight-centre.org\n2 University of Münster, Münster, Germany\n{kerschke,trautmann}@uni-muenster.de\n3 University of British Columbia, Vancouver, Canada\nhoos@cs.ubc.ca\nAbstract. We investigate per-instance algorithm selection techniques\nfor solving the Travelling Salesman Problem (TSP), based on the two\nstate-of-the-art inexact TSP solvers, LKH and EAX. Our comprehensive\nexperiments demonstrate that the solvers exhibit complementary perfor-\nmance across a diverse set of instances, and the potential for improving\nthe state of the art by selecting between them is signiﬁcant. Using TSP\nfeatures from the literature as well as a set of novel features, we show\nthat we can capitalise on this potential by building an eﬃcient selec-\ntor that achieves signiﬁcant performance improvements in practice. Our\nselectors represent a signiﬁcant improvement in the state-of-the-art in\ninexact TSP solving, and hence in the ability to ﬁnd optimal solutions\n(without proof of optimality) for challenging TSP instances in practice.\n1\nIntroduction\nThe travelling salesman problem (TSP) is arguably the most prominent NP-\nhard combinatorial optimisation problem. Given a set of n locations – which, by\nconvention, are called cities – and pairwise distances between those cities, the\nobjective in the TSP is to ﬁnd the shortest round-trip or tour through all cities,\ni.e., a sequence in which every city is visited exactly once, except for the last city,\nwhich is the same as the ﬁrst, and the sum of the distances between successively\nvisited cities along the tour is minimal. Here, we consider the 2D Euclidean TSP\nin which the cities correspond to points in the Euclidean plane and the distances\nbetween them are simply the Euclidean distances between those points. This is\nthe most commonly studied special case of the TSP, and, like the general TSP,\nit is known to be NP-hard. The Euclidean TSP has important applications (e.g.,\nin the fabrication of printed circuit boards) and also arises in the context of\nvarious transportation and logistics applications.\nThere are two types of TSP algorithms: exact algorithms, which are guar-\nanteed to ﬁnd an optimal solution to any TSP instance and, when run to com-\npletion, produce a proof of optimality; and inexact algorithms, which cannot\nguarantee or prove the optimality of the solutions found. Intriguingly, the state\nc\n⃝Springer International Publishing Switzerland 2015\nC. Dhaenens et al. (Eds.): LION 9 2015, LNCS 8994, pp. 202–217, 2015.\nDOI: 10.1007/978-3-319-19084-6 18\n\n--- page 2 ---\nImproving the State of the Art in Inexact TSP Solving\n203\nof the art for both types of algorithms has been deﬁned by a single solver each\nfor many years: the exact solver Concorde [1] and the inexact solver LKH [4].\nFurthermore, LKH typically ﬁnds high-quality and even optimal solutions much\nmore quickly than Concorde, and therefore, for the purpose of ﬁnding such solu-\ntions, per-instance algorithm selection techniques (see, e.g., [8]) were inapplicable\nto the TSP.\nRecently, however, an improvement in the state of the art in inexact TSP\nsolving in the form of a new evolutionary algorithm, EAX, has been reported\n[13], and from the performance comparison against LKH, it appeared possi-\nble that per-instance selection between those two solvers might yield further\nimprovements.\nIn this work, we pursue this possibility and show, for the ﬁrst time, that\nper-instance algorithm selection techniques can be used to improve the state of\nthe art in inexact TSP solving. After providing some preliminary information\nabout the TSP solvers, benchmark instances and algorithm selection techniques\nwe use in our study in Sect. 2, we report performance results for LKH and EAX\nthat clearly indicate the potential beneﬁt of per-instance algorithm selection\n(Sect. 3). Next, we report the performance that can be obtained from actual\nalgorithm selectors, using broad sets of instance features from the literature\n[6,12,15,19] (Sect. 4). Finally, we demonstrate how an eﬀective selector can be\nconstructed based on a small number of eﬃciently computable probing features\nextracted from the initial phase of EAX runs (Sect. 5), before concluding with\nsome general observations and directions for future work.\n2\nBackground and Experimental Setup\nTSP Solvers. We consider two state-of-the art inexact TSP solvers in this\nwork: LKH [4] and EAX [13].\nLKH is a stochastic local search algorithm based on the Lin-Kernighan pro-\ncedure. It uses an improved variant of the Lin-Kernighan algorithm, based on\n5-exchange moves in combination with a construction procedure loosely related\nto the nearest neighbour heuristic. LKH has deﬁned the state of the art in inexact\nTSP solving since it was ﬁrst introduced in 2000.\nBesides the reference implementation of LKH, we used a modiﬁcation of\nversion 1.3, developed in the context of a study of LKH’s scaling behaviour [9].1\nThis modiﬁcation adds a simple dynamic restart mechanism to the original LKH\nalgorithm, based on the observation that the performance of the former suﬀered\nfrequently from stagnation of the underlying stochastic search process. We dub\nthis variant LKH+restart.\nEAX is a recently introduced evolutionary algorithm for inexact TSP solv-\ning. Its key ingredient is a new edge assembly crossover procedure, which obtains\n1 A similar modiﬁcation can in principle be applied to the current version 2.0.3 of\nLKH, but as we will see, the performance of version 1.3, for which the modiﬁcation\nwas made available to us, is suﬃcient to obtain better performance than EAX in\nmany cases.\n"
+}

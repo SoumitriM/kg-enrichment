@@ -1,0 +1,283 @@
+{
+  "ris_id": "66095",
+  "title": "LLM Driven Design of Continuous Optimization Problems with Controllable High-Level Properties",
+  "year": "2026",
+  "authors": [
+    "Skvorc, Urban",
+    "van Stein, Niki",
+    "Seiler, Moritz",
+    "Grimme, Britta",
+    "Bäck, Thomas",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-032-23607-4_12",
+  "landing_url": "https://doi.org/10.1007/978-3-032-23607-4_12",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/66095.pdf",
+  "local_pdf_source": "https://arxiv.org/pdf/2601.18846",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nLLM Driven Design of Continuous Optimization\nProblems with Controllable High-level Properties\nUrban Skvorc∗1[0000−0002−7032−1489], Niki van Stein∗2[0000−0002−0013−7969],\nMoritz Seiler1[0000−0002−1750−9060], Britta Grimme1[0009−0008−2282−5130],\nThomas Bäck2[0000−0001−6768−1478], and Heike\nTrautmann1,3[0000−0002−9788−8282]\n1 Machine Learning and Optimization, Paderborn University, Germany\n{urban.skvorc,moritz.seiler,bgrimme,heike.trautmann}@uni-paderborn.de\n2 Leiden Institute of Advanced Computer Science, Leiden University, The\nNetherlands\n{n.van.stein,T.H.W.Baeck}@liacs.leidenuniv.nl\n3 Data Management and Biometrics, University of Twente, The Netherlands\n∗These authors contributed equally to this work.\nAbstract. Benchmarking in continuous black-box optimisation is hin-\ndered by the limited structural diversity of existing test suites such as\nBBOB. We explore whether large language models embedded in an evo-\nlutionary loop can be used to design optimisation problems with clearly\ndefined high-level landscape characteristics. Using the LLaMEA frame-\nwork, we guide an LLM to generate problem code from natural-language\ndescriptions of target properties, including multimodality, separability,\nbasin-size homogeneity, search-space homogeneity and global–local op-\ntima contrast. Inside the loop we score candidates through ELA-based\nproperty predictors. We introduce an ELA-space fitness-sharing mecha-\nnism that increases population diversity and steers the generator away\nfrom redundant landscapes. A complementary basin-of-attraction anal-\nysis, statistical testing and visual inspection, verifies that many of the\ngenerated functions indeed exhibit the intended structural traits. In ad-\ndition, a t-SNE embedding shows that they expand the BBOB instance\nspace rather than forming an unrelated cluster. The resulting library pro-\nvides a broad, interpretable, and reproducible set of benchmark problems\nfor landscape analysis and downstream tasks such as automated algo-\nrithm selection.\nKeywords: Automated Problem Design · Continuous Optimisation ·\nLarge Language Models · Exploratory Landscape Analysis\n1\nIntroduction\nThe performance of optimization algorithms strongly depends on the problems\nbeing solved; no single algorithm performs best across all instances. A promis-\ning direction to address this challenge is Automated Algorithm Selection (AAS),\nwhich trains models to automatically select the best-performing algorithm for\narXiv:2601.18846v1  [cs.AI]  26 Jan 2026\n\n--- page 2 ---\n2\nSkvorc, van Stein et al.\na given problem instance. Machine-learning-based AAS approaches have shown\nstrong potential [9], but they are constrained by the limited diversity of exist-\ning benchmark problems. As highlighted by Cenikj et al. [3], current benchmark\nsuites often cover only narrow regions of the problem space, hindering general-\nization and making the evaluation of algorithm selectors highly dependent on\nhow training and testing instances are split.\nOne way to mitigate this limitation is the automatic generation of opti-\nmization problems to populate under-represented regions of the problem space.\nSeveral approaches have been proposed, including affine combinations of existing\nproblems [5,27,28] and randomly generated tree-like functions [24,19]. However,\naffine combinations provide only limited novelty, while random function genera-\ntors are difficult to control certain high-level landscape properties.\nIn this paper, we present an initial analysis of using Large Language Mod-\nels (LLMs) for optimization problem generation. Specifically, we investigate\nwhether an LLM can create problems that are both novel and interpretable by\nenforcing or verifying high-level properties such as multimodality. In recent years,\nLLMs have demonstrated strong performance in text generation and Retrieval-\nAugmented Generation (RAG) [6]. Within the field of optimization, LLMs have\nalso been successfully applied to algorithm generation. One example is the Large\nLanguage Model–driven Evolutionary Algorithm (LLaMEA) framework [23]. By\ncontrast, the use of LLMs for generating optimization problems themselves has\nreceived relatively little attention, with the work by Yuhiro et al. [16] being, to\nthe best of our knowledge, the only prior study.\nThe goal of this work is to assess whether LLaMEA can also serve as a viable\ntool for generating interpretable optimization problems. In particular, we study\nthe ability of a LLaMEA-based generator to produce problems with predefined\nhigh-level characteristics described in natural language. We examine five high-\nlevel properties [14] that have previously been used to characterize benchmark\nproblems: multimodality, search-space homogeneity, basin-size homogeneity, sep-\narability, and global-to-local optima contrast.\nThe contributions of this paper can be summarized as follows:\nFirst, we present the first use case of LLM-driven evolutionary computation for\nthe automatic synthesis of optimization problems with pre-specified high-\nlevel properties.\nSecond, we extend the LLaMEA framework with an adaptive fitness sharing\nmechanism that promotes diversity among generated problems.\nThird, we propose verification techniques to evaluate whether problems exhibit\nthe intended properties and discuss the strengths and limitations of the\napproach.\nFinally, we provide an extensive library of verified optimization problems with\nspecific high-level properties, made available as an easy-to-use Python li-\nbrary.\nThe remainder of this paper is structured as follows: Section 2 provides a brief\noverview of prior work, Section 3 describes the proposed methodology, including\na description of the LLaMEA framework and its adaption for problem generation.\n",
+  "tasks": [
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "9783032236067",
+            "9783032236074"
+          ],
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Cham",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Skvorc, Urban",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Machine Learning and Optimization, Paderborn University, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "van Stein, Niki",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, Leiden, The Netherlands"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Seiler, Moritz",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Machine Learning and Optimization, Paderborn University, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Grimme, Britta",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Machine Learning and Optimization, Paderborn University, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Bäck, Thomas",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, Leiden, The Netherlands"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Data Management and Biometrics, University of Twente, Enschede, The Netherlands",
+            "Machine Learning and Optimization, Paderborn University, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "Automated Problem Design",
+            "Continuous Optimisation",
+            "Large Language Models",
+            "Exploratory Landscape Analysis"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Applications of Evolutionary Computation - 29th European Conference, EvoApplications 2026, Held as Part of EvoStar 2026, Toulouse, France, April 8-10, 2026, Proceedings, Part II",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Applications of Evolutionary Computation"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-032-23607-4_12"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:volume",
+      "field": "volume",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": 16525,
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author2:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 2,
+      "values_so_far": [
+        {
+          "value": "van Stein, Niki",
+          "families": [
+            "ris",
+            "copy",
+            "crossref"
+          ]
+        },
+        {
+          "value": "Bas van Stein",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7157021424"
+          ]
+        }
+      ]
+    }
+  ]
+}

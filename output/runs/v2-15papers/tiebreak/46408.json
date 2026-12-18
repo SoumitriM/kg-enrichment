@@ -16,6 +16,7 @@
   "local_pdf": "output/runs/v2-15papers/review_pdfs/46408.pdf",
   "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_11.pdf",
   "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nPreference-Based Multi-Objective Particle\nSwarm Optimization Using Desirabilities\nSanaz Mostaghim, Heike Trautmann, and Olaf Mersmann\nKarlsruhe Institute of Technology, Karlsruhe, Germany\nTU Dortmund University, Dortmund, Germany\nsanaz.mostaghim@kit.edu,\n{trautmann,olafm}@statistik.tu-dortmund.de\nAbstract. The integration of experts’ preferences is an important as-\npect in multi-objective optimization. Usually, one out of a set of Pareto\noptimal solutions has to be chosen based on expert knowledge. A com-\nbination of multi-objective particle swarm optimization (MOPSO) with\nthe desirability concept is introduced to eﬃciently focus on desired and\nrelevant regions of the true Pareto front of the optimization problem\nwhich facilitates the solution selection process. Desirability functions of\nthe objectives are optimized, and the desirability index is used for se-\nlecting the global best particle in each iteration. The resulting MOPSO\nvariant DF-MOPSO in most cases exclusively generates solutions in the\ndesired area of the Pareto front. Approximations of the whole Pareto\nfront result in cases of misspeciﬁed desired regions.\nKeywords: Particle swarm optimization, MOPSO, desirability func-\ntion, desirability index, preferences.\n1\nIntroduction\nMulti-objective particle swarm optimization (MOPSO) methods are designed\nto approximate the Pareto-front by a set of diverse solutions [5,18,19,10,20].\nIncorporating the user preferences in the algorithm to ﬁnd such a set in a desired\narea is of high practical usage.\nIn this paper, we investigate the inﬂuence of desirability function (DF) trans-\nformations of the objectives in combination with MOPSO. Less desirable solu-\ntions are mapped to lower DF values than highly desired ones where a desired\narea has to be speciﬁed by two points only. The application of DFs allows to\navoid using penalty functions for restricting the objective space, and therefore\nthe complete set of individuals contributes to the search process. This is of par-\nticular interest as boundary handling methods in MOPSO have a great impact\non the solutions. We ﬁrst employ a typical MOPSO to ﬁnd a rough approxima-\ntion of the Pareto-front. After obtaining some solution(s) close to a predeﬁned\ndesired area, the so-called DF-MOPSO approach transforms the objective func-\ntions to DFs. In this way, the deﬁnitions of personal and global best particles\nand the domination criterion change. In DF-MOPSO, there is only one global\nR. Schaefer et al. (Eds.): PPSN XI, Part II, LNCS 6239, pp. 101–110, 2010.\nc\n⃝Springer-Verlag Berlin Heidelberg 2010\n\n--- page 2 ---\n102\nS. Mostaghim, H. Trautmann, and O. Mersmann\nbest particle which guides the population. This is determined as the particle\nwith the highest desirability index (DI) among the particles in the population.\nDF-MOPSO is tested on several test problems where the desired area is selected\nin diﬀerent parts of the objective space.\nThe state of the art of the methodology is given in Section 1.1. In Section 2,\nwe describe MOPSO and explain DFs and DIs as well as our new approach\ncalled DF-MOPSO. The results of the conducted experiments are explained in\nSection 3 while conclusions are drawn in Section 4.\n1.1\nState Of The Art\nIn [3] and [17] overviews of existing approaches are given for evolutionary multi-\nobjective optimization algorithms (EMOA). Jaszkiewicz and Branke [11] es-\npecially focus on interactive approaches. Recently, a categorization of existing\napproaches with respect to the kind of preference speciﬁcation required by the\nuser has been given in [2]. The usage of DFs for focusing on relevant regions of\nthe Pareto front has already successfully been introduced in combination with\nNSGA-II [4,21], both for deterministic as well as noisy environments. Objective\ntransformations for preference articulation have been discussed by [13] and [23]\nin the context of Physical Programming as well, which is a very general but very\ncomplex concept for constructing desired ranges of objective functions.\nIn MOPSO, using an appropriate guidance scheme is essential for focusing on\nrelevant regions. A vast majority of methods investigates this aspect by selecting\n”global best” or ”personal best” particles for guiding the population towards a\ndesired area, e.g. [5,18,19,10,20,1]. Interactive MOPSO manipulate global and\npersonal best particles by replacing or inﬂuencing them with selected desired\nsolutions by the user in each iteration. The ﬁrst guiding MOPSO is studied by\nMostaghim and Teich in [16] where they give a predeﬁned set of non-dominated\nsolutions as an input set of global best particles which lead the population to a\ndesired area. Hettenhausen et al. [8] have investigated a tool for visually guiding\na MOPSO towards a set of selected solutions. In each generation the user is\nbeing asked to select one or more solutions from the current population or the\narchive of non-dominated solutions. Only the selected solutions are considered as\nthe global best solutions and thereby guide the population of the next iteration\ntowards the desired area. Recently, Wickramasinghe and Li [24] study a MOPSO\nin which the user deﬁnes one or more preferred solution(s) in the objective space\nwithout worrying about the feasibilities. The solutions closest to the reference\npoints are selected as the global best solutions in two MOPSO variants.\n2\nMethodology\n2.1\nMOPSO\nA typical MOPSO contains a population of individuals (usually known as parti-\ncles) which update their positions in the search space by moving with a certain\nvelocity. The velocity of each particle is inﬂuenced by a social impact coming\n",
   "tasks": [
     {
       "key": "open-access status",
@@ -32,69 +33,6 @@
           ]
         }
       ]
-    },
-    {
-      "key": "author1:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 1,
-      "author_name": "Mostaghim, Sanaz",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Karlsruhe Institute of Technology, Karlsruhe, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author2:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 2,
-      "author_name": "Trautmann, Heike",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "TU Dortmund University, Dortmund, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author3:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 3,
-      "author_name": "Mersmann, Olaf",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "TU Dortmund University, Dortmund, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "keywords",
-      "field": "keywords",
-      "target": "paper",
-      "author_position": null,
-      "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
     },
     {
       "key": "issn",
@@ -125,7 +63,8 @@
           "value": "Parallel Problem Solving from Nature, PPSN XI",
           "families": [
             "ris",
-            "crossref"
+            "crossref",
+            "springer"
           ]
         },
         {

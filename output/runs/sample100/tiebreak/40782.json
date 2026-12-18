@@ -1,0 +1,133 @@
+{
+  "ris_id": "40782",
+  "title": "Convergent Systems vs. Incremental Stability",
+  "year": "2013",
+  "authors": [
+    "Rüffer, Björn S.",
+    "van de Wouw, Nathan",
+    "Mueller, Markus"
+  ],
+  "doi": "10.1016/j.sysconle.2012.11.015",
+  "landing_url": "https://doi.org/10.1016/j.sysconle.2012.11.015",
+  "allowed_publisher_hosts": [
+    "linkinghub.elsevier.com",
+    "sciencedirect.com"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/40782.pdf",
+  "local_pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.sysconle.2012.11.015?httpAccept=application/pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nSystems & Control Letters 62 (2013) 277–285\nContents lists available at SciVerse ScienceDirect\nSystems & Control Letters\njournal homepage: www.elsevier.com/locate/sysconle\nConvergent systems vs. incremental stability\nBjörn S. Rüffer a,∗, Nathan van de Wouw b, Markus Mueller c\na Universität Paderborn, Signal and System Theory Group, EIM-E, Warburger Straße 100, 33098 Paderborn, Germany\nb Eindhoven University of Technology, Department of Mechanical Engineering, P.O. Box 513, NL 5600 MB Eindhoven, The Netherlands\nc University of Exeter, Environment and Sustainability Institute, Penryn, Cornwall, TR10 9EZ, United Kingdom\na r t i c l e\ni n f o\nArticle history:\nReceived 22 November 2011\nReceived in revised form\n6 November 2012\nAccepted 23 November 2012\nAvailable online 20 January 2013\nKeywords:\nConvergent systems\nIncremental stability\nTime-varying nonlinear systems\nConverse Lyapunov result\na b s t r a c t\nTwo similar stability notions are considered; one is the long established notion of convergent systems,\nthe other is the younger notion of incremental stability. Both notions require that any two solutions\nof a system converge to each other. Yet these stability concepts are different, in the sense that none\nimplies the other, as is shown in this paper using two examples. It is shown under what additional\nassumptions one property indeed implies the other. Furthermore, this paper contains necessary and\nsufficient characterizations of both properties in terms of Lyapunov functions.\n© 2012 Elsevier B.V. All rights reserved.\n1. Introduction\nIn this paper we study and compare two long established and\nrelated stability notions, namely those of incremental stability\n[1–4] and convergence [5–7]. These stability notions have received\nincreased interest in recent years due to their potential application\nin synchronization [8–10], nonlinear output regulation [11],\nsteady-state analysis of nonlinear systems [12] and many other\nnonlinear control problems. We refrain from giving a further\nand exhaustive overview on these, and related, stability notions;\nrather, we study and compare in detail the notions of incremental\nstability as defined in [3] and convergent systems as defined in [7].\nThe reason for this study is that, although these stability notions\nappear to be similar, they are in fact different. On the one hand, we\nwill make explicit these differences and, on the other hand, we will\npresent conditions under which one stability property implies the\nother.\nLet us introduce the definitions of convergence and incremental\nstability. Consider hereto a system\n˙x(t) = f (t, x)\n(1)\nwith f : Rn+1 →Rn measurable in t and locally Lipschitz in x ∈\nRn, uniformly for t in compact sets (this assumption guarantees\n∗Corresponding author. Tel.: +49 5251 60 2999; fax: +49 5251 60 2989.\nE-mail addresses: bjoern.rueffer@uni-paderborn.de, bjoern@rueffer.info\n(B.S. Rüffer), N.v.d.Wouw@tue.nl (N. van de Wouw), M.Mueller@exeter.ac.uk\n(M. Mueller).\nuniqueness and local existence of solutions, cf. [13]). We say that\na set A ⊂Rn is positively invariant under (1) if x0 ∈A implies that\nfor all t0 ∈R, x(t, t0, x0) ∈A for all t ≥t0.\nLet X ⊂Rn be a subset of Rn. We are interested in two stability\nconcepts, defined as follows.\nDefinition 1 (cf. [11,7]). System (1) is uniformly convergent in a\npositively invariant set X if\n1. all solutions x(t, t0, x0) exist for all t ≥t0 for all initial condi-\ntions (t0, x0) ∈R × X;\n2. there exists a unique solution x(t) in X defined and bounded\nfor all t ∈R;\n3. the solution x(t) is uniformly1 asymptotically stable in X,\ni.e., there exists a function β ∈KL such that for all (t0, x0) ∈\nR × X and t ≥t0,\n∥x(t, t0, x0) −x(t)∥≤β\n\n∥x0 −x(t0)∥, t −t0\n.\nSystem (1) is globally uniformly convergent if it is uniformly\nconvergent in Rn.\nFor a uniformly convergent system, the unique, bounded\nuniformly asymptotically stable solution x(t) is called a steady-\nstate solution.\n1 In Definition 1 the uniqueness of the solution x(t) is in fact a consequence of its\nuniform asymptotic stability, cf. [11, p.15, Property 2.15].\n0167-6911/$ – see front matter © 2012 Elsevier B.V. All rights reserved.\ndoi:10.1016/j.sysconle.2012.11.015\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Rüffer, Björn S.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Universität Paderborn, Signal and System Theory Group, EIM-E, Warburger Straße 100, 33098 Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "van de Wouw, Nathan",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Eindhoven University of Technology, Department of Mechanical Engineering, P.O. Box 513, NL 5600 MB Eindhoven, The Netherlands"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Mueller, Markus",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Exeter, Environment and Sustainability Institute, Penryn, Cornwall, TR10 9EZ, United Kingdom"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Rüffer, Björn S.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-8180-9773",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "van de Wouw, Nathan",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-6745-9137",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

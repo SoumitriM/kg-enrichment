@@ -55,9 +55,19 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-70068-2_9",
           "evidence": "ISBN = ['9783031700675', '9783031700682'], isbn-type = [{'value': '9783031700675', 'type': 'print'}, {'value': '9783031700682', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-031-70067-5",
+            "978-3-031-70068-2"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-031-70068-2_9",
+          "evidence": "printIsbn = 978-3-031-70067-5, electronicIsbn = 978-3-031-70068-2"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "publisher place": {
       "gap": {
@@ -147,7 +157,13 @@
             "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)"
           ],
           "source_url": "https://api.openalex.org/works/W4402289654",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -201,10 +217,25 @@
             "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4402289654",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-70068-2_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:orcid": {
       "gap": {
@@ -256,7 +287,17 @@
             "IJS - Jozef Stefan Institute [Ljubljana] (Jamova cesta 39, 1000 Ljubljana Slovenia - Slovenia)"
           ],
           "source_url": "https://api.openalex.org/works/W4402289654",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/05060sz93",
+              "name": "Jožef Stefan Institute"
+            },
+            {
+              "ror": "https://ror.org/01hdkb925",
+              "name": "Jožef Stefan International Postgraduate School"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -311,7 +352,21 @@
             "RO - Recherche Opérationnelle (France)"
           ],
           "source_url": "https://api.openalex.org/works/W4402289654",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/02feahw73",
+              "name": "Centre National de la Recherche Scientifique"
+            },
+            {
+              "ror": "https://ror.org/02en5vm52",
+              "name": "Sorbonne Université"
+            },
+            {
+              "ror": "https://ror.org/05krcen59",
+              "name": "LIP6"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -335,7 +390,17 @@
             "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Netherlands)"
           ],
           "source_url": "https://api.openalex.org/works/W4402289654",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -348,8 +413,23 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Automated algorithm selection has proven to be effective to improve optimization performance by using machine learning to select the best-performing algorithm for the particular problem being solved. However, doing so requires the ability to describe the landscape of optimization problems using numerical features, which is a difficult task. In this work, we analyze the synergies and complementarity of recently proposed feature sets TransOpt and Deep ELA, which are based on deep-learning, and compare them to the commonly used classical ELA features. We analyze the correlation between the feature sets as well as how well one set can predict the other. We show that while the feature sets contain some shared information, each also contains important unique information. Further, we compare and benchmark the different feature sets for the task of automated algorithm selection on the recently proposed affine black-box optimization problems. We find that while classical ELA is the best-performing feature set by itself, using selected features from a combination of all three feature sets provides superior performance, and all three sets individually substantially outperform the single best solver.",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-70068-2_9",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Automated algorithm selection has proven to be effective to improve optimization performance by using machine learning to select the best-performing algorithm for the particular problem being solved. However, doing so requires the ability to describe the landscape of optimization problems using numerical features, which is a difficult task. In this work, we analyze the synergies and complementarity of recently proposed feature sets TransOpt and Deep ELA, which are based on deep-learning, and compare them to the commonly used classical ELA features. We analyze the correlation between the feature sets as well as how well one set can predict the other. We show that while the feature sets contain some shared information, each also contains important unique information. Further, we compare and benchmark the different feature sets for the task of automated algorithm selection on the recently proposed affine black-box optimization problems. We find that while classical ELA is the best-performing feature set by itself, using selected features from a combination of all three feature sets provides superior performance, and all three sets individually substantially outperform the single best solver.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-70068-2_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -359,8 +439,21 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Black-box Optimization",
+            "Exploratory Landscape Analysis",
+            "Automated Algorithm Selection",
+            "Deep Learning"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-70068-2_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "author1:orcid": {
       "gap": {
@@ -396,6 +489,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -410,6 +504,12 @@
           "source": "openalex",
           "value": "Learned Features vs. Classical ELA on Affine BBOB Functions",
           "source_url": "https://api.openalex.org/works/W4402289654"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Learned Features vs. Classical ELA on Affine BBOB Functions",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-70068-2_9"
         },
         {
           "family": "vor",
@@ -427,6 +527,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -441,6 +542,12 @@
           "source": "openalex",
           "value": 2024,
           "source_url": "https://api.openalex.org/works/W4402289654"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2024",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-70068-2_9"
         },
         {
           "family": "vor",
@@ -539,7 +646,7 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_agreement",
+      "status": "review_disagreement",
       "value": "Parallel Problem Solving from Nature - PPSN XVIII - 18th International Conference, PPSN 2024, Hagenberg, Austria, September 14-18, 2024, Proceedings, Part II",
       "families": [
         "crossref"
@@ -555,7 +662,17 @@
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-70068-2_9"
         }
       ],
-      "alternatives": []
+      "alternatives": [
+        {
+          "value": "Parallel Problem Solving from Nature – PPSN XVIII",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-031-70068-2_9"
+          ]
+        }
+      ]
     },
     "volume": {
       "status": "verified_with_vor",
@@ -648,6 +765,7 @@
       "value": "Springer",
       "families": [
         "crossref",
+        "springer",
         "vor"
       ],
       "support": [
@@ -656,6 +774,12 @@
           "source": "crossref",
           "value": "Springer Nature Switzerland",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-70068-2_9"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Nature Switzerland",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-70068-2_9"
         },
         {
           "family": "vor",

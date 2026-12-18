@@ -91,7 +91,8 @@
       "source_url": "https://api.crossref.org/works/10.1007/s11047-022-09919-w",
       "evidence": "ISSN = ['1567-7818', '1572-9796'], issn-type = [{'value': '1567-7818', 'type': 'print'}, {'value': '1572-9796', 'type': 'electronic'}]",
       "agreeing_sources": [
-        "openalex"
+        "openalex",
+        "springer"
       ],
       "skip_verifier": true
     },
@@ -104,20 +105,10 @@
       "source_url": "https://api.crossref.org/works/10.1007/s11047-022-09919-w",
       "evidence": "issue = \"2\"",
       "agreeing_sources": [
-        "openalex"
+        "openalex",
+        "springer"
       ],
       "skip_verifier": true
-    },
-    {
-      "target": "paper",
-      "field": "publisher",
-      "level": "optional",
-      "value": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "source_url": "https://api.crossref.org/works/10.1007/s11047-022-09919-w",
-      "evidence": "publisher = \"Springer Science and Business Media LLC\"",
-      "agreeing_sources": [],
-      "skip_verifier": false
     },
     {
       "target": "paper",
@@ -156,7 +147,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4294612820",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -171,7 +162,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4294612820",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -201,7 +192,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4294612820",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -231,7 +222,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4294612820",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -247,7 +238,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4294612820",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -277,7 +268,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4294612820",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
@@ -288,6 +279,16 @@
       "field": "keywords",
       "level": "required",
       "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "publisher",
+      "level": "optional",
+      "reason": "conflict",
+      "api_values": {
+        "crossref": "Springer Science and Business Media LLC",
+        "springer": "Springer Netherlands"
+      }
     },
     {
       "target": "paper",

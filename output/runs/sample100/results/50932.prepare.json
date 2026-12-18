@@ -1,0 +1,398 @@
+{
+  "ris_id": "50932",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.2307/j.ctv2nrzh43.6",
+          "source_url": "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6",
+          "evidence": "DOI = \"10.2307/j.ctv2nrzh43.6\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.2307/j.ctv2nrzh43.6",
+          "source_url": "https://api.openalex.org/works/W4301282438",
+          "evidence": "doi = \"https://doi.org/10.2307/j.ctv2nrzh43.6\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783884057278"
+          ],
+          "source_url": "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6",
+          "evidence": "ISBN = ['9783884057278'], isbn-type = [{'value': '9783884057278', 'type': 'electronic'}]"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.2307/j.ctv2nrzh43.6",
+          "source_url": "https://doi.org/10.2307/j.ctv2nrzh43.6",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.2307/j.ctv2nrzh43.6",
+          "source_url": "https://api.openalex.org/works/W4301282438",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.2307/j.ctv2nrzh43.6\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4301282438",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Blank, Andreas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7470-097X",
+          "source_url": "https://api.openalex.org/works/W4301282438",
+          "evidence": "openalex author ORCID 0000-0002-7470-097X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Blank, Andreas",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "“Daniel Sennert and the Late Aristotelian Controversy over the Natural Origin of Animal Souls.” ",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Daniel Sennert and the Late Aristotelian Controversy over the Natural Origin of Animal Souls",
+          "source_url": "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Daniel Sennert and the Late Aristotelian Controversy over the Natural Origin of Animal Souls",
+          "source_url": "https://api.openalex.org/works/W4301282438"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2016",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2016,
+          "source_url": "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2016,
+          "source_url": "https://api.openalex.org/works/W4301282438"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Blank"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Blank"
+          ],
+          "source_url": "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Blank"
+          ],
+          "source_url": "https://api.openalex.org/works/W4301282438"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Animals. New Essays. ",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Animals"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6"
+          ]
+        },
+        {
+          "value": "Philosophia Verlag GmbH eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4301282438"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "75",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "75",
+          "source_url": "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "75",
+          "source_url": "https://api.openalex.org/works/W4301282438"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "review_disagreement",
+      "value": "99",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "100",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6"
+          ]
+        },
+        {
+          "value": "100",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4301282438"
+          ]
+        }
+      ]
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Philosophia",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Philosophia Verlag GmbH",
+          "source_url": "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4301282438"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W4301282438"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Blank, Andreas",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Andreas Blank",
+          "source_url": "https://api.crossref.org/works/10.2307/j.ctv2nrzh43.6"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Andreas Blank",
+          "source_url": "https://api.openalex.org/works/W4301282438"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

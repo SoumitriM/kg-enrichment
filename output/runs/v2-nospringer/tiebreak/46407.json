@@ -1,0 +1,185 @@
+{
+  "ris_id": "46407",
+  "title": "Benchmarking evolutionary multiobjective optimization algorithms",
+  "year": "2010",
+  "authors": [
+    "Mersmann, Olaf",
+    "Trautmann, Heike",
+    "Naujoks, Boris",
+    "Weihs, Claus"
+  ],
+  "doi": "10.1109/cec.2010.5586241",
+  "landing_url": "https://doi.org/10.1109/cec.2010.5586241",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/46407.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=5586241",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nBenchmarking evolutionary multiobjective optimization algorithms\nOlaf Mersmann, Heike Trautmann, Boris Naujoks and Claus Weihs\nAbstract— Choosing and tuning an optimization procedure\nfor a given class of nonlinear optimization problems is not\nan easy task. One way to proceed is to consider this as a\ntournament, where each procedure will compete in different\n‘disciplines’. Here, disciplines could either be different func-\ntions, which we want to optimize, or speciﬁc performance\nmeasures of the optimization procedure. We would then be\ninterested in the algorithm that performs best in a majority of\ncases or whose average performance is maximal.\nWe will focus on evolutionary multiobjective optimization\nalgorithms (EMOA), and will present a novel approach to the\ndesign and analysis of evolutionary multiobjective benchmark\nexperiments based on similar work from the context of machine\nlearning. We focus on deriving a consensus among several\nbenchmarks over different test problems and illustrate the\nmethodology by reanalyzing the results of the CEC 2007 EMOA\ncompetition.\nI. INTRODUCTION\nComparing the outcome of competitors in multiple dis-\nciplines is complex and always depends on the considered\nranking and consensus methods applied. Judging the outcome\nof evolutionary algorithms on different test problems consid-\nering multiple runs falls into this area. It becomes even harder\nif one wants to compare EMOA as different performance\nmeasures have to be taken into account as well.\nRecently, there has been work on the systematic evalu-\nation and benchmarking of the rapidly increasing number\nof EMOA [1]. This focuses on the systematic comparison\nof pairs and groups of algorithms using statistical tests and\ngraphical representations of the algorithms’ performance.\nFurthermore, there have been several EMOA competitions\nwhere the rankings were analyzed using an ad hoc approach.\nMotivated by the work of Hornik and Meyer [2] on the\nsystematic benchmarking of classiﬁcation algorithms, we\nwill derive a suitable benchmarking framework to statistically\ncompare EMOA (see Fig. 1). A more detailed discussion\nincluding examples can be found in [3]. All necessary\nfunctions are implemented in an R package named emoa\n[4]. The ranking and consensus methods stem from the R\npackage relations [5].\nThe following three sections provide the basics for our\napproach. In Section V we apply selected methods previously\nproposed to a dataset from the CEC 2007 EMOA competi-\ntion. We close by giving a short summary and suggestions\nfor future research in section VI.\nO.\nMersmann,\nH.\nTrautmann\nand\nC.\nWeihs\nare\nwith\nthe\nStatistics Department of TU Dortmund University, Germany (email:\n{olafm|trautmann|weihs}@statistik.tu-dortmund.de).\nB. Naujoks is with the Department of Computer Science of TU Dortmund\nUniversity, Germany (email: boris.naujoks@tu-dortmund.de).\nDeﬁne\nproblem domain\nChoose q\nquality indicators\nChoose t test\nfunctions\nChoose k\nalgorithms\nRank algorithms\nAnalyze results\nFind consensus\nDeploy algorithm\nFig. 1. Flow chart describing the steps involved in a benchmark experiment.\nII. BENCHMARKING\nWe deﬁne a ranking based on the general concepts of\nrelations and orders, especially weak and linear orders [6].\nWe say a ranking R of a set of items A = {a1, a2, . . . , ak}\nis deﬁned as a weak order over the set A. For x, y ∈A we\nsay x is better than y and denote this by x ≻y iff y R x\nand not x R y. If x R y and y R x, then we say x and y are\ntied and denote this by x ∼y. If the weak order deﬁning a\nranking R is in fact a linear order, we call R a strict ranking.\nA. Benchmark Scenarios\nAt ﬁrst we motivate why it is wise to spend time on\nbenchmarking methodology by looking at a simple example.\nAn ice cream plant is trying to determine the favorite ﬂavor\nof kids. They let three children rank the ﬂavors based on how\nwell they like them and get the following result\nchoc. ≻van. ≻s.berry ≻cherry ≻b.berry\nvan. ≻s.berry ≻cherry ≻b.berry ≻choc.\ns.berry ≻cherry ≻b.berry ≻choc. ≻van.\nHere s.berry is short for strawberry, b.berry for black-\nberry, choc. for chocolate and van. for vanilla. If we\nsimply average the rank for each ﬂavor and then rank\nthe ﬂavors based on this average, we get the following\n(unsurprising) result\nvan. ≻s.berry ≻cherry ≻choc. ≻b.berry\nSince blackberries are expensive and kids seem to dislike\nthem, they rank last. In fact, we might have suspected that\nand not taken the ﬂavor blackberry into account. If we\nremove blackberry from all three rankings, calculate the\naverage rank again, and use that to rank the ﬂavors, we obtain\nthe ranking van. ≻s.berry ≻choc. ≻cherry.\nNotice how deleting the least liked ﬂavor from the list\nresulted in cherry and chocolate switching positions. Surely,\nthis is not the kind of behavior we would want. If we repeat\nthe above procedure and again eliminate cherry, we get a\n978-1-4244-8126-2/10/$26.00 ©2010 IEEE\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 11:48:45 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nranking were three remaining ﬂavors are equally liked. So,\nby simply including more fruity ﬂavors, we have apparently\ncreated a bias in the ranking process. In this section we will\nsee that this is unavoidable.\nTo this end, we formalize what we mean by a bench-\nmarking scenario. We will see that it is not that different\nfrom the introductory example. Ice cream ﬂavors will turn\ninto algorithms, children into a combination of test functions\nand quality indicators. Informally, we are interested in the\nbest algorithm from a ﬁnite set of EMOA. At ﬁrst, we need\nto limit ourselves to a domain of optimization problems. A\ncrucial and very important task is the deﬁnition of better as\nthis is not as straight forward as one might think.\nFor a performance analysis of EMOA [7] we need to pick\na ﬁxed quality indicator I (e.g. Dominated Hypervolume,\nsee [1] for an overview) which has to be maximized by\nassumption. If I is a binary quality indicator we assume\nthat we use a given common reference set. this way, we\ncan always take I to be a unary quality indicator for\nwhich greater values mean higher worth. So, given a quality\nindicator I, a multiobjective optimization problem f,\narg min⃗\nx∈X fi(⃗x)\ni = 1, . . . , d,\n(1)\nand two EMOA a1 and a2, we wish to deﬁne a comparison\noperator ≻which tells us if a1 is as good as or better than\na2 where, by deﬁnition, a ≻a for any algorithm a.\nDeﬁnition 1 Given two algorithms a1 and a2, a ﬁxed op-\ntimization problem f, quality indicator I, and a pairwise\ncomparison operator ≻, we say a1 is best iff a1 ≻a2 and\nnot a2 ≻a1. Conversely, we say a2 is best iff a2 ≻a1 and\nnot a1 ≻a2. If both a1 ≻a2 and a2 ≻a1, we say a1 and\na2 are tied.\nThis is similar to the deﬁnition of Pareto dominance.\nDeﬁnition 2 Given two parameter settings⃗x and⃗x′,⃗x\ndominates⃗x′ (⃗x ≻⃗x′) iff ∀i ∈{1, . . . , d}:\nfi(⃗x) ≤fi(⃗x′) ∧∃i ∈{1, . . . , d}: fi(⃗x) < fi(⃗x′)\n(2)\nThe problem with this deﬁnition is that it cannot be\ngeneralized to three or more algorithms. To see this, let\nus look at the set of possible results from all pairwise\ncomparisons between three algorithms a1, a2, and a3.\nA = {a1 ≻a2, a1 ≻a3, a2 ≻a1, a2 ≻a3, a3 ≻a1, a3 ≻a2}.\nThe implied ai ≻ai entries have been omitted and we\nwill assume that we have no tied entries for the moment.\nThe subset A′ = {a1 ≻a2, a1 ≻a3, a2 ≻a3} could\nbe shortened to a1 ≻a2 ≻a3. So we have deduced a\nranking of the three algorithms. In fact, we can say with\nsome conﬁdence, that a1 is the best algorithm since it is\nbetter than any algorithm in a pairwise comparison.\nHowever, we could just as well have gotten the result\nA′′ = {a1 ≻a2, a2 ≻a3, a3 ≻a1}, which does not induce\nan order on the algorithms since it contains a cycle. The\nonly possible conclusion is that a1 is equal to a2 is equal to\na3. But this would mean that we should have also observed\na2 ≻a1, a3 ≻a2 and a1 ≻a3. In this case we have no real\ninterpretation for the result set.\nGenerally,\nany\nsubset\nof\nA\ndeﬁnes\na\ngraph\nover\n{a1, a2, a3}. We can therefore interpret our pairwise compar-\nison operator as an endorelation over {a1, a2, a3}. Knowing\nthis, we can derive desirable properties for our comparison\noperator, so that the corresponding endorelation is some type\nof order as we know that the comparison operator is by\ndeﬁnition reﬂexive and needs to be transitive.\nIn the following sections we will develop several different\ncomparison operators and show which properties they meet.\nIn all cases, we will assume that there is some true underlying\norder of the algorithms.\nIII. RANKING\nWe assume that we are given k algorithms a1, . . . , ak, a\nquality indicator I and a multiobjective optimization problem\nf (see Eq. 1, Fig. 1). If, given the optimization problem and\nthe algorithm, our performance measure was ﬁxed, we could\neasily obtain a ranking operator by simply deﬁning\na1 ≻a2 ⇐⇒I(a1) ≥I(a2).\n(3)\nHowever, since we know that the ai are randomized search\nalgorithms, it follows that given f and ai, I follows some\nunknown distribution LI|f,ai. We will assume that LI|f,ai is\ncontinuous and that if Ii follows the distribution LI|f,ai then\nthe expected value E(I) exists.\nA. Summary statistic based ranking\nSince I follows some distribution, the simplest approach\nto order the ai is to calculate a summary statistic of the\ndistribution and then use the greater than or less than relation\nto derive a linear order. This approach is nice in that we know\nthat the result will always be a linear order of the algorithms.\nHowever, it assumes that the summary statistic accurately\ncaptures the information from each distribution we wish to\nbe included in the ranking.\nSince we assume that the true distribution is unknown,\nwe need to estimate our chosen summary statistic based\non a random sample from the distribution. The result we\nobtain will always be a linear order, as we do not take into\naccount any uncertainty in our estimates when constructing\nthe ranking.\nFor the rest of this section, we will assume that we have\na ﬁxed budget of n runs for each of the k algorithms that\nwe can afford. This means that we have a ﬁxed sample of n\nquality indicator values Ii,1, . . . , Ii,n for each algorithm ai.\nWe will also assume that the runs are conducted in a manner\nthat they result in an independent and identically distributed\nsample from the underlying distribution LI|f,ai.\n1) Mean ranking: We deﬁne the mean ranking to be\nthe linear order which ranks the k algorithms a1, . . . , ak\naccording to the average values of the quality indicator ¯Ii,\nusing the greater than or equal relation ≥. We know that\n¯Ii := 1\nn\nn\n\u0002\nj=1\nIi,j,\n(4)\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 11:48:45 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Mersmann, Olaf",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of TU, Dortmund University, Germany",
+            "Statistics Department of TU Dortmund University, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of TU, Dortmund University, Germany",
+            "Statistics Department of TU Dortmund University, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Naujoks, Boris",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Computer Science, Technical University Dortmund, Germany",
+            "Department of Computer Science of TU Dortmund University, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Weihs, Claus",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of TU, Dortmund University, Germany",
+            "Statistics Department of TU Dortmund University, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Weihs, Claus",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:issn",
+      "field": "issn",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "1941-0026"
+          ],
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    }
+  ]
+}

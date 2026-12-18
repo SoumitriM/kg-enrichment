@@ -95,6 +95,17 @@
   "api_candidates": [
     {
       "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "Benchmarking is one of the key ways in which we can gain insight into the strengths and weaknesses of optimization algorithms. In sampling-based optimization, considering the anytime behavior of an algorithm can provide valuable insights for further developments. In the context of multi-objective optimization, this anytime perspective is not as widely adopted as in the single-objective context. In this paper, we propose a new software tool which uses principles from unbounded archiving as a logging structure. This leads to a clearer separation between experimental design and subsequent analysis decisions. We integrate this approach as a new Python module into the IOHprofiler framework and demonstrate the benefits of this approach by showcasing the ability to change indicators, aggregations, and ranking procedures during the analysis pipeline.",
+      "source": "springer",
+      "source_url": null,
+      "evidence": "abstract",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
       "field": "issn",
       "level": "optional",
       "value": [
@@ -120,8 +131,10 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-981-96-3506-1_17",
       "evidence": "ISBN = ['9789819635054', '9789819635061'], isbn-type = [{'value': '9789819635054', 'type': 'print'}, {'value': '9789819635061', 'type': 'electronic'}]",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -166,12 +179,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "LIACS Leiden University, Leiden, The Netherlands",
-        "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
+        "LIACS Leiden University, Leiden, The Netherlands"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4408061959",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -183,12 +195,11 @@
       "level": "author",
       "value": [
         "University of Twente, Enschede, The Netherlands",
-        "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)",
-        "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Netherlands)"
+        "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4408061959",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -199,12 +210,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Paderborn University, Paderborn, Germany",
-        "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)"
+        "Paderborn University, Paderborn, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4408061959",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -215,12 +225,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "LIACS Leiden University, Leiden, The Netherlands",
-        "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
+        "LIACS Leiden University, Leiden, The Netherlands"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4408061959",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -237,7 +246,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4408061959",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -248,12 +257,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Alliance Manchester Business School, University of Manchester, Manchester, UK",
-        "University of Manchester [Manchester] (Oxford Rd, Manchester M13 9PL - United Kingdom)"
+        "Alliance Manchester Business School, University of Manchester, Manchester, UK"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4408061959",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -265,13 +273,11 @@
       "level": "author",
       "value": [
         "Paderborn University, Paderborn, Germany",
-        "University of Twente, Enschede, The Netherlands",
-        "University of Paderborn (Warburger Straße 100 33098 Paderborn - Germany)",
-        "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Netherlands)"
+        "University of Twente, Enschede, The Netherlands"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4408061959",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -282,23 +288,16 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "LIACS Leiden University, Leiden, The Netherlands",
-        "LIACS - Leiden Institute of Advanced Computer Science [Leiden] (Niels Bohrweg 1 2333 CA Leiden - Netherlands)"
+        "LIACS Leiden University, Leiden, The Netherlands"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4408061959",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
   ],
   "web_gaps": [
-    {
-      "target": "paper",
-      "field": "abstract",
-      "level": "required",
-      "reason": "empty"
-    },
     {
       "target": "paper",
       "field": "keywords",

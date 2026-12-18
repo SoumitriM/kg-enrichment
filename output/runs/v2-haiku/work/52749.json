@@ -1,0 +1,316 @@
+{
+  "ris_id": "52749",
+  "ris_url": "https://ris.uni-paderborn.de/record/52749",
+  "type": "conference",
+  "year": "2024",
+  "title": "Using Reinforcement Learning for Per-Instance Algorithm Configuration on the TSP",
+  "venue": "2023 IEEE Symposium Series on Computational Intelligence (SSCI)",
+  "ris_doi": "10.1109/ssci52147.2023.10372008",
+  "authors": [
+    {
+      "position": 1,
+      "first_name": "Moritz",
+      "last_name": "Seiler",
+      "orcid": null
+    },
+    {
+      "position": 2,
+      "first_name": "Jeroen",
+      "last_name": "Rook",
+      "orcid": null
+    },
+    {
+      "position": 3,
+      "first_name": "Jonathan",
+      "last_name": "Heins",
+      "orcid": null
+    },
+    {
+      "position": 4,
+      "first_name": "Oliver Ludger",
+      "last_name": "Preuß",
+      "orcid": "0009-0008-9308-2418"
+    },
+    {
+      "position": 5,
+      "first_name": "Jakob",
+      "last_name": "Bossek",
+      "orcid": "0000-0002-4121-4668"
+    },
+    {
+      "position": 6,
+      "first_name": "Heike",
+      "last_name": "Trautmann",
+      "orcid": "0000-0002-9788-8282"
+    }
+  ],
+  "ris_values": {
+    "publication": "2023 IEEE Symposium Series on Computational Intelligence (SSCI)",
+    "publisher": "IEEE"
+  },
+  "match": {
+    "status": "found",
+    "doi": "10.1109/ssci52147.2023.10372008",
+    "openalex_id": "https://openalex.org/W4390483336",
+    "crossref_doi": "10.1109/ssci52147.2023.10372008",
+    "canonical_link": "https://doi.org/10.1109/ssci52147.2023.10372008",
+    "identity": {
+      "openalex": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      },
+      "crossref": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      }
+    },
+    "api_record_urls": {
+      "crossref": "https://api.crossref.org/works/10.1109/ssci52147.2023.10372008",
+      "openalex": "https://api.openalex.org/works/W4390483336",
+      "doi": "https://doi.org/10.1109/ssci52147.2023.10372008"
+    },
+    "container_title": [
+      "2023 IEEE Symposium Series on Computational Intelligence (SSCI)"
+    ]
+  },
+  "api_candidates": [
+    {
+      "target": "paper",
+      "field": "first page (or article number)",
+      "level": "required",
+      "value": "361",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/ssci52147.2023.10372008",
+      "evidence": "page = \"361-368\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "last page (or article number)",
+      "level": "required",
+      "value": "368",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/ssci52147.2023.10372008",
+      "evidence": "page = \"361-368\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "Automated Algorithm Configuration (AAC) usually takes a global perspective: it identifies a parameter configuration for an (optimization) algorithm that maximizes a performance metric over a set of instances. However, the optimal choice of parameters strongly depends on the instance at hand and should thus be calculated on a per-instance basis. We explore the potential of Per-Instance Algorithm Configuration (PIAC) by using Reinforcement Learning (RL). To this end, we propose a novel PIAC approach that is based on deep neural networks. We apply it to predict configurations for the Lin-Kernighan heuristic (LKH) for the Traveling Salesperson Problem (TSP) individually for every single instance. To train our PIAC approach, we create a large set of 100 000 TSP instances with 2 000 nodes each - currently the largest benchmark set to the best of our knowledge. We compare our approach to the state-of-the-art AAC method Sequential Model-based Algorithm Configuration (SMAC). The results show that our PIAC approach outperforms this baseline on both the newly created instance set and established instance sets.",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W4390483336",
+      "evidence": "abstract_inverted_index (rebuilt)",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "level": "optional",
+      "value": "https://doi.org/10.1109/ssci52147.2023.10372008",
+      "source": "doi",
+      "source_url": "https://doi.org/10.1109/ssci52147.2023.10372008",
+      "evidence": "canonical DOI link",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "open-access status",
+      "level": "optional",
+      "value": "green",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W4390483336",
+      "evidence": "open_access.oa_status = \"green\", oa_url = https://research.utwente.nl/en/publications/dbdcf8c9-6e11-4322-9cbe-43ba89c743a7",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Seiler, Moritz",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "University of Münster,Data Science: Statistics and Optimization,Münster,Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/ssci52147.2023.10372008",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Rook, Jeroen",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0002-3921-0107",
+      "source": "orcid",
+      "source_url": "https://pub.orcid.org/v3.0/0000-0002-3921-0107/works",
+      "evidence": "ORCID works list contains this paper",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Rook, Jeroen",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "University of Twente,Data Management and Biometrics,Enschede,Netherlands"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/ssci52147.2023.10372008",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Heins, Jonathan",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "TU Dresden,Big Data Analytics in Transportation,Dresden,Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/ssci52147.2023.10372008",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Preuß, Oliver Ludger",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "University of Münster,Data Science: Statistics and Optimization,Münster,Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/ssci52147.2023.10372008",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Bossek, Jakob",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Aachen University,Chair for AI Methodology RWTH,Aachen,Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/ssci52147.2023.10372008",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Trautmann, Heike",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "University of Münster,Data Science: Statistics and Optimization,Münster,Germany"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/ssci52147.2023.10372008",
+      "evidence": "author[].affiliation[].name",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    }
+  ],
+  "web_gaps": [
+    {
+      "target": "paper",
+      "field": "keywords",
+      "level": "required",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "editors",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "issn",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "isbn",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "volume",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "publisher place",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "peer-reviewed flag",
+      "level": "optional",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Seiler, Moritz",
+      "field": "orcid",
+      "level": "author",
+      "reason": "orcid_unconfirmed"
+    },
+    {
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Heins, Jonathan",
+      "field": "orcid",
+      "level": "author",
+      "reason": "orcid_unconfirmed"
+    }
+  ],
+  "not_searched": []
+}

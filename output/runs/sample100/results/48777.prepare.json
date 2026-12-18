@@ -1,0 +1,948 @@
+{
+  "ris_id": "48777",
+  "pdf": "output/runs/sample100/review_pdfs/48777.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "112",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y",
+          "evidence": "volume = \"112\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "112",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "biblio.volume = \"112\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "112",
+          "source_url": "https://link.springer.com/10.1007/s10994-023-06385-y",
+          "evidence": "volume = \"112\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "12",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y",
+          "evidence": "issue = \"12\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "12",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "biblio.issue = \"12\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "12",
+          "source_url": "https://link.springer.com/10.1007/s10994-023-06385-y",
+          "evidence": "number = \"12\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4863",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y",
+          "evidence": "page = \"4863-4903\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4863",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "biblio.first_page = \"4863\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "4863",
+          "source_url": "https://link.springer.com/10.1007/s10994-023-06385-y",
+          "evidence": "startingPage = \"4863\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "4863",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4903",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y",
+          "evidence": "page = \"4863-4903\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4903",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "biblio.last_page = \"4903\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "4903",
+          "source_url": "https://link.springer.com/10.1007/s10994-023-06385-y",
+          "evidence": "endingPage = \"4903\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "4903",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s10994-023-06385-y",
+          "source_url": "https://doi.org/10.1007/s10994-023-06385-y",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s10994-023-06385-y",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s10994-023-06385-y\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/s10994-023-06385-y",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Fumagalli, Fabian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-3955-3510",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y",
+          "evidence": "crossref author ORCID 0000-0003-3955-3510"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3955-3510",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "openalex author ORCID 0000-0003-3955-3510"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3955-3510",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3955-3510/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Fumagalli, Fabian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Bielefeld University, 33594, Bielefeld, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02hpadn98",
+              "name": "Bielefeld University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Bielefeld University, 33594, Bielefeld, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Muschalik, Maximilian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-6921-0204",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y",
+          "evidence": "crossref author ORCID 0000-0002-6921-0204"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6921-0204",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "openalex author ORCID 0000-0002-6921-0204"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-6921-0204",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-6921-0204/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Muschalik, Maximilian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LMU Munich, 80539, Munich, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05591te55",
+              "name": "Ludwig-Maximilians-Universität München"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "LMU Munich, 80539, Munich, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Hüllermeier, Eyke",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LMU Munich, 80539, Munich, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05591te55",
+              "name": "Ludwig-Maximilians-Universität München"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "LMU Munich, 80539, Munich, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Hammer, Barbara",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-0935-5591",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y",
+          "evidence": "crossref author ORCID 0000-0002-0935-5591"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0935-5591",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "openalex author ORCID 0000-0002-0935-5591"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-0935-5591",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-0935-5591/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Hammer, Barbara",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Bielefeld University, 33594, Bielefeld, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02hpadn98",
+              "name": "Bielefeld University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Bielefeld University, 33594, Bielefeld, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Hüllermeier, Eyke",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9944-4108",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y",
+          "evidence": "crossref author ORCID 0000-0002-9944-4108"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9944-4108",
+          "source_url": "https://api.openalex.org/works/W4386886080",
+          "evidence": "openalex author ORCID 0000-0002-9944-4108"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Incremental permutation feature importance (iPFI): towards online explanations on data streams",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Incremental permutation feature importance (iPFI): towards online explanations on data streams",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Incremental permutation feature importance (iPFI): towards online explanations on data streams",
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Incremental permutation feature importance (iPFI): towards online explanations on data streams",
+          "source_url": "https://link.springer.com/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Incremental permutation feature importance (iPFI): towards online explanations on data streams",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2023",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2023,
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2023,
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2023",
+          "source_url": "https://link.springer.com/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2023",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Fumagalli",
+        "Muschalik",
+        "Hüllermeier",
+        "Hammer"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Fumagalli",
+            "Muschalik",
+            "Hüllermeier",
+            "Hammer"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fumagalli",
+            "Muschalik",
+            "Hüllermeier",
+            "Hammer"
+          ],
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Fumagalli",
+            "Muschalik",
+            "Hüllermeier",
+            "Hammer"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/s10994-023-06385-y",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s10994-023-06385-y",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s10994-023-06385-y",
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/s10994-023-06385-y",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Machine Learning",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Machine Learning"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Machine Learning",
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Machine Learning",
+          "source_url": "https://link.springer.com/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Machine Learning",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0885-6125",
+        "1573-0565"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0885-6125",
+            "1573-0565"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0885-6125",
+            "1573-0565"
+          ],
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "0885-6125",
+            "1573-0565"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s10994-023-06385-y"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Springer Science and Business Media LLC",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer US",
+          "source_url": "https://link.springer.com/10.1007/s10994-023-06385-y"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_disagreement",
+      "value": "<jats:title>Abstract</jats:title><jats:p>Explainable artificial intelligence has mainly focused on static learning scenarios so far. We are interested in dynamic scenarios where data is sampled progressively, and learning is done in an incremental rather than a batch mode. We seek efficient incremental algorithms for computing feature importance (FI). Permutation feature importance (PFI) is a well-established model-agnostic measure to obtain global FI based on feature marginalization of absent features. We propose an efficient, model-agnostic algorithm called iPFI to estimate this measure incrementally and under dynamic modeling conditions including concept drift. We prove theoretical guarantees on the approximation quality in terms of expectation and variance. To validate our theoretical findings and the efficacy of our approaches in incremental scenarios dealing with streaming data rather than traditional batch settings, we conduct multiple experimental studies on benchmark data with and without concept drift.</jats:p>",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Explainable artificial intelligence has mainly focused on static learning scenarios so far. We are interested in dynamic scenarios where data is sampled progressively, and learning is done in an incremental rather than a batch mode. We seek efficient incremental algorithms for computing feature importance (FI). Permutation feature importance (PFI) is a well-established model-agnostic measure to obtain global FI based on feature marginalization of absent features. We propose an efficient, model-agnostic algorithm called iPFI to estimate this measure incrementally and under dynamic modeling conditions including concept drift. We prove theoretical guarantees on the approximation quality in terms of expectation and variance. To validate our theoretical findings and the efficacy of our approaches in incremental scenarios dealing with streaming data rather than traditional batch settings, we conduct multiple experimental studies on benchmark data with and without concept drift.",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+          ]
+        },
+        {
+          "value": "Explainable artificial intelligence has mainly focused on static learning scenarios so far. We are interested in dynamic scenarios where data is sampled progressively, and learning is done in an incremental rather than a batch mode. We seek efficient incremental algorithms for computing feature importance (FI). Permutation feature importance (PFI) is a well-established model-agnostic measure to obtain global FI based on feature marginalization of absent features. We propose an efficient, model-agnostic algorithm called iPFI to estimate this measure incrementally and under dynamic modeling conditions including concept drift. We prove theoretical guarantees on the approximation quality in terms of expectation and variance. To validate our theoretical findings and the efficacy of our approaches in incremental scenarios dealing with streaming data rather than traditional batch settings, we conduct multiple experimental studies on benchmark data with and without concept drift.",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4386886080"
+          ]
+        },
+        {
+          "value": "Explainable artificial intelligence has mainly focused on static learning scenarios so far. We are interested in dynamic scenarios where data is sampled progressively, and learning is done in an incremental rather than a batch mode. We seek efficient incremental algorithms for computing feature importance (FI). Permutation feature importance (PFI) is a well-established model-agnostic measure to obtain global FI based on feature marginalization of absent features. We propose an efficient, model-agnostic algorithm called iPFI to estimate this measure incrementally and under dynamic modeling conditions including concept drift. We prove theoretical guarantees on the approximation quality in terms of expectation and variance. To validate our theoretical findings and the efficacy of our approaches in incremental scenarios dealing with streaming data rather than traditional batch settings, we conduct multiple experimental studies on benchmark data with and without concept drift.",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s10994-023-06385-y"
+          ]
+        }
+      ]
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Fumagalli, Fabian",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Fabian Fumagalli",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Fabian Fumagalli",
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Fumagalli, Fabian",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Muschalik, Maximilian",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Maximilian Muschalik",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Maximilian Muschalik",
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Muschalik, Maximilian",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Hüllermeier, Eyke",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Eyke Hüllermeier",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Eyke Hüllermeier",
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Hüllermeier, Eyke",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Hammer, Barbara",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Barbara Hammer",
+          "source_url": "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Barbara Hammer",
+          "source_url": "https://api.openalex.org/works/W4386886080"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Hammer, Barbara",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

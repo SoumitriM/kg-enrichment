@@ -19,7 +19,7 @@ BLOCKED_DOMAINS = [
 def normalize_doi(doi: str | None) -> str | None:
     if not doi:
         return None
-    doi = doi.strip()
+    doi = doi.strip().replace("\\_", "_")  # RIS 25460 has a LaTeX-escaped underscore
     doi = re.sub(r"^(https?://(dx\.)?doi\.org/|doi:)", "", doi, flags=re.I).lstrip("/ ")  # RIS 61032 has "/10.1145/…"
     return doi.lower() or None
 

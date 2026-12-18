@@ -1,0 +1,148 @@
+{
+  "ris_id": "61138",
+  "title": "Damage-incorporated four-step mean-field method for simulating CFRP machining: a novel algorithmic approach",
+  "year": "2025",
+  "authors": [
+    "Zhan, Yingjie",
+    "Caylak, Ismail",
+    "Ostwald, Richard",
+    "Barth, Enrico",
+    "Uhlmann, Eckart"
+  ],
+  "doi": "10.1007/s41939-025-01026-4",
+  "landing_url": "https://doi.org/10.1007/s41939-025-01026-4",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/sample_years/review_pdfs/61138.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nMultiscale and Multidisciplinary Modeling, Experiments and Design (2025) 8:434\nhttps://doi.org/10.1007/s41939-025-01026-4\nORIGINAL PAPER\nDamage-incorporated four-step mean-ﬁeld method for simulating\nCFRP machining: a novel algorithmic approach\nYingjie Zhan1 · Ismail Caylak1 · Richard Ostwald1 · Enrico Barth2 · Eckart Uhlmann2,3\nReceived: 2 July 2025 / Revised: 19 August 2025 / Accepted: 21 August 2025 / Published online: 2 September 2025\n© The Author(s), under exclusive licence to Springer Nature Switzerland AG 2025\nAbstract\nThis paper introduces a theoretical and numerical framework for simulating the machining of carbon ﬁber-reinforced plastics\n(CFRP). Initially, the limitations of conventional mean-ﬁeld methods (MFM) are analytically demonstrated through theoretical\nconsiderations. Subsequently, constitutive models that account for both temperature and rate dependencies are developed for\nthe individual components of CFRP, namely the ﬁber, interface, and matrix. The paper then systematically elaborates on the\nproposed four-step mean-ﬁeld framework, which integrates micromechanical principles with failure criteria. To calibrate the\nmaterial parameters, tensile and compression tests are conducted on the individual constituents, and the experimental data are\nutilized to ﬁt the model. Finally, CFRP milling experiments and simulations are carried out to validate the proposed method,\nwith the simulation results showing strong agreement with empirical observations.\nKeywords Carbon ﬁber-reinforced plastics · Mean-ﬁeld methods · CFRP machining simulation · CFRP milling simulation\n1 Introduction\nCarbon ﬁber-reinforced plastics (CFRP) are becoming\nincreasingly vital in advanced engineering applications due\nto their exceptional mechanical properties and low den-\nsity. With rising environmental and climate concerns, CFRP\nIsmail Caylak, Richard Ostwald, Enrico Barth and Eckart Uhlmann\nhave contributed to this work.\nB Yingjie Zhan\nyingjie.zhan@uni-paderborn.de\nIsmail Caylak\nismail.caylak@uni-paderborn.de\nRichard Ostwald\nrichard.ostwald@uni-paderborn.de\nEnrico Barth\nenrico.barth@iwf.tu-berlin.de\nEckart Uhlmann\neckart.uhlmann@tu-berlin.de\n1\nChair of Structural and Material Mechanics SWM, University\nof Paderborn, Warburger Str. 100, 33098 Paderborn, Germany\n2\nInstitute for Machine Tools and Factory Management (IWF),\nTechnische Universität Berlin, Pascalstr. 8-9, 10587 Berlin,\nGermany\n3\nFraunhofer Institute for Production Systems and Design\nTechnology IPK, Pascalstr. 8-9, 10587 Berlin, Germany\ncomponents are anticipated to see broad adoption in the\nautomotive, aerospace, and wind energy industries. Their\nlightweight nature and design ﬂexibility offer signiﬁcant\nenhancementsinresourceefﬁciency,makingthemindispens-\nable for sustainable manufacturing. To support automated\nproduction, robust modeling and simulation tools are essen-\ntial,especiallythosecapableofaccountingfortheanisotropic\nmaterial behavior resulting from ﬁber orientation.\nThis study aims to develop an innovative ﬁnite element\n(FE) model to predict the temperature- and rate-dependent\nmaterial responses of CFRP during machining processes.\nOver the past few decades, advancements in computational\npower, coupled with increasing demands for precise material\nmodeling, have driven the development of numerous homog-\nenization techniques to simulate heterogeneous materials.\n1.1 Full-field methods\nFull-ﬁeld methods enable high-resolution characterization\nof microscopic ﬁelds, making them indispensable for multi-\nscalemodelingofheterogeneousmaterials.Severaladvanced\ntechniques have been developed in this domain. Feyel pio-\nneered a multiscale behavior model using a multilevel ﬁnite\nelement approach (FE2), which explicitly accounts for mate-\nrial behavior heterogeneities between constituents, such as\nSiC ﬁbers and Ti matrices (Feyel 1999; Feyel and Chaboche\n123\n\n--- page 2 ---\n434\nPage 2 of 23\nMultiscale and Multidisciplinary Modeling, Experiments and Design (2025) 8 :434\n2000). Dvorak introduced the Transformation Field Analy-\nsis (TFA) method to analyze local ﬁelds and macroscopic\nproperties of composites under incremental thermomechan-\nical loading and phase transformation strains (Dvorak 1992;\nDvorak and Benveniste 1992). For scenarios involving large\ndeformations, Yvonnet developed the Reduced Model Mul-\ntiscale Method (R3M), which combines nonlinear homoge-\nnization with model order reduction to efﬁciently simulate\nhyperelastic solids subjected to ﬁnite strains (Yvonnet and\nHe 2007; Yvonnet et al. 2013).\n1.2 Mean-field methods\nMean-ﬁeld methods (MFM) employ analytical models to\napproximate volume-averaged stress and strain ﬁelds across\nmacro- and micro-scales. Their principal advantage lies\nin signiﬁcantly reduced computational requirements, mak-\ning them particularly suitable for machining simulations.\nThe foundation of these methods stems from classical\napproaches, including Eshelby’s work (Eshelby 1957, 1959),\nthe Mori-Tanaka method (Mori and Tanaka 1973; Tanaka\nand Mori 1972), and self-consistent methods (Hill 1965a,b),\namong others. Building on Eshelby’s fundamental research,\nthe Mori-Tanaka method provides a robust framework for lin-\near elastic homogenization (Mori and Tanaka 1973). Zheng’s\nEffective Self-Consistent Scheme (ESCS) facilitates implicit\nproperty determination using a three-phase model, comple-\nmented by the Interaction Direct Derivative (IDD) estimate\nfor explicit calculations (Zheng and Du 2001; Du and\nZheng 2002). Lenz developed a non-local integral-type reg-\nularization method for composite damage assessment that\nincorporates equivalent strains and structural integrity fac-\ntors (Lenz and Mahnken 2023). Additionally, Nemat-Nasser\nintroduced a hyperelastic mean-ﬁeld formulation to enable\nlarge deformation analysis (Nemat-Nasser 1999; Hori and\nNemat-Nasser 1999).\n1.3 Current challenges and objectives\nMean-ﬁeld models represent a signiﬁcant departure from\nconventional approaches used in CFRP machining simu-\nlations. Current methodologies typically adopt one of two\nmodeling strategies: a homogeneous material approxima-\ntion with anisotropic properties (Xu and El Mansori 2016;\nRentsch et al. 2011) or an explicit representation of individ-\nual composite constituents (Gao et al. 2016; Rentsch et al.\n2011). While the homogeneous approach offers computa-\ntional efﬁciency, it sacriﬁces accuracy compared to detailed\ncomponent-level modeling (Shetty et al. 2017). Mean-ﬁeld\nmethods (MFM) effectively bridge this gap by combining\nthe computational efﬁciency of homogenized models with\nan accuracy that approaches detailed simulations. However,\nexisting mean-ﬁeld techniques exhibit a critical limitation\nwhen applied to CFRP machining: the validity of the rep-\nresentative volume element (RVE) is compromised upon\nmatrix failure. Speciﬁcally, while the RVE remains valid for\nintact CFRP under load, matrix failure renders the effec-\ntive elasticity tensor singular, essentially reducing it to a\nzero matrix. This presents a fundamental inconsistency, as\nmachining processes require continued ﬁber cutting even\nafter matrix failure—a scenario where the elasticity tensor\nshould remain non-zero.\nTo address this limitation, we propose a novel four-step\nmean-ﬁeld method (MFM) that incorporates temperature and\nrate dependence. Our approach speciﬁcally covers the fol-\nlowing:\n• We target two fundamental aspects: a rigorous identiﬁ-\ncation of the current limitations of mean-ﬁeld methods\n(MFM) in machining simulations and the development of\nanenhancedfour-stepapproachthatincorporatestemper-\nature and rate effects.\n• We conduct a comprehensive experimental program\ninvolving uniaxial tensile and compressive testing of the\nconstituent materials. This establishes the fundamental\nmodel parameters, which are then validated through a\ncomparative analysis of the experimental and simulated\ncompression responses in CFRP specimens, conﬁrming\nthe accuracy of the characterized properties.\n• Theversatilityofthefour-stepmean-ﬁeldmethod(MFM)\nis demonstrated through rigorous validation of CFRP\nmilling simulations against experimental results, show-\ninggoodagreement interms of cuttingforces anddamage\npatterns.\nBy implementing these steps, the proposed method effec-\ntively mitigates the limitations of existing mean-ﬁeld tech-\nniques and enhances the accuracy and reliability of CFRP\nmachining simulations.\n2 Four-step mean-ﬁeld method for CFRP\nThis section establishes a new framework for CFRP machin-\ning simulation by: (1) quantifying the accuracy limitations of\nconventional mean-ﬁeld methods (MFM) through systematic\nanalysis, (2) developing component-speciﬁc material mod-\nels with robust parameter identiﬁcation protocols, and (3)\nderiving an enhanced four-step mean-ﬁeld formulation that\nmaintains accuracy during matrix failure phases.\n2.1 Weak point of current mean-field methods\nThe following analysis demonstrates a critical limitation\ncommon to several prominent explicit mean-ﬁeld methods\n(MFMs), including the Mori-Tanaka method, dilute method,\n123\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Zhan, Yingjie",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0007-0414-7607",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Caylak, Ismail",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-4206-3539",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Barth, Enrico",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author5:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Uhlmann, Eckart",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-8557-5919",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "434",
+          "families": [
+            "ris",
+            "crossref",
+            "openalex"
+          ]
+        },
+        {
+          "value": "1",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s41939-025-01026-4"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "434",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": "23",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s41939-025-01026-4"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "ris_id": "58335",
+ "title": "Synergies of Deep and Classical Exploratory Landscape Features for Automated Algorithm Selection",
+ "doi": "10.1007/978-3-031-75623-8_29",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/58335.pdf",
+ "rows": [
+  {
+   "row_id": "58335|ISSN|",
+   "field": "ISSN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "0302-9743; 1611-3349",
+   "sources": "openalex, crossref"
+  },
+  {
+   "row_id": "58335|ISBN|",
+   "field": "ISBN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "978-3-031-75622-1; 978-3-031-75623-8",
+   "sources": "crossref, publisher site"
+  },
+  {
+   "row_id": "58335|Abstract|",
+   "field": "Abstract",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "Per-instance automated algorithm selection (AAS) aims at leveraging the complementarity of optimization algorithms with respect to different problem types. State-of-the-art AAS methods for numerical black-box optimization rely on supervised learning techniques that are supported by exploratory landscape analysis (ELA) feature sets. Recent works question the generalization ability of popular AAS approaches, which motivated the design of alternative feature sets. In this work, we take a closer look at the recently proposed set of Deep ELA features and investigate the ways in which Deep ELA complements the classical ELA feature sets. To this end, we first study the correlation between the two feature collections, both through pairwise classification and through regression models. The complementarity observed in these analyses is confirmed by an AAS study, where models combining deep and classical features outperform those that are restricted to selecting from only of the two collections.",
+   "sources": "paper (PDF)"
+  },
+  {
+   "row_id": "58335|Keywords|",
+   "field": "Keywords",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "Black-box Optimization; Exploratory Landscape Analysis; Automated Algorithm Selection; Deep Learning; Self-Supervised Learning; Feature Selection",
+   "sources": "paper (PDF)"
+  },
+  {
+   "row_id": "58335|Affiliation at publication|1",
+   "field": "Affiliation at publication",
+   "author_position": 1,
+   "author_name": "Seiler, Moritz",
+   "kg_before": "",
+   "after": "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "58335|Affiliation at publication|2",
+   "field": "Affiliation at publication",
+   "author_position": 2,
+   "author_name": "Skvorc, Urban",
+   "kg_before": "",
+   "after": "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
+   "sources": "openalex, paper (PDF)"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nSynergies of Deep and Classical\nExploratory Landscape Features\nfor Automated Algorithm Selection\nMoritz Seiler1(B)\n, Urban Škvorc1\n, Carola Doerr2\n,\nand Heike Trautmann1,3\n1 Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany\n{moritz.seiler,urban.skvorc,heike.trautmann}@uni-paderborn.de\n2 Sorbonne Université, CNRS, LIP6 Paris, France\ncarola.doerr@lip6.fr\n3 DMB Group, University of Twente, Enschede, Netherlands\nAbstract. Per-instance automated algorithm selection (AAS) aims at\nleveraging the complementarity of optimization algorithms with respect\nto diﬀerent problem types. State-of-the-art AAS methods for numerical\nblack-box optimization rely on supervised learning techniques that are\nsupported by exploratory landscape analysis (ELA) feature sets. Recent\nworks question the generalization ability of popular AAS approaches,\nwhich motivated the design of alternative feature sets.\nIn this work, we take a closer look at the recently proposed set of Deep\nELA features and investigate the ways in which Deep ELA complements\nthe classical ELA feature sets. To this end, we ﬁrst study the correlation\nbetween the two feature collections, both through pairwise classiﬁcation\nand through regression models. The complementarity observed in these\nanalyses is conﬁrmed by an AAS study, where models combining deep\nand classical features outperform those that are restricted to selecting\nfrom only of the two collections.\nKeywords: Black-box Optimization · Exploratory Landscape\nAnalysis · Automated Algorithm Selection · Deep Learning ·\nSelf-Supervised Learning · Feature Selection\n1\nIntroduction\nAutomated Algorithm Selection (AAS) [24], aimed at automatically selecting the\nbest performing algorithm for a given problem, as well as the closely related task\nof Automated Algorithm Conﬁguration (AAC), which similarly aims at selecting\nthe best performing conﬁguration of a single algorithm, have long been of interest\nto the optimization community [2,13]. This interest stems from the fact that both\nAAS and AAC can drastically reduce the runtime needed to solve a given opti-\nmization problem and simultaneously substantially improve optimization per-\nformance. As the algorithm performance is closely tied to the landscape of the\nc\n⃝The Author(s), under exclusive license to Springer Nature Switzerland AG 2025\nP. Festa et al. (Eds.): LION 2024, LNCS 14990, pp. 361–376, 2025.\nhttps://doi.org/10.1007/978-3-031-75623-8_29\n\n--- page 2 ---\n362\nM. Seiler et al.\noptimization problem being solved, the task of selecting the best-performing\nalgorithm or conﬁguration requires some low-level information about the opti-\nmization landscape which are usually described as numerical values, referred to\nas (instance-)features.\nIn continuous single-objective black-box optimization, AAS and AAC have\nrecently seen a growth in popularity, fueled in large parts by the availability\nof dedicated feature sets such as Exploratory Landscape Analysis (ELA) [15],\nwhich allow for the transformation of problem samples into landscape features\nwithout requiring prior domain-expert knowledge of the problems. ELA features\ncan be conveniently calculated using programming libraries such as ﬂacco [13]\nand pﬂacco [22]. This has led to a large amount of research in this area [5,\n10–12,16,19,20,27]. In these works, the authors utilize landscape features and\nalgorithm selection or conﬁguration to demonstrate an overall reduced runtime\nin comparison to relying solely on the Single-Best Solver (SBS). In other words,\nthe algorithm selection model is capable of selecting speciﬁc algorithms for each\nproblem in a problem suite to improve performance compared to only using a\nsingle overall best-performing algorithm.\nDespite the beneﬁts provided by ELA, the features it produces are not with-\nout ﬂaws. Commonly criticized drawbacks include (1) a large correlation between\nfeatures, (2) concerns over the expressiveness and robustness of the features [23],\n(3) additional computational costs to compute the features, and (4) a lack of gen-\neralizability of the features to problems sets outside of the one that they were\ndeveloped for [14,17,30].\nAs a result, there is currently a large research interest in developing alterna-\ntive approaches for automatically representing a problem landscape. For exam-\nple, the authors of [3,25,28] proposed learned features for continuous optimiza-\ntion problems. Rather than relying on experts to design feature sets manually,\nthose authors used diﬀerent training tasks to automatically extract instance\nfeatures. While van Stein et al. [28] used a simple multi-layered autoencoder\narchitecture including an unsupervised training task, Cenikj et al. [3] used a\ndeep transformer architecture [29] trained on the Black-Box Optimization Bench-\nmarking suite [BBOB, 9] by predicting the function identiﬁer. Seiler et al. [25]\nalso utilized a transformer architecture but relied on a self-supervised learning\nstrategy that does not require any labeling.\nHowever, when developing such learned features, it is important to ensure\nthat these features are not simply novel, but that they also complement each\nother, as well as the original ELA features. Without complementarity, such newly\ndeveloped features would only restate the knowledge that is already contained in\nthe traditional ELA features, without necessarily improving the overall under-\nstanding of a problem’s landscape. Nevertheless, we must also ensure that these\nnewly developed features do not just contain novel information, but also still cap-\nture existing knowledge. This ensures that the newly developed features can be\nused on their own, and applied to domains for which no current feature sets exist.\nAnother beneﬁt of performing complementarity analysis is that, particularly\nin the case of approaches based on deep learning, interpreting their results can be\n"
+}

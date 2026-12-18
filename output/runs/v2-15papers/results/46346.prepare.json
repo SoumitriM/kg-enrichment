@@ -1,0 +1,651 @@
+{
+  "ris_id": "46346",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46346.pdf",
+  "pdf_source": "https://arxiv.org/pdf/1711.08921",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236",
+          "evidence": "ISSN = ['1063-6560', '1530-9304'], issn-type = [{'value': '1063-6560', 'type': 'print'}, {'value': '1530-9304', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.openalex.org/works/W2768617563",
+          "evidence": "primary_location.source.issn = ['1063-6560', '1530-9304']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "MIT Press",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236",
+          "evidence": "publisher = \"MIT Press\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1162/evco_a_00236",
+          "source_url": "https://doi.org/10.1162/evco_a_00236",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1162/evco_a_00236",
+          "source_url": "https://api.openalex.org/works/W2768617563",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1162/evco_a_00236\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1162/evco_a_00236",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2768617563",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/1711.08921"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W2768617563",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2768617563",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/1711.08921",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2768617563",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149 Münster, Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/1711.08921",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Automated Algorithm Selection",
+            "Black-Box Optimization",
+            "Exploratory Landscape Analysis",
+            "Machine Learning",
+            "Single-Objective Continuous Optimization"
+          ],
+          "source_url": "https://arxiv.org/pdf/1711.08921",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "review_single_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Automated Algorithm Selection on Continuous Black-Box Problems By Combining Exploratory Landscape Analysis and Machine Learning",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Automated Algorithm Selection on Continuous Black-Box Problems by Combining Exploratory Landscape Analysis and Machine Learning",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Automated Algorithm Selection on Continuous Black-Box Problems by Combining Exploratory Landscape Analysis and Machine Learning",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Automated Algorithm Selection on Continuous Black-Box Problems By Combining Exploratory Landscape Analysis and Machine Learning",
+          "source_url": "https://arxiv.org/pdf/1711.08921",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2019",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2019,
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": 2018,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2768617563"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Kerschke",
+        "Trautmann"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://arxiv.org/pdf/1711.08921",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1162/evco_a_00236",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1162/evco_a_00236",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1162/evco_a_00236",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Evolutionary Computation (ECJ)",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Evolutionary Computation",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 27,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "27",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "27",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "1",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "99",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "99",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "99",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "127",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "127",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "127",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "In this article, we build upon previous work on designing informative and efficient Exploratory Landscape Analysis features for characterizing problems' landscapes and show their effectiveness in automatically constructing algorithm selection models in continuous black-box optimization problems. Focusing on algorithm performance results of the COCO platform of several years, we construct a representative set of high-performing complementary solvers and present an algorithm selection model that, compared to the portfolio's single best solver, on average requires less than half of the resources for solving a given problem. Therefore, there is a huge gain in efficiency compared to classical ensemble methods combined with an increased insight into problem characteristics and algorithm properties by using informative features. The model acts on the assumption that the function set of the Black-Box Optimization Benchmark is representative enough for practical applications. The model allows for selecting the best suited optimization algorithm within the considered set for unseen problems prior to the optimization itself based on a small sample of function evaluations. Note that such a sample can even be reused for the initial population of an evolutionary (optimization) algorithm so that even the feature costs become negligible.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "In this article, we build upon previous work on designing informative and efficient Exploratory Landscape Analysis features for characterizing problems' landscapes and show their effectiveness in automatically constructing algorithm selection models in continuous black-box optimization problems. Focusing on algorithm performance results of the COCO platform of several years, we construct a representative set of high-performing complementary solvers and present an algorithm selection model that, compared to the portfolio's single best solver, on average requires less than half of the resources for solving a given problem. Therefore, there is a huge gain in efficiency compared to classical ensemble methods combined with an increased insight into problem characteristics and algorithm properties by using informative features. The model acts on the assumption that the function set of the Black-Box Optimization Benchmark is representative enough for practical applications. The model allows for selecting the best suited optimization algorithm within the considered set for unseen problems prior to the optimization itself based on a small sample of function evaluations. Note that such a sample can even be reused for the initial population of an evolutionary (optimization) algorithm so that even the feature costs become negligible.",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "In this article, we build upon previous work on designing informative and efficient Exploratory Landscape Analysis features for characterizing problems' landscapes and show their effectiveness in automatically constructing algorithm selection models in continuous black-box optimization problems. Focusing on algorithm performance results of the COCO platform of several years, we construct a representative set of high-performing complementary solvers and present an algorithm selection model that, compared to the portfolio's single best solver, on average requires less than half of the resources for solving a given problem. Therefore, there is a huge gain in efficiency compared to classical ensemble methods combined with an increased insight into problem characteristics and algorithm properties by using informative features. The model acts on the assumption that the function set of the Black-Box Optimization Benchmark is representative enough for practical applications. The model allows for selecting the best suited optimization algorithm within the considered set for unseen problems prior to the optimization itself based on a small sample of function evaluations. Note that such a sample can even be reused for the initial population of an evolutionary (optimization) algorithm so that even the feature costs become negligible.",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Kerschke, Pascal",
+          "source_url": "https://arxiv.org/pdf/1711.08921",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00236"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Trautmann, Heike",
+          "source_url": "https://arxiv.org/pdf/1711.08921",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2768617563"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

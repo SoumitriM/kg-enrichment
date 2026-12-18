@@ -1,0 +1,107 @@
+{
+  "ris_id": "35499",
+  "ris_url": "https://ris.uni-paderborn.de/record/35499",
+  "type": "book_editor",
+  "year": "2018",
+  "title": "Resistance and the City: Challenging Urban Space",
+  "venue": null,
+  "ris_doi": null,
+  "authors": [],
+  "ris_values": {
+    "publisher": "Brill",
+    "place": "Leiden and Boston",
+    "page": "238",
+    "volume": "Volume 27",
+    "publication_identifier": {
+      "isbn": [
+        "9789004369184"
+      ]
+    }
+  },
+  "match": {
+    "status": "found",
+    "doi": "10.1163/9789004369207",
+    "openalex_id": "https://openalex.org/W2970062867",
+    "crossref_doi": null,
+    "canonical_link": "https://doi.org/10.1163/9789004369207",
+    "identity": {
+      "openalex": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      },
+      "crossref": {
+        "title_ratio": 0.657,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": false
+      }
+    },
+    "api_record_urls": {
+      "crossref": "https://api.crossref.org/works/10.1163/9789004369207",
+      "openalex": "https://api.openalex.org/works/W2970062867",
+      "doi": "https://doi.org/10.1163/9789004369207"
+    },
+    "container_title": null
+  },
+  "api_candidates": [
+    {
+      "target": "paper",
+      "field": "doi",
+      "level": "optional",
+      "value": "10.1163/9789004369207",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2970062867",
+      "evidence": "doi = \"https://doi.org/10.1163/9789004369207\"",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "level": "optional",
+      "value": "https://doi.org/10.1163/9789004369207",
+      "source": "doi",
+      "source_url": "https://doi.org/10.1163/9789004369207",
+      "evidence": "canonical DOI link",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "open-access status",
+      "level": "optional",
+      "value": "closed",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2970062867",
+      "evidence": "open_access.oa_status = \"closed\", oa_url = None",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    }
+  ],
+  "web_gaps": [
+    {
+      "target": "paper",
+      "field": "keywords",
+      "level": "required",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "abstract",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "edition",
+      "level": "optional",
+      "reason": "empty"
+    }
+  ],
+  "not_searched": []
+}

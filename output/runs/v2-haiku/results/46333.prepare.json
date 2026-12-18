@@ -1,0 +1,873 @@
+{
+  "ris_id": "46333",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2056-3051",
+            "2056-3051"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "ISSN = ['2056-3051', '2056-3051'], issn-type = [{'value': '2056-3051', 'type': 'print'}, {'value': '2056-3051', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2056-3051"
+          ],
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "primary_location.source.issn = ['2056-3051']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2056305120939264",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "article-number = \"2056305120939264\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "SAGE Publications",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "publisher = \"SAGE Publications\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1177/2056305120939264",
+          "source_url": "https://doi.org/10.1177/2056305120939264",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1177/2056305120939264",
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1177/2056305120939264\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1177/2056305120939264",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "gold",
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "open_access.oa_status = \"gold\", oa_url = https://journals.sagepub.com/doi/pdf/10.1177/2056305120939264"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Assenmacher, Dennis",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-9219-1956",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "crossref author ORCID 0000-0001-9219-1956"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9219-1956",
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "openalex author ORCID 0000-0001-9219-1956"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-9219-1956",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-9219-1956/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Assenmacher, Dennis",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Clever, Lena",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Frischlich, Lena",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany",
+            "LMU Munich, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LMU Munich, Germany",
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Quandt, Thorsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1937-0282",
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "openalex author ORCID 0000-0003-1937-0282"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1937-0282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1937-0282/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Quandt, Thorsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Clever, Lena",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-0926-6326",
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "openalex author ORCID 0000-0003-0926-6326"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Frischlich, Lena",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5039-5301",
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "openalex author ORCID 0000-0001-5039-5301"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Grimme, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://api.openalex.org/works/W3081846154",
+          "evidence": "openalex author ORCID 0000-0002-8608-8773"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Demystifying Social Bots: On the Intelligence of Automated Social Media Actors",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Demystifying Social Bots: On the Intelligence of Automated Social Media Actors",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Demystifying Social Bots: On the Intelligence of Automated Social Media Actors",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2020",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2020,
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2020,
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Assenmacher",
+        "Clever",
+        "Frischlich",
+        "Quandt",
+        "Trautmann",
+        "Grimme"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Assenmacher",
+            "Clever",
+            "Frischlich",
+            "Quandt",
+            "Trautmann",
+            "Grimme"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Assenmacher",
+            "Clever",
+            "Frischlich",
+            "Quandt",
+            "Trautmann",
+            "Grimme"
+          ],
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1177/2056305120939264",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1177/2056305120939264",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1177/2056305120939264",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Social Media + Society",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Social Media + Society"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Social Media + Society",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 6,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "6",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "6",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "3",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "2056305120939264",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2056305120939264",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": " Recently, social bots, (semi-) automatized accounts in social media, gained global attention in the context of public opinion manipulation. Dystopian scenarios like the malicious amplification of topics, the spreading of disinformation, and the manipulation of elections through “opinion machines” created headlines around the globe. As a consequence, much research effort has been put into the classification and detection of social bots. Yet, it is still unclear how easy an average online media user can purchase social bots, which platforms they target, where they originate from, and how sophisticated these bots are. This work provides a much needed new perspective on these questions. By providing insights into the markets of social bots in the clearnet and darknet as well as an exhaustive analysis of freely available software tools for automation during the last decade, we shed light on the availability and capabilities of automated profiles in social media platforms. Our results confirm the increasing importance of social bot technology but also uncover an as yet unknown discrepancy of theoretical and practically achieved artificial intelligence in social bots: while literature reports on a high degree of intelligence for chat bots and assumes the same for social bots, the observed degree of intelligence in social bot implementations is limited. In fact, the overwhelming majority of available services and software are of supportive nature and merely provide modules of automation instead of fully fledged “intelligent” social bots. ",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Recently, social bots, (semi-) automatized accounts in social media, gained global attention in the context of public opinion manipulation. Dystopian scenarios like the malicious amplification of topics, the spreading of disinformation, and the manipulation of elections through “opinion machines” created headlines around the globe. As a consequence, much research effort has been put into the classification and detection of social bots. Yet, it is still unclear how easy an average online media user can purchase social bots, which platforms they target, where they originate from, and how sophisticated these bots are. This work provides a much needed new perspective on these questions. By providing insights into the markets of social bots in the clearnet and darknet as well as an exhaustive analysis of freely available software tools for automation during the last decade, we shed light on the availability and capabilities of automated profiles in social media platforms. Our results confirm the increasing importance of social bot technology but also uncover an as yet unknown discrepancy of theoretical and practically achieved artificial intelligence in social bots: while literature reports on a high degree of intelligence for chat bots and assumes the same for social bots, the observed degree of intelligence in social bot implementations is limited. In fact, the overwhelming majority of available services and software are of supportive nature and merely provide modules of automation instead of fully fledged “intelligent” social bots.",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Recently, social bots, (semi-) automatized accounts in social media, gained global attention in the context of public opinion manipulation. Dystopian scenarios like the malicious amplification of topics, the spreading of disinformation, and the manipulation of elections through “opinion machines” created headlines around the globe. As a consequence, much research effort has been put into the classification and detection of social bots. Yet, it is still unclear how easy an average online media user can purchase social bots, which platforms they target, where they originate from, and how sophisticated these bots are. This work provides a much needed new perspective on these questions. By providing insights into the markets of social bots in the clearnet and darknet as well as an exhaustive analysis of freely available software tools for automation during the last decade, we shed light on the availability and capabilities of automated profiles in social media platforms. Our results confirm the increasing importance of social bot technology but also uncover an as yet unknown discrepancy of theoretical and practically achieved artificial intelligence in social bots: while literature reports on a high degree of intelligence for chat bots and assumes the same for social bots, the observed degree of intelligence in social bot implementations is limited. In fact, the overwhelming majority of available services and software are of supportive nature and merely provide modules of automation instead of fully fledged “intelligent” social bots.",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Assenmacher, Dennis",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Dennis Assenmacher",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Dennis Assenmacher",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Clever, Lena",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lena Clever",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lena Clever",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Frischlich, Lena",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lena Frischlich",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lena Frischlich",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Quandt, Thorsten",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Thorsten Quandt",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Thorsten Quandt",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Grimme, Christian",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Grimme",
+          "source_url": "https://api.crossref.org/works/10.1177/2056305120939264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Grimme",
+          "source_url": "https://api.openalex.org/works/W3081846154"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

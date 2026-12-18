@@ -1,0 +1,199 @@
+{
+  "ris_id": "5631",
+  "title": "Increasing software security through open source or closed source development? Empirics suggest that we have asked the wrong question",
+  "year": "2010",
+  "authors": [
+    "Schryen, Guido",
+    "Eliot, Rich"
+  ],
+  "doi": "10.1109/hicss.2010.228",
+  "landing_url": "https://doi.org/10.1109/hicss.2010.228",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/5631.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=5428450",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nIncreasing software security through open source \nor closed source development? \nEmpirics suggest that we have asked the wrong question   \n \nGuido Schryen \nUniversity of Freiburg, Germany \nschryen@gmx.net \nEliot Rich \nUniversity at Albany, USA \ne.rich@albany.edu \n \nAbstract \nWhile many theoretical arguments against or in favor \nof \nopen \nsource \nand \nclosed \nsource \nsoftware \ndevelopment have been presented, the empirical basis \nfor the assessment of arguments and the development \nof models is still weak. Addressing this research gap, \nthis paper presents the first comprehensive empirical \ninvestigation of published vulnerabilities and patches \nof 17 widely deployed open source and closed source \nsoftware packages, including operating systems, \ndatabase systems, web browsers, email clients, and \noffice \nsystems. \nThe \nempirical \nanalysis \nuses \ncomprehensive vulnerability data contained in the \nNIST National Vulnerability Database and a newly \ncompiled data set of vulnerability patches. The results \nsuggest that it is not the particular software \ndevelopment style that determines the severity of \nvulnerabilities and vendors’ patching behavior, but \nrather the specific application type and the policy of \nthe particular development community, respectively.   \n \n1. Introduction  \n \nDuring the past few decades we have got used to \nacquiring software by procuring licenses for a \nproprietary, or binary-only, immaterial object. We have \ncome to regard software as a good we have to pay for \njust as we would pay for material objects. However, in \nmore recent years, this widely cultivated habit has \nbegun to be accompanied by a software model, which \nis characterized by software that comes with a \ncompilable source code. This source code is often free \nof charge and may be even modified or redistributed. \nThe software type is referred to by the term “open \nsource software” (OSS).  \nThe application fields of OSS are manifold. Internet \nprograms, such as the mail transfer agent Sendmail, the \nWeb server Apache, the operating system Linux, the \ndatabase system MySQL, and the office package \nOpenOffice are some of the most popular examples. \nBeyond these application types, we also find computer \ngames (http://osswin.sourceforge.net/games.html) and \neven business applications, such as AvErp, which is a \nGerman stock inventory system for small- and \nmedium-sized businesses (http://www.synerpy.de/), or \nan Enterprise Resource Planning (ERP) system that is \nbeing built by a group of U.S. universities and that is \nbeing \noverseen \nby \nthe \nKuali \nFoundation \n(http://kuali.org/). OSS has even become part of the \ncore \ninfrastructure \nof \nsophisticated \ntechnology \ncompanies, such as Amazon, Google, and Yahoo [1]. \nObviously, OSS has arrived in the world of important \nand critical information systems that need security \nprotection against attacks. Its increasing availability \nand deployment makes it appealing for hackers and \nothers who are interested in exploiting software \nvulnerabilities, which become even more dangerous \nwhen software is not applied in a closed context, but \ninterconnected with other systems and the Internet. \nWhile there is consensus about the fact that opening \nsource code to the public increases the potential \nnumber of reviewers, its impact on finding security \nflaws is controversially debated. Proponents of OSS \nstress the strength of the resulting review process [2] \nand argue in the sense of Raymond [3] that, “Given \nenough eyeballs, all bugs are shallow.” (p. 19), while \nsome opponents follow the argument of Levy [4], who \nremarks “Sure, the source code is available. But is \nanyone reading it?” Viega [5] further doubts the \nsuperior effectiveness of the open source community \nand argues that (1) most code reviewers do not \nexplicitly look for vulnerabilities and (2) those who do, \nare mostly interested in finding those vulnerabilities \nthat are easy to detect and that bring them high \nreputation. \nWhile the security discussion is pervaded with \n“beliefs and guesses”, only few quantitative models \nand some empirical studies [6-16] appear in the \nliterature. Most of these empirical studies investigate \none package or few software packages only, and to the \nbest knowledge of the author no prior study has been \nconducted to comprehensively study differences \nbetween open source and closed source software \nsecurity. The reason why comprehensive empirical \nstudies have been neglected is probably much due to \n978-0-7695-3869-3/10 $26.00 © 2010 IEEE\n1\nProceedings of the 43rd Hawaii International Conference on System Sciences - 2010\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:49:40 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nthe fact that the collection and analysis of reliable data \nis still laborious and much manual work is required. \nHowever, empirical research is necessary, as it has the \npotential to provide insights in the security of widely \ndeployed information systems, to support researchers \nin developing models for security measurement, and to \nenrich the security discussion with the provision of \nfacts. \nInterestingly, past empirical studies focus on the \nnumber of vulnerabilities and neglect to consider their \nseverities and its’ impact on vendors’ patching \nbehavior. However, this perspective is important as a \nsingle highly severe vulnerability that enables attackers \nto get root access to a system is usually more crucial \nthan 10 low severe vulnerabilities that only grant \nreading access to unauthorized users. Addressing this \nlack in research, this study collects comprehensive \nempirical data and analyzes open and closed source \nsoftware with regard to the severity of published \nvulnerabilities and vendors’ behavior in patching these \nvulnerabilities. Thereby, it extends earlier studies \n[14;15] in two ways: it builds up a new data pool of \npatching data, which is not available in publicly \naccessible databases, and it uses these data to \ninvestigate vendors’ behavior in terms of which \nvulnerabilities have been patched. \nThe remainder of this paper is organized as follows. \nThe following section presents the background of open \nsource and closed source software and provides an \nintroduction into vulnerabilities and patches. Section 3 \nexplains the research methodology of this study and \nthe used data, including the investigated software \npackages, before Section 4 presents the findings of this \nempirical study. Finally, the results are summarized \nand conclusions are presented. \n \n2. Background and related work \n \n2.1. Open and closed source software \n \nGenerally, the availability of source code to the \npublic is a precondition for software being denoted as \n“open source software”. Beyond this requirement, the \nOpen Source Initiative (OSI) has defined a set of \ncriteria that software has to comply with [17]. The \n(open source) definition (OSD) includes the permission \nto modify the code and to redistribute it. However, it \ndoes not govern the software development process in \nterms of who is eligible to modify the original version. \nWhen what is called “bazaar style” by Raymond [3] is \nin place, any volunteer can provide source code \nsubmissions. Software development is then often based \non informal communication between the coders [18]. \nIn a more closed environment, software is crafted by \nindividual wizards and the development process is \ncharacterized by a relatively strong control of design \nand implementation. This style is referred to as \n“cathedral style” [3]. As the particular development \nstyle might have an impact on the security of software, \na detailed discussion of open source security should \ntake this into account.   \nSeveral OSD-compliant licenses have come into \noperation, such as the Apache License, BSD license, \nand GNU General Public License (GPL), which is \nmaintained by the Free Software Foundation (FSF). \nThe FSF provides a definition of “‘free software’ [as] \na matter of liberty, not price.” [19] In contrast to the \nOSD definition, the FSF definition explicitly focuses \non the option of releasing the improvements to the \npublic, thereby rejecting a strong supervision of the \nmodification process. More specifically, the definition \nsays: “If you do publish your changes, you should not \nbe required to notify anyone in particular, or in any \nparticular way.” Similar to the discussion of what \nopen or free software is, we need to define what \n“closed software” is: Software is usually regarded as \nbeing “closed”, if the source code is not available to \nthe public. \nThe categorization of software and its development \nprocess as “open source software (development)” or \n“free software (development)” in contrast to “closed \nsource \nsoftware \n(development)” \nreflects \nthe \nperspective of developers and specifies the type of \ndevelopment. Complementarily, one could also adopt \nthe software user’s point of view by distinguishing \nbetween software that needs to be paid for and \nsoftware for which no fee applies. The resulting \nclassification scheme is shown in Table 1. \n \nTable 1. Classification of software [20; p. 2018] \n \n \nOpen Source \n(license) \nClosed Source\n(source code \n not available) \nFree of \ncharge \nLinux, Apache \nweb server \nAdobe Acrobat \nReader \nSubject to \ncharge \nMySQL  \n(dual licensing: \nGPL/proprietary \nlicense for \nEnterprise \nEdition) \nMicrosoft \nWindows \noperating \nsystems \n \n2.2. Vulnerabilities and patches \n \nWhen software is executed in a way different from \nwhat the original software designers intended, this \n2\nProceedings of the 43rd Hawaii International Conference on System Sciences - 2010\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:49:40 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "1530-1605",
+            "2572-6862"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Schryen, Guido",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Freiburg, Germany",
+            "University of Freiburg, Freiburg, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Eliot, Rich",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "State University of New York, Albany, USA",
+            "University at Albany, Albany, NY, USA"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Eliot, Rich",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "43rd Annual Hawaii International Conference on System Sciences",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "2010 43rd Hawaii International Conference on System Sciences"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/hicss.2010.228"
+          ]
+        },
+        {
+          "value": "Hawaii International Conference on System Sciences (HICSS)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2018334239"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author2:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 2,
+      "values_so_far": [
+        {
+          "value": "Eliot, Rich",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "Eliot Rich",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/hicss.2010.228"
+          ]
+        },
+        {
+          "value": "Eliot H. Rich",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2018334239"
+          ]
+        }
+      ]
+    }
+  ]
+}

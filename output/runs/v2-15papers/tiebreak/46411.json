@@ -16,10 +16,43 @@
     "linkinghub.elsevier.com",
     "sciencedirect.com"
   ],
-  "local_pdf": null,
-  "local_pdf_source": null,
-  "local_pdf_kind": null,
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46411.pdf",
+  "local_pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nWork roll cooling system design optimisation in presence of uncertainty\nand constrains\nY.T. Azene a,*, R. Roy a, D. Farrugia b, C. Onisa b, J. Mehnen a, H. Trautmann c\na School of Applied Science, Cranﬁeld University, Cranﬁeld, Bedfordshire, MK43 0AL, UK\nb Corus Research, Development & Technology, Swindon Technology Centre, S60 3AR, UK\nc Department of Computational Statistics, TU Dortmund University, Germany\n1. Introduction\nRoll cooling optimisation can be considered as a process of\nﬁnding the best set of manufacturing parameters which guaran-\ntees an efﬁcient use of water cooling and application. The\noptimisation of the rolling system is crucial for improving process\ntime, reducing cost as well as increasing product quality. To obtain\nthe desired cooling conditions, it is essential to know and to control\nas accurately as possible the relevant process parameters. The hot\nrolling process takes place in a relatively harsh environment with\nsafety implications due to high temperature, machinery, moving\nstock and overall conditions (space, etc.). Following a detailed\nmapping of the main input factors (dependent, independent)\naffecting roll cooling and, hence, roll life, factors such as roll\ntemperature, stock temperature, roll speed, roll stock contact\nlength, cooling heat transfer coefﬁcient, delay time, roll stock\ncontact length and roll gap heat transfer coefﬁcient have been\nconsidered as the main factors inﬂuencing cooling conditions. All\nthese factors have inherent uncertainty, i.e. they follow some\nstatistical distribution, which is in general a priori not known.\nUncertainty information such as design tolerance signiﬁcantly\nimpacts the success of the design process. Such uncertainty and\ntheir presence is certain and unavoidable, if not considered in the\noptimisation of the design, the obtained solution is likely to be\nmore ‘‘high risk’’ than optimal. In real life, engineering designs also\nhave to satisfy constraints and select the best design solution\nagainst multiple objectives. Previous studies identiﬁed that\ntemperature difference in the roll as well as the developed stresses\n(thermal and mechanical) are key roll cooling design quality\nfactors or responses [1,2]. Both measures can contradict each other,\ndepending on the amount of under or overcooling, i.e. the\nimprovement in one quality factor comes with a decrease in the\nother factor. Therefore, in general in these cases of conditionality\nobjectives no single optimum solution can be found but a set of\nbest possible compromise solutions can be found from which\nexperts can choose depending on their preference [3]. Stress and\ntemperature in the roll cannot be assumed to be perfectly constant.\nIn practice they ﬂuctuate slightly. To address the issues of roll\ncooling design as described above, this paper presents the\napplication of robust evolutionary multi-objective optimisation\nusing a technique called robust dominance criteria technique. This\ntechnique is designed to identify Pareto fronts in noisy environ-\nments. A predecessor of this algorithm with noisy ﬁtness functions\nis described in [4]. In this paper the new technique is adopted and\napplied in the case of noisy decision space as well as noisy ﬁtness\nfunctions. Further information on this regard can be found in [5].\nApplication of the technique to the ﬁtness function however\nneeded to be followed by constraint handling for reason that\nimproving one ﬁtness may causes the other to reach beyond its\nallowable value hence a potential for roll damage. For example the\nminimisation of roll temperature may lead to higher tensile stress\nCIRP Journal of Manufacturing Science and Technology 2 (2010) 290–298\nA R T I C L E\nI N F O\nArticle history:\nAvailable online 21 August 2010\nKeywords:\nRoll cooling design\nUncertainty\nDesign optimisation\nMulti-objective optimisation\nConstraint in design\nA B S T R A C T\nThe paper presents a framework to optimise the design of work roll based on the cooling performance.\nThe framework develops meta-models from a set of ﬁnite element analyses (FEA) of the roll cooling. A\ndesign of experiment technique is used to identify the FEA runs. The research also identiﬁes sources of\nuncertainties in the design process. A robust evolutionary multi-objective evaluation technique is\napplied to the design optimisation in constrained problems with real life uncertainty. The approach\nhandles uncertainties associated both with design variables and ﬁtness functions. Constraints violation\nwithin the neighbourhood of a design is considered as part of a measurement for degree of feasibility and\nrobustness of a solution.\n\u0002 2010 CIRP.\n* Corresponding author at: School of Applied Science, Cranﬁeld University,\nBuilding 50, Cranﬁeld, Bedfordshire, England MK43 0AL, UK.\nE-mail addresses: Y.tafesseazene@cranﬁeld.ac.uk (Y.T. Azene),\nr.roy@cranﬁeld.ac.uk (R. Roy), j.mehnen@cranﬁeld.ac.uk (J. Mehnen),\ntrautmann@statistik.uni-dortmund.de (H. Trautmann).\nContents lists available at ScienceDirect\nCIRP Journal of Manufacturing Science and Technology\njournal homepage: www.elsevier.com/locate/cirpj\n1755-5817/$ – see front matter \u0002 2010 CIRP.\ndoi:10.1016/j.cirpj.2010.06.001\n",
   "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Elsevier BV",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
     {
       "key": "author1:affiliation at time of publication",
       "field": "affiliation at time of publication",

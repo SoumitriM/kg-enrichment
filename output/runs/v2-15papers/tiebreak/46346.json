@@ -1,0 +1,100 @@
+{
+  "ris_id": "46346",
+  "title": "Automated Algorithm Selection on Continuous Black-Box Problems By Combining Exploratory Landscape Analysis and Machine Learning",
+  "year": "2019",
+  "authors": [
+    "Kerschke, Pascal",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1162/evco_a_00236",
+  "landing_url": "https://doi.org/10.1162/evco_a_00236",
+  "allowed_publisher_hosts": [
+    "direct.mit.edu",
+    "mitpressjournals.org"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46346.pdf",
+  "local_pdf_source": "https://arxiv.org/pdf/1711.08921",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nAutomated Algorithm Selection on Continuous\nBlack-Box Problems By Combining Exploratory\nLandscape Analysis and Machine Learning\nPascal Kerschke\nkerschke@uni-muenster.de\nInformation Systems and Statistics, University of Münster, 48149 Münster, Germany\nHeike Trautmann\ntrautmann@uni-muenster.de\nInformation Systems and Statistics, University of Münster, 48149 Münster, Germany\nAbstract\nIn this paper, we build upon previous work on designing informative and efﬁcient Ex-\nploratory Landscape Analysis features for characterizing problems’ landscapes and show\ntheir effectiveness in automatically constructing algorithm selection models in contin-\nuous black-box optimization problems.\nFocussing on algorithm performance results of the COCO platform of several years, we\nconstruct a representative set of high-performing complementary solvers and present\nan algorithm selection model that – compared to the portfolio’s single best solver – on\naverage requires less than half of the resources for solving a given problem. Therefore,\nthere is a huge gain in efﬁciency compared to classical ensemble methods combined\nwith an increased insight into problem characteristics and algorithm properties by us-\ning informative features.\nActing on the assumption that the function set of the Black-Box Optimization Benchmark\nis representative enough for practical applications the model allows for selecting the\nbest suited optimization algorithm within the considered set for unseen problems prior\nto the optimization itself based on a small sample of function evaluations. Note that\nsuch a sample can even be reused for the initial population of an evolutionary (opti-\nmization) algorithm so that even the feature costs become negligible.\nKeywords\nAutomated Algorithm Selection, Black-Box Optimization, Exploratory Landscape\nAnalysis, Machine Learning, Single-Objective Continuous Optimization\n1\nIntroduction\nAlthough the Algorithm Selection Problem (ASP, Rice, 1976) has been introduced more\nthan four decades ago, there only exist few works (e.g., Bischl et al., 2012; Muñoz Acosta\net al., 2015b), which perform algorithm selection in the ﬁeld of continuous optimiza-\ntion. Independent of the underlying domain, the goal of the ASP can be described as\nfollows: given a set of optimization algorithms A, often denoted algorithm portfolio,\nand a set of problem instances I, one wants to ﬁnd a model m : I →A that selects\nthe best algorithm A ∈A from the portfolio for an unseen problem instance I ∈I.\nAlbeit there already exists a plethora of optimization algorithms – even when only\nconsidering single-objective, continuous optimization problems – none of them can be\nconsidered to be superior to all the other ones across all optimization problems. Hence,\nit is very desirable to ﬁnd a sophisticated selection mechanism, which automatically\npicks the portfolio’s best solver for a given problem. Of course hyper-heuristics (Burke\narXiv:1711.08921v3  [stat.ML]  29 Nov 2018\n\n--- page 2 ---\nFigure 1: Schematic view of how Exploratory Landscape Analysis (ELA) can be used for\nimproving the automated algorithm selection process.\net al., 2003) already internally combining several algorithmic approaches can be part of\nthe solver-portfolio as well.\nWithin other optimization domains, such as the well-known Travelling Salesperson\nProblem, feature-based algorithm selectors have already shown their capability of out-\nperforming the respective state-of-the-art optimization algorithm(s) by combining ma-\nchine learning techniques and problem dependent features (Kotthoff et al., 2015; Ker-\nschke et al., 2017). As schematized in Figure 1, we now transfer the respective idea of\nusing instance-speciﬁc features to single-objective continuous optimization problems\nbased on Exploratory Landscape Analysis (ELA, Mersmann et al., 2011) for leveraging\nsolver complementarity of a well-designed algorithm portfolio.\nAs we show within this work, the integration of ELA results in strong performance\nimprovements (averaged across the entire benchmark) over any of the portfolio’s single\nsolvers. More precisely, our selector requires only half of the resources needed by the\nportfolio’s single best solver. Hence, our model strongly reduces the gap towards the\nidealistic – and thus, from a realistic point of view unreachable – virtual best solver. The\nlatter is an oracle-like algorithm selector, which always predicts the best algorithm for\na given problem, without using any additional information (such as problem features)\nand therefore without any additional costs.\nTo the best of our knowledge, this work is the ﬁrst one of its kind in the domain of\ncontinuous black-box optimization, which successfully combines automatically com-\nputable features – by means of ELA – with sophisticated machine learning and feature\nselection techniques in order to model powerful algorithm selectors on a comprehen-\nsive, well-accepted algorithm portfolio and benchmark set. Our proposed approach is\nrelated to the ﬁeld of automated machine learning (AutoML, see e.g., Feurer et al., 2015),\nwhich tries to tackle machine learning problems (such as optimization and classiﬁca-\ntion) in a completely automated fashion. Within our work, we extend the idea of au-\ntomated machine learning with an additional assessment of the trained algorithm se-\nlection models and the analysis of the included ELA features. This allows for a better\nunderstanding of (a) the algorithm selectors, (b) the differences between the different\noptimization algorithms, and (c) the considered problem instances.\nA more detailed overview of Exploratory Landscape Analysis, as well as an intro-\nduction into flacco – an extensive R toolbox for computing a variety of such land-\nscape features enhanced by a graphical user interface – is given in Section 2. In Sec-\n2\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "MIT Press",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "Automated Algorithm Selection",
+            "Black-Box Optimization",
+            "Exploratory Landscape Analysis",
+            "Machine Learning",
+            "Single-Objective Continuous Optimization"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2019",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": 2018,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2768617563"
+          ]
+        }
+      ]
+    }
+  ]
+}

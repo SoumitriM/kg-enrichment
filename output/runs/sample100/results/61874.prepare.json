@@ -1,0 +1,937 @@
+{
+  "ris_id": "61874",
+  "pdf": "output/runs/sample100/review_pdfs/61874.pdf",
+  "pdf_source": "https://content.openalex.org/works/W4415157176.pdf",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "27",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "volume = \"27\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "27",
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "biblio.volume = \"27\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "issue = \"1\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "biblio.issue = \"1\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/3771721",
+          "source_url": "https://doi.org/10.1145/3771721",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/3771721",
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/3771721\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/3771721",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "bronze",
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "open_access.oa_status = \"bronze\", oa_url = https://dl.acm.org/doi/pdf/10.1145/3771721"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Haak, Anselm",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Knowledge Representation Group, Universität Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Knowledge Representation Group, Universität Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Kontinen, Juha",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-0115-5154",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "crossref author ORCID 0000-0003-0115-5154"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-0115-5154",
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "openalex author ORCID 0000-0003-0115-5154"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-0115-5154",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-0115-5154/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Kontinen, Juha",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Mathematics and Statistics, University of Helsinki, Helsinki, Finland"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Mathematics and Statistics, University of Helsinki, Helsinki, Finland"
+          ],
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/040af2s02",
+              "name": "University of Helsinki"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Müller, Fabian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Institut für Theoretische Informatik, Leibniz Universität Hannover, Hannover, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institut für Theoretische Informatik, Leibniz Universität Hannover, Hannover, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/0304hq317",
+              "name": "Leibniz University Hannover"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Vollmer, Heribert",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9292-1960",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "crossref author ORCID 0000-0002-9292-1960"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9292-1960",
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "openalex author ORCID 0000-0002-9292-1960"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9292-1960",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9292-1960/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Vollmer, Heribert",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Institut für Theoretische Informatik, Leibniz Universität Hannover, Hannover, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institut für Theoretische Informatik, Leibniz Universität Hannover, Hannover, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/0304hq317",
+              "name": "Leibniz University Hannover"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Yang, Fan",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-0392-6522",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "crossref author ORCID 0000-0003-0392-6522"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-0392-6522",
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "openalex author ORCID 0000-0003-0392-6522"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-0392-6522",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-0392-6522/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Yang, Fan",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Philosophy and Religious Studies, Utrecht University, Utrecht, Netherlands"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Philosophy and Religious Studies, Utrecht University, Utrecht, Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/04pp8hn57",
+              "name": "Utrecht University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Haak, Anselm",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-1031-5922",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "crossref author ORCID 0000-0003-1031-5922"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1031-5922",
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "openalex author ORCID 0000-0003-1031-5922"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Müller, Fabian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-6995-4422",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721",
+          "evidence": "crossref author ORCID 0000-0002-6995-4422"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6995-4422",
+          "source_url": "https://api.openalex.org/works/W4415157176",
+          "evidence": "openalex author ORCID 0000-0002-6995-4422"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Counting of Teams in First-Order Team Logics",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Counting of Teams in First-Order Team Logics",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Counting of Teams in First-Order Team Logics",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Counting of Teams in First-Order Team Logics",
+          "source_url": "https://content.openalex.org/works/W4415157176.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2025",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": 2026,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3771721"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Haak",
+        "Kontinen",
+        "Müller",
+        "Vollmer",
+        "Yang"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Haak",
+            "Kontinen",
+            "Müller",
+            "Vollmer",
+            "Yang"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Haak",
+            "Kontinen",
+            "Müller",
+            "Vollmer",
+            "Yang"
+          ],
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Haak",
+            "Kontinen",
+            "Müller",
+            "Vollmer",
+            "Yang"
+          ],
+          "source_url": "https://content.openalex.org/works/W4415157176.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/3771721",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/3771721",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/3771721",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "ACM Transactions on Computational Logic",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "ACM Transactions on Computational Logic"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "ACM Transactions on Computational Logic",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "1529-3785",
+        "1557-945X"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1529-3785",
+            "1557-945X"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1529-3785",
+            "1557-945X"
+          ],
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": "3771721",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "1",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3771721"
+          ]
+        },
+        {
+          "value": "1",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4415157176"
+          ]
+        }
+      ]
+    },
+    "last page (or article number)": {
+      "status": "review_disagreement",
+      "value": "3771721",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "22",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3771721"
+          ]
+        },
+        {
+          "value": "22",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4415157176"
+          ]
+        }
+      ]
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Association for Computing Machinery (ACM)",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Association for Computing Machinery (ACM)",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_disagreement",
+      "value": "<jats:p>\r\n            We study descriptive complexity of counting complexity classes in the range from #P to\r\n            <jats:inline-formula content-type=\"math/tex\">\r\n              <jats:tex-math notation=\"LaTeX\" version=\"MathJax\">\\({\\text{#}\\!\\cdot\\!\\text{NP}}\\)</jats:tex-math>\r\n            </jats:inline-formula>\r\n            . The proof of Fagin’s characterization of NP by existential second-order logic generalizes to the counting setting in the following sense: The class #P can be logically described as the class of functions counting satisfying assignments to free relation variables in first-order formulae. This was first observed by Saluja et al. (1995). In this paper we extend this study to classes beyond #P and extensions of first-order logic with team semantics. These team-based logics are closely related to existential second-order logic and its fragments, hence our results also shed light on the complexity of counting for extensions of first-order logic in Tarski’s semantics. Our results show that the class\r\n            <jats:inline-formula content-type=\"math/tex\">\r\n              <jats:tex-math notation=\"LaTeX\" version=\"MathJax\">\\({\\text{#}\\!\\cdot\\!\\text{NP}}\\)</jats:tex-math>\r\n            </jats:inline-formula>\r\n            can be logically characterized by independence logic and existential second-order logic, whereas dependence logic and inclusion logic give rise to subclasses of\r\n            <jats:inline-formula content-type=\"math/tex\">\r\n              <jats:tex-math notation=\"LaTeX\" version=\"MathJax\">\\({\\text{#}\\!\\cdot\\!\\text{NP}}\\)</jats:tex-math>\r\n            </jats:inline-formula>\r\n            and #P , respectively. We further relate the class obtained from inclusion logic to the complexity class\r\n            <jats:inline-formula content-type=\"math/tex\">\r\n              <jats:tex-math notation=\"LaTeX\" version=\"MathJax\">\\({\\text{TotP}} \\subseteq{\\text{#P}}\\)</jats:tex-math>\r\n            </jats:inline-formula>\r\n            .\r\n          </jats:p>",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "We study descriptive complexity of counting complexity classes in the range from #P to \\({\\#\\cdot \\text{NP}}\\) . The proof of Fagin’s characterization of NP by existential second-order logic generalizes to the counting setting in the following sense: The class #P can be logically described as the class of functions counting satisfying assignments to free relation variables in first-order formulae. This was first observed by Saluja et al. In this article, we extend this study to classes beyond #P and extensions of first-order logic with team semantics. These team-based logics are closely related to existential second-order logic and its fragments, hence our results also shed light on the complexity of counting for extensions of first-order logic in Tarski’s semantics. Our results show that the class \\({\\#\\cdot \\text{NP}}\\) can be logically characterized by independence logic and existential second-order logic, whereas dependence logic and inclusion logic give rise to subclasses of \\({\\#\\cdot \\text{NP}}\\) and #P, respectively. We further relate the class obtained from inclusion logic to the complexity class \\({ \\text{TotP}}\\subseteq \\text{#P}\\) .",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3771721"
+          ]
+        },
+        {
+          "value": "We study descriptive complexity of counting complexity classes in the range from #P to \\({\\#\\cdot \\text{NP}}\\). The proof of Fagin’s characterization of NP by existential second-order logic generalizes to the counting setting in the following sense: The class #P can be logically described as the class of functions counting satisfying assignments to free relation variables in first-order formulae. This was first observed by Saluja et al. In this article, we extend this study to classes beyond #P and extensions of first-order logic with team semantics. These team-based logics are closely related to existential second-order logic and its fragments, hence our results also shed light on the complexity of counting for extensions of first-order logic in Tarski’s semantics. Our results show that the class \\({\\#\\cdot \\text{NP}}\\) can be logically characterized by independence logic and existential second-order logic, whereas dependence logic and inclusion logic give rise to subclasses of \\({\\#\\cdot \\text{NP}}\\) and #P, respectively. We further relate the class obtained from inclusion logic to the complexity class \\({ \\text{TotP}}\\subseteq \\text{#P}\\).",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4415157176"
+          ]
+        }
+      ]
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Haak, Anselm",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Anselm Haak",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Anselm Haak",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Haak, Anselm",
+          "source_url": "https://content.openalex.org/works/W4415157176.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Kontinen, Juha",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Juha Kontinen",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Juha Kontinen",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Kontinen, Juha",
+          "source_url": "https://content.openalex.org/works/W4415157176.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Müller, Fabian",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Fabian Müller",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Fabian Müller",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Müller, Fabian",
+          "source_url": "https://content.openalex.org/works/W4415157176.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Vollmer, Heribert",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heribert Vollmer",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heribert Vollmer",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Vollmer, Heribert",
+          "source_url": "https://content.openalex.org/works/W4415157176.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Yang, Fan",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Fan Yang",
+          "source_url": "https://api.crossref.org/works/10.1145/3771721"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Fan Yang",
+          "source_url": "https://api.openalex.org/works/W4415157176"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Yang, Fan",
+          "source_url": "https://content.openalex.org/works/W4415157176.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

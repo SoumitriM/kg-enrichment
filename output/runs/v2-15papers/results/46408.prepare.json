@@ -99,10 +99,25 @@
             "Karlsruhe Institute of Technology, Karlsruhe, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1852105378",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/04t3en479",
+              "name": "Karlsruhe Institute of Technology"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Karlsruhe Institute of Technology, Karlsruhe, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_11.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -120,10 +135,25 @@
             "TU Dortmund University, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1852105378",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_11.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:orcid": {
       "gap": {
@@ -167,10 +197,25 @@
             "TU Dortmund University, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1852105378",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_11.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -180,8 +225,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Particle swarm optimization",
+            "MOPSO",
+            "desirability function",
+            "desirability index",
+            "preferences"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_11.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "issn": {
       "gap": {
@@ -213,6 +272,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -227,6 +287,12 @@
           "source": "openalex",
           "value": "Preference-Based Multi-Objective Particle Swarm Optimization Using Desirabilities",
           "source_url": "https://api.openalex.org/works/W1852105378"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Preference-Based Multi-Objective Particle Swarm Optimization Using Desirabilities",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_11"
         },
         {
           "family": "vor",
@@ -244,6 +310,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -258,6 +325,12 @@
           "source": "openalex",
           "value": 2010,
           "source_url": "https://api.openalex.org/works/W1852105378"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2010",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_11"
         },
         {
           "family": "vor",
@@ -343,7 +416,8 @@
       "status": "review_disagreement",
       "value": "Parallel Problem Solving from Nature, PPSN XI",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -353,6 +427,12 @@
             "Parallel Problem Solving from Nature, PPSN XI"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_11"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Parallel Problem Solving from Nature, PPSN XI",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_11"
         }
       ],
       "alternatives": [
@@ -373,7 +453,8 @@
         "978-3-642-15871-1"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -384,6 +465,15 @@
             "9783642158711"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_11"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-642-15870-4",
+            "978-3-642-15871-1"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_11"
         }
       ],
       "alternatives": []
@@ -454,7 +544,8 @@
       "status": "verified_agreement",
       "value": "Springer Berlin Heidelberg",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -462,6 +553,12 @@
           "source": "crossref",
           "value": "Springer Berlin Heidelberg",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_11"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_11"
         }
       ],
       "alternatives": []
@@ -488,9 +585,16 @@
       "status": "verified_with_vor",
       "value": "The integration of experts’ preferences is an important aspect in multi-objective optimization. Usually, one out of a set of Pareto optimal solutions has to be chosen based on expert knowledge. A combination of multi-objective particle swarm optimization (MOPSO) with the desirability concept is introduced to efficiently focus on desired and relevant regions of the true Pareto front of the optimization problem which facilitates the solution selection process. Desirability functions of the objectives are optimized, and the desirability index is used for selecting the global best particle in each iteration. The resulting MOPSO variant DF-MOPSO in most cases exclusively generates solutions in the desired area of the Pareto front. Approximations of the whole Pareto front result in cases of misspecified desired regions.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The integration of experts’ preferences is an important aspect in multi-objective optimization. Usually, one out of a set of Pareto optimal solutions has to be chosen based on expert knowledge. A combination of multi-objective particle swarm optimization (MOPSO) with the desirability concept is introduced to efficiently focus on desired and relevant regions of the true Pareto front of the optimization problem which facilitates the solution selection process. Desirability functions of the objectives are optimized, and the desirability index is used for selecting the global best particle in each iteration. The resulting MOPSO variant DF-MOPSO in most cases exclusively generates solutions in the desired area of the Pareto front. Approximations of the whole Pareto front result in cases of misspecified desired regions.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15871-1_11"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

@@ -1,0 +1,92 @@
+{
+  "ris_id": "46393",
+  "title": "Preference Articulation by Means of the R2 Indicator",
+  "year": "2013",
+  "authors": [
+    "Wagner, Tobias",
+    "Trautmann, Heike",
+    "Brockhoff, Dimo"
+  ],
+  "doi": "10.1007/978-3-642-37140-0_10",
+  "landing_url": "https://doi.org/10.1007/978-3-642-37140-0_10",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46393.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nPreference Articulation by Means of the R2 Indicator\nTobias Wagner1, Heike Trautmann2, and Dimo Brockhoff3\n1 Institute of Machining Technology (ISF), TU Dortmund University, Germany\nwagner@isf.de\n2 Statistics Department, TU Dortmund University, Germany\ntrautmann@statistik.tu-dortmund.de\n3 DOLPHIN Team, INRIA Lille - Nord Europe, Villeneuve d’Ascq, France\ndimo.brockhoff@inria.fr\nAbstract. In multi-objective optimization, set-based performance indicators\nhave become the state of the art for assessing the quality of Pareto front ap-\nproximations. As a consequence, they are also more and more used within the\ndesign of multi-objective optimization algorithms. The R2 and the Hypervolume\n(HV) indicator represent two popular examples. In order to understand the be-\nhavior and the approximations preferred by these indicators and algorithms, a\ncomprehensive knowledge of the indicator’s properties is required. Whereas this\nknowledge is available for the HV, we presented a ﬁrst approach in this direction\nfor the R2 indicator just recently. In this paper, we build upon this knowledge and\nenhance the considerations with respect to the integration of preferences into the\nR2 indicator. More speciﬁcally, we analyze the effect of the reference point, the\ndomain of the weights, and the distribution of weight vectors on the optimization\nof μ solutions with respect to the R2 indicator. By means of theoretical ﬁndings\nand empirical evidence, we show the potentials of these three possibilities using\nthe optimal distribution of μ solutions for exemplary setups.\n1\nIntroduction\nEvolutionary multi-objective algorithms usually approximate the complete Pareto front\nof a problem in a single run. This is in contrast to classical MCDM approaches, which\noften apply sequential or hierarchical optimization runs to accomplish this task. In the\nbeginnings of multi-objective optimization, three requirements for the set approximat-\ning the true Pareto front were deﬁned: minimization of the distance (convergence), cov-\nerage of the extremes (spread), and a good representation of the actual shape (distribu-\ntion) of the Pareto front [18]. In order to evaluate one or more of these requirements,\nseveral performance indicators were introduced [20, 22]. In particular, the Hypervol-\nume (HV) [21] and the R2 indicator [11] are two recommended approaches which\nsimultaneously evaluate all these desired aspects. Whereas the HV is a set-based qual-\nity indicator by deﬁnition, the R indicator family allows Pareto front approximations to\nbe assessed based on a set of utility functions. Thereby, it is possible to ﬁnd out which\nof the sets is better for speciﬁc preferences encoded in the weight vectors of the utility\nfunctions. A unary set-based quality indicator utilizing the mean utility over the weight\nvectors was proposed just recently [8]. In this paper, the former ideas of assessing re-\ngions of speciﬁc preferences are thus transferred to the unary variant of the indicator.\nR.C. Purshouse et al. (Eds.): EMO 2013, LNCS 7811, pp. 81–95, 2013.\nc⃝Springer-Verlag Berlin Heidelberg 2013\n\n--- page 2 ---\n82\nT. Wagner, H. Trautmann, and D. Brockhoff\nMany popular optimization algorithms are based on set-based quality indicators [5,\n14,17]. In order to learn about the outcome expected from these algorithms, the prefer-\nences and bias introduced by the choice of the indicator have to be understood. For the\nHV indicator, empirical studies [6] and theoretical results [1, 2] do already exist. With\nrespect to the R2 indicator, we showed that the indicator tends to place the points more\nconcentrated in the central region of the Pareto front than the HV and that the optimal\nplacement of a point according to the R2 indicator only depends on its two neighbors\nand a subset of the weight vectors in the bi-objective case [8]. Here, we use these in-\nsights in order to deﬁne and analyze the preferences that can be introduced by a targeted\nchoice of the reference point and the set of weight vectors. For the latter, particularly\nthe inﬂuence of the covered domain and the density of the weight vectors on the optimal\ndistributions of μ solutions are assessed. Thereby, we show that it is possible to restrict\nthe search to a subregion and to adjust the focus of the distribution on the center or on\nthe extremes of the Pareto front.\nThe terms and concepts required for understanding the methodological contributions\nare provided in the following section 2. Based on these auxiliary means, methods for\nintegrating preferences into the R2 indicator are presented in section 3. The conceptual\nthoughts behind the methods are validated using empirical evidence. This is done in\nsection 4. In the ﬁnal section 5, the results are summarized and an outlook on further\npotentials for research on the R2 indicator is provided.\n2\nFoundations\nThroughout the paper, we consider, without loss of generality, the simultaneous min-\nimization of k objective functions fj : Rn →R (1 ≤j ≤k) with respect to the\nPareto-dominance relation. Since we are interested in optimal distributions of objective\nvectors, we will further neglect the corresponding decision variables in Rn. Hence, we\nwill use the terms solutions and objective vectors interchangeably in the following. We\nsay a solution x ∈Rk dominates a solution y ∈Rk if ∀j : xj ≤yj and ∃j : xj < yj.\nThe solutions that are non-dominated by any other feasible solution are called Pareto-\noptimal, and we call the entire set of Pareto-optimal solutions Pareto front.\nWe can formulate the search for a Pareto-optimal solution as a single-objective prob-\nlem, for example, by means of the achievement scalarizing function (ASF, [16])\nuw(y) = max\nj\nwj(yj −rj)\nwhere r = (r1, . . . , rk) is a reference point 1 and w = (w1, . . . , wk) a weight vector.\nEach Pareto-optimal solution a is associated with a weight vector wa = (\nβ\na1−i1 , . . . ,\nβ\nak−ik ) such that the minimization of the ASF with weight wa yields the solution a,\nwith β > 0 being a normalization factor such that \u0002\nj wj = 1. In case that the reference\npoint is dominating a or dominated by a, the weight vector will be strictly positive. For\na proof of this case, see for example [16, Theorem 2.3.4] or [8, Lemma 2].\n1 Often, the ideal or a utopian point, is used as reference point, i.e., an objective vector typically\nbetter than all feasible solutions.\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Weight Vector",
+            "Pareto Front",
+            "Target Direction",
+            "Weight Space",
+            "Target Vector"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Wagner, Tobias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-5064-0960",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Brockhoff, Dimo",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-3566-9989",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "ris_id": "46380",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46380.pdf",
+  "pdf_source": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1162/evco_a_00134",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134",
+          "evidence": "DOI = \"10.1162/evco_a_00134\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1162/evco_a_00134",
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "doi = \"https://doi.org/10.1162/evco_a_00134\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134",
+          "evidence": "ISSN = ['1063-6560', '1530-9304'], issn-type = [{'value': '1063-6560', 'type': 'print'}, {'value': '1530-9304', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "primary_location.source.issn = ['1063-6560', '1530-9304']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "MIT Press - Journals",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134",
+          "evidence": "publisher = \"MIT Press - Journals\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1162/evco_a_00134",
+          "source_url": "https://doi.org/10.1162/evco_a_00134",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1162/evco_a_00134",
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1162/evco_a_00134\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Mersmann, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "openalex author ORCID 0000-0002-7720-4939"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7720-4939/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Mersmann, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chair of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Chair of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Preuss, M",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "openalex author ORCID 0000-0003-4681-1346"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4681-1346/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Preuss, M",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chair of Information Systems and Statistics, University of Muenster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Information Systems and Statistics, University of Muenster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Chair of Information Systems and Statistics, University of Muenster, Germany"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chair of Information Systems and Statistics, University of Muenster, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Information Systems and Statistics, University of Muenster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Chair of Information Systems and Statistics, University of Muenster, Germany"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Bischl, B",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chair of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Chair of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Weihs, C",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chair of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Chair of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Evolutionary optimization",
+            "benchmarking",
+            "exploratory landscape analysis",
+            "BBOB test set",
+            "multidimensional scaling",
+            "consensus ranking"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Bischl, B",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://api.openalex.org/works/W2107230221",
+          "evidence": "openalex author ORCID 0000-0001-6002-6980"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Weihs, C",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Analyzing the BBOB Results by Means of Benchmarking Concepts",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Analyzing the BBOB Results by Means of Benchmarking Concepts",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Analyzing the BBOB Results by Means of Benchmarking Concepts",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Analyzing the BBOB Results by Means of Benchmarking Concepts",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2015",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2015,
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": 2014,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2107230221"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Mersmann",
+        "Preuss",
+        "Trautmann",
+        "Bischl",
+        "Weihs"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Mersmann",
+            "Preuss",
+            "Trautmann",
+            "Bischl",
+            "Weihs"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Mersmann",
+            "Preuß",
+            "Trautmann",
+            "Bischl",
+            "Weihs"
+          ],
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Mersmann",
+            "Preuss",
+            "Trautmann",
+            "Bischl",
+            "Weihs"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Evolutionary Computation Journal",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Evolutionary Computation",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 23,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "23",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "23",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "1",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "161",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "161",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "161",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "185",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "185",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "185",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the \"best\" one? and the second one is: which algorithm should I use for my real-world problem? Both are connected and neither is easy to answer. We present a theoretical framework for designing and analyzing the raw data of such benchmark experiments. This represents a first step in answering the aforementioned questions. The 2009 and 2010 BBOB benchmark results are analyzed by means of this framework and we derive insight regarding the answers to the two questions. Furthermore, we discuss how to properly aggregate rankings from algorithm evaluations on individual problems into a consensus, its theoretical background and which common pitfalls should be avoided. Finally, we address the grouping of test problems into sets with similar optimizer rankings and investigate whether these are reflected by already proposed test problem characteristics, finding that this is not always the case.",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the “best” one? and the second one is: which algorithm should I use for my real-world problem? Both are connected and neither is easy to answer. We present a theoretical framework for designing and analyzing the raw data of such benchmark experiments. This represents a first step in answering the aforementioned questions. The 2009 and 2010 BBOB benchmark results are analyzed by means of this framework and we derive insight regarding the answers to the two questions. Furthermore, we discuss how to properly aggregate rankings from algorithm evaluations on individual problems into a consensus, its theoretical background and which common pitfalls should be avoided. Finally, we address the grouping of test problems into sets with similar optimizer rankings and investigate whether these are reflected by already proposed test problem characteristics, finding that this is not always the case.",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the \"best\" one? and the second one is: which algorithm should I use for my real-world problem? Both are connected and neither is easy to answer. We present a theoretical framework for designing and analyzing the raw data of such benchmark experiments. This represents a first step in answering the aforementioned questions. The 2009 and 2010 BBOB benchmark results are analyzed by means of this framework and we derive insight regarding the answers to the two questions. Furthermore, we discuss how to properly aggregate rankings from algorithm evaluations on individual problems into a consensus, its theoretical background and which common pitfalls should be avoided. Finally, we address the grouping of test problems into sets with similar optimizer rankings and investigate whether these are reflected by already proposed test problem characteristics, finding that this is not always the case.",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the \"best\" one? and the second one is: which algorithm should I use for my real-world problem? Both are connected and neither is easy to answer. We present a theoretical framework for designing and analyzing the raw data of such benchmark experiments. This represents a first step in answering the aforementioned questions. The 2009 and 2010 BBOB benchmark results are analyzed by means of this framework and we derive insight regarding the answers to the two questions. Furthermore, we discuss how to properly aggregate rankings from algorithm evaluations on individual problems into a consensus, its theoretical background and which common pitfalls should be avoided. Finally, we address the grouping of test problems into sets with similar optimizer rankings and investigate whether these are reflected by already proposed test problem characteristics, finding that this is not always the case.",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Mersmann, O",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "O. Mersmann",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Mersmann, O",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Preuss, M",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M. Preuss",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mike Preuß",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Preuss, M",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H. Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Bischl, B",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "B. Bischl",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Bischl, B",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Weihs, C",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "C. Weihs",
+          "source_url": "https://api.crossref.org/works/10.1162/evco_a_00134"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Claus Weihs",
+          "source_url": "https://api.openalex.org/works/W2107230221"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Weihs, C",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

@@ -1,0 +1,1338 @@
+{
+  "ris_id": "63633",
+  "pdf": "output/runs/v2-15papers/review_pdfs/63633.pdf",
+  "pdf_source": "https://arxiv.org/pdf/2512.16491",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Empirical research on meta-algorithmics, such as algorithm selection, configuration, and scheduling, often relies on extensive and thus computationally expensive experiments. With the large degree of freedom we have over our experimental setup and design comes a plethora of possible error sources that threaten the scalability and validity of our scientific insights. Best practices for meta-algorithmic research exist, but they are scattered between different publications and fields, and continue to evolve separately from each other. In this report, we collect good practices for empirical meta-algorithmic research across the subfields of the COSEAL community, encompassing the entire experimental cycle: from formulating research questions and selecting an experimental design, to executing experiments, and ultimately, analyzing and presenting results impartially. It establishes the current state-of-the-art practices within meta-algorithmic research and serves as a guideline to both new researchers and practitioners in meta-algorithmic fields.",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Empirical research on meta-algorithmics, such as algorithm selection, configuration, and scheduling, often relies on extensive and thus computationally expensive experiments. With the large degree of freedom we have over our experimental setup and design comes a plethora of possible error sources that threaten the scalability and validity of our scientific insights. Best practices for meta-algorithmic research exist, but they are scattered between different publications and fields, and continue to evolve separately from each other. In this report, we collect good practices for empirical meta-algorithmic research across the subfields of the COSEAL community, encompassing the entire experimental cycle: from formulating research questions and selecting an experimental design, to executing experiments, and ultimately, analyzing and presenting results impartially. It establishes the current state-of-the-art practices within meta-algorithmic research and serves as a guideline to both new researchers and practitioners in meta-algorithmic fields.",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.48550/arxiv.2512.16491",
+          "source_url": "https://doi.org/10.48550/arxiv.2512.16491",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "http://arxiv.org/abs/2512.16491",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "primary_location.landing_page_url = \"http://arxiv.org/abs/2512.16491\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.48550/arxiv.2512.16491",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "review_disagreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/2512.16491"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Eimer, Theresa",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5561-5908",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0001-5561-5908"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-5561-5908",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-5561-5908/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Eimer, Theresa",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "L3S Research Center",
+            "Leibniz University Hannover"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Biedenkapp, André",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8703-8559",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0002-8703-8559"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8703-8559",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8703-8559/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Biedenkapp, André",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University Freiburg"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Kotthoff, Lars",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of St. Andrews"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Leyman, Pieter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Ghent University"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Feurer, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Lamarr Institute for Machine Learning and Artificial Intelligence",
+            "TU Dortmund University"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Eggensperger, Katharina",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0309-401X",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0002-0309-401X"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-0309-401X",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-0309-401X/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Eggensperger, Katharina",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Lamarr Institute for Machine Learning and Artificial Intelligence",
+            "TU Dortmund University"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Maile, Kaitlin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Google"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author11:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 11,
+        "author_name": "Kozak, Anna",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Warsaw University of Technology , 11"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author13:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 13,
+        "author_name": "Wever, Marcel Dominik",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "L3S Research Center",
+            "Leibniz University Hannover"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author16:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 16,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paderborn University , 15 Purdue"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author17:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 17,
+        "author_name": "Kashgarani, Haniye",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6059-1920",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0001-6059-1920"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6059-1920",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6059-1920/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author17:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 17,
+        "author_name": "Kashgarani, Haniye",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Leiden University"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author18:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 18,
+        "author_name": "Lindauer, Marius",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "L3S Research Center",
+            "Leibniz University Hannover"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "number of pages": {
+      "gap": {
+        "target": "paper",
+        "field": "number of pages",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0003-3929-7465"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Tornede, Alexander",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Tornede, Alexander",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Kotthoff, Lars",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4635-6873",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0003-4635-6873"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Leyman, Pieter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3452-0413",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0002-3452-0413"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Feurer, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9611-8588",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0001-9611-8588"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Maile, Kaitlin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5867-6976",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0001-5867-6976"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author10:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 10,
+        "author_name": "Tornede, Tanja",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author10:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 10,
+        "author_name": "Tornede, Tanja",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author11:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 11,
+        "author_name": "Kozak, Anna",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8523-3759",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0001-8523-3759"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author12:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 12,
+        "author_name": "Xue, Ke",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author12:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 12,
+        "author_name": "Xue, Ke",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author13:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 13,
+        "author_name": "Wever, Marcel Dominik",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9782-6818",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0001-9782-6818"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author14:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 14,
+        "author_name": "Baratchi, Mitra",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author14:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 14,
+        "author_name": "Baratchi, Mitra",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author15:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 15,
+        "author_name": "Pulatov, Damir",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author15:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 15,
+        "author_name": "Pulatov, Damir",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author18:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 18,
+        "author_name": "Lindauer, Marius",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9675-3175",
+          "source_url": "https://api.openalex.org/works/W4417530323",
+          "evidence": "openalex author ORCID 0000-0002-9675-3175"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Best Practices For Empirical Meta-Algorithmic Research: Guidelines from the COSEAL Research Network",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Best Practices For Empirical Meta-Algorithmic Research: Guidelines from the COSEAL Research Network",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Best Practices For Empirical Meta-Algorithmic Research: Guidelines from the COSEAL Research Network",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2025",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2025,
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "review_disagreement",
+      "value": [
+        "Eimer",
+        "Schäpermeier",
+        "Biedenkapp",
+        "Tornede",
+        "Kotthoff",
+        "Leyman",
+        "Feurer",
+        "Eggensperger",
+        "Maile",
+        "Tornede",
+        "Kozak",
+        "Xue",
+        "Wever",
+        "Baratchi",
+        "Pulatov",
+        "Trautmann",
+        "Kashgarani",
+        "Lindauer"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Eimer",
+            "Schäpermeier",
+            "Biedenkapp",
+            "Alexander",
+            "Kotthoff",
+            "Leyman",
+            "Feurer",
+            "Eggensperger",
+            "Maile",
+            "Tanja",
+            "Kozak",
+            "Ke",
+            "Wever",
+            "Mitra",
+            "Damir",
+            "Trautmann",
+            "Kashgarani",
+            "Lindauer"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4417530323"
+          ]
+        }
+      ]
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "DOI:10.48550/arXiv.2512.16491",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.48550/arxiv.2512.16491",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "report",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "preprint",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Eimer, Theresa",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Theresa Eimer",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Eimer, Theresa",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Schäpermeier, Lennart",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lennart Schäpermeier",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Schäpermeier, Lennart",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Biedenkapp, André",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "André Biedenkapp",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Biedenkapp, André",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_one_source",
+      "value": "Tornede, Alexander",
+      "families": [
+        "copy"
+      ],
+      "support": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Tornede, Alexander",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Kotthoff, Lars",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lars Kotthoff",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Kotthoff, Lars",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Leyman, Pieter",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pieter Leyman",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Leyman, Pieter",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Feurer, Matthias",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Matthias Feurer",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Feurer, Matthias",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_agreement",
+      "value": "Eggensperger, Katharina",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Katharina Eggensperger",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Eggensperger, Katharina",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_agreement",
+      "value": "Maile, Kaitlin",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Kaitlin Maile",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Maile, Kaitlin",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author10:name": {
+      "status": "verified_one_source",
+      "value": "Tornede, Tanja",
+      "families": [
+        "copy"
+      ],
+      "support": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Tornede, Tanja",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author11:name": {
+      "status": "verified_agreement",
+      "value": "Kozak, Anna",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Anna Kozak",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Kozak, Anna",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author12:name": {
+      "status": "verified_one_source",
+      "value": "Xue, Ke",
+      "families": [
+        "copy"
+      ],
+      "support": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Xue, Ke",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author13:name": {
+      "status": "verified_agreement",
+      "value": "Wever, Marcel Dominik",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Marcel Wever",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        }
+      ],
+      "alternatives": []
+    },
+    "author14:name": {
+      "status": "verified_one_source",
+      "value": "Baratchi, Mitra",
+      "families": [
+        "copy"
+      ],
+      "support": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Baratchi, Mitra",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author15:name": {
+      "status": "verified_one_source",
+      "value": "Pulatov, Damir",
+      "families": [
+        "copy"
+      ],
+      "support": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Pulatov, Damir",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author16:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Trautmann, Heike",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author16:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        }
+      ],
+      "alternatives": []
+    },
+    "author17:name": {
+      "status": "verified_agreement",
+      "value": "Kashgarani, Haniye",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Haniye Kashgarani",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Kashgarani, Haniye",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author18:name": {
+      "status": "verified_agreement",
+      "value": "Lindauer, Marius",
+      "families": [
+        "copy",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Marius Lindauer",
+          "source_url": "https://api.openalex.org/works/W4417530323"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Lindauer, Marius",
+          "source_url": "https://arxiv.org/pdf/2512.16491",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

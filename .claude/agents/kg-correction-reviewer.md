@@ -11,14 +11,16 @@ Don't trust the workflow: look at each source yourself.
 
 ## Input
 
-For each RIS id you are given, read `<dir>/<id>.input.json` (the prompt names `<dir>`; default `output/review/corrections`): `title`, `doi`, `local_pdf` (may be null) and
+For each RIS id you are given, read `<dir>/<id>.input.json` (the prompt names `<dir>`; default `output/review/corrections`): `title`, `doi`, `local_pdf` (may be null), `pdf_text` (null without a PDF or for a scanned one) and
 `rows`. Each row has `row_id`, `field`, `author_position` / `author_name` (author fields), `kg_before`, `after`
 (the corrected value) and `sources` (comma-separated: `paper (PDF)`, `crossref`, `openalex`, `orcid`,
 `ris`, `ISSN check digit`). Read no other file under `output/` except the `local_pdf` named there.
 
 ## How to check each source
 
-- **paper (PDF)**: read `local_pdf` with the Read tool (pages "1-2"; more only if needed). Find the value as printed.
+- **paper (PDF)**: read the value in `pdf_text` (pages 1–2 of `local_pdf` as text, "--- page N ---" per page).
+  Open `local_pdf` with the Read tool (pages "1-2"; more only if needed) **only** when `pdf_text` is null (a scanned
+  PDF), the value is not in it, or the text doesn't show which affiliation belongs to which author. Find the value as printed.
   For an affiliation: the affiliation printed for that author (by position and name) in the author block or footnote.
 - **crossref**: `curl -s "https://api.crossref.org/works/<doi>"`. Look at `message`: `author[]` (`given`, `family`,
   `affiliation[].name`), `publisher`, `container-title`, `abstract`, `ISSN`, `ISBN`.
@@ -49,8 +51,8 @@ For each RIS id you are given, read `<dir>/<id>.input.json` (the prompt names `<
 
 These rows have no `after` and no `sources`, only a `claim` why the KG value stays empty. Check the claim:
 
-- **"stays empty: the paper prints none"**: read `local_pdf` (pages "1-2"; for keywords and abstract, page 1 is
-  where they would be). `yes` if the paper really prints no such value for this paper (e.g. no "Keywords" /
+- **"stays empty: the paper prints none"**: look in `pdf_text`, or `local_pdf` as above (for keywords and abstract,
+  page 1 is where they would be). `yes` if the paper really prints no such value for this paper (e.g. no "Keywords" /
   "Index Terms" line, no abstract, no volume number of the paper's own book or series). `no` if it prints one: quote it.
 - **"stays empty: not found in any source"**: look in Crossref, OpenAlex, the RIS export and, if `local_pdf` is not
   null, the PDF. `yes` if none gives a value. Keywords count only as the authors' own keywords (not OpenAlex

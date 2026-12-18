@@ -102,6 +102,17 @@
     },
     {
       "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "In multimodal multi-objective optimization (MMMOO), the focus is not solely on convergence in objective space, but rather also on explicitly ensuring diversity in decision space. We illustrate why commonly used diversity measures are not entirely appropriate for this task and propose a sophisticated basin-based evaluation (BBE) method. Also, BBE variants are developed, capturing the anytime behavior of algorithms. The set of BBE measures is tested by means of an algorithm configuration study. We show that these new measures also transfer properties of the well-established hypervolume (HV) indicator to the domain of MMMOO, thus also accounting for objective space convergence. Moreover, we advance MMMOO research by providing insights into the multimodal performance of the considered algorithms. Specifically, algorithms exploiting local structures are shown to outperform classical evolutionary multi-objective optimizers regarding the BBE variants and respective trade-off with HV.",
+      "source": "springer",
+      "source_url": null,
+      "evidence": "abstract",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
       "field": "issn",
       "level": "optional",
       "value": [
@@ -166,7 +177,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4291270643",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -196,7 +207,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4291270643",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -226,7 +237,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4291270643",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -256,7 +267,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4291270643",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -271,7 +282,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4291270643",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -287,18 +298,12 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4291270643",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
   ],
   "web_gaps": [
-    {
-      "target": "paper",
-      "field": "abstract",
-      "level": "required",
-      "reason": "empty"
-    },
     {
       "target": "paper",
       "field": "keywords",

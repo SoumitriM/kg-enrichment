@@ -1,0 +1,516 @@
+{
+  "ris_id": "29248",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2219-6994"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01",
+          "evidence": "ISSN = ['2219-6994'], issn-type = [{'type': 'electronic', 'value': '2219-6994'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2219-6994"
+          ],
+          "source_url": "https://api.openalex.org/works/W2766362479",
+          "evidence": "primary_location.source.issn = ['2219-6994']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Verlag der Technischen Universitat Graz",
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01",
+          "evidence": "publisher = \"Verlag der Technischen Universitat Graz\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.3217/zfhe-12-03/01",
+          "source_url": "https://doi.org/10.3217/zfhe-12-03/01",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.3217/zfhe-12-03/01",
+          "source_url": "https://api.openalex.org/works/W2766362479",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.3217/zfhe-12-03/01\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.3217/zfhe-12-03/01",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01",
+          "evidence": "article-number = \"1\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "9",
+          "source_url": "https://api.openalex.org/works/W2766362479",
+          "evidence": "biblio.first_page = \"9\""
+        }
+      ],
+      "after_code": "review_disagreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01",
+          "evidence": "article-number = \"1\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "15",
+          "source_url": "https://api.openalex.org/works/W2766362479",
+          "evidence": "biblio.last_page = \"15\""
+        }
+      ],
+      "after_code": "review_disagreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "13.10.2017 | Isabel Steinhardt, Philipp Pohlenz & Marianne Merkt",
+          "source_url": "https://api.openalex.org/works/W2766362479",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Steinhardt, Isabel",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Pohlenz, Philipp",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Pohlenz, Philipp",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Merkt, Marianne",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Merkt, Marianne",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Editorial: Reclaiming Quality Development: Forschung über Lehre und Studium als Teil der Qualitätsentwicklung ",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Editorial: Reclaiming Quality Development: Forschung über Lehre und Studium als Teil der Qualitätsentwicklung",
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Editorial: Reclaiming Quality Development: Forschung über Lehre und Studium als Teil der Qualitätsentwicklung",
+          "source_url": "https://api.openalex.org/works/W2766362479"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2017",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2017,
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2017,
+          "source_url": "https://api.openalex.org/works/W2766362479"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Steinhardt",
+        "Pohlenz",
+        "Merkt"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Steinhardt",
+            "Pohlenz",
+            "Merkt"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Steinhardt",
+            "Pohlenz",
+            "Merkt"
+          ],
+          "source_url": "https://api.openalex.org/works/W2766362479"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.3217/zfhe-12-03/01",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.3217/zfhe-12-03/01",
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.3217/zfhe-12-03/01",
+          "source_url": "https://api.openalex.org/works/W2766362479"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Zeitschrift für Hochschulentwicklung",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Zeitschrift für Hochschulentwicklung",
+            "Zeitschrift für Hochschulentwicklung (Journal for Higher Education Development)"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Zeitschrift für Hochschulentwicklung",
+          "source_url": "https://api.openalex.org/works/W2766362479"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_one_source",
+      "value": 12,
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "review_disagreement",
+      "value": "3",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Jg.12/Nr.3",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+          ]
+        },
+        {
+          "value": "Jg.12/Nr.3",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2766362479"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "ger"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "de",
+          "source_url": "https://api.openalex.org/works/W2766362479"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "review_disagreement",
+      "value": "journal_article",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "editorial",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2766362479"
+          ]
+        }
+      ]
+    },
+    "author1:name": {
+      "status": "review_disagreement",
+      "value": "Steinhardt, Isabel",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Steinhardt",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+          ]
+        },
+        {
+          "value": "Steinhardt",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2766362479"
+          ]
+        }
+      ]
+    },
+    "author1:orcid": {
+      "status": "verified_one_source",
+      "value": "0000-0002-2590-6189",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Pohlenz, Philipp",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pohlenz",
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pohlenz",
+          "source_url": "https://api.openalex.org/works/W2766362479"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Merkt, Marianne",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Merkt",
+          "source_url": "https://api.crossref.org/works/10.3217/zfhe-12-03/01"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Merkt",
+          "source_url": "https://api.openalex.org/works/W2766362479"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

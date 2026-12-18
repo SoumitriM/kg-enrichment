@@ -5,10 +5,12 @@ from __future__ import annotations
 import hashlib
 import html
 import math
+import os
 import random
 import re
 import unicodedata
 from difflib import SequenceMatcher
+from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
@@ -17,6 +19,7 @@ from .http import ApiClient
 
 OPENALEX = "https://api.openalex.org"
 CROSSREF = "https://api.crossref.org"
+SPRINGER = "https://api.springernature.com/meta/v2/json"  # D52: Springer Nature's own record of its papers
 UNPAYWALL = "https://api.unpaywall.org/v2"
 ORCID_API = "https://pub.orcid.org/v3.0"
 
@@ -55,8 +58,19 @@ def _surnames_cr(msg: dict) -> list[str]:
     return [_norm(a.get("family")) for a in msg.get("author") or []]
 
 
+def display_surname(name: str | None) -> str:
+    """Surname of a display name: OpenAlex writes most as "First Last", some as "Last, First" ("Tornede, Alexander")."""
+    name = str(name or "").strip()
+    return name.split(",")[0].strip() if "," in name else (name.split() or [""])[-1]
+
+
+def display_given(name: str | None) -> str:
+    name = str(name or "").strip()
+    return name.split(",", 1)[1].strip() if "," in name else " ".join(name.split()[:-1])
+
+
 def _surnames_oa(work: dict) -> list[str]:
-    return [_norm((a.get("author") or {}).get("display_name", "").split(" ")[-1])
+    return [_norm(display_surname((a.get("author") or {}).get("display_name")))
             for a in work.get("authorships") or []]
 
 
@@ -132,7 +146,34 @@ def match_paper(api: ApiClient, record: dict) -> dict:
     if not doi:
         doi = normalize_doi((oa or {}).get("doi")) or normalize_doi((cr or {}).get("DOI"))
     return {"status": "found" if (oa or cr) else "no_match", "doi": doi, "openalex": oa, "crossref": cr,
-            "identity": checks}
+            "springer": springer_record(api, doi), "scopus": scopus_record(api, doi), "identity": checks}
+
+
+def _env(name: str) -> str:
+    """A key from the environment or the repo's .env (never printed or cached)."""
+    if os.environ.get(name):
+        return os.environ[name].strip()
+    env = Path(__file__).resolve().parents[3] / ".env"
+    for line in env.read_text(encoding="utf-8").splitlines() if env.exists() else []:
+        if line.startswith(name + "="):
+            return line.split("=", 1)[1].strip().strip('"').strip("'")
+    return ""
+
+
+def springer_record(api: ApiClient, doi: str | None) -> dict | None:
+    """Springer Nature's metadata record for a Springer DOI (10.1007/…), or None (other publishers, no key, not found)."""
+    key = _env("SPRINGER_META_KEY")
+    if not (doi and doi.startswith("10.1007/") and key):
+        return None
+    recs = (api.get_json(SPRINGER, {"q": f"doi:{doi}", "api_key": key}) or {}).get("records") or []
+    return recs[0] if recs and normalize_doi(recs[0].get("doi")) == doi else None
+
+
+def springer_year(sp: dict) -> str | None:
+    """The print year (D19): printDate; a book chapter's publicationDate is its book's. A journal article without a
+    print date gives none (its publicationDate can be the online-first date)."""
+    date = sp.get("printDate") or (sp.get("publicationDate") if sp.get("contentType") != "Article" else None)
+    return (date or "")[:4] or None
 
 
 # ---------------------------------------------------------------- extraction helpers
@@ -187,7 +228,7 @@ def _source_urls(match: dict, contact: str | None) -> dict:
 
 def paper_values(field: str, match: dict, unpaywall: dict | None) -> dict[str, tuple[Any, str]]:
     """{source: (value, evidence)} for one paper-level field, from every API that has it."""
-    oa, cr = match["openalex"] or {}, match["crossref"] or {}
+    oa, cr, sp = match["openalex"] or {}, match["crossref"] or {}, match.get("springer") or {}
     biblio = oa.get("biblio") or {}
     src = ((oa.get("primary_location") or {}).get("source") or {})
     out: dict[str, tuple[Any, str]] = {}
@@ -202,9 +243,11 @@ def paper_values(field: str, match: dict, unpaywall: dict | None) -> dict[str, t
     elif field == "volume":
         put("crossref", cr.get("volume"), f'volume = "{cr.get("volume")}"')
         put("openalex", biblio.get("volume"), f'biblio.volume = "{biblio.get("volume")}"')
+        put("springer", sp.get("volume"), f'volume = "{sp.get("volume")}"')
     elif field == "issue":
         put("crossref", cr.get("issue"), f'issue = "{cr.get("issue")}"')
         put("openalex", biblio.get("issue"), f'biblio.issue = "{biblio.get("issue")}"')
+        put("springer", sp.get("number"), f'number = "{sp.get("number")}"')
     elif field in (PAGE_FIRST, PAGE_LAST):
         first, last = _split_page(cr.get("page"))
         if cr.get("article-number"):
@@ -213,22 +256,33 @@ def paper_values(field: str, match: dict, unpaywall: dict | None) -> dict[str, t
             put("crossref", first if field == PAGE_FIRST else last, f'page = "{cr.get("page")}"')
         key = "first_page" if field == PAGE_FIRST else "last_page"
         put("openalex", biblio.get(key), f'biblio.{key} = "{biblio.get(key)}"')
+        sk = "startingPage" if field == PAGE_FIRST else "endingPage"
+        put("springer", sp.get(sk), f'{sk} = "{sp.get(sk)}"')
     elif field == "issn":
         put("crossref", cr.get("ISSN"), f'ISSN = {cr.get("ISSN")}, issn-type = {cr.get("issn-type")}')
         put("openalex", src.get("issn"), f'primary_location.source.issn = {src.get("issn")}')
+        put("springer", [x for x in (sp.get("issn"), sp.get("eIssn")) if x], f'issn = {sp.get("issn")}, eIssn = {sp.get("eIssn")}')
     elif field == "isbn":
         put("crossref", cr.get("ISBN"), f'ISBN = {cr.get("ISBN")}, isbn-type = {cr.get("isbn-type")}')
+        put("springer", [x for x in (sp.get("printIsbn") or sp.get("isbn"), sp.get("electronicIsbn")) if x],
+            f'printIsbn = {sp.get("printIsbn")}, electronicIsbn = {sp.get("electronicIsbn")}')
     elif field == "publisher":
         # OpenAlex host_organization is the parent company, so it is not compared with Crossref.
         put("crossref", cr.get("publisher"), f'publisher = "{cr.get("publisher")}"')
+        put("springer", sp.get("publisherName") or sp.get("publisher"), f'publisherName = "{sp.get("publisherName")}"')
     elif field == "publisher place":
         put("crossref", cr.get("publisher-location"), f'publisher-location = "{cr.get("publisher-location")}"')
     elif field == "editors":
         eds = [" ".join(x for x in (e.get("given"), e.get("family")) if x) for e in cr.get("editor") or []]
         put("crossref", eds, f"editor = {eds}")
+        sp_eds = [e["bookEditor"] for e in sp.get("bookEditors") or [] if e.get("bookEditor")]
+        put("springer", sp_eds, f"bookEditors = {sp_eds}")
     elif field == "abstract":
         put("crossref", _jats_to_text(cr.get("abstract")), "abstract (JATS)")
         put("openalex", _inverted_to_text(oa.get("abstract_inverted_index")), "abstract_inverted_index (rebuilt)")
+        put("springer", sp.get("abstract") if isinstance(sp.get("abstract"), str) else None, "abstract")
+    elif field == "keywords":  # the authors' keywords, as the publisher holds them (D8)
+        put("springer", sp.get("keyword"), "keyword")
     elif field == "open-access status":
         if unpaywall:
             put("unpaywall", unpaywall.get("oa_status"),
@@ -265,26 +319,63 @@ def orcid_lists_paper(api: ApiClient, orcid: str, doi: str | None, title: str) -
     return False
 
 
-def _api_author(match: dict, ris_author: dict, position: int) -> tuple[dict | None, dict | None]:
-    """The Crossref and OpenAlex author entries for one RIS author (by surname, then position)."""
+def _pick(entries: list, surname_of, last: str, position: int, n_authors: int | None):
+    """The entry for one RIS author: by surname (the nearest position if two share it), else the same position."""
+    at_position = entries[position - 1] if 0 < position <= len(entries) else None
+    if not last:
+        return at_position
+    key = last.replace(" ", "")
+    names = [(surname_of(e) or "").replace(" ", "") for e in entries]
+    hits = [i for i, n in enumerate(names) if n == key]
+    if not hits:  # spelling variants ("garciaperez" / "perez"): only if exactly one entry fits; "li" ≠ "ligges"
+        hits = [i for i, n in enumerate(names) if min(len(n), len(key)) >= 4 and (key in n or n in key)]
+        if len(hits) != 1:
+            return at_position if n_authors and len(entries) == n_authors else None
+    return entries[min(hits, key=lambda i: abs(i + 1 - position))]  # two "Wang"s: the nearest position
+
+
+SCOPUS = "https://api.elsevier.com/content/abstract/doi"
+
+
+def scopus_record(api: ApiClient, doi: str | None) -> dict | None:
+    """Scopus's record of a paper (D65): needs ELSEVIER_API_KEY (sent as a header, never cached) and the UPB network.
+    None without a DOI, a key, the network, or a Scopus record."""
+    key = _env("ELSEVIER_API_KEY")
+    if not (doi and key):
+        return None
+    try:
+        body = api.get_json(f"{SCOPUS}/{doi}", headers={"X-ELS-APIKey": key, "Accept": "application/json"})
+    except RuntimeError:  # 401 off the UPB network: not cached, tried again next run
+        return None
+    return (body or {}).get("abstracts-retrieval-response")
+
+
+def scopus_affiliations(sc: dict | None, ris_author: dict, position: int, n_authors: int | None = None) -> list[str]:
+    """One RIS author's affiliations in Scopus: the institution's name, city, country (Scopus's own institution
+    names, so they rarely match the printed text word for word; Matcher compares them by ROR id)."""
+    if not sc:
+        return []
+    aff = sc.get("affiliation") or []
+    names = {a.get("@id"): ", ".join(x for x in (a.get("affilname"), a.get("affiliation-city"), a.get("affiliation-country")) if x)
+             for a in (aff if isinstance(aff, list) else [aff])}
+    authors = (sc.get("authors") or {}).get("author") or []
+    a = _pick(authors, lambda e: _norm(e.get("ce:surname")), _norm(ris_author.get("last_name")), position, n_authors)
+    ids = (a or {}).get("affiliation") or []
+    return list(dict.fromkeys(names[i["@id"]] for i in (ids if isinstance(ids, list) else [ids]) if names.get(i.get("@id"))))
+
+
+def _api_author(match: dict, ris_author: dict, position: int, n_authors: int | None = None) -> tuple[dict | None, dict | None]:
+    """The Crossref and OpenAlex author entries for one RIS author (by surname, then position). If no entry has the
+    RIS surname and the source lists as many authors as RIS, the entry at the same position: RIS sometimes has the
+    name swapped or an old name (46355 "Adrián, Sosa Hernández V"; Adam/Clever), and OpenAlex's author at a
+    position is the printed one for ~99.5% of 378 authors checked against the papers."""
     last = _norm(ris_author.get("last_name"))
     cr_authors = (match["crossref"] or {}).get("author") or []
     oa_authors = (match["openalex"] or {}).get("authorships") or []
 
-    def pick(entries, surname_of):
-        if not last:
-            return entries[position - 1] if 0 < position <= len(entries) else None
-        key = last.replace(" ", "")
-        names = [(surname_of(e) or "").replace(" ", "") for e in entries]
-        hits = [i for i, n in enumerate(names) if n == key]
-        if not hits:  # spelling variants ("garciaperez" / "perez"): only if exactly one entry fits; "li" ≠ "ligges"
-            hits = [i for i, n in enumerate(names) if min(len(n), len(key)) >= 4 and (key in n or n in key)]
-            if len(hits) != 1:
-                return None
-        return entries[min(hits, key=lambda i: abs(i + 1 - position))]  # two "Wang"s: the nearest position
-
+    pick = lambda entries, surname_of: _pick(entries, surname_of, last, position, n_authors)
     cr = pick(cr_authors, lambda a: _norm(a.get("family")))
-    oa = pick(oa_authors, lambda a: _norm((a.get("author") or {}).get("display_name", "").split(" ")[-1]))
+    oa = pick(oa_authors, lambda a: _norm(display_surname((a.get("author") or {}).get("display_name"))))
     return cr, oa
 
 
@@ -418,7 +509,7 @@ def _source_url(source: str, value: Any, urls: dict) -> str | None:
 def _author_values(api: ApiClient, match: dict, raw: dict, gap: dict):
     pos = gap["author_position"]
     ris_author = (raw.get("author") or [])[pos - 1]
-    cr_a, oa_a = _api_author(match, ris_author, pos)
+    cr_a, oa_a = _api_author(match, ris_author, pos, len(raw.get("author") or []))
     out: dict[str, tuple[Any, str]] = {}
     if gap["field"] == "orcid":
         cr_orcid = (cr_a or {}).get("ORCID")
@@ -435,12 +526,14 @@ def _author_values(api: ApiClient, match: dict, raw: dict, gap: dict):
             out["openalex"] = (_bare_orcid(oa_orcid), f"authorships[{pos}].author.orcid = {oa_orcid}")
         return out
     # affiliation: what is printed on the paper
-    raw_affs = (oa_a or {}).get("raw_affiliation_strings") or []
-    if raw_affs:
-        out["openalex"] = ([_clean_affiliation(a) for a in raw_affs], "authorships[].raw_affiliation_strings")
+    oa_affs = openalex_affiliations(oa_a or {})
+    if oa_affs:
+        out["openalex"] = (oa_affs, "authorships[].affiliations, one per institution")
     cr_affs = [_clean_affiliation(a["name"]) for a in (cr_a or {}).get("affiliation") or [] if a.get("name")]
     if cr_affs:
         out["crossref"] = (cr_affs, "author[].affiliation[].name")
+    if sc_affs := scopus_affiliations(match.get("scopus"), ris_author, pos, len(raw.get("author") or [])):
+        out["scopus"] = (sc_affs, "Scopus authors[].affiliation -> affiliation[].affilname (D65)")
     return out
 
 
@@ -452,7 +545,54 @@ def semantic_scholar(api: ApiClient, doi: str | None) -> dict:
 
 def _clean_affiliation(text: str) -> str:
     text = re.sub(r"\S+@\S+", "", html.unescape(text))  # some deposits append the author's email
+    text = re.sub(r",(?=\S)", ", ", text)  # "University of Bremen,Dept. of ..." -> "University of Bremen, Dept. of ..."
     return re.sub(r"\s+", " ", text).strip(" ,;")
+
+
+def openalex_affiliations(authorship: dict) -> list[str]:
+    """One affiliation text per institution from an OpenAlex authorship. OpenAlex often lists the same university
+    several times (another department, another order, no accents): texts linked to the same institution ids (one
+    institution, so one country) are one affiliation. Of those, the text that names the institution is kept
+    ("University of Notre Dame, ..." over "Department of ..., Notre Dame"), else the first. Texts that share one
+    institution id are one affiliation even when one also names another (HAL's "UBC - University of British Columbia
+    [Canada] (Vancouver Campus / Okanagan Campus)"). Texts without institution ids are one when they have the same words."""
+    words = lambda t: set(re.findall(r"[a-z0-9]+", unicodedata.normalize("NFKD", str(t).replace("ß", "ss")).encode("ascii", "ignore").decode().lower()))
+    names = {i.get("id"): words(i.get("display_name") or "") for i in authorship.get("institutions") or []}
+    items = authorship.get("affiliations") or [{"raw_affiliation_string": a} for a in authorship.get("raw_affiliation_strings") or []]
+    groups: list[tuple[set, list[str], frozenset]] = []  # (institution ids, texts in OpenAlex's order, words if no ids)
+    for item in items:
+        text = _clean_affiliation(item.get("raw_affiliation_string") or "")
+        ids = set(item.get("institution_ids") or [])
+        if not text:
+            continue
+        if ids:  # texts sharing an institution are one affiliation ("UBC - University of British Columbia [...]")
+            hits = [g for g in groups if g[0] & ids]
+            if hits:
+                first = hits[0]
+                for g in hits[1:]:  # this text joins two groups: they are one affiliation too
+                    first[0].update(g[0]); first[1].extend(g[1]); groups.remove(g)
+                first[0].update(ids); first[1].append(text)
+                continue
+            groups.append((ids, [text], frozenset()))
+        else:
+            key = frozenset(words(text))
+            hit = next((g for g in groups if not g[0] and g[2] == key), None)
+            hit[1].append(text) if hit else groups.append((set(), [text], key))
+    out = []
+    for ids, texts, _ in groups:
+        named = [t for t in texts if any(names.get(i) and names[i] <= words(t) for i in ids)]
+        out.append((named or texts)[0])
+    return out
+
+
+def openalex_unlinked(authorship: dict) -> set[str]:
+    """OpenAlex affiliation texts with no institution link, when the same author has a linked one (D62): a team or
+    sub-unit that HAL lists as its own structure ("RO - Recherche Opérationnelle (France)" beside "Sorbonne
+    Université, CNRS, LIP6")."""
+    items = authorship.get("affiliations") or []
+    if not any(i.get("institution_ids") for i in items):
+        return set()
+    return {_clean_affiliation(i.get("raw_affiliation_string") or "") for i in items if not i.get("institution_ids")} - {""}
 
 
 def _bare_orcid(orcid: str) -> str:

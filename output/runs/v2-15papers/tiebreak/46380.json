@@ -1,0 +1,129 @@
+{
+  "ris_id": "46380",
+  "title": "Analyzing the BBOB Results by Means of Benchmarking Concepts",
+  "year": "2015",
+  "authors": [
+    "Mersmann, O",
+    "Preuss, M",
+    "Trautmann, Heike",
+    "Bischl, B",
+    "Weihs, C"
+  ],
+  "doi": "10.1162/evco_a_00134",
+  "landing_url": "https://doi.org/10.1162/evco_a_00134",
+  "allowed_publisher_hosts": [
+    "direct.mit.edu",
+    "mitpressjournals.org"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46380.pdf",
+  "local_pdf_source": "https://scholarlypublications.universiteitleiden.nl/download/1887/74174/1?col=81522199450002711",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nAnalyzing the BBOB Results by Means\nof Benchmarking Concepts\nO. Mersmann\nolafm@statistik.tu-dortmund.de\nChair of Computational Statistics, TU Dortmund University, Germany\nM. Preuss\nmike.preuss@uni-muenster.de\nChair of Information Systems and Statistics, University of Muenster, Germany\nH. Trautmann\ntrautmann@wi.uni-muenster.de\nChair of Information Systems and Statistics, University of Muenster, Germany\nB. Bischl\nbischl@statistik.tu-dortmund.de\nChair of Computational Statistics, TU Dortmund University, Germany\nC. Weihs\nweihs@statistik.tu-dortmund.de\nChair of Computational Statistics, TU Dortmund University, Germany\ndoi:10.1162/EVCO_a_00134\nAbstract\nWe present methods to answer two basic questions that arise when benchmarking opti-\nmization algorithms. The ﬁrst one is: which algorithm is the “best” one? and the second\none is: which algorithm should I use for my real-world problem? Both are connected\nand neither is easy to answer. We present a theoretical framework for designing and\nanalyzing the raw data of such benchmark experiments. This represents a ﬁrst step in\nanswering the aforementioned questions. The 2009 and 2010 BBOB benchmark results\nare analyzed by means of this framework and we derive insight regarding the answers\nto the two questions. Furthermore, we discuss how to properly aggregate rankings\nfrom algorithm evaluations on individual problems into a consensus, its theoretical\nbackground and which common pitfalls should be avoided. Finally, we address the\ngrouping of test problems into sets with similar optimizer rankings and investigate\nwhether these are reﬂected by already proposed test problem characteristics, ﬁnding\nthat this is not always the case.\nKeywords\nEvolutionary optimization, benchmarking, exploratory landscape analysis, BBOB test\nset, multidimensional scaling, consensus ranking.\n1\nIntroduction\nIn the domain of stochastic optimization, the available theory is still too limited to pre-\ndict the performance of different algorithms on more than the most simple objective\nfunctions. Therefore, benchmarking plays a vital role in developing and comparing\nthese types of algorithms. The BBOB 2009 and 2010 (Hansen et al., 2009a, 2009b, and\nfollow-ups for Hansen et al. 2010) results provide the most sophisticated benchmark-\ning data currently available, and their speciﬁc strength lies in the inclusion of many\nclassic and modern optimization algorithms from ﬁelds outside of evolutionary com-\nputation. Although a result summary has already been published by the organizers\n(Auger et al., 2010), much more can be learned from the available data when inspected\nManuscript received: October 15, 2010; revised: October 10, 2012, September 1, 2013, and May 18, 2014;\naccepted: June 10, 2014.\nC⃝2015 by the Massachusetts Institute of Technology\nEvolutionary Computation 23(1): 161–185\n\n--- page 2 ---\nO. Mersmann, M. Preuss, H. Trautmann, B. Bischl, and C. Weihs\nfrom a slightly different angle, namely through benchmarking theory (see Section 2), a\nlong-since existing branch of statistics. A ﬁrst attempt in this direction has been made\nby Mersmann et al. (2010a), solely considering the BBOB 2009 data. In the present work,\nwe aggregate the data from 2009 and 2010 and expand the portfolio of applied statistical\ntechniques. Due to the large number of algorithms from both conferences (64) it also\nbecame inevitable to group the algorithms according to their main idea, choosing only\none representative of each group for comparison as documented in Section 3.3. Such\ngrouping is of course subjective, however we have tried to be as fair as possible, so\nas to obtain a good overview of the capabilities of the different classes of algorithms\ncurrently available on the BBOB test problems.\nWho is the winner of an optimization competition and does this question make any\nsense? Without clearly qualifying one method as the overall winner, Hansen et al. (2010)\nsuggest looking at such measures as the number of problems solved satisfactorily over\nthe number of evaluations. This perspective implies that the most successful algorithms\ncan solve the largest possible fraction of problems in the shortest time, thereby suggest-\ning a default method to be employed if no problem knowledge is available. There may,\nhowever, be algorithms which are especially well suited for problems that cannot be\nsolved well by the winning method. One may further argue that some problem prop-\nerties are available even for a black box problem of unknown structure, for example,\nits dimensionality. Or preliminary runs with standard (gradient based) methods might\nhave hinted at a unimodal or multimodal structure of the function landscape.\nThus, we can state that: (1) looking at different classes of problems makes sense,\nand (2) choosing a best algorithm (possibly for only a subgroup), requires ﬁnding a\nranking for the aggregation of the data of the respective test functions. The latter is\nmade possible by using consensus ranking methods which we introduce in Section 2.2.\nUnfortunately, there cannot be a consensus ranking method that satisﬁes a complete\nset of reasonable, intuitive prerequisites simultaneously. Instead, we will have to make\na subjective choice which will inﬂuence our interpretation of the resulting consensus.\nThese methods, while not particularly well known in the EC community, are often used\nin other disciplines and should not be dismissed as exotic. Examples of the applications\nof consensus methods in everyday life are sporting events where several rankings are\nproduced by a panel of judges, races, and so on, and then averaged to ﬁnd the winner\nof the competition.\nThe ultimate goal of a comparison of methods on a benchmark suite should be to\ndetect which optimization algorithm to use for a given practical problem, but clearly,\nnot every imaginable problem can be represented by a benchmark. Additionally, bench-\nmarking also suits the purpose of algorithm development as one may try to enhance\na method that does not work too well on some problems. Therefore, it is essential that\nwe are able to determine the difﬁculty that a problem poses for an algorithm. In any\ncase, some generalization from single problems to problem groups is necessary. The\nBBOB test set is partitioned into ﬁve groups according to very general properties. But\ndo these problem groups match the abilities of the optimization algorithms under test\nwell? Or shall they be restructured according to other criteria? We treat this question in\nSection 3.5, coming to the conclusion that the groups are largely well chosen, but with\nsome exceptions.\nThe assignment of problems to groups is also interesting from another perspective:\nIf one is confronted with a new problem of which not much is known, it would be\ndesirable to automatically detect some of its properties and then sort it into an existing\ngroup for which good optimization algorithms are available. This is our long term goal,\n162\nEvolutionary Computation\nVolume 23, Number 1\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "MIT Press - Journals",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "Evolutionary optimization",
+            "benchmarking",
+            "exploratory landscape analysis",
+            "BBOB test set",
+            "multidimensional scaling",
+            "consensus ranking"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Bischl, B",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-6002-6980",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Weihs, C",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2015",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": 2014,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2107230221"
+          ]
+        }
+      ]
+    }
+  ]
+}

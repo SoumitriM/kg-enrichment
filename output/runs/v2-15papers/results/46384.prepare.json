@@ -1,0 +1,729 @@
+{
+  "ris_id": "46384",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46384.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W18977443",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783319107615",
+            "9783319107622"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14",
+          "evidence": "ISBN = ['9783319107615', '9783319107622'], isbn-type = [{'value': '9783319107615', 'type': 'print'}, {'value': '9783319107622', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-319-10761-5",
+            "978-3-319-10762-2"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10762-2_14",
+          "evidence": "printIsbn = 978-3-319-10761-5, electronicIsbn = 978-3-319-10762-2"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-319-10762-2_14",
+          "source_url": "https://doi.org/10.1007/978-3-319-10762-2_14",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-319-10762-2_14",
+          "source_url": "https://api.openalex.org/works/W18977443",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-319-10762-2_14\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-319-10762-2_14",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W18977443",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Wessing, S",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computer Science, TU Dortmund, Germany",
+            "TU. Dortmund"
+          ],
+          "source_url": "https://api.openalex.org/works/W18977443",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Preuss, M",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics Group, University of Münster, Germany",
+            "#N##TAB##TAB##TAB##TAB# University of Münster#N##TAB##TAB##TAB#"
+          ],
+          "source_url": "https://api.openalex.org/works/W18977443",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics Group, University of Münster, Germany",
+            "#N##TAB##TAB##TAB##TAB# University of Münster#N##TAB##TAB##TAB#"
+          ],
+          "source_url": "https://api.openalex.org/works/W18977443",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Multimodal optimization",
+            "global optimization",
+            "multiobjective selection",
+            "convergence detection",
+            "stopping criteria"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Wessing, S",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Preuss, M",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://api.openalex.org/works/W18977443",
+          "evidence": "openalex author ORCID 0000-0003-4681-1346"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Stopping Criteria for Multimodal Optimization",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Stopping Criteria for Multimodal Optimization",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Stopping Criteria for Multimodal Optimization",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Stopping Criteria for Multimodal Optimization",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Stopping Criteria for Multimodal Optimization",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2014",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2014,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2014,
+          "source_url": "https://api.openalex.org/works/W18977443"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2014",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2014",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Wessing",
+        "Preuss",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Wessing",
+            "Preuss",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Wessing",
+            "Preuß",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W18977443"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Wessing",
+            "Preuss",
+            "Trautmann"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-319-10762-2_14",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-319-10762-2_14",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-319-10762-2_14",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Proceedings of the Parallel Problem Solving from Nature — PPSN XIII",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Parallel Problem Solving from Nature – PPSN XIII",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Parallel Problem Solving from Nature – PPSN XIII"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_with_vor",
+      "value": 8672,
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": 8672,
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "141",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "141",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "141",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "141",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "150",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "150",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "150",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "150",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Multimodal optimization requires maintenance of a good search space coverage and approximation of several optima at the same time. We analyze two constitutive optimization algorithms and show that in many cases, a phase transition occurs at some point, so that either diversity collapses or optimization stagnates. But how to derive suitable stopping criteria for multimodal optimization? Experimental results indicate that an algorithm’s population contains sufficient information to estimate the point in time when several performance indicators reach their optimum. Thus, stopping criteria are formulated based on summary characteristics employing objective values and mutation strength.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Multimodal optimization requires maintenance of a good search space coverage and approximation of several optima at the same time. We analyze two constitutive optimization algorithms and show that in many cases, a phase transition occurs at some point, so that either diversity collapses or optimization stagnates. But how to derive suitable stopping criteria for multimodal optimization? Experimental results indicate that an algorithm’s population contains sufficient information to estimate the point in time when several performance indicators reach their optimum. Thus, stopping criteria are formulated based on summary characteristics employing objective values and mutation strength.",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Multimodal optimization requires maintenance of a good search space coverage and approximation of several optima at the same time. We analyze two constitutive optimization algorithms and show that in many cases, a phase transition occurs at some point, so that either diversity collapses or optimization stagnates. But how to derive suitable stopping criteria for multimodal optimization? Experimental results indicate that an algorithm’s population contains sufficient information to estimate the point in time when several performance indicators reach their optimum. Thus, stopping criteria are formulated based on summary characteristics employing objective values and mutation strength.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Wessing, S",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Simon Wessing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Simon Wessing",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Wessing, S",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Preuss, M",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mike Preuss",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mike Preuß",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Preuss, M",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-10762-2_14"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-10762-2_14.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W18977443"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "ris_id": "11930",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE",
+          "source_url": "https://api.crossref.org/works/10.1109/icassp.2005.1416129",
+          "evidence": "publisher = \"IEEE\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1520-6149",
+            "2379-190X"
+          ],
+          "source_url": "https://api.openalex.org/works/W2146928779",
+          "evidence": "primary_location.source.issn = ['1520-6149', '2379-190X']"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Warsitz, Ernst",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Communications Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2146928779",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Haeb-Umbach, Reinhold",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9468-7330",
+          "source_url": "https://api.openalex.org/works/W2146928779",
+          "evidence": "openalex author ORCID 0000-0001-9468-7330"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-9468-7330",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-9468-7330/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Haeb-Umbach, Reinhold",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Communications Engineering, University of Paderborn, Paderborn, Germany",
+            "Dept. of Commun. Eng., Paderborn Univ., Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2146928779",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Warsitz, Ernst",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Acoustic filter-and-sum beamforming by adaptive principal component analysis",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Acoustic Filter-and-Sum Beamforming by adaptive Principal Component Analysis",
+          "source_url": "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Acoustic Filter-and-Sum Beamforming by adaptive Principal Component Analysis",
+          "source_url": "https://api.openalex.org/works/W2146928779"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2005",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": 2006,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2146928779"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Warsitz",
+        "Haeb-Umbach"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Ernst Warsitz",
+            "Reinhold Haeb-Umbach"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Warsitz",
+            "Haeb‐Umbach"
+          ],
+          "source_url": "https://api.openalex.org/works/W2146928779"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1109/ICASSP.2005.1416129",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/icassp.2005.1416129",
+          "source_url": "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/icassp.2005.1416129",
+          "source_url": "https://api.openalex.org/works/W2146928779"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP 2005)",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "IEEE International Conference on Acoustics Speech and Signal Processing",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2146928779"
+          ]
+        },
+        {
+          "value": [
+            "Proceedings. (ICASSP '05). IEEE International Conference on Acoustics, Speech, and Signal Processing, 2005."
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 4,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4",
+          "source_url": "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4",
+          "source_url": "https://api.openalex.org/works/W2146928779"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": "iv/797",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "797",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+          ]
+        },
+        {
+          "value": "797",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2146928779"
+          ]
+        }
+      ]
+    },
+    "last page (or article number)": {
+      "status": "review_disagreement",
+      "value": "iv/800 Vol. 4",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "800",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+          ]
+        },
+        {
+          "value": "800",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2146928779"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2146928779"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "For human-machine interfaces in distant-talking environments multichannel signal processing is often employed to obtain an enhanced signal for subsequent processing. In this paper we propose a novel adaptation algorithm for a filter-and-sum beamformer to adjust the coefficients of FIR filters to changing acoustic room impulses, e.g. due to speaker movement. A deterministic and a stochastic gradient ascent algorithm are derived from a constrained optimization problem, which iteratively estimates the eigenvector corresponding to the largest eigenvalue of the cross power spectral density of the microphone signals. The method does not require an explicit estimation of the speaker location. The experimental results show fast adaptation and excellent robustness of the proposed algorithm.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "For human-machine interfaces in distant-talking environments multichannel signal processing is often employed to obtain an enhanced signal for subsequent processing. In this paper we propose a novel adaptation algorithm for a filter-and-sum beamformer to adjust the coefficients of FIR filters to changing acoustic room impulses, e.g. due to speaker movement. A deterministic and a stochastic gradient ascent algorithm are derived from a constrained optimization problem, which iteratively estimates the eigenvector corresponding to the largest eigenvalue of the cross power spectral density of the microphone signals. The method does not require an explicit estimation of the speaker location. The experimental results show fast adaptation and excellent robustness of the proposed algorithm.",
+          "source_url": "https://api.openalex.org/works/W2146928779"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2146928779"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Warsitz, Ernst",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ernst Warsitz",
+          "source_url": "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ernst Warsitz",
+          "source_url": "https://api.openalex.org/works/W2146928779"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Haeb-Umbach, Reinhold",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Reinhold Haeb-Umbach",
+          "source_url": "https://api.crossref.org/works/10.1109/icassp.2005.1416129"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Reinhold Haeb‐Umbach",
+          "source_url": "https://api.openalex.org/works/W2146928779"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

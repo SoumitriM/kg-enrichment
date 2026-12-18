@@ -17,26 +17,8 @@
   "local_pdf": "output/runs/v2-15papers/review_pdfs/54642.pdf",
   "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-031-70068-2_10.pdf",
   "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nHybridizing Target- and SHAP-Encoded\nFeatures for Algorithm Selection\nin Mixed-Variable Black-Box Optimization\nKonstantin Dietrich1,2(B)\n, Raphael Patrick Prager3\n, Carola Doerr4\n,\nand Heike Trautmann5,6\n1 Big Data Analytics in Transportation, TU Dresden, Dresden, Germany\nkonstantin.dietrich@tu-dresden.de\n2 ScaDS.AI, Dresden, Germany\n3 Data Science: Statistics and Optimization, University of Münster,\nMünster, Germany\nraphael.prager@wi.uni-muenster.de\n4 Sorbonne Université, CNRS, LIP6, Paris, France\ncarola.doerr@lip6.fr\n5 Machine Learning and Optimisation, Paderborn University, Paderborn, Germany\nheike.trautmann@uni-paderborn.de\n6 Data Management and Biometrics Group, University of Twente,\nEnschede, Netherlands\nAbstract. Exploratory landscape analysis (ELA) is a well-established\ntool to characterize optimization problems via numerical features. ELA\nis used for problem comprehension, algorithm design, and applications\nsuch as automated algorithm selection and conﬁguration. Until recently,\nhowever, ELA was limited to search spaces with either continuous or dis-\ncrete variables, neglecting problems with mixed variable types. This gap\nwas addressed in a recent study that uses an approach based on target-\nencoding to compute exploratory landscape features for mixed-variable\nproblems.\nIn this work, we investigate an alternative encoding scheme based on\nSHAP values. While these features do not lead to better results in the\nalgorithm selection setting considered in previous work, the two diﬀer-\nent encoding mechanisms exhibit complementary performance. Combin-\ning both feature sets into a hybrid approach outperforms each encod-\ning mechanism individually. Finally, we experiment with two diﬀerent\nways of meta-selecting between the two feature sets. Both approaches\nare capable of taking advantage of the performance complementarity of\nthe models trained on target-encoded and SHAP-encoded feature sets,\nrespectively.\nKeywords: Mixed-Variable Optimisation · SHAP · Automated\nAlgorithm Selection\nc\n⃝The Author(s), under exclusive license to Springer Nature Switzerland AG 2024\nM. Aﬀenzeller et al. (Eds.): PPSN 2024, LNCS 15149, pp. 154–169, 2024.\nhttps://doi.org/10.1007/978-3-031-70068-2_10\n\n--- page 2 ---\nHybridizing TE and SH Features for AS in Mixed-Variable BBO\n155\n1\nIntroduction\nExploratory landscape analysis (ELA), also referred to as ﬁtness landscape anal-\nysis, has shown to be a powerful tool to characterize the landscape of continuous\nblack-box optimization problems [17]. This type of problems lacks a closed-form\nrepresentation and does not provide any gradient information to exploit.\nIn a plethora of studies, ELA’s usefulness has been demonstrated; either to\nbetter understand the behavior of an algorithm during its optimization pro-\ncess [11,15], to determine the degree of multi-modality, global structure or other\nstructural properties of an optimization landscape [17,31], or to use ELA as a\nmeans in automated algorithm selection [7,9,21,33] and conﬁguration [3,5,25].\nDespite this popularity, ELA has neither been disseminated to other research\ndomains, nor is it really used by practitioners. We hypothesize that one major\ncaveat is the limitation to the purely continuous space. In fact, many black-box\noptimization problems exhibit a mixed-search space, where the search space\ncan be an arbitrary mixture of continuous, integer, and categorical decision\nvariables. This type of problems is often referred to as mixed-variable problem\n(MVP) [14,23]. While there have been successful attempts to extend ELA to the\nbinary or mixed-integer space [26,27], these works still do not consider categor-\nical decision variables.\nThis has been addressed in a recent study by [30]. The authors propose a\nmethodology which allows the computation of ELA features for black-box prob-\nlems with mixed search spaces. This methodology is evaluated in an automated\nalgorithm selection setting where several algorithms are benchmarked on a set\nof hyperparameter optimization (HPO) problems as important representatives\nof the MVP domain. Thereafter, ELA features are used to automatically select\nan appropriate algorithm out of the portfolio for any given problem instance.\nThereby, they demonstrate that their developed methodology is able to discrimi-\nnate between problem instances. The results show that this approach is superior\ncompared to relying on any single algorithm out of the portfolio. Their pro-\nposed methodology contains a variety of diﬀerent steps of which one pertains to\nthe transformation of categorical variables into continuous ones. The considered\ntransformations are one-hot encoding (as a baseline) and target-encoding [18].\nThe contribution of this study is that we extend the work of [30] by intro-\nducing a diﬀerent encoding method based on SHAP (SHapley Additive exPla-\nnations) values [16]. These values have the advantage that they can represent\nthe features additive contribution to the prediction. In doing so the categorical\nfeatures are encoded on a ‘per observation’-basis while taking into account the\ninteractions to all other contributing features. In this scenario an observation\nis a single row of data containing various features (input variables) and their\ncorresponding target values (output variable). We use the same experimental\nsettings as [30] to ensure a fair comparison and highlight the merits as well as\nthe caveats of our transformation variant. Our devised method does not out-\nperform the existing results of [30] across all considered problem instances, yet\nit performs well in certain areas. A combination or what we call hybridization\nof both encoding methods produces a superior performance than any encoding\n",
   "tasks": [
-    {
-      "key": "isbn",
-      "field": "isbn",
-      "target": "paper",
-      "author_position": null,
-      "author_name": null,
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "9783031700675",
-            "9783031700682"
-          ],
-          "families": [
-            "crossref"
-          ]
-        }
-      ]
-    },
     {
       "key": "open-access status",
       "field": "open-access status",
@@ -74,24 +56,6 @@
       ]
     },
     {
-      "key": "author2:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 2,
-      "author_name": "Prager, R.",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Data Science: Statistics and Optimization, University of Münster, Münster, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
       "key": "author3:affiliation at time of publication",
       "field": "affiliation at time of publication",
       "target": "author",
@@ -111,41 +75,24 @@
       ]
     },
     {
-      "key": "author4:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 4,
-      "author_name": "Trautmann, Heike",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Data Management and Biometrics Group, University of Twente, Enschede, Netherlands",
-            "Machine Learning and Optimisation, Paderborn University, Paderborn, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "abstract",
-      "field": "abstract",
-      "target": "paper",
-      "author_position": null,
-      "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
-    },
-    {
       "key": "keywords",
       "field": "keywords",
       "target": "paper",
       "author_position": null,
       "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Mixed-Variable Optimisation",
+            "SHAP",
+            "Automated Algorithm Selection"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
     },
     {
       "key": "ris:first page (or article number)",

@@ -55,9 +55,19 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-56852-7_20",
           "evidence": "ISBN = ['9783031568510', '9783031568527'], isbn-type = [{'value': '9783031568510', 'type': 'print'}, {'value': '9783031568527', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-031-56851-0",
+            "978-3-031-56852-7"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-031-56852-7_20",
+          "evidence": "printIsbn = 978-3-031-56851-0, electronicIsbn = 978-3-031-56852-7"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "publisher place": {
       "gap": {
@@ -146,10 +156,25 @@
             "Machine Learning and Optimisation, Paderborn University, Paderborn, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4392978807",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Machine Learning and Optimisation, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-56852-7_20.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:orcid": {
       "gap": {
@@ -200,10 +225,25 @@
             "Data Management and Biometrics, University of Twente, Enschede, The Netherlands"
           ],
           "source_url": "https://api.openalex.org/works/W4392978807",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Data Management and Biometrics, University of Twente, Enschede, The Netherlands"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-56852-7_20.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:affiliation at time of publication": {
       "gap": {
@@ -222,10 +262,30 @@
             "Machine Learning and Optimisation, Paderborn University, Paderborn, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4392978807",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Data Management and Biometrics, University of Twente, Enschede, The Netherlands",
+            "Machine Learning and Optimisation, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-56852-7_20.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "abstract": {
       "gap": {
@@ -235,8 +295,23 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The complexity of Multi-Objective (MO) continuous optimisation problems arises from a combination of different characteristics, such as the level of multi-modality. Earlier studies revealed that there is a conflict between solver convergence in objective space and solution set diversity in the decision space, which is especially important in the multi-modal setting. We build on top of this observation and investigate this trade-off in a multi-objective manner by using multi-objective automated algorithm configuration (MO-AAC) on evolutionary multi-objective algorithms (EMOA). Our results show that MO-AAC is able to find configurations that outperform the default configuration as well as configurations found by single-objective AAC in regards to objective space convergence and diversity in decision space, leading to new recommendations for high-performing default settings.",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-56852-7_20",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The complexity of Multi-Objective (MO) continuous optimisation problems arises from a combination of different characteristics, such as the level of multi-modality. Earlier studies revealed that there is a conflict between solver convergence in objective space and solution set diversity in the decision space, which is especially important in the multi-modal setting. We build on top of this observation and investigate this trade-off in a multi-objective manner by using multi-objective automated algorithm configuration (MO-AAC) on evolutionary multi-objective algorithms (EMOA). Our results show that MO-AAC is able to find configurations that outperform the default configuration as well as configurations found by single-objective AAC in regards to objective space convergence and diversity in decision space, leading to new recommendations for high-performing default settings.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-56852-7_20.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -246,8 +321,21 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Automated Algorithm Configuration",
+            "Multi-Objective Optimisation",
+            "Multimodality",
+            "Evolutionary Computation"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-56852-7_20.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     }
   },
   "ris_checks": {
@@ -257,6 +345,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -271,6 +360,12 @@
           "source": "openalex",
           "value": "On the Potential of Multi-objective Automated Algorithm Configuration on Multi-modal Multi-objective Optimisation Problems",
           "source_url": "https://api.openalex.org/works/W4392978807"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "On the Potential of Multi-objective Automated Algorithm Configuration on Multi-modal Multi-objective Optimisation Problems",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-56852-7_20"
         },
         {
           "family": "vor",
@@ -288,6 +383,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -302,6 +398,12 @@
           "source": "openalex",
           "value": 2024,
           "source_url": "https://api.openalex.org/works/W4392978807"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2024",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-56852-7_20"
         },
         {
           "family": "vor",
@@ -397,6 +499,15 @@
       "families": [],
       "support": [],
       "alternatives": [
+        {
+          "value": "Applications of Evolutionary Computation",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-031-56852-7_20"
+          ]
+        },
         {
           "value": [
             "Lecture Notes in Computer Science",
@@ -495,6 +606,7 @@
       "value": "Springer",
       "families": [
         "crossref",
+        "springer",
         "vor"
       ],
       "support": [
@@ -503,6 +615,12 @@
           "source": "crossref",
           "value": "Springer Nature Switzerland",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-56852-7_20"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Nature Switzerland",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-56852-7_20"
         },
         {
           "family": "vor",

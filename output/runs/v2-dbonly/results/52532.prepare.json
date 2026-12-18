@@ -1,0 +1,979 @@
+{
+  "ris_id": "52532",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0943-4062",
+            "1613-9658"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0",
+          "evidence": "ISSN = ['0943-4062', '1613-9658'], issn-type = [{'value': '0943-4062', 'type': 'print'}, {'value': '1613-9658', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0943-4062",
+            "1613-9658"
+          ],
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "primary_location.source.issn = ['0943-4062', '1613-9658']"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "0943-4062",
+            "1613-9658"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": "issn = 0943-4062, eIssn = 1613-9658 (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0",
+          "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": "publisherName = \"Springer Berlin Heidelberg\" (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_paper_veto"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s00180-021-01124-0",
+          "source_url": "https://doi.org/10.1007/s00180-021-01124-0",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s00180-021-01124-0",
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s00180-021-01124-0\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/s00180-021-01124-0",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Rodrigues, Agatha S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-1112-8264",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0",
+          "evidence": "crossref author ORCID 0000-0003-1112-8264"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1112-8264",
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "openalex author ORCID 0000-0003-1112-8264"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1112-8264",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1112-8264/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Rodrigues, Agatha S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Statistics, Federal University of Espírito Santo, Vitória, ES, Brazil"
+          ],
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Big Data Analytics in Transportation, Technical University Dresden, 01062, Dresden, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Pereira, Carlos Alberto De Bragança",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Mathematics and Statistics, University of São Paulo, São Paulo, SP, Brazil",
+            "Institute of Mathematics, Federal University of Mato Grosso do Sul, Campo Grande, MS, Brazil"
+          ],
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Wagner, Carolin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Hellingrath, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5413-6101",
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "openalex author ORCID 0000-0002-5413-6101"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-5413-6101",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-5413-6101/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Hellingrath, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information Systems and Statistics, University of Münster, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Polpo, Adriano",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5959-1808",
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "openalex author ORCID 0000-0002-5959-1808"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-5959-1808",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-5959-1808/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Polpo, Adriano",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Western Australia University, Perth, Australia"
+          ],
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "We present a new way to estimate the lifetime distribution of a reparable system consisted of similar (equal) components. We consider as a reparable system, a system where we can replace a failed component by a new one. Assuming that the lifetime distribution of all components (originals and replaced ones) are the same, the position of a single component can be represented as a renewal process. There is a considerable amount of works related to estimation methods for this kind of problem. However, the data has information only about the time of replacement. It was not recorded which component was replaced. That is, the replacement data are available in an aggregate form. Using both Bayesian and a maximum likelihood function approaches, we propose an estimation procedure for the lifetime distribution of components in a repairable system with aggregate data. Based on a latent variables method, our proposed method out-perform the commonly used estimators for this problem. The proposed procedure is generic and can be used with any lifetime probability model. Aside from point estimates, interval estimates are presented for both approaches. The performances of the proposed methods are illustrated through several simulated data, and their efficiency and applicability are shown based on the so-called cylinder problem. The computational implementation is available in the R package srplv .",
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": "abstract (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "Aggregate data",
+            "Bayesian paradigm",
+            "Component lifetime",
+            "Maximum likelihood estimator",
+            "Parametric estimation",
+            "Repairable system"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": "keyword (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Pereira, Carlos Alberto De Bragança",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6315-7484",
+          "source_url": "https://api.openalex.org/works/W3180184150",
+          "evidence": "openalex author ORCID 0000-0001-6315-7484"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Wagner, Carolin",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Estimation of component reliability from superposed renewal processes by means of latent variables",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Estimation of component reliability from superposed renewal processes by means of latent variables",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Estimation of component reliability from superposed renewal processes by means of latent variables",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Estimation of component reliability from superposed renewal processes by means of latent variables",
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2022",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2022,
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "2022",
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Rodrigues",
+        "Kerschke",
+        "Pereira",
+        "Trautmann",
+        "Wagner",
+        "Hellingrath",
+        "Polpo"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Rodrigues",
+            "Kerschke",
+            "Pereira",
+            "Trautmann",
+            "Wagner",
+            "Hellingrath",
+            "Polpo"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Rodrigues",
+            "Kerschke",
+            "Pereira",
+            "Trautmann",
+            "Wagner",
+            "Hellingrath",
+            "Polpo"
+          ],
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/S00180-021-01124-0",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s00180-021-01124-0",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s00180-021-01124-0",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Computational Statistics",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Computational Statistics"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Computational Statistics",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Computational Statistics",
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0"
+        }
+      ],
+      "alternatives": [],
+      "ris_value": "Comput. Stat."
+    },
+    "volume": {
+      "status": "verified_with_vor",
+      "value": 37,
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "37",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "37",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "37",
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_with_vor",
+      "value": "1",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "1",
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "355",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "355",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "355",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "355",
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "379",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "379",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "379",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "379",
+          "source_url": "https://link.springer.com/10.1007/s00180-021-01124-0",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Rodrigues, Agatha S.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Agatha Rodrigues",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Agatha Sacramento Rodrigues",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Pereira, Carlos Alberto De Bragança",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Carlos Alberto de B. Pereira",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Carlos Alberto de Bragança Pereira",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Wagner, Carolin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Carolin Wagner",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Carolin Wagner",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Hellingrath, Bernd",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bernd Hellingrath",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernd Hellingrath",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Polpo, Adriano",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Adriano Polpo",
+          "source_url": "https://api.crossref.org/works/10.1007/s00180-021-01124-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Adriano Polpo",
+          "source_url": "https://api.openalex.org/works/W3180184150"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

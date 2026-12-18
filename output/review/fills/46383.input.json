@@ -1,0 +1,45 @@
+{
+ "ris_id": "46383",
+ "title": "An Aspiration Set EMOA Based on Averaged Hausdorff Distances",
+ "doi": "10.1007/978-3-319-09584-4_15",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46383.pdf",
+ "rows": [
+  {
+   "row_id": "46383|Editors|",
+   "field": "Editors",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "Pardalos, Panos M.; Resende, Mauricio G.C.; Vogiatzis, Chrysafis; Walteros, Jose L.",
+   "sources": "springer"
+  },
+  {
+   "row_id": "46383|ISSN|",
+   "field": "ISSN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "0302-9743; 1611-3349",
+   "sources": "openalex, crossref"
+  },
+  {
+   "row_id": "46383|ISBN|",
+   "field": "ISBN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "9783319095837; 9783319095844",
+   "sources": "crossref, springer"
+  },
+  {
+   "row_id": "46383|Keywords|",
+   "field": "Keywords",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "Multi-objective optimization; Aspiration set; Preferences",
+   "sources": "paper (PDF), springer"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nAn Aspiration Set EMOA Based on Averaged\nHausdorﬀDistances\nGünter Rudolph1(B), Oliver Schütze2, Christian Grimme3,\nand Heike Trautmann3\n1 Department of Computer Science, TU Dortmund University,\nDortmund, Germany\nguenter.rudolph@tu-dortmund.de\n2 Department of Computer Science, CINVESTAV, Mexico City, Mexico\nschuetze@cs.cinvestav.mx\n3 Department of Information Systems, University of Münster,\nMünster, Germany\n{christian.grimme,trautmann}@uni-muenster.de\nAbstract. We propose an evolutionary multiobjective algorithm that\napproximates multiple reference points (the aspiration set) in a single\nrun using the concept of the averaged Hausdorﬀdistance.\nKeywords: Multi-objective optimization · Aspiration set · Preferences\nBackground. In the following we consider unconstrained multiobjective opti-\nmization problems (MOPs) of the form min{f(x) : x ∈Rn} where f(x) =\n(f1(x), . . . , fd(x))′ is a vector-valued mapping with d ≥2 objective functions\nfi : Rn →R for i = 1, . . . , d that are to be minimized simultaneously. The\noptimality of a MOP is deﬁned by the concept of dominance.\nLet u, v ∈F ⊆Rd where F is equipped with the partial order ⪯deﬁned by\nu ⪯v ⇔∀i = 1, . . . d : ui ≤vi. If u ≺v ⇔u ⪯v ∧u̸ = v then v is said to be\ndominated by u. An element u is termed nondominated relative to V ⊆F if there\nis no v ∈V that dominates u. The set ND(V, ⪯) = {u ∈V |̸ ∃v ∈V : v ≺u} is\ncalled the nondominated set relative to V .\nIf F = f(X) is the objective space of some MOP with decision space X ⊆Rn\nand objective function f(·) then the set F ∗= ND(f(X), ⪯) is called the Pareto\nfront (PF). Elements x ∈X with f(x) ∈F ∗are termed Pareto-optimal and\nthe set X∗of all Pareto-optimal points is called the Pareto set (PS). Moreover,\nfor some X ⊆Rn and f : X →Rd the set NDf(X, ⪯) = {x ∈X : f(x) ∈\nND(f(X), ⪯)} contains those elements from X whose images are nondominated\nin image space f(X) = {f(x) : x ∈X} ⊆Rd.\nIf we are not interested in ﬁnding an approximation of the entire PF a refer-\nence point method [8] can be used to ﬁnd a solution that is closest to a so-called\nreference point gathering the user-given level of aspiration for each objective.\nA modiﬁed version [1] does not only oﬀer a single solution but also some addi-\ntional solutions in its neighborhood, whereas multiple reference points can be\nc\n⃝Springer International Publishing Switzerland 2014\nP.M. Pardalos et al. (Eds.): LION 2014, LNCS 8426, pp. 153–156, 2014.\nDOI: 10.1007/978-3-319-09584-4 15\n\n--- page 2 ---\n154\nG. Rudolph et al.\nused to approximate larger parts of the PF by running the original method in\nparallel for each reference point [3]. Here, we propose an alternative method\nto approximate only desired parts of the PF (which we call aspiration set)\nthat is a marriage between a set-based version of the original reference point\nmethod [8] and the averaged Hausdorﬀdistance [6] as selection criterion. The\nvalue Δp(A, B) = max(GDp(A, B), IGDp(A, B)) with p > 0,\nGDp(A, B) =\n\u0002\n1\n|A|\n\u0003\na∈A\nd(a, B)p\n\u00041/p\nand IGDp(A, B) =\n\u0002\n1\n|B|\n\u0003\nb∈B\nd(b, A)p\n\u00041/p\nis termed the averaged Hausdorﬀdistance between sets A and B, where d(u, A)=\ninf{∥u −v∥: v ∈A} for u, v ∈Rn and a vector norm ∥· ∥. In our previous work\n[2,4,5,7] we successfully used the concept of the averaged Hausdorﬀdistance in\ndesigning EMOAs that ﬁnd an evenly spaced approximation of the PF.\nAlgorithm. The AS-EMOA was designed for approximating the aspiration set:\nWe applied a weighted normalization for each candidate solution,\nf̃(x)j = f(x)j −minj\nmaxj −minj\n· wj, j ∈{1, 2} with w1 = max1 −min1\nmax2 −min2\nand w2 = 1/w1,\nin objective space during Δ1 computation in order to focus on the given aspira-\ntion set and to avoid biases due to its orientation in objective space. Here, minj\nand maxj denote the minimal and maximal value attained for objective fj over\nall elements in the aspiration set. The value p = 1 is recommended due to its\nrobustness to outlier points [4].\nAS-EMOA\nRequire: aspiration set R\n1: initialize population P\nwith |P| = μ\n2: P = NDf(P, ⪯)\n3: while termination criterion\nnot fulﬁlled do\n4:\ngenerate oﬀspring x\nby variation of parents\nfrom P\n5:\nP = Δ1-update(P, x; R)\n6: end while\nΔ1-update\n(line 8: ties are broken at random)\nRequire: archive set A, new x, aspiration set R\n1: A = NDf(A ∪{x}, ⪯)\n2: if |A| > NR := |R| then\n3:\nfor all a ∈A do\n4:\nh(a) = Δ1(A \\ {a}, R)\n5:\nend for\n6:\nA∗= {a∗∈A : a∗= argmin{h(a) : a ∈A}}\n7:\nif |A∗| > 1 then\n8:\na∗= argmin{GD1(A \\ {a}, R) : a ∈A∗}\n9:\nend if\n10:\nA = A \\ {a∗}\n11: end if\nExperiments and Results. The AS-EMOA has been evaluated for four well\nknown bi-objective test problems (SPHERE: convex, n = 2, DTLZ2: concave,\nn = 10, DENT: convex-concave, n = 2, ZDT3: disconnected, n = 20) [4]. Aspira-\ntion sets were generated in the utopian objective space (“before PF”) and in the\ndominated objective space (“behind PF”), see Fig. 1. AS-EMOA was executed 20\ntimes per test problem and considered aspiration sets for 50,000 function evalua-\ntions (FE) with SBX crossover (px = 0.9) and polynomial mutation (pm = 1/n).\n"
+}

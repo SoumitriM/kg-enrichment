@@ -1,0 +1,709 @@
+{
+  "ris_id": "46382",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Cham",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18",
+          "evidence": "publisher-location = \"Cham\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-319-07494-8_18",
+          "source_url": "https://doi.org/10.1007/978-3-319-07494-8_18",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-319-07494-8_18",
+          "source_url": "https://api.openalex.org/works/W204412143",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-319-07494-8_18\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-319-07494-8_18",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W204412143",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computer Science, TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W204412143",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://api.openalex.org/works/W204412143",
+          "evidence": "openalex author ORCID 0000-0003-4970-9574"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4970-9574/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computer Science, CINVESTAV, Mexico City, Mexico"
+          ],
+          "source_url": "https://api.openalex.org/works/W204412143",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/009eqmr18",
+              "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Grimme, C",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W204412143",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W204412143",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "multi-objective optimization",
+            "aspiration set",
+            "preferences"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-07494-8_18",
+          "evidence": "keyword (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4223-5257",
+          "source_url": "https://api.openalex.org/works/W204412143",
+          "evidence": "openalex author ORCID 0000-0003-4223-5257"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Grimme, C",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8608-8773",
+          "source_url": "https://api.openalex.org/works/W204412143",
+          "evidence": "openalex author ORCID 0000-0002-8608-8773"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "A Multiobjective Evolutionary Algorithm Guided by Averaged Hausdorff Distance to Aspiration Sets",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "A Multiobjective Evolutionary Algorithm Guided by Averaged Hausdorff Distance to Aspiration Sets",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A Multiobjective Evolutionary Algorithm Guided by Averaged Hausdorff Distance to Aspiration Sets",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "A Multiobjective Evolutionary Algorithm Guided by Averaged Hausdorff Distance to Aspiration Sets",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-07494-8_18",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2014",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2014,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2014,
+          "source_url": "https://api.openalex.org/works/W204412143"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "2014",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-07494-8_18",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Rudolph",
+        "Schütze",
+        "Grimme",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Rudolph",
+            "Schütze",
+            "Grimme",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Rudolph",
+            "Schütze",
+            "Grimme",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-319-07494-8_18",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-319-07494-8_18",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-319-07494-8_18",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "EVOLVE — A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation V",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Advances in Intelligent Systems and Computing",
+            "EVOLVE - A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation V"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "EVOLVE - A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation V",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-07494-8_18",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_with_vor",
+      "value": [
+        "978-3-319-07493-1"
+      ],
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783319074931",
+            "9783319074948"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "978-3-319-07493-1",
+            "978-3-319-07494-8"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-07494-8_18",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_one_source",
+      "value": 288,
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "261",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "261",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "261",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "273",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "273",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "273",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer International Publishing",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-07494-8_18",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "The incorporation of expert knowledge into multiobjective optimization is an important issue which in this paper is reflected in terms of an aspiration set consisting of multiple reference points. The behaviour of the recently introduced evolutionary multiobjective algorithm AS-EMOA is analysed in detail and comparatively studied for bi-objective optimization problems w.r.t. R-NSGA2 and a respective variant. It will be shown that the averaged Hausdorff distance, integrated into AS-EMOA, is an efficient means to accurately approximate the desired aspiration set.",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "The incorporation of expert knowledge into multiobjective optimization is an important issue which in this paper is reflected in terms of an aspiration set consisting of multiple reference points. The behaviour of the recently introduced evolutionary multiobjective algorithm AS-EMOA is analysed in detail and comparatively studied for bi-objective optimization problems w.r.t. R-NSGA2 and a respective variant. It will be shown that the averaged Hausdorff distance, integrated into AS-EMOA, is an efficient means to accurately approximate the desired aspiration set.",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-07494-8_18",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Rudolph, G",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Schütze, O",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Grimme, C",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Grimme",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Grimme",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-07494-8_18"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W204412143"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

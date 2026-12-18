@@ -1,9 +1,9 @@
 {
   "ris_id": "46411",
-  "pdf": null,
-  "pdf_source": null,
-  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
-  "pdf_kind": null,
+  "pdf": "output/runs/v2-15papers/review_pdfs/46411.pdf",
+  "pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
   "gaps": {
     "publisher": {
       "gap": {
@@ -92,7 +92,13 @@
             "School of Applied Science, Cranfield University, Cranfield, Bedfordshire, MK43 0AL, UK"
           ],
           "source_url": "https://api.openalex.org/works/W2079862072",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05cncd958",
+              "name": "Cranfield University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -139,7 +145,13 @@
             "School of Applied Science, Cranfield University, Cranfield, Bedfordshire, MK43 0AL, UK"
           ],
           "source_url": "https://api.openalex.org/works/W2079862072",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05cncd958",
+              "name": "Cranfield University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -160,7 +172,7 @@
             "Corus Research, Development & Technology, Swindon Technology Centre, S60 3AR, UK"
           ],
           "source_url": "https://api.openalex.org/works/W2079862072",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution"
         }
       ],
       "after_code": "verified_one_source"
@@ -181,7 +193,7 @@
             "Corus Research, Development & Technology, Swindon Technology Centre, S60 3AR, UK"
           ],
           "source_url": "https://api.openalex.org/works/W2079862072",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution"
         }
       ],
       "after_code": "verified_one_source"
@@ -228,7 +240,13 @@
             "School of Applied Science, Cranfield University, Cranfield, Bedfordshire, MK43 0AL, UK"
           ],
           "source_url": "https://api.openalex.org/works/W2079862072",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05cncd958",
+              "name": "Cranfield University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -249,7 +267,13 @@
             "Department of Computational Statistics, TU Dortmund University, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2079862072",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -290,11 +314,12 @@
   },
   "ris_checks": {
     "title": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Work roll cooling system design optimisation in presence of uncertainty and constrains",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -308,16 +333,24 @@
           "source": "openalex",
           "value": "Work roll cooling system design optimisation in presence of uncertainty and constrains",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Work roll cooling system design optimisation in presence of uncertainty and constrains",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "year": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "2010",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -331,12 +364,19 @@
           "source": "openalex",
           "value": 2010,
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2010",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "authors": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": [
         "Azene",
         "Roy",
@@ -347,7 +387,8 @@
       ],
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -375,16 +416,31 @@
             "Trautmann"
           ],
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Azene",
+            "Roy",
+            "Farrugia",
+            "Onisa",
+            "Mehnen",
+            "Trautmann"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "doi": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "https://doi.org/10.1016/j.cirpj.2010.06.001",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -398,16 +454,24 @@
           "source": "openalex",
           "value": "10.1016/j.cirpj.2010.06.001",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "https://doi.org/10.1016/j.cirpj.2010.06.001",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "CIRP Journal of Manufacturing Science and Technology",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -423,18 +487,26 @@
           "source": "openalex",
           "value": "CIRP journal of manufacturing science and technology",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "CIRP Journal of Manufacturing Science and Technology",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "issn": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": [
         "1755-5817"
       ],
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -453,6 +525,15 @@
             "1755-5817"
           ],
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "1755-5817"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -504,11 +585,12 @@
       "alternatives": []
     },
     "first page (or article number)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "290",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -522,16 +604,24 @@
           "source": "openalex",
           "value": "290",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "290",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "last page (or article number)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "298",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -545,6 +635,13 @@
           "source": "openalex",
           "value": "298",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "298",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -575,10 +672,20 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "verified_one_source",
+      "status": "verified_with_vor",
       "value": "The paper presents a framework to optimise the design of work roll based on the cooling performance. The framework develops meta-models from a set of finite element analyses (FEA) of the roll cooling. A design of experiment technique is used to identify the FEA runs. The research also identifies sources of uncertainties in the design process. A robust evolutionary multi-objective evaluation technique is applied to the design optimisation in constrained problems with real life uncertainty. The approach handles uncertainties associated both with design variables and fitness functions. Constraints violation within the neighbourhood of a design is considered as part of a measurement for degree of feasibility and robustness of a solution.",
-      "families": [],
-      "support": [],
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The paper presents a framework to optimise the design of work roll based on the cooling performance. The framework develops meta-models from a set of finite element analyses (FEA) of the roll cooling. A design of experiment technique is used to identify the FEA runs. The research also identifies sources of uncertainties in the design process. A robust evolutionary multi-objective evaluation technique is applied to the design optimisation in constrained problems with real life uncertainty. The approach handles uncertainties associated both with design variables and fitness functions. Constraints violation within the neighbourhood of a design is considered as part of a measurement for degree of feasibility and robustness of a solution.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
       "alternatives": []
     },
     "publication type": {
@@ -605,11 +712,12 @@
       "alternatives": []
     },
     "author1:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Azene, Y.T.",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -623,16 +731,24 @@
           "source": "openalex",
           "value": "Yoseph Tafasse Azene",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Azene, Y.T.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "author2:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Roy, R.",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -646,16 +762,24 @@
           "source": "openalex",
           "value": "Rajkumar Roy",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Roy, R.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "author3:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Farrugia, D.",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -669,16 +793,24 @@
           "source": "openalex",
           "value": "Didier Farrugia",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Farrugia, D.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "author4:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Onisa, C.",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -692,16 +824,24 @@
           "source": "openalex",
           "value": "C. Onisa",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Onisa, C.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "author5:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Mehnen, J.",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -715,6 +855,13 @@
           "source": "openalex",
           "value": "Jörn Mehnen",
           "source_url": "https://api.openalex.org/works/W2079862072"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Mehnen, J.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cirpj.2010.06.001?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []

@@ -1,0 +1,444 @@
+{
+  "ris_id": "18190",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1515/9783110376630-003",
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003",
+          "evidence": "DOI = \"10.1515/9783110376630-003\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1515/9783110376630-003",
+          "source_url": "https://api.openalex.org/works/W2503042387",
+          "evidence": "doi = \"https://doi.org/10.1515/9783110376630-003\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783110376203",
+            "9783110376630"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003",
+          "evidence": "ISBN = ['9783110376203', '9783110376630'], isbn-type = [{'value': '9783110376203', 'type': 'print'}, {'value': '9783110376630', 'type': 'electronic'}]"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1515/9783110376630-003",
+          "source_url": "https://doi.org/10.1515/9783110376630-003",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1515/9783110376630-003",
+          "source_url": "https://api.openalex.org/works/W2503042387",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1515/9783110376630-003\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2503042387",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Müller, Astrid",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6176-2947",
+          "source_url": "https://api.openalex.org/works/W2503042387",
+          "evidence": "openalex author ORCID 0000-0001-6176-2947"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Müller, Astrid",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Tophinke, Doris",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Tophinke, Doris",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Verben als Lerngegenstand in der Sekundarstufe I: Was wissen Schülerinnen und Schüler – und was können sie wissen? ",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Verben als Lerngegenstand in der Sekundarstufe I: Was wissen Schülerinnen und Schüler – und was können sie wissen?",
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Verben als Lerngegenstand in der Sekundarstufe I: Was wissen Schülerinnen und Schüler – und was können sie wissen?",
+          "source_url": "https://api.openalex.org/works/W2503042387"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2015",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2015,
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2015,
+          "source_url": "https://api.openalex.org/works/W2503042387"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Müller",
+        "Tophinke"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Müller",
+            "Tophinke"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Müller",
+            "Tophinke"
+          ],
+          "source_url": "https://api.openalex.org/works/W2503042387"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Was tun mit dem Verb. Über die Möglichkeit und Notwendigkeit der didaktischen Neuerschließung des Verbs",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Was tun mit dem Verb?"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1515/9783110376630-003"
+          ]
+        },
+        {
+          "value": "De Gruyter eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2503042387"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "45",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "45",
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "45",
+          "source_url": "https://api.openalex.org/works/W2503042387"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "78",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "78",
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "78",
+          "source_url": "https://api.openalex.org/works/W2503042387"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "de Gruyter",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "DE GRUYTER",
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "ger"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "de",
+          "source_url": "https://api.openalex.org/works/W2503042387"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W2503042387"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Müller, Astrid",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Astrid Müller",
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Astrid Müller",
+          "source_url": "https://api.openalex.org/works/W2503042387"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Tophinke, Doris",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Doris Tophinke",
+          "source_url": "https://api.crossref.org/works/10.1515/9783110376630-003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Doris Tophinke",
+          "source_url": "https://api.openalex.org/works/W2503042387"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

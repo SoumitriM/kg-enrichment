@@ -21,6 +21,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 
 sys.path.insert(0, str(Path(__file__).parent))
 from kg_report import EMPTY_OK, FILLED, MISSING_REVIEW, NOWHERE, UNCHECKED, WRONG, category  # noqa: E402  as the KG report
+from ris_gaps.fill.v2 import pdf_pages_text  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
 RUN = REPO / "output/runs/v2-15papers"
@@ -32,6 +33,15 @@ RESULT = {WRONG: "corrected", FILLED: "filled", EMPTY_OK: "stays empty: the pape
           NOWHERE: "stays empty: not found in any source", MISSING_REVIEW: "stays empty: needs review",
           UNCHECKED: "stays empty: not checked"}
 VERDICT_COL = HEADERS.index("Verdict")
+# Not sent to the reviewer: an exact-value field that 2+ counted sources give. On the 100-paper run every such row
+# was a reviewer "yes"; the "no"s were all fields matched by meaning (affiliation, publisher, ISSN list, abstract).
+EXACT = {"Author names", "ORCID", "First page", "Last page", "Volume", "Issue", "Year", "DOI", "Publication type", "Language"}
+COUNTED = {"paper (PDF)", "crossref", "openalex", "orcid", "ris"}
+NOT_SENT = "not sent to the reviewer: 2+ sources give this exact value"
+
+
+def settled(field: str, sources: str) -> bool:
+    return field in EXACT and len({s.strip() for s in sources.split(",")} & COUNTED) >= 2
 
 
 def main(argv: list[str]) -> int:
@@ -67,8 +77,12 @@ def main(argv: list[str]) -> int:
         r = review.get(row_id, {})
         others = "\n".join(v.get("others") or []) or None  # empty: no source disagreed
         result = "stays empty: no source has a DOI (D27)" if cat == EMPTY_OK and v["key"] == "DOI" else RESULT[cat]
+        skip = cat in (WRONG, FILLED) and settled(v["key"], sources)
         ws.append([rid, rec.get("title"), v["key"], f"{pos}. {name}" if name else None, before, others, after, result,
-                   sources if cat in (WRONG, FILLED) else None, r.get("verdict"), r.get("note")])
+                   sources if cat in (WRONG, FILLED) else None, None if skip else r.get("verdict"),
+                   NOT_SENT if skip else r.get("note")])
+        if skip:
+            continue
         p, pdf = final.get(rid, {}), final.get(rid, {}).get("pdf")
         if cat not in (WRONG, FILLED):  # nothing changes in the KG: the reviewer checks the reason it stays empty
             empty.setdefault(rid, {"ris_id": rid, "title": rec.get("title"),
@@ -82,6 +96,8 @@ def main(argv: list[str]) -> int:
                                 "local_pdf": str((REPO / pdf).resolve()) if pdf else None, "rows": []})["rows"].append(
             {"row_id": row_id, "field": v["key"], "author_position": pos, "author_name": name,
              "kg_before": before, "after": after, "sources": sources})
+    for inp in [*empty.values(), *inputs.values()]:  # the reviewer reads the text and opens the PDF only if needed
+        inp["pdf_text"] = pdf_pages_text(inp["local_pdf"])
     if empty:
         edir.mkdir(parents=True, exist_ok=True)
     for rid, inp in empty.items():

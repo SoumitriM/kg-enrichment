@@ -1,0 +1,172 @@
+{
+  "ris_id": "46336",
+  "ris_url": "https://ris.uni-paderborn.de/record/46336",
+  "type": "book_chapter",
+  "year": "2019",
+  "title": "Comprehensive Feature-Based Landscape Analysis of Continuous and Constrained Optimization Problems Using the R-package flacco",
+  "venue": "Applications in Statistical Computing",
+  "ris_doi": "10.1007/978-3-030-25147-5_7",
+  "authors": [
+    {
+      "position": 1,
+      "first_name": "Pascal",
+      "last_name": "Kerschke",
+      "orcid": null
+    },
+    {
+      "position": 2,
+      "first_name": "Heike",
+      "last_name": "Trautmann",
+      "orcid": "0000-0002-9788-8282"
+    }
+  ],
+  "ris_values": {
+    "publication": "Applications in Statistical Computing",
+    "publisher": "Springer",
+    "page": "93–123"
+  },
+  "match": {
+    "status": "found",
+    "doi": "10.1007/978-3-030-25147-5_7",
+    "openalex_id": "https://openalex.org/W2750236386",
+    "crossref_doi": "10.1007/978-3-030-25147-5_7",
+    "canonical_link": "https://doi.org/10.1007/978-3-030-25147-5_7",
+    "identity": {
+      "openalex": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      },
+      "crossref": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      }
+    },
+    "api_record_urls": {
+      "crossref": "https://api.crossref.org/works/10.1007/978-3-030-25147-5_7",
+      "openalex": "https://api.openalex.org/works/W2750236386",
+      "doi": "https://doi.org/10.1007/978-3-030-25147-5_7"
+    },
+    "container_title": [
+      "Studies in Classification, Data Analysis, and Knowledge Organization",
+      "Applications in Statistical Computing"
+    ]
+  },
+  "api_candidates": [
+    {
+      "target": "paper",
+      "field": "isbn",
+      "level": "required",
+      "value": [
+        "9783030251468",
+        "9783030251475"
+      ],
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-030-25147-5_7",
+      "evidence": "ISBN = ['9783030251468', '9783030251475'], isbn-type = [{'value': '9783030251468', 'type': 'print'}, {'value': '9783030251475', 'type': 'electronic'}]",
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "publisher place",
+      "level": "optional",
+      "value": "Cham",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-030-25147-5_7",
+      "evidence": "publisher-location = \"Cham\"",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "level": "optional",
+      "value": "https://doi.org/10.1007/978-3-030-25147-5_7",
+      "source": "doi",
+      "source_url": "https://doi.org/10.1007/978-3-030-25147-5_7",
+      "evidence": "canonical DOI link",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "open-access status",
+      "level": "optional",
+      "value": "green",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2750236386",
+      "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/1708.05258",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Kerschke, Pascal",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0003-2862-1418",
+      "source": "orcid",
+      "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+      "evidence": "ORCID works list contains this paper",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Kerschke, Pascal",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2750236386",
+      "evidence": "authorships[].affiliations, one per institution",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Trautmann, Heike",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2750236386",
+      "evidence": "authorships[].affiliations, one per institution",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    }
+  ],
+  "web_gaps": [
+    {
+      "target": "paper",
+      "field": "keywords",
+      "level": "required",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "volume",
+      "level": "optional",
+      "reason": "empty"
+    }
+  ],
+  "not_searched": []
+}

@@ -92,7 +92,13 @@
             "Fakultät Statistik, Technische Universität Dortmund, 44221, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W96550542",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -113,7 +119,13 @@
             "Fakultät Statistik, Technische Universität Dortmund, 44221, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W96550542",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -134,7 +146,13 @@
             "Depto. de Ingeniería Eléctrica, Sección de Computación, CINVESTAV-IPN, 07738, Mexico City, Mexico"
           ],
           "source_url": "https://api.openalex.org/works/W96550542",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/009eqmr18",
+              "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -181,7 +199,13 @@
             "Computer Science Department, CINVESTAV-IPN, Av. IPN 2508, Col. San Pedro Zacatenco, 07360, Mexico City, Mexico"
           ],
           "source_url": "https://api.openalex.org/works/W96550542",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/009eqmr18",
+              "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -194,8 +218,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "Pareto Front",
+            "Multiobjective Optimization",
+            "Multiobjective Optimization Problem",
+            "Nondominated Solution",
+            "Multiobjective Evolutionary Algorithm"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-31519-0_6",
+          "evidence": "keyword (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "author2:orcid": {
       "gap": {
@@ -230,11 +268,12 @@
   },
   "ris_checks": {
     "title": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Finding Evenly Spaced Pareto Fronts for Three-Objective Optimization Problems",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -248,15 +287,23 @@
           "source": "openalex",
           "value": "Finding Evenly Spaced Pareto Fronts for Three-Objective Optimization Problems",
           "source_url": "https://api.openalex.org/works/W96550542"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Finding Evenly Spaced Pareto Fronts for Three-Objective Optimization Problems",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-31519-0_6",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
     },
     "year": {
-      "status": "review_disagreement",
+      "status": "verified_paper_veto",
       "value": "2013",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -264,6 +311,13 @@
           "source": "crossref",
           "value": 2013,
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-31519-0_6"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "2013",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-31519-0_6",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": [
@@ -340,10 +394,11 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "EVOLVE — A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation II",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -354,17 +409,25 @@
             "EVOLVE - A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation II"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-31519-0_6"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "EVOLVE - A Bridge between Probability, Set Oriented Numerics, and Evolutionary Computation II",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-31519-0_6",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
     },
     "isbn": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": [
         "978-3-642-31518-3"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -375,6 +438,16 @@
             "9783642315190"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-31519-0_6"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": [
+            "978-3-642-31518-3",
+            "978-3-642-31519-0"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-31519-0_6",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
@@ -433,10 +506,11 @@
       "alternatives": []
     },
     "publisher": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Springer Berlin Heidelberg",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -444,6 +518,13 @@
           "source": "crossref",
           "value": "Springer Berlin Heidelberg",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-31519-0_6"
+        },
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-31519-0_6",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
         }
       ],
       "alternatives": []
@@ -474,10 +555,20 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "verified_one_source",
+      "status": "verified_with_vor",
       "value": "The averaged Hausdorff distance Δ p is a performance indicator in multi-objective evolutionary optimization which simultaneously takes into account proximity to the true Pareto front and uniform spread of solutions. Recently, the multi-objective evolutionary algorithm Δ p -EMOA was introduced which successfully generates evenly spaced Pareto front approximations for bi-objective problems by integrating an external archiving strategy into the SMS-EMOA based on Δ p . In this work a conceptual generalization of the Δ p -EMOA for higher objective space dimensions is presented and experimentally compared to state-of-the art EMOA as well as specialized EMOA variants on three-dimensional optimization problems.",
-      "families": [],
-      "support": [],
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "springer",
+          "value": "The averaged Hausdorff distance Δ_ p is a performance indicator in multi-objective evolutionary optimization which simultaneously takes into account proximity to the true Pareto front and uniform spread of solutions. Recently, the multi-objective evolutionary algorithm Δ_ p -EMOA was introduced which successfully generates evenly spaced Pareto front approximations for bi-objective problems by integrating an external archiving strategy into the SMS-EMOA based on Δ_ p . In this work a conceptual generalization of the Δ_ p -EMOA for higher objective space dimensions is presented and experimentally compared to state-of-the art EMOA as well as specialized EMOA variants on three-dimensional optimization problems.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-31519-0_6",
+          "evidence": " (Springer's record, no PDF: stands in for the paper, D52)"
+        }
+      ],
       "alternatives": []
     },
     "publication type": {

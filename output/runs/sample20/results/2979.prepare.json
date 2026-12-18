@@ -1,0 +1,712 @@
+{
+  "ris_id": "2979",
+  "pdf": "output/runs/sample20/review_pdfs/2979.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Prouff, Emmanuel"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-40026-1_10",
+          "evidence": "bookEditors = ['Prouff, Emmanuel']"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "language": {
+      "gap": {
+        "target": "paper",
+        "field": "language",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W1821140977",
+          "evidence": "language = \"en\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Several known invasive and non-invasive attacks against pairing algorithms only work if the second but not if the first argument of the pairing is the secret. In this paper we extend some of these attacks to the case where the first argument is the secret. Hence we conclude that positioning the secret as the first argument of the pairing does not necessarily improve the security against (SCAs), as it sometimes has been suggested.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-40026-1_10",
+          "evidence": "abstract"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-642-40026-1_10",
+          "source_url": "https://doi.org/10.1007/978-3-642-40026-1_10",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-642-40026-1_10",
+          "source_url": "https://api.openalex.org/works/W1821140977",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-642-40026-1_10\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-642-40026-1_10",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W1821140977",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Blömer, Johannes",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1821140977",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Günther, Peter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1821140977",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Liske, Gennadij",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1821140977",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Elliptic Curve",
+            "Smart Card",
+            "Elliptic Curf",
+            "Elliptic Curve Cryptography",
+            "Modular Multiplication"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-40026-1_10",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Blömer, Johannes",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6065-3535",
+          "source_url": "https://api.openalex.org/works/W1821140977",
+          "evidence": "openalex author ORCID 0000-0002-6065-3535"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Günther, Peter",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Liske, Gennadij",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Improved Side Channel Attacks on Pairing Based Cryptography",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Improved Side Channel Attacks on Pairing Based Cryptography",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Improved Side Channel Attacks on Pairing Based Cryptography",
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Improved Side Channel Attacks on Pairing Based Cryptography",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Improved Side Channel Attacks on Pairing Based Cryptography",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2013",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2013,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2013,
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2013",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2013",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Blömer",
+        "Günther",
+        "Liske"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Blömer",
+            "Günther",
+            "Liske"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Blömer",
+            "Günther",
+            "Liske"
+          ],
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Blömer",
+            "Günther",
+            "Liske"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-642-40026-1_10",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-642-40026-1_10",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-642-40026-1_10",
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Constructive Side-Channel Analysis and Secure Design",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Constructive Side-Channel Analysis and Secure Design"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Constructive Side-Channel Analysis and Secure Design",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-40026-1_10"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "9783642400254",
+        "9783642400261"
+      ],
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783642400254",
+            "9783642400261"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-642-40025-4",
+            "978-3-642-40026-1"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-40026-1_10"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "154",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "154",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "154",
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "154",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "168",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "168",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "168",
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "168",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Springer Berlin Heidelberg",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-40026-1_10"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Blömer, Johannes",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Johannes Blömer",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Johannes Blömer",
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Blömer, Johannes",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Günther, Peter",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Peter Günther",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Peter Günther",
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Günther, Peter",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Liske, Gennadij",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Gennadij Liske",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-40026-1_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Gennadij Liske",
+          "source_url": "https://api.openalex.org/works/W1821140977"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Liske, Gennadij",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

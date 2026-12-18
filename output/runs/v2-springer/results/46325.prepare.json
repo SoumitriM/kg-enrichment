@@ -1,0 +1,861 @@
+{
+  "ris_id": "46325",
+  "pdf": "output/runs/v2-springer/review_pdfs/46325.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12",
+          "evidence": "publisher = \"Springer International Publishing\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12",
+          "evidence": "publisherName = \"Springer International Publishing\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1865-0929",
+            "1865-0937"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12",
+          "evidence": "ISSN = ['1865-0929', '1865-0937'], issn-type = [{'value': '1865-0929', 'type': 'print'}, {'value': '1865-0937', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1865-0929",
+            "1865-0937"
+          ],
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "primary_location.source.issn = ['1865-0929', '1865-0937']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-030-43823-4_12",
+          "source_url": "https://doi.org/10.1007/978-3-030-43823-4_12",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-030-43823-4_12",
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-030-43823-4_12\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-030-43823-4_12",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/87e20aa4-e51f-43c9-84c5-a657535c7a17/content"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Carnein, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Bifet, Albert",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8339-7773",
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "openalex author ORCID 0000-0002-8339-7773"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8339-7773",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8339-7773/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Bifet, Albert",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Waikato, Hamilton, New Zealand"
+          ],
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Waikato, Hamilton, New Zealand"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Pfahringer, Bernhard",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Waikato, Hamilton, New Zealand"
+          ],
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Waikato, Hamilton, New Zealand"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Stream clustering",
+            "Automated algorithm configuration",
+            "Algorithm selection",
+            "Ensemble techniques"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Cellier, Peggy",
+            "Driessens, Kurt"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12",
+          "evidence": "bookEditors = ['Cellier, Peggy', 'Driessens, Kurt']"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Carnein, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6117-626X",
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "openalex author ORCID 0000-0001-6117-626X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Pfahringer, Bernhard",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3732-5787",
+          "source_url": "https://api.openalex.org/works/W2964050266",
+          "evidence": "openalex author ORCID 0000-0002-3732-5787"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Towards Automated Configuration of Stream Clustering Algorithms",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Towards Automated Configuration of Stream Clustering Algorithms",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Towards Automated Configuration of Stream Clustering Algorithms",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Towards Automated Configuration of Stream Clustering Algorithms",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Towards Automated Configuration of Stream Clustering Algorithms",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2020",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2020,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2020,
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2020",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2020",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Carnein",
+        "Trautmann",
+        "Bifet",
+        "Pfahringer"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Carnein",
+            "Trautmann",
+            "Bifet",
+            "Pfahringer"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Carnein",
+            "Trautmann",
+            "Bifet",
+            "Pfahringer"
+          ],
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Carnein",
+            "Trautmann",
+            "Bifet",
+            "Pfahringer"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/978-3-030-43823-4_12",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-030-43823-4_12",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-030-43823-4_12",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/978-3-030-43823-4_12",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECMLPKDD ’19)",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Communications in Computer and Information Science",
+            "Machine Learning and Knowledge Discovery in Databases"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Machine Learning and Knowledge Discovery in Databases",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-030-43823-4_12"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-030-43823-4"
+      ],
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783030438227",
+            "9783030438234"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-030-43822-7",
+            "978-3-030-43823-4"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "137",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "137",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "137",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "137",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "143",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "143",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "143",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "143",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Clustering is an important technique in data analysis which can reveal hidden patterns and unknown relationships in the data. A common problem in clustering is the proper choice of parameter settings. To tackle this, automated algorithm configuration is available which can automatically find the best parameter settings. In practice, however, many of our today’s data sources are data streams due to the widespread deployment of sensors, the internet-of-things or (social) media. Stream clustering aims to tackle this challenge by identifying, tracking and updating clusters over time. Unfortunately, none of the existing approaches for automated algorithm configuration are directly applicable to the streaming scenario. In this paper, we explore the possibility of automated algorithm configuration for stream clustering algorithms using an ensemble of different configurations. In first experiments, we demonstrate that our approach is able to automatically find superior configurations and refine them over time.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Clustering is an important technique in data analysis which can reveal hidden patterns and unknown relationships in the data. A common problem in clustering is the proper choice of parameter settings. To tackle this, automated algorithm configuration is available which can automatically find the best parameter settings. In practice, however, many of our today’s data sources are data streams due to the widespread deployment of sensors, the internet-of-things or (social) media. Stream clustering aims to tackle this challenge by identifying, tracking and updating clusters over time. Unfortunately, none of the existing approaches for automated algorithm configuration are directly applicable to the streaming scenario. In this paper, we explore the possibility of automated algorithm configuration for stream clustering algorithms using an ensemble of different configurations. In first experiments, we demonstrate that our approach is able to automatically find superior configurations and refine them over time.",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Clustering is an important technique in data analysis which can reveal hidden patterns and unknown relationships in the data. A common problem in clustering is the proper choice of parameter settings. To tackle this, automated algorithm configuration is available which can automatically find the best parameter settings. In practice, however, many of our today’s data sources are data streams due to the widespread deployment of sensors, the internet-of-things or (social) media. Stream clustering aims to tackle this challenge by identifying, tracking and updating clusters over time. Unfortunately, none of the existing approaches for automated algorithm configuration are directly applicable to the streaming scenario. In this paper, we explore the possibility of automated algorithm configuration for stream clustering algorithms using an ensemble of different configurations. In first experiments, we demonstrate that our approach is able to automatically find superior configurations and refine them over time.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Carnein, Matthias",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Matthias Carnein",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Matthias Carnein",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Carnein, Matthias",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Bifet, Albert",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Albert Bifet",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Albert Bifet",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Bifet, Albert",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Pfahringer, Bernhard",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bernhard Pfahringer",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernhard Pfahringer",
+          "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Pfahringer, Bernhard",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

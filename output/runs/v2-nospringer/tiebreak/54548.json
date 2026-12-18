@@ -1,0 +1,197 @@
+{
+  "ris_id": "54548",
+  "title": "Exploratory Landscape Analysis for Mixed-Variable Problems",
+  "year": "2024",
+  "authors": [
+    "Prager, Raphael Patrick",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1109/tevc.2024.3399560",
+  "landing_url": "https://doi.org/10.1109/tevc.2024.3399560",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/54548.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=10529111",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\n936\nIEEE TRANSACTIONS ON EVOLUTIONARY COMPUTATION, VOL. 29, NO. 4, AUGUST 2025\nExploratory Landscape Analysis\nfor Mixed-Variable Problems\nRaphael Patrick Prager\nand Heike Trautmann\nAbstract—Exploratory landscape analysis (ELA) and ﬁtness\nlandscape analysis in general have given valuable insight into\nproblem hardness understanding as well as facilitating algorithm\ndesign and endeavors, such as automated algorithm selection\n(AAS) and conﬁguration. These techniques have largely been\nlimited to search spaces of a single domain. In this work, we\nprovide the means to compute exploratory landscape features for\nmixed-variable problems where the decision space is a mixture\nof continuous, binary, integer, and categorical variables.This is\nachieved by introducing a preprocessing scheme which needs to\nbe incorporated into the process of ELA feature generation. To\nhighlight the merit of our approach for practical applications, we\ndesign and conduct an AAS study based on a hyperparameter\noptimization benchmark suite and our preprocessing scheme.\nOur trained algorithm selector is able to close the gap between\nthe single best and the virtual best solver by 57.5% over all\nbenchmark problems.\nIndex\nTerms—Automated\nalgorithm\nselection\n(AAS),\nexploratory landscape analysis (ELA), mixed search spaces,\nmixed-variable problem (MVP).\nI. INTRODUCTION\nE\nXPLORATORY landscape analysis (ELA) [1] and similar\ntechniques to numerically characterize ﬁtness landscapes\nhave been present for the last two decades. These meth-\nods have enabled and facilitated research in ﬁelds, such\nas automated algorithm selection (AAS) and conﬁgura-\ntion [2], [3], [4]. Prominent examples are ﬁtness distance\ncorrelation metrics [5] or local optima networks [6] for the\ncombinatorial optimization domain, whereas ELA provides\nthe means for the continuous problem space. However, the\ndifferent problem domains are not intrinsically disjoint. In fact,\nmany contemporary optimization problems consist of a com-\nbination of continuous and discrete decision variables. A ﬁrst\nattempt to enable ELA for mixed-integer problems has been\nundertaken by our work in [7]. There, we demonstrate that\nELA features, originally designed for the continuous space,\ncan be applied meaningfully in mixed-integer spaces without\nrequiring any modiﬁcations to the existing implementation.\nManuscript received 24 September 2023; revised 30 March 2024; accepted\n27 April 2024. Date of publication 10 May 2024; date of current version\n1 August 2025. (Corresponding author: Raphael Patrick Prager.)\nRaphael Patrick Prager is with the Department of Information Systems,\nUniversity of Münster, 48149 Münster, Germany (e-mail: raphael.prager@\nuni-muenster.de).\nHeike Trautmann is with the Computer Science Department, Paderborn\nUniversity, 33102 Paderborn, Germany, and also with the Data Management\nand Biometrics Group, University of Twente, 7500 NL Enschede, The\nNetherlands (e-mail: heike.trautmann@uni-paderborn.de).\nDigital Object Identiﬁer 10.1109/TEVC.2024.3399560\nAnother attempt to extend the usage of ELA to the purely\nbinary domain was undertaken by [8] with promising results.\nWhile certainly a step in the right direction, many real-world\nproblems often include a variety of different decision variables,\nincluding variables, which lack any ordinal structure. Meaning,\nthese problems are constituted by a mix of continuous, integer,\nand categorical decision variables. The complexity is height-\nened by the presence of conditional/hierarchical structures\nwhere certain decision variables are only of relevance when\nanother decision variable attains a certain value.\nThis complex type of problems is referred to as mixed-\nvariable problems (MVPs) [9]. MVPs occur in a variety\nof different domains. This encompasses many engineering\nrelated ﬁelds where prominent examples are the aircraft\ndesign [10], [11] and design of induction motors [12].\nAnother well-known domain of MVP is hyperparameter\noptimization [13]. Yet, despite numerous real-world instances\nof MVPs, only few works have discussed and developed means\nto analyze ﬁtness landscape of MVPs. Pimenta et al. [14] used\nthe aforementioned ﬁtness distance correlation measures to\ngain insights in the landscape of automated machine learning\n(AutoML) landscapes. This was made possible by encoding\nthe different candidate solutions as tree structures and utilizing\nan appropriate distance metric. The drawn conclusions point\nto a poor ﬁt of this feature set, at least for AutoML landscapes.\nAnother method was proposed by [15] and is called parameter\nresponse slices. In that and a subsequent work [16], the authors\nidentiﬁed that the majority of considered AutoML problems\nare unimodal and highly structured. Their proposed method\nis not limited to AutoML landscapes but can be applied to\nany MVP domain. While these methods provide valuable\ninsights into facilitating our understanding of a given problem\ninstance, by the authors’ own admission the methods are pro-\nhibitively costly. This renders them unsuitable for areas such\nas AAS.\nHence, our intent is to enable the existing set of landscape\nfeatures of ELA for meaningful usage on MVPs. The rationale\nbehind this is that a majority of ELA features are inherently\ncheaper to calculate and therefore applicable for AAS com-\npared to [16]. We illustrate the merits of our devised approach\non a set of hyperparameter optimization problems [13],\nwherein we conduct a comprehensive analysis of the resulting\nELA features. In addition, we construct an AAS setting in\nwhich we utilize a set of complementary solvers and the\nadapted ELA features to automatically select an appropriate\nalgorithm for a given problem. This endeavor has shown to\nbe effective as it surpasses the performance of the single\n1089-778X c⃝2024 IEEE. Personal use is permitted, but republication/redistribution requires IEEE permission.\nSee https://www.ieee.org/publications/rights/index.html for more information.\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 09:40:30 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nPRAGER AND TRAUTMANN: ELA FOR MVPS\n937\nbest solver within our algorithm portfolio. Consequently, we\ncan ascribe our formulated approach and the subsequent ELA\nfeatures a substantial degree of discriminative power. At this\npoint, we want to emphasize that the purpose of this work\nis not to derive insights for hyperparameter optimization nor\nAAS explicitly. Rather, we develop a procedure that allows the\ncalculation of ELA features on MVPs in general. Modeling\nthis as an AAS scenario validates that the resulting ELA\nfeatures are useful and not just arbitrary values. The chosen\nset of problems is simply a means to an end as it encapsulates\na variety of challenges often encountered in mixed-variable\noptimization. However, we acknowledge that this only covers\na subspace of the different domains of MVPs.\nThis article is organized as follows. The formal deﬁnition\nof MVPs is presented in Section II, followed by a succinct\ndescription of the used ELA features in Section III. In\nSection IV, we detail the obstacles which prohibit the usage\nof ELA for MVPs and provide a solution-oriented approach,\nrespectively. This is followed by Section V in which we\nstate the different experimental components necessary for an\nAAS scenario. These are the set of benchmark functions,\nthe algorithm portfolio and performance, the generation of\nELA features, and the training of the algorithm selection\nmodel. For each component, we provide an analysis and\nreport interesting results. Finally, in Section VI, we conclude\nthis article and contextualize our ﬁndings around current\nlimitations and possible avenues for future research.\nII. MIXED-VARIABLE PROBLEMS\nIn the context of MVPs, we can distinguish between two\ntypes of variables: 1) a set of continuous variables denoted as\nXcont and 2) a set of discrete variables. The latter can be further\nsubdivided into variables with an ordinal structure (Xint) and\nwithout an ordinal structure (Xcat), which are also known as\ncategorical variables. Although elements in Xcat assume no\nnatural ordering relation, they are commonly represented by\ninteger values [9].\nOne of the major challenges faced by many MVPs is\nthat a certain value of a discrete decision variable inﬂuences\nthe dimensionality and subsequent constraints of the problem\nitself. In other words, the feasible domain of Xcont may be\ndetermined by values of Xint and/or Xcat.\nDependent on the research domain, these variables are\nreferred to as “dimensional,” “hierarchical,” “conditional,” or\n“nested” variables. For engineering problems, this can occur\nwhen one variable allows to select between different types\nof equipment where each of which possesses its own set\nof parameters [9]. A different example from hyperparameter\ntuning can be related to a support vector machine, where the\nchoice of a particular kernel introduces additional parameters\nto tune [13]. We adopt the terminology of the used benchmark\nsuite (cf. Section V) and will refer to this phenomenon as\nhierarchical.\nIn this study, we decide to relax these hierarchical con-\nstraints. This choice was made because it offers the added\nbeneﬁt that the numerous ELA features, proposed throughout\nrecent decades, can be generalized to MVPs whereas the\nalternative would be the excruciating and time consuming\ndevelopment of new features tailored to capturing these\nhierarchical structures. We deem it more auspicious to start\nwith an existing set of features and exploit the potential of\nMVP speciﬁc landscape features in future research. Further\nelaboration on this topic is provided in Section IV. It should\nbe noted that we do not discard any problem instance with\nhierarchical structures, only that we relax the constraints and\nexamine the effect this has on ELA features in comparison to\nproblem instances that lack hierarchical structures.\nWith the previously deﬁned vectors, we can deﬁne the\ndecision variables of our MVP as X = (Xcont, Xint, Xcat).\nThe MVP itself is formalized w.l.o.g in a similar manner as\ndescribed in [9], [17]\nmin\nf(Xcont, Xint, Xcat)\nw.r.t.\nXcont ∈Rncont\nXint ∈Znint\nXcat ∈Zncat\ns.t.\ng(Xcont, Xint, Xcat) = 0\nh(Xcont, Xint, Xcat) ≤0.\n(1)\nHere, f represents the single-objective function, with equal-\nity constraints g and inequality constraints h. Note that this\nformal deﬁnition of MVPs does not account for hierarchical\nstructures.\nIII. EXPLORATORY LANDSCAPE ANALYSIS\nIn black-box optimization, the ﬁtness landscape of any\nproblem instance cannot be analyzed analytically as there\nis no closed-form mathematical representation of it. In the\ndomain of single-objective continuous optimization, ELA has\nbeen developed as a remedy. ELA provides the means to\nquantify certain structural characteristics of ﬁtness landscapes.\nThese structural characteristics have been termed “high-level\nproperties” by [18]. In a later work, so-called “low-level\nfeature sets” have been developed to map these low-level\nfeature sets to certain high-level properties [1].\nThese low-level feature sets are based on a well-distributed\nsample S of the decision space and the corresponding objective\nvalues Y. Hence, this sample is deﬁned as S = (X, Y) and\noften referred to as initial design.\nThis initial design is used to generate summary statistics\nand distance-based calculation to provide different sets of low-\nlevel features. These low-level feature sets have been used in\nnumerous studies for AAS [3], [4], [19] and general studies\npertaining ﬁtness landscapes [6]. Later studies have further\naugmented the set of available low-level feature sets. Two\npackages, namely, flacco [20] and pflacco [21], provide\nan implementation of these features in the programming\nlanguages R and Python, respectively.\nIn this work, we use a subset of these ELA features which\nhave been predominantly used in the research community and\nshown to be highly effective for AAS. A succinct description\nof this subset is given in the following.\n1) Classical ELA (12 Features): Under the term “classical\nELA” features fall six feature sets which were designed\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 09:40:30 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Exploratory landscape analysis and fitness landscape analysis in general have given valuable insight into problem hardness understanding as well as facilitating algorithm design and endeavors such as automated algorithm selection and configuration. These techniques have largely been limited to search spaces of a single domain. In this work, we provide the means to compute exploratory landscape features for mixed-variable problems where the decision space is a mixture of continuous, binary, integer, and categorical variables. This is achieved by introducing a preprocessing scheme which needs to be incorporated into the process of exploratory landscape analysis feature generation. To highlight the merit of our approach for practical applications, we design and conduct an automated algorithm selection study based on a hyperparameter optimization benchmark suite and our preprocessing scheme. Our trained algorithm selector is able to close the gap between the single best and the virtual best solver by 57.5% over all benchmark problems.",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Prager, Raphael Patrick",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Information Systems, University of Münster, Münster, Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Computer Science Department, Paderborn University, Paderborn, Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2024",
+          "families": [
+            "ris",
+            "openalex"
+          ]
+        },
+        {
+          "value": 2025,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "1",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "936",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+          ]
+        },
+        {
+          "value": "936",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4396817366"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "1",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "947",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/tevc.2024.3399560"
+          ]
+        },
+        {
+          "value": "947",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4396817366"
+          ]
+        }
+      ]
+    }
+  ]
+}

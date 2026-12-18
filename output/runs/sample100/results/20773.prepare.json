@@ -1,0 +1,1363 @@
+{
+  "ris_id": "20773",
+  "pdf": "output/runs/sample100/review_pdfs/20773.pdf",
+  "pdf_source": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2",
+          "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1038/s42005-020-00491-2",
+          "source_url": "https://doi.org/10.1038/s42005-020-00491-2",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1038/s42005-020-00491-2",
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1038/s42005-020-00491-2\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1038/s42005-020-00491-2",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "gold",
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "open_access.oa_status = \"gold\", oa_url = https://www.nature.com/articles/s42005-020-00491-2.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Kosarev, Alexander N.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Experimentelle Physik 2, Technische Universität Dortmund, 44221, Dortmund, Germany",
+            "Ioffe Institute, Russian Academy of Sciences, 194021, St. Petersburg, Russia"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05qrfxd25",
+              "name": "Russian Academy of Sciences"
+            },
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            },
+            {
+              "ror": "https://ror.org/05dkdaa55",
+              "name": "Ioffe Institute"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Rose, Hendrik",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department Physik & CeOPP, Universität Paderborn, D-33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Poltavtsev, Sergey V.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9162-1165",
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "openalex author ORCID 0000-0002-9162-1165"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9162-1165",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9162-1165/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Poltavtsev, Sergey V.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Experimentelle Physik 2, Technische Universität Dortmund, 44221, Dortmund, Germany",
+            "Spin Optics Laboratory, St. Petersburg State University, 198504, St. Petersburg, Russia"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/023znxa73",
+              "name": "St Petersburg University"
+            },
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Reichelt, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department Physik & CeOPP, Universität Paderborn, D-33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Schneider, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Physics, University of Oldenburg, D-26129, Oldenburg, Germany",
+            "Technische Physik, Universität Würzburg, D-97074, Würzburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/033n9gh91",
+              "name": "Carl von Ossietzky Universität Oldenburg"
+            },
+            {
+              "ror": "https://ror.org/00fbnyb24",
+              "name": "University of Würzburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Kamp, Martin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7219-2297",
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "openalex author ORCID 0000-0002-7219-2297"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7219-2297",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7219-2297/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Kamp, Martin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Technische Physik, Universität Würzburg, D-97074, Würzburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00fbnyb24",
+              "name": "University of Würzburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Höfling, Sven",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-0034-4682",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2",
+          "evidence": "crossref author ORCID 0000-0003-0034-4682"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-0034-4682",
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "openalex author ORCID 0000-0003-0034-4682"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-0034-4682",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-0034-4682/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Höfling, Sven",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Technische Physik, Universität Würzburg, D-97074, Würzburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00fbnyb24",
+              "name": "University of Würzburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Bayer, Manfred",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-0893-5949",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2",
+          "evidence": "crossref author ORCID 0000-0002-0893-5949"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0893-5949",
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "openalex author ORCID 0000-0002-0893-5949"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-0893-5949",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-0893-5949/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Bayer, Manfred",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Experimentelle Physik 2, Technische Universität Dortmund, 44221, Dortmund, Germany",
+            "Ioffe Institute, Russian Academy of Sciences, 194021, St. Petersburg, Russia"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05qrfxd25",
+              "name": "Russian Academy of Sciences"
+            },
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            },
+            {
+              "ror": "https://ror.org/05dkdaa55",
+              "name": "Ioffe Institute"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Meier, Torsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department Physik & CeOPP, Universität Paderborn, D-33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author10:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 10,
+        "author_name": "Akimov, Ilya A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-2035-2324",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2",
+          "evidence": "crossref author ORCID 0000-0002-2035-2324"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2035-2324",
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "openalex author ORCID 0000-0002-2035-2324"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-2035-2324",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-2035-2324/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author10:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 10,
+        "author_name": "Akimov, Ilya A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Experimentelle Physik 2, Technische Universität Dortmund, 44221, Dortmund, Germany",
+            "Ioffe Institute, Russian Academy of Sciences, 194021, St. Petersburg, Russia"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05qrfxd25",
+              "name": "Russian Academy of Sciences"
+            },
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            },
+            {
+              "ror": "https://ror.org/05dkdaa55",
+              "name": "Ioffe Institute"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Kosarev, Alexander N.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Reichelt, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8425-8118",
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "openalex author ORCID 0000-0002-8425-8118"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Schneider, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-2268-471X",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2",
+          "evidence": "crossref author ORCID 0000-0002-2268-471X"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2268-471X",
+          "source_url": "https://api.openalex.org/works/W3111965779",
+          "evidence": "openalex author ORCID 0000-0002-2268-471X"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Accurate photon echo timing by optical freezing of exciton dephasing and rephasing in quantum dots",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Accurate photon echo timing by optical freezing of exciton dephasing and rephasing in quantum dots",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Accurate photon echo timing by optical freezing of exciton dephasing and rephasing in quantum dots",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Accurate photon echo timing by optical freezing of exciton dephasing and rephasing in quantum dots",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2020",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2020,
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2020,
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2020",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Kosarev",
+        "Rose",
+        "Poltavtsev",
+        "Reichelt",
+        "Schneider",
+        "Kamp",
+        "Höfling",
+        "Bayer",
+        "Meier",
+        "Akimov"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Kosarev",
+            "Rose",
+            "Poltavtsev",
+            "Reichelt",
+            "Schneider",
+            "Kamp",
+            "Höfling",
+            "Bayer",
+            "Meier",
+            "Akimov"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Kosarev",
+            "Rose",
+            "Poltavtsev",
+            "Reichelt",
+            "Schneider",
+            "Kamp",
+            "Höfling",
+            "Bayer",
+            "Meier",
+            "Akimov"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Kosarev",
+            "Rose",
+            "Poltavtsev",
+            "Reichelt",
+            "Schneider",
+            "Kamp",
+            "Höfling",
+            "Bayer",
+            "Meier",
+            "Akimov"
+          ],
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1038/s42005-020-00491-2",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1038/s42005-020-00491-2",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1038/s42005-020-00491-2",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1038/s42005-020-00491-2",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Communications Physics",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Communications Physics"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Communications Physics",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Communications Physics",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "2399-3650"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2399-3650"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2399-3650"
+          ],
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 3,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "1",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "228",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "228",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "228",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "228",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "228",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "<jats:title>Abstract</jats:title><jats:p>Semiconductor quantum dots are excellent candidates for ultrafast coherent manipulation of qubits by laser pulses on picosecond timescales or even faster. In inhomogeneous ensembles a macroscopic optical polarization decays rapidly due to dephasing, which, however, is reversible in photon echoes carrying complete information about the coherent ensemble dynamics. Control of the echo emission time is mandatory for applications. Here, we propose a concept to reach this goal. In a two-pulse photon echo sequence, we apply an additional resonant control pulse with multiple of 2<jats:italic>π</jats:italic> area. Depending on its arrival time, the control slows down dephasing or rephasing of the exciton ensemble during its action. We demonstrate for self-assembled (In,Ga)As quantum dots that the photon echo emission time can be retarded or advanced by up to 5 ps relative to its nominal appearance time without control. This versatile protocol may be used to obtain significantly longer temporal shifts for suitably tailored control pulses.</jats:p>",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Semiconductor quantum dots are excellent candidates for ultrafast coherent manipulation of qubits by laser pulses on picosecond timescales or even faster. In inhomogeneous ensembles a macroscopic optical polarization decays rapidly due to dephasing, which, however, is reversible in photon echoes carrying complete information about the coherent ensemble dynamics. Control of the echo emission time is mandatory for applications. Here, we propose a concept to reach this goal. In a two-pulse photon echo sequence, we apply an additional resonant control pulse with multiple of 2 π area. Depending on its arrival time, the control slows down dephasing or rephasing of the exciton ensemble during its action. We demonstrate for self-assembled (In,Ga)As quantum dots that the photon echo emission time can be retarded or advanced by up to 5 ps relative to its nominal appearance time without control. This versatile protocol may be used to obtain significantly longer temporal shifts for suitably tailored control pulses.",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Semiconductor quantum dots are excellent candidates for ultrafast coherent manipulation of qubits by laser pulses on picosecond timescales or even faster. In inhomogeneous ensembles a macroscopic optical polarization decays rapidly due to dephasing, which, however, is reversible in photon echoes carrying complete information about the coherent ensemble dynamics. Control of the echo emission time is mandatory for applications. Here, we propose a concept to reach this goal. In a two-pulse photon echo sequence, we apply an additional resonant control pulse with multiple of 2πarea. Depending on its arrival time, the control slows down dephasing or rephasing of the exciton ensemble during its action. We demonstrate for self-assembled (In,Ga)As quantum dots that the photon echo emission time can be retarded or advanced by up to 5 ps relative to its nominal appearance time without control. This versatile protocol may be used to obtain significantly longer temporal shifts for suitably tailored control pulses.",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Kosarev, Alexander N.",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Alexander N. Kosarev",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A. N. Kosarev",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kosarev, Alexander N.",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Rose, Hendrik",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Hendrik Rose",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Hendrik Rose",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Rose, Hendrik",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-3079-5428",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-3079-5428",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3079-5428",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-3079-5428",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-3079-5428/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Poltavtsev, Sergey V.",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Sergey V. Poltavtsev",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "S. V. Poltavtsev",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Poltavtsev, Sergey V.",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Reichelt, Matthias",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Matthias Reichelt",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Matthias Reichelt",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Reichelt, Matthias",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Schneider, Christian",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Schneider",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Schneider",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Schneider, Christian",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Kamp, Martin",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Martin Kamp",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Martin Kamp",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kamp, Martin",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_with_vor",
+      "value": "Höfling, Sven",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Sven Höfling",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Sven Höfling",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Höfling, Sven",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_with_vor",
+      "value": "Bayer, Manfred",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Manfred Bayer",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "M. Bayer",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Bayer, Manfred",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_with_vor",
+      "value": "Meier, Torsten",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Torsten Meier",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "T. Meier",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Meier, Torsten",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0001-8864-2072",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-8864-2072",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8864-2072",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-8864-2072",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-8864-2072/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author10:name": {
+      "status": "verified_with_vor",
+      "value": "Akimov, Ilya A.",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ilya A. Akimov",
+          "source_url": "https://api.crossref.org/works/10.1038/s42005-020-00491-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ilya A. Akimov",
+          "source_url": "https://api.openalex.org/works/W3111965779"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Akimov, Ilya A.",
+          "source_url": "https://www.nature.com/articles/s42005-020-00491-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

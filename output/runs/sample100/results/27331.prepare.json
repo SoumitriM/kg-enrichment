@@ -1,0 +1,612 @@
+{
+  "ris_id": "27331",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1063/1.4918382",
+          "source_url": "https://api.crossref.org/works/10.1063/1.4918382",
+          "evidence": "DOI = \"10.1063/1.4918382\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1063/1.4918382",
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "doi = \"https://doi.org/10.1063/1.4918382\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "020002",
+          "source_url": "https://api.crossref.org/works/10.1063/1.4918382",
+          "evidence": "page = \"020002\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "020002",
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "biblio.first_page = \"020002\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "020002",
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "biblio.last_page = \"020002\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "AIP Publishing LLC",
+          "source_url": "https://api.crossref.org/works/10.1063/1.4918382",
+          "evidence": "publisher = \"AIP Publishing LLC\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Plastics, starting from inexpensive mass-produced articles to technical high-end applications, are being used in ever more areas of life. The main drivers are their flexible product properties and the resultant broad application possibilities. To be able to offer plastic products inexpensively and conserve the environment at the same time, more and more attention is being paid to plastics recycling. Polyethylene terephthalate – in short PET – is of particular significance here because of its frequent application in the film and packaging industry and its special material properties. The recycling of PET, however, can only be carried out a limited number of times because it’s processing necessarily results in both thermal and mechanical stresses on the material. This is the basis for the reactions at molecular level, which result in a shortening of the molecule chains (material degradation) and exert a negative effect on the product properties. The aim of this study is to identify the factors that influence the material degradation of PET in twin-screw extrusion. To do this, various screw configurations and different speed and throughput conditions are examined in a series of experiments. Furthermore, material specimens are removed along the length of the screw in order to evaluate the influence of individual screw sections. By determining the intrinsic viscosity of the specimens, it is possible to measure the mean molecular weight and thus the material damage. Based on the test results, guidelines are drawn up for the compounding of PET so as to ensure as little damage as possible to the material.",
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1664",
+          "source_url": "https://api.crossref.org/works/10.1063/1.4918382",
+          "evidence": "volume = \"1664\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1664",
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "biblio.volume = \"1664\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1063/1.4918382",
+          "source_url": "https://doi.org/10.1063/1.4918382",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1063/1.4918382",
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1063/1.4918382\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Schöppner, Volker",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Schöppner, V.; KTP; University of Paderborn Germany",
+            "Schöppner, V"
+          ],
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Fecke, N.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fecke, N.; KTP; University of Paderborn Germany",
+            "Fecke, N"
+          ],
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Herken, T.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Herken, T.; KTP; University of Paderborn Germany",
+            "Herken, T"
+          ],
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0094-243X"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1063/1.4918382",
+          "evidence": "ISSN = ['0094-243X'], issn-type = [{'value': '0094-243X', 'type': 'print'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0094-243X",
+            "1551-7616",
+            "1935-0465"
+          ],
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "primary_location.source.issn = ['0094-243X', '1551-7616', '1935-0465']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Schöppner, Volker",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7522-7635",
+          "source_url": "https://api.openalex.org/works/W803122558",
+          "evidence": "openalex author ORCID 0000-0002-7522-7635"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Fecke, N.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Herken, T.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "review_disagreement",
+      "value": "Analysis of the Material Degradation of PET on a Co-Rotating Twin-Screw Extruder for Varying Vacuum Pressures",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Experimental analysis of the material degradation of PET on a co-rotating twin-screw extruder for varying vacuum pressures",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1063/1.4918382"
+          ]
+        },
+        {
+          "value": "Experimental analysis of the material degradation of PET on a co-rotating twin-screw extruder for varying vacuum pressures",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W803122558"
+          ]
+        }
+      ]
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2014",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": 2015,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1063/1.4918382"
+          ]
+        },
+        {
+          "value": 2015,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W803122558"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "review_disagreement",
+      "value": [
+        "Schöppner",
+        "Fecke",
+        "Herken"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Herken",
+            "Fecke",
+            "Schöppner"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1063/1.4918382"
+          ]
+        },
+        {
+          "value": [
+            "Herken",
+            "Fecke",
+            "Schöppner"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W803122558"
+          ]
+        }
+      ]
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "30th International Conference of the Polymer Processing Society (PPS)",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "AIP Conference Proceedings"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1063/1.4918382"
+          ]
+        },
+        {
+          "value": "AIP conference proceedings",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W803122558"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W803122558"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "review_disagreement",
+      "value": "conference",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1063/1.4918382"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "conference-abstract",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W803122558"
+          ]
+        }
+      ]
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Schöppner, Volker",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "V. Schöppner",
+          "source_url": "https://api.crossref.org/works/10.1063/1.4918382"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Volker Schöppner",
+          "source_url": "https://api.openalex.org/works/W803122558"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Fecke, N.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "N. Fecke",
+          "source_url": "https://api.crossref.org/works/10.1063/1.4918382"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "N. Fecke",
+          "source_url": "https://api.openalex.org/works/W803122558"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Herken, T.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "T. Herken",
+          "source_url": "https://api.crossref.org/works/10.1063/1.4918382"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "T. Herken",
+          "source_url": "https://api.openalex.org/works/W803122558"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

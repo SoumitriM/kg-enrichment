@@ -1,0 +1,392 @@
+{
+  "ris_id": "35513",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1163/9789004369207_004",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004",
+          "evidence": "DOI = \"10.1163/9789004369207_004\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1163/9789004369207_004",
+          "source_url": "https://api.openalex.org/works/W4249689791",
+          "evidence": "doi = \"https://doi.org/10.1163/9789004369207_004\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9789004369207",
+            "9789004369184"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004",
+          "evidence": "ISBN = ['9789004369207', '9789004369184'], isbn-type = [{'value': '9789004369207', 'type': 'electronic'}, {'value': '9789004369184', 'type': 'print'}]"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "In the 16th and the 17th century the annual Lord Mayor’s Show proved to be among the largest civic festivities that took place in London. The ritual of the shows aimed not only at celebrating the City and the Livery companies but also at symbolically coordinating the two power centres on the River Thames: as the newly elected Lord Mayor took his oath of allegiance at the Court of Westminster his journey up and down the river connected the King and the royal Court with the civic community in the City of London. This essay discusses the textual material commissioned by the Livery companies for the shows between 1585 and 1639. In this period the shows proved a potent display of the pride and self-confidence of the City of London. With the tensions rising in the decades before the Civil War, however, the coded language of these panegyric texts begins to echo the anxieties about the destabilising political system under Charles I. In fact, they reveal a defiant spirit of an increasingly self-assured and politically emancipated civic community.",
+          "source_url": "https://api.openalex.org/works/W4249689791",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1163/9789004369207_004",
+          "source_url": "https://doi.org/10.1163/9789004369207_004",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1163/9789004369207_004",
+          "source_url": "https://api.openalex.org/works/W4249689791",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1163/9789004369207_004\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4249689791",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Ehland, Christoph",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Ehland, Christoph",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Civic Subversion in London’s Public Rituals in the Seventeenth Century",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Civic Subversion in London’s Public Rituals in the Seventeenth Century",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Civic Subversion in London’s Public Rituals in the Seventeenth Century",
+          "source_url": "https://api.openalex.org/works/W4249689791"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2018",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2018,
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2018,
+          "source_url": "https://api.openalex.org/works/W4249689791"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Ehland"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Ehland"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Ehland"
+          ],
+          "source_url": "https://api.openalex.org/works/W4249689791"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Resistance and the City: Challenging Urban Space",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Resistance and the City"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1163/9789004369207_004"
+          ]
+        },
+        {
+          "value": "BRILL eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4249689791"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "verified_one_source",
+      "value": "Volume 27",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "17",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "17",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "17",
+          "source_url": "https://api.openalex.org/works/W4249689791"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "34",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "34",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "34",
+          "source_url": "https://api.openalex.org/works/W4249689791"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Brill",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "BRILL",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4249689791"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W4249689791"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Ehland, Christoph",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christoph Ehland",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004369207_004"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christoph Ehland",
+          "source_url": "https://api.openalex.org/works/W4249689791"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

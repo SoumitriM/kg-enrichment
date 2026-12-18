@@ -1,0 +1,369 @@
+{
+  "ris_id": "45895",
+  "title": "On-The-Fly Compute Centers II: Execution of Composed Services in Configurable Compute Centers",
+  "year": "2023",
+  "authors": [
+    "Karl, Holger",
+    "Maack, Marten",
+    "Meyer auf der Heide, Friedhelm",
+    "Pukrop, Simon",
+    "Redder, Adrian"
+  ],
+  "doi": "10.5281/zenodo.8068664",
+  "landing_url": "https://doi.org/10.5281/zenodo.8068664",
+  "allowed_publisher_hosts": [
+    "zenodo.org"
+  ],
+  "local_pdf": "output/runs/sample20/review_pdfs/45895.pdf",
+  "local_pdf_source": "https://zenodo.org/records/8068664/files/C4-Chapter-SFB-Buch-Final.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\n183\nSubproject C4:\nOn-The-Fly Compute Centers II: Execution of Composed Services in\nConﬁgurable Compute Centers\nHolger Karl3, Marten Maack2, Friedhelm Meyer auf der Heide2, Simon\nPukrop2, Adrian Redder1\n1 Department of Computer Science, Paderborn University,\nPaderborn, Germany\n2 Heinz Nixdorf Institute and Department of Computer\nScience, Paderborn University, Paderborn, Germany\n3 Hasso Plattner Institute, University of Potsdam,\nPotsdam, Germany\n1\nIntroduction\nOTF compute centers are intended to exploit and support the characteristics of OTF services.\nThey also are expected to exist at various scale, ranging from full-ﬂedged data centers\ndown to edge-computing semi-racks or even smaller. A characteristic of OTF services is\nthat they are composed of components with explicit, quantitative meta data about those\ncompositions – e.g., resource consumption per component, data ﬂows between components,\netc. OTF centers should therefore exploit this meta data to improve service performance\nand system eﬃciency. Moreover, OTF centers can be typically highly heterogeneous,\nhaving various types of computation units and persistent storage units. If a service provides\nmetadata about its performance on diﬀerent types of computation units, such information\nis also used to make better scheduling decisions as well. OTF centers also have one or\nmore networks that connect these resources with each other. An OTF service can be\nprovided by a single or several cooperating (sometimes also competing), geographically or\norganizationally distributed OTF compute centers. If necessary, they are supplemented by\nresources temporarily rented from the cloud.\nThe OTF services to be executed are usually composed of several interlinked, interacting\ncomponents. Ideally, information about resource consumption, such as runtime and mem-\nory, is available for these components, possibly for diﬀerent computing units such as CPUs,\nGPUs, and FPGAs. Information about the interaction of these components is available,\nsuch as the amount of data to be exchanged and minimum data rate requirements.\nWe have focused on resource management within as well as between data centers. We\nhave worked from abstract, algorithmic models to very concrete framework-speciﬁc\naspects, with methodological lines ranging from approximation and online algorithms with\nprovable quality guarantees to system design and evaluation platforms. In doing so, we\nholger.karl@hpi.de (Holger Karl), marten.maack@hni.upb.de (Marten Maack), fmadh@upb.de (Friedhelm\nMeyer auf der Heide), simonjp@hni.upb.de (Simon Pukrop), aredder@mail.upb.de (Adrian Redder)\n\n--- page 2 ---\nKarl, Maack, Meyer auf der Heide, Pukrop, Redder\nC4\nhave considered not only classical eﬃciency metrics such as throughput or utilization, but\nalso energy consumption, for example.\nIn Section 2.1: Approximation Algorithms for Scheduling, we deal with the complexity of\nvariants of scheduling problems. For this, we introduce new, and extend known models\nthat capture important properties and features such as energy eﬃciency, the problems\narising when global resources are available, the impact of setup times in reconﬁgurable\nsystems, and the challenges arising when the compute center may delegate parts of the\nwork to clouds. In these theoretical investigations, we have concentrated on algorithmic\nand complexity-theoretic approaches. On the one side, we have proven hardness results;\non the other, we have developed approximation algorithms and proven bounds on their\napproximation quality.\nIn Section 2.2: Distributed Execution of Service Chains, we present extensions of formal\ndescription techniques towards OTF services. Further model extensions describe heteroge-\nneous but interchangeable resources (e.g., CPU vs. FPGA). Based on these models, we\nhave developed algorithms and mechanisms: which resources (data rate, compute capacity,\n. . . ) are allocated to which component to which task on which server. We have considered\nalgorithms for both oﬄine and online variants and have evaluated them both experimentally\nand theoretically. Hand in hand with the experimental analyses, we have also used the\nproperties of real input streams (actual traces) as a starting point for modeling such streams\nin order to perform more realistic experimental analyses. In addition, we have developed\nheuristic or approximate solutions for these resource management problems and applied\nexperiments and competitive analysis to evaluate their quality, partly based on realistic\nworkloads.\n2\nMain Contributions\nWe structure the description of the main contributions of our subproject into the above-\nmentioned two sections.\n2.1\nApproximation Algorithms for Scheduling\nThe area of scheduling generally deals with the planned processing of tasks. From a\ncomputation perspective, addressing this topic leads to optimization problems that are\ntypically combinatorial in nature and—in all but the simplest cases—NP-hard.17 Hence,\neven if the complete instance of such a problem is known, there is little hope for an eﬃcient\nalgorithm that is guaranteed to ﬁnd an optimal solution. One way of approaching this\nproblem is to design algorithms that guarantee a certain quality in the produced solutions.\nIn particular, an α-approximation for an optimization problem is guaranteed to produce a\nsolution with an objective value that is within a factor of α of the optimum. The parameter\nα is called the approximation ratio or guarantee and, if not stated otherwise, the term\napproximation algorithm is used for algorithms that have a running time bounded by a\npolynomial in the input length of the problem. One of the earliest works in this direction\nwas done by Graham [Gra66] in the 1960s regarding a fundamental scheduling problem.\n17They cannot be solved eﬃciently if P , NP, which is generally assumed to be true.\n",
+  "tasks": [
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Karl, Holger",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Karl, Holger",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Maack, Marten",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Maack, Marten",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Meyer auf der Heide, Friedhelm",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Meyer auf der Heide, Friedhelm",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Pukrop, Simon",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Pukrop, Simon",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Redder, Adrian",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:title",
+      "field": "title",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "On-The-Fly Compute Centers II: Execution of Composed Services in Configurable Compute Centers",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2023",
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:authors",
+      "field": "authors",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "Karl",
+            "Maack",
+            "Meyer auf der Heide",
+            "Pukrop",
+            "Redder"
+          ],
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:doi",
+      "field": "doi",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "10.5281/zenodo.8068664",
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "On-The-Fly Computing -- Individualized IT-services in dynamic markets",
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:volume",
+      "field": "volume",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": 412,
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "183",
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "202",
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:publisher",
+      "field": "publisher",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Heinz Nixdorf Institut, Universität Paderborn",
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author1:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 1,
+      "values_so_far": [
+        {
+          "value": "Karl, Holger",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author2:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 2,
+      "values_so_far": [
+        {
+          "value": "Maack, Marten",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author3:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 3,
+      "values_so_far": [
+        {
+          "value": "Meyer auf der Heide, Friedhelm",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author4:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 4,
+      "values_so_far": [
+        {
+          "value": "Pukrop, Simon",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author5:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 5,
+      "values_so_far": [
+        {
+          "value": "Redder, Adrian",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author5:orcid",
+      "field": "orcid",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": 5,
+      "values_so_far": [
+        {
+          "value": "0000-0001-7391-4688",
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    }
+  ]
+}

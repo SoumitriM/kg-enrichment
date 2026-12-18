@@ -1,0 +1,81 @@
+{
+  "ris_id": "48777",
+  "title": "Incremental permutation feature importance (iPFI): towards online explanations on data streams",
+  "year": "2023",
+  "authors": [
+    "Fumagalli, Fabian",
+    "Muschalik, Maximilian",
+    "Hüllermeier, Eyke",
+    "Hammer, Barbara"
+  ],
+  "doi": "10.1007/s10994-023-06385-y",
+  "landing_url": "https://doi.org/10.1007/s10994-023-06385-y",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/48777.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/s10994-023-06385-y.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nVol.:(0123456789)\nMachine Learning (2023) 112:4863–4903\nhttps://doi.org/10.1007/s10994-023-06385-y\n1 3\nIncremental permutation feature importance (iPFI): \ntowards online explanations on data streams\nFabian Fumagalli1   · Maximilian Muschalik2   · Eyke Hüllermeier2   · \nBarbara Hammer1 \nReceived: 5 June 2023 / Revised: 5 June 2023 / Accepted: 12 July 2023 /  \nPublished online: 20 September 2023 \n© The Author(s) 2023\nAbstract\nExplainable artificial intelligence has mainly focused on static learning scenarios so far. We \nare interested in dynamic scenarios where data is sampled progressively, and learning is \ndone in an incremental rather than a batch mode. We seek efficient incremental algorithms \nfor computing feature importance (FI). Permutation feature importance (PFI) is a well-\nestablished model-agnostic measure to obtain global FI based on feature marginalization of \nabsent features. We propose an efficient, model-agnostic algorithm called iPFI to estimate \nthis measure incrementally and under dynamic modeling conditions including concept \ndrift. We prove theoretical guarantees on the approximation quality in terms of expecta-\ntion and variance. To validate our theoretical findings and the efficacy of our approaches in \nincremental scenarios dealing with streaming data rather than traditional batch settings, we \nconduct multiple experimental studies on benchmark data with and without concept drift.\nKeywords  Incremental learning · Explainable artificial intelligence · Feature importance · \nPermutation feature importance\nEditors: Fabio Vitale, Tania Cerquitelli, Marcello Restelli, Charalampos Tsourakakis.\nFabian Fumagalli and Maximilian Muschalik have contributed equally to this work.\n *\t Fabian Fumagalli \n\t\nffumagalli@techfak.uni-bielefeld.de\n *\t Maximilian Muschalik \n\t\nMaximilian.Muschalik@ifi.lmu.de\n\t\nEyke Hüllermeier \n\t\neyke@lmu.de\n\t\nBarbara Hammer \n\t\nbhammer@techfak.uni-bielefeld.de\n1\t\nBielefeld University, 33594 Bielefeld, Germany\n2\t\nLMU Munich, 80539 Munich, Germany\n\n--- page 2 ---\n4864\n\t\nMachine Learning (2023) 112:4863–4903\n1 3\n1  Introduction\nOnline learning from dynamic data streams is a prevalent machine learning (ML) approach \nfor various application domains (Bahri et  al., 2021). For instance, predicting energy \nconsumption for individual households can foster energy-saving strategies such as load-\nshifting. Concept drift resulting from environmental changes, such as pandemic-induced \nlock-downs, drastically impacts the energy consumption patterns necessitating online ML \n(García-Martín et al., 2019). Explaining these predictions yields a greater understanding \nof an individual’s energy use and enables prescriptive modeling for further energy-saving \nmeasures (Wastensteiner et al., 2021). For black-box ML methods, so-called post-hoc XAI \nmethods seek to explain single predictions or entire models in terms of the contribution of \nspecific features (Adadi & Berrada, 2018).\nWe are interested in feature importance (FI) as a global assessment of features, which \nindicates their respective relevance to the given task and model. A prominent representa-\ntive of model-agnostic FI measures is the permutation feature importance (PFI), which, \nin its original form, has been introduced for tree-based models in Breiman (2001) with \nvarious applications and extensions (Strobl et al., 2007, 2008; Altmann et al., 2010; Hap-\nfelmeier et al., 2014; Zhu et al., 2015; Gregorutti et al., 2015, 2017). Recent work (Fisher \net al., 2019) adapts PFI to a model-agnostic FI measure (model reliance) and establishes \nimportant theoretical guarantees. Albeit its limitations (Hooker et al., 2019; Fisher et al., \n2019), we focus on PFI as a well-established, efficiently implementable, model-agnostic \nFI measure, which has served as a baseline for various more powerful extensions (Casal-\nicchio et al., 2018; Covert et al., 2020; Molnar et al., 2020; König et al., 2021). So far, \nPFI requires a holistic view of the entire dataset in a static batch learning environment, \nwhich does not account for changes in the model structure, efficient anytime computations \nor sparse storage capabilities in data stream settings.\nMore generally, explainable artificial intelligence (XAI) has been studied mainly in the \nbatch setting, where learning algorithms operate on static datasets. In scenarios where data \ndoes not fit into memory or computation time is strictly limited, like in progressive data \nscience for big datasets (Turkay et al., 2018), or rapid online learning from data streams \n(Bahri et  al., 2021), high computation times prohibit the use of traditional FI or XAI \nmeasures. Incremental, time- and memory-efficient implementations that provide anytime \nresults have received much attention in recent years (Losing et al., 2018; Montiel et al., \n2020). In particular, incremental algorithms enable a lifelong adaptation of machine learn-\ning technologies and their applications to possibly infinite data streams, addressing com-\nputational challenges as well as the challenge of dealing with changes of the underlying \ndata distribution called drift. In this article, we are interested in efficient incremental algo-\nrithms for FI (see Fig. 1). Especially in the context of drifting data distributions, this task \nis particularly relevant—but also challenging, as many common FI methods are already \ncomputationally costly in the batch setting. While we focus with our implementation and \ntheoretical results on PFI, our methodology of incremental FI could also be extended to \nother XAI measures.\nContribution\nWe propose an incremental variant of PFI as a model-agnostic global FI estimator which \nis capable of dealing with data streams of arbitrary length in limited memory and linear \ntime. Our algorithm can be applied to any model that is incrementally learned on a data \nstream and provides anytime explanations that immediately react to changes in the model \nand the underlying data distribution in case of concept drift. The main idea is that these \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "hybrid",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:abstract",
+      "field": "abstract",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "<jats:title>Abstract</jats:title><jats:p>Explainable artificial intelligence has mainly focused on static learning scenarios so far. We are interested in dynamic scenarios where data is sampled progressively, and learning is done in an incremental rather than a batch mode. We seek efficient incremental algorithms for computing feature importance (FI). Permutation feature importance (PFI) is a well-established model-agnostic measure to obtain global FI based on feature marginalization of absent features. We propose an efficient, model-agnostic algorithm called iPFI to estimate this measure incrementally and under dynamic modeling conditions including concept drift. We prove theoretical guarantees on the approximation quality in terms of expectation and variance. To validate our theoretical findings and the efficacy of our approaches in incremental scenarios dealing with streaming data rather than traditional batch settings, we conduct multiple experimental studies on benchmark data with and without concept drift.</jats:p>",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "Explainable artificial intelligence has mainly focused on static learning scenarios so far. We are interested in dynamic scenarios where data is sampled progressively, and learning is done in an incremental rather than a batch mode. We seek efficient incremental algorithms for computing feature importance (FI). Permutation feature importance (PFI) is a well-established model-agnostic measure to obtain global FI based on feature marginalization of absent features. We propose an efficient, model-agnostic algorithm called iPFI to estimate this measure incrementally and under dynamic modeling conditions including concept drift. We prove theoretical guarantees on the approximation quality in terms of expectation and variance. To validate our theoretical findings and the efficacy of our approaches in incremental scenarios dealing with streaming data rather than traditional batch settings, we conduct multiple experimental studies on benchmark data with and without concept drift.",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s10994-023-06385-y"
+          ]
+        },
+        {
+          "value": "Explainable artificial intelligence has mainly focused on static learning scenarios so far. We are interested in dynamic scenarios where data is sampled progressively, and learning is done in an incremental rather than a batch mode. We seek efficient incremental algorithms for computing feature importance (FI). Permutation feature importance (PFI) is a well-established model-agnostic measure to obtain global FI based on feature marginalization of absent features. We propose an efficient, model-agnostic algorithm called iPFI to estimate this measure incrementally and under dynamic modeling conditions including concept drift. We prove theoretical guarantees on the approximation quality in terms of expectation and variance. To validate our theoretical findings and the efficacy of our approaches in incremental scenarios dealing with streaming data rather than traditional batch settings, we conduct multiple experimental studies on benchmark data with and without concept drift.",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4386886080"
+          ]
+        },
+        {
+          "value": "Explainable artificial intelligence has mainly focused on static learning scenarios so far. We are interested in dynamic scenarios where data is sampled progressively, and learning is done in an incremental rather than a batch mode. We seek efficient incremental algorithms for computing feature importance (FI). Permutation feature importance (PFI) is a well-established model-agnostic measure to obtain global FI based on feature marginalization of absent features. We propose an efficient, model-agnostic algorithm called iPFI to estimate this measure incrementally and under dynamic modeling conditions including concept drift. We prove theoretical guarantees on the approximation quality in terms of expectation and variance. To validate our theoretical findings and the efficacy of our approaches in incremental scenarios dealing with streaming data rather than traditional batch settings, we conduct multiple experimental studies on benchmark data with and without concept drift.",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s10994-023-06385-y"
+          ]
+        }
+      ]
+    }
+  ]
+}

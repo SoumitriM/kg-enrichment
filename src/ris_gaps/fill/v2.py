@@ -19,12 +19,13 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import unicodedata
 from pathlib import Path
 from typing import Any
 
-from .agreement import (AGREED, AGREED_VOR, BY_VOR, CODE_ONLY, REVIEW_DISAGREE, REVIEW_MISSING, REVIEW_SINGLE, RIS_CHECKED,
-                        _as_list, _ids, _ris_agrees, _same_surname, agrees, api_candidates, decide, gap_key,
-                        landing_hosts, ris_checks)
+from .agreement import (AGREED, AGREED_VOR, BY_VOR, CODE_ONLY, OA_FIELD, OPEN_KINDS, REVIEW_DISAGREE, REVIEW_MISSING, REVIEW_SINGLE, RIS_CHECKED,
+                        _as_list, _ids, _name_parts, _ris_agrees, _same_surname, affiliation_fits, agrees, api_candidates, decide, gap_key,
+                        landing_hosts, ris_checks, same_author_list)
 from .apis import AFFILIATION, PAGE_FIRST, PAGE_LAST, _norm, _split_page, _title_ratio, match_paper
 from ..checker import _field_value
 from ..spec import DEFAULT_SPEC, load_spec
@@ -102,6 +103,11 @@ def pdf_confirms(field: str, value: Any, text: str | None, pages: list[tuple] = 
         return bool(re.search(rf"\b(vol(ume)?\.?|lncs|lnai|lnbip|ccis|bd\.?|band)\s*{n(value)}\b", flat, re.I))
     if field == "issue":
         return bool(re.search(rf"\b(no\.?|issue|nr\.?|heft)\s*{n(value)}\b|\d\s*\(\s*{n(value)}\s*\)", flat, re.I))
+    if field == AFFILIATION:  # every database string is a whole printed line (or 2–3 lines), not part of a longer one;
+        # which author it belongs to comes from the database
+        lines = [_norm(re.sub(r"^[\d*†‡§¶\s]+", "", ln)).replace(" ", "") for ln in text.splitlines()]
+        whole = {"".join(lines[i:i + k]) for k in (1, 2, 3) for i in range(len(lines))}
+        return all(len(k) >= 10 and k in whole for k in (_norm(str(v)).replace(" ", "") for v in vals))
     if field in ("issn", "isbn", "orcid"):
         # drop DOIs first: a Springer chapter DOI (10.1007/978-3-031-21743-2_1) holds the book's ISBN digits
         no_doi = re.sub(r"(https?://(dx\.)?doi\.org/|doi:?\s*)?10\.\d{4,9}/\S+", " ", flat, flags=re.I)
@@ -111,6 +117,42 @@ def pdf_confirms(field: str, value: Any, text: str | None, pages: list[tuple] = 
             ids += [isbn10(x) for x in ids if len(x) == 13 and x.startswith("978")]
         return any(len(x) >= 8 and x in digits for x in ids)
     return False
+
+
+_KW = re.compile(r"(?:\bKey\s?words|\bINDEX TERMS|\bIndex Terms)\s*[:—–.-]?\s*(.+?)"
+                 r"(?=\n\s*\n|\n\s*(?:1\.?|I\.)\s+[A-Z]|\n\s*(?:Introduction|INTRODUCTION|ACM Reference|CCS Concepts|"
+                 r"Abstract|ABSTRACT|Mathematics Subject|AMS|JEL)\b|©|$)", re.S)
+
+
+def pdf_keywords(text: str | None) -> list[str] | None:
+    """The authors' keywords as printed after "Keywords" / "Index Terms" on pages 1–2, or None.
+    Separators: "·", ";", ",", "•" (or one per line, as Elsevier prints them)."""
+    m = _KW.search(text or "")
+    if not m:
+        return None
+    body = unicodedata.normalize("NFKC", m.group(1)).strip().rstrip(".")  # "ﬁ" → "fi"
+    body = re.sub(r"(?<=[^\W\d_])-\s*\n?\s+(?=[a-z])", "", body)  # line-break hyphen: "Algo- rithm" → "Algorithm"
+    body = re.sub(r"[\x00-\x08\x0b-\x1f]", "·", body)  # a font's separator glyph read as a control character (46344)
+    words = [" ".join(w.split()).rstrip(".") for w in re.split(r"[·•;,]" if re.search(r"[·•;,]", body) else r"\n", body)]
+    words = [w for w in words if w]
+    # shortcut: no keyword list longer than 12 or with a sentence-long item; such a match is body text, the agent reads it
+    return words if 0 < len(words) <= 12 and all(len(w) <= 80 for w in words) else None
+
+
+def pdf_pages_text(pdf: str | None) -> str | None:
+    """Text of pages 1–2 for the agents, so they don't have to open the PDF; None for a scanned PDF (no text layer)."""
+    if not pdf:
+        return None
+    try:
+        import pymupdf
+        doc = pymupdf.open(pdf)
+        text = "".join(f"\n--- page {i + 1} ---\n{doc[i].get_text()}" for i in range(min(2, len(doc))))
+    except Exception:
+        return None
+    # LaTeX PDFs print accents as separate marks: "M¨unster" → "Münster"
+    marks = {"¨": "̈", "´": "́", "`": "̀", "ˆ": "̂", "˜": "̃"}
+    text = unicodedata.normalize("NFC", re.sub(r"([¨´`ˆ˜])\s?([A-Za-z])", lambda m: m[2] + marks[m[1]], text))
+    return text if len(text.split()) >= 150 else None
 
 
 def pdf_contradicts_name(value: Any, text: str | None) -> bool:
@@ -271,6 +313,11 @@ class Matcher:
             self._ror[s] = next((i["organization"]["id"] for i in items if i.get("chosen")), None)
         return self._ror[s]
 
+    def ror_names(self, ror_id: str) -> list[str]:
+        """Every name of a ROR organization (display name, labels, aliases)."""
+        org = (self.api.get_json(f"{ROR}/{ror_id.rsplit('/', 1)[-1]}") or {}) if self.api else {}
+        return [n["value"] for n in org.get("names") or [] if n.get("value")]
+
     def __call__(self, field: str, a: Any, b: Any) -> bool:
         if field == AFFILIATION:
             la, lb = _as_list(a), _as_list(b)
@@ -279,6 +326,11 @@ class Matcher:
                 return True
             if len(ra) == len(la) and len(rb) == len(lb) and ra and rb:
                 return False  # every string resolved, to different institutions
+            # one side resolved (Scopus's official names do, printed texts often don't, D65): one of that institution's
+            # names in ROR fits a text of the other side ("Paderborn University" in "University of Paderborn, Germany")
+            for ids, texts in ((ra, lb), (rb, la)):
+                if any(affiliation_fits(n, t) for i in ids for n in self.ror_names(i) for t in texts):
+                    return True
         elif field == VENUE:
             if any(_title_ratio(x, y) >= 0.9 and _numbers(x) == _numbers(y) for x in _as_list(a) for y in _as_list(b)):
                 return True
@@ -319,7 +371,17 @@ def venue_check(d: dict, raw: dict, match: dict, same) -> dict:
 # ------------------------------------------------------------------ deciding
 
 # D44: the sources that count. RIS counts like any source; free copies, Semantic Scholar, Unpaywall don't.
-COUNTED = {"vor", "crossref", "openalex", "orcid", "ris"}
+COUNTED = {"vor", "crossref", "openalex", "orcid", "ris", "springer", "scopus"}  # D65: scopus
+
+
+def springer_as_paper(cands: list[dict], pdf_kind: str | None) -> list[dict]:
+    """D52: without the publisher's PDF, Springer's own record stands in for the paper (family "vor"); with it, the
+    PDF decides and Springer is one more counted source."""
+    if pdf_kind != "publisher":
+        for c in cands:
+            if c.get("source") == "springer":
+                c["family"], c["evidence"] = "vor", (c.get("evidence") or "") + " (Springer's record, no PDF: stands in for the paper, D52)"
+    return cands
 
 
 def settles(field: str, fams) -> str | None:
@@ -332,6 +394,20 @@ def settles(field: str, fams) -> str | None:
 
 
 def decide_strict(field: str, cands: list[dict], same=agrees) -> dict:
+    """D65: Scopus confirms a value, it never overrules or blocks one. A Scopus value no other source shares (Scopus
+    names institutions its own way, and has errors: 46328's author groups are shifted) is decided as if Scopus weren't
+    there and listed as an alternative that doesn't count. Alone, Scopus is one source like any other."""
+    others = [c for c in cands if c.get("family") != "scopus"]
+    loose = [c for c in cands if c.get("family") == "scopus" and others
+             and not any(same(field, c["value"], o["value"]) for o in others)]
+    d = _decide_strict(field, [c for c in cands if not any(c is x for x in loose)], same)
+    if loose:
+        d["alternatives"] = (d.get("alternatives") or []) + [
+            {"value": c["value"], "families": ["scopus"], "sources": [c.get("source_url")], "not_counted": "D65"} for c in loose]
+    return d
+
+
+def _decide_strict(field: str, cands: list[dict], same=agrees) -> dict:
     """decide(), with D44's rule: the paper's value wins, also a disagreement (D36). Without the paper the value is
     accepted only if the counted sources don't disagree; a disagreement goes to review."""
     d = decide(field, cands, same)
@@ -351,12 +427,14 @@ def decide_strict(field: str, cands: list[dict], same=agrees) -> dict:
     d["status"] = settles(field, pick["families"])
     if "vor" in pick["families"] and any(set(a["families"]) & COUNTED for a in d["alternatives"]):
         d["status"] = PAPER_VETO  # D36: the paper decides a disagreement
+    if field == OA_FIELD and d["value"] == "open":  # the page confirms open: keep the database's kind (gold, …)
+        d["value"] = next((c["value"] for c in d["support"] if c["value"] in OPEN_KINDS), "open")
     return d
 
 
 def _status_from(support: list[dict], differ: list[dict], field: str = "", ris: bool = True) -> str:
     """D44 status of a value the KG / RIS already has. ris: the value is still RIS's own, so RIS is one of its sources."""
-    if any(set(a.get("families") or [a.get("family")]) & COUNTED for a in differ):
+    if any(set(a.get("families") or [a.get("family")]) & COUNTED for a in differ if not a.get("not_counted")):
         return REVIEW_DISAGREE
     fams = {c["family"] for c in support} | ({"ris"} if ris else set())
     return settles(field, fams) or (REVIEW_SINGLE if fams - {"weak"} else REVIEW_MISSING)
@@ -391,7 +469,8 @@ def regroup(d: dict, field: str, same) -> dict:
     if field not in (VENUE, "publisher"):
         return d
     moved = [a for a in d["alternatives"] if same(field, d["value"], a["value"])]
-    d["support"] += [{"family": f, "source": "paper_pdf" if f == "vor" else f, "value": a["value"], "source_url": u}
+    paper_src = lambda u: "springer" if u and "link.springer.com" in u else "paper_pdf"  # D52: Springer standing in
+    d["support"] += [{"family": f, "source": paper_src(u) if f == "vor" else f, "value": a["value"], "source_url": u}
                      for a in moved for f, u in zip(a["families"], a["sources"])]
     d["alternatives"] = [a for a in d["alternatives"] if not any(a is m for m in moved)]
     d["families"] = sorted({c["family"] for c in d["support"]})
@@ -410,6 +489,69 @@ def _ris_same(field: str, ris_val: Any, v: Any, same=agrees) -> bool:
         rl, rf = (x.strip() for x in str(ris_val).split(",", 1)) if "," in str(ris_val) else (str(ris_val).split()[-1], str(ris_val))
         return _same_surname(rl, last) and _norm(rf)[:1] == _norm(first)[:1]
     return _ris_agrees(field, ris_val, v)
+
+
+def recheck_name(d: dict) -> dict:
+    """D70: a source name that differs from RIS's only in form is no disagreement. Same surname and first initial in
+    "Last, First" or "First Last" (OpenAlex writes some as "Tornede, Alexander") moves to the confirming sources; a
+    name of RIS's given names alone (Crossref without a family name: "Katharina J.") is no name: kept, not counted."""
+    ris = str(d.get("ris_value") or d.get("value") or "")
+    (rs, rg) = _name_parts(ris)
+    if not rs:
+        return d
+    keep = []
+    for a in d.get("alternatives") or []:
+        s_, g_ = _name_parts(str(a["value"]))
+        if s_ and s_ == rs and g_[:1] and rg[:1] and g_[0][:1] == rg[0][:1]:
+            d["support"] += [{"family": f, "source": f, "value": a["value"], "source_url": u}
+                             for f, u in zip(a["families"], a["sources"])]
+        else:
+            if set(s_ + g_) & set(rg) and all(w in rg or len(w) == 1 for w in s_ + g_):  # given names / initials only
+                a["not_counted"] = "D70"  # kept on record, no disagreement
+            keep.append(a)
+    d["alternatives"] = keep
+    d["families"] = sorted({c["family"] for c in d["support"]})
+    return d
+
+
+def swapped_name(d: dict) -> dict:
+    """D68: RIS has a name with surname and given name swapped ("Marcel, Graf-Schlattmann") and a paper or copy prints
+    the same words the other way ("Marcel Graf-Schlattmann"): the printed order replaces RIS's."""
+    ris = str(d.get("value") or "")
+    if "," not in ris:
+        return d
+    last, first = (x.strip() for x in ris.split(",", 1))
+    for a in d.get("alternatives") or []:
+        if {"vor", COPY} & set(a["families"]) and _name_parts(str(a["value"])) == _name_parts(f"{first}, {last}") != _name_parts(ris):
+            d["ris_value"], d["value"] = ris, f"{first}, {last}"
+            d["support"] = [{"family": f, "source": "paper_pdf" if f == "vor" else f, "value": a["value"], "source_url": u}
+                            for f, u in zip(a["families"], a["sources"])]
+            d["alternatives"] = [x for x in d["alternatives"] if x is not a]
+            d["families"], d["status"], d["swapped_name"] = sorted(a["families"]), PAPER_VETO, "D68"
+            break
+    return d
+
+
+def authors_from_names(entries: dict) -> None:
+    """D68: in an author list, a bare one-word surname that is the wrong word of the accepted author name at that
+    position becomes that name: RIS's surnames come from its own names, which can take a given name for the surname
+    ("Adrián, Sosa Hernández V" -> "Adrián"), and the PDF check confirms such a list because each word is printed.
+    Only a surname that is one of that name's words: the list's order can differ from the names' (D33)."""
+    d = entries.get("authors")
+    if not d or not str(d.get("status")).startswith("verified") or not isinstance(d.get("value"), list):
+        return
+    names = list(d["value"])
+    for i, s in enumerate(names):
+        n = entries.get(f"author{i + 1}:name")
+        if "," in str(s) or " " in str(s).strip() or not n or not str(n.get("status")).startswith("verified") or not n.get("value"):
+            continue
+        sur, given = _name_parts(str(n["value"]))
+        words = _name_parts(f"{s},")[0]
+        if words and set(words) <= set(sur + given) and not set(sur) <= set(words):
+            names[i] = str(n["value"])
+    if names != d["value"]:
+        d.setdefault("ris_value", d["value"])
+        d["value"], d["from_names"] = names, "D68"
 
 
 # ------------------------------------------------------------------ steps
@@ -450,14 +592,28 @@ def run_prepare(v1_dir: Path, to: Path, report: dict, raw_records: list[dict], i
                 key = gap_key(g["target"], g["field"], g.get("author_position"))
                 if key in gaps or (g["field"] in SKIP_IF_OPTIONAL and g.get("level") != "required"):
                     continue
-                cands = api_candidates(api, raw, g, match)
+                cands = springer_as_paper(api_candidates(api, raw, g, match), pdf_kind)
+                if g["field"] == "keywords" and pdf_kind == "publisher":
+                    if pdf_keywords(text):  # the paper prints its keywords: they win, Springer's aren't used (D52)
+                        cands = [c for c in cands if c.get("source") != "springer"]
+                    else:  # the paper prints none: Springer's are used, but may be machine-made (older chapters)
+                        for c in cands:
+                            if c.get("source") == "springer":
+                                c["evidence"] = "keyword; the paper prints no keywords, so these may be machine-made (D52)"
                 for v in list({json.dumps(c["value"], sort_keys=True): c["value"] for c in cands}.values()):
                     if usable(g["field"]) and pdf_confirms(g["field"], v, text, pages):
                         cands.append(pdf_cand(v))
+                if g["field"] == "keywords" and usable("keywords") and (kw := pdf_keywords(text)):
+                    cands.append(pdf_cand(kw))
                 d = name_check(decide_strict(g["field"], cands, same), g["field"], text if usable(g["field"]) else None)
                 gaps[key] = {"gap": {k: g.get(k) for k in ("target", "field", "author_position", "author_name", "level")},
                              "candidates": cands, "after_code": d["status"]}
-                if g["field"] in PAPER_ONLY or d["status"] not in ACCEPTED or (pdf and d["status"] == ONE_SOURCE):
+                # a paper-only value code found printed (affiliation line, keyword list) needs no agent read
+                # (a free copy found by code settles nothing itself, but the agent's reading of it wouldn't count either)
+                by_code = any(c.get("evidence") == CODE_FOUND or (c.get("source") == "springer" and c.get("family") == "vor")
+                              for c in d.get("support", []))
+                ok = d["status"] in ACCEPTED or (by_code and d["status"] == BY_VOR)
+                if (g["field"] in PAPER_ONLY and not (by_code and ok)) or not ok or (pdf and d["status"] == ONE_SOURCE):
                     tasks.append(_task(key, g, d))
 
             checks = ris_checks(api, raw, in_ris(raw), match)
@@ -465,6 +621,11 @@ def run_prepare(v1_dir: Path, to: Path, report: dict, raw_records: list[dict], i
                 field = key.split(":", 1)[1] if re.match(r"author\d+:", key) else key
                 if field == VENUE:
                     venue_check(d, raw, match, same)
+                springer_as_paper(d["support"], pdf_kind)
+                for a in d["alternatives"]:  # alternatives keep only families: relabel a Springer one the same way
+                    if pdf_kind != "publisher" and "springer" in a["families"]:
+                        a["families"] = sorted(set(a["families"]) - {"springer"} | {"vor"})
+                d["families"] = sorted({c["family"] for c in d["support"]})
                 regroup(d, field, same)
                 if usable(field) and pdf_confirms(field, d["value"], text, pages):
                     d["support"].append(pdf_cand(d["value"]))
@@ -488,7 +649,8 @@ def run_prepare(v1_dir: Path, to: Path, report: dict, raw_records: list[dict], i
                     "authors": [a.get("full_name") for a in raw.get("author") or []], "doi": match["doi"],
                     "landing_url": f"https://doi.org/{match['doi']}" if match["doi"] else None,
                     "allowed_publisher_hosts": landing_hosts(api, match["doi"]),
-                    "local_pdf": pdf, "local_pdf_source": pdf_src, "local_pdf_kind": pdf_kind, "tasks": tasks},
+                    "local_pdf": pdf, "local_pdf_source": pdf_src, "local_pdf_kind": pdf_kind,
+                    "pdf_text": pdf_pages_text(pdf), "tasks": tasks},
                     ensure_ascii=False, indent=2),
                     encoding="utf-8")
             elif tb.exists():
@@ -512,6 +674,9 @@ def check_agent_value(v: dict | None, field: str, hosts: list[str], pdf_ok) -> t
     or this paper's PDF (pdf_ok(url)), and its quote must contain it (judgement fields excepted)."""
     if not v:
         return None, None
+    if field == "volume" and isinstance(v.get("value"), str):  # "LNCS, volume 12195" / "Vol. 5" -> the number (46329)
+        m = re.fullmatch(r"[A-Za-z .,]*?\b(?:volume|vol\.?|LNCS|LNAI|CCIS)\s*,?\s*(\d+)", v["value"].strip(), re.I)
+        v = v | {"value": m.group(1)} if m else v
     st, url = v.get("source_type"), v.get("source_url")
     ok_src = pdf_ok(url) if st == "paper_pdf" else st == "publisher" and _host_ok(url, hosts)
     ok_ev = (field in JUDGED and bool(v.get("evidence"))) or evidence_mentions(v.get("value"), v.get("evidence"))
@@ -532,15 +697,16 @@ def agent_verdicts(tasks: list[dict], vor: dict) -> dict:
     return out
 
 
-def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
+def run_finalize(v1_dir: Path, to: Path, ids: list[str], no_agent: bool = False) -> int:
+    """no_agent: decide from the databases and code alone, without the vor-checker's answers (a test of that variant)."""
     ledger, judged, unsettled = [], load_judged(), {}
     with ApiClient(v1_dir / "cache" / "api") as api:
         for rid in ids:
             prep = json.loads((to / "results" / f"{rid}.prepare.json").read_text(encoding="utf-8"))
             tb_path, vor_path = to / "tiebreak" / f"{rid}.json", to / "results" / f"{rid}.vor.json"
             tb = json.loads(tb_path.read_text(encoding="utf-8")) if tb_path.exists() else {}
-            vor = json.loads(vor_path.read_text(encoding="utf-8")) if vor_path.exists() else {}
-            if tb.get("tasks") and not vor:
+            vor = json.loads(vor_path.read_text(encoding="utf-8")) if vor_path.exists() and not no_agent else {}
+            if tb.get("tasks") and not vor and not no_agent:
                 print(f"{rid}: no vor.json yet: run the vor-checker agent first")
                 return 1
             hosts = tb.get("allowed_publisher_hosts") or []
@@ -558,8 +724,13 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
 
             def agent(key, field):
                 c, note = _agent(key, field)
-                if c and prep.get("pdf_kind") == "open-access copy" and c.get("source_url") in (prep["pdf"], prep["pdf_source"]):
-                    c |= {"family": COPY, "source": COPY}  # D44: shown, not counted
+                local = c and c.get("source_url") in (prep["pdf"], prep["pdf_source"])
+                # D44: a free copy is shown, not counted: the downloaded one, or one the agent found off the publisher's host
+                web_copy = c and c.get("source") == "paper_pdf" and not local and not _host_ok(c.get("source_url"), hosts)
+                if web_copy and field not in COPY_FIELDS:
+                    return None, "from a free copy found on the web, which only counts for authors, affiliations, abstract, keywords"
+                if c and ((prep.get("pdf_kind") == "open-access copy" and local) or web_copy):
+                    c |= {"family": COPY, "source": COPY}
                 return c, note
 
             def _agent(key, field):
@@ -584,6 +755,8 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
                 if c:
                     cands.append(c)
                 d = name_check(decide_strict(x["gap"]["field"], cands, same) | x["gap"], x["gap"]["field"], paper_text)
+                if ror := next((c["ror"] for c in cands if c.get("ror")), None):
+                    d["ror"] = ror  # OpenAlex's institutions of this author on this paper, with their ROR ids
                 if note:
                     d["vor_note"] = note
                 decisions[key] = d
@@ -610,9 +783,13 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
                         d["alternatives"].append({"value": c["value"], "families": [c["family"]], "sources": [c["source_url"]]})
                     d["families"] = sorted({s["family"] for s in d["support"]})
                 regroup(d, field, same)
+                if field == "name":
+                    recheck_name(d)
                 d["status"] = _status_from(d["support"], d["alternatives"], field,
                                            ris=not replaced and "ris_value" not in d)  # D44
                 paper_veto(d, field, same)
+                if field == "name":
+                    swapped_name(d)
                 name_check(d, field, paper_text)
                 if replaced:
                     d["replaces_ris"] = True
@@ -620,6 +797,7 @@ def run_finalize(v1_dir: Path, to: Path, ids: list[str]) -> int:
                     d["vor_note"] = note
                 checks[key] = d
 
+            authors_from_names(checks | decisions)
             ledger.append({"ris_id": rid, "landing_url": tb.get("landing_url"), "pdf": prep["pdf"],
                            "pdf_note": prep["pdf_note"], "decisions": decisions, "ris_checks": checks})
             count = lambda ds: {s: sum(1 for d in ds.values() if d["status"] == s) for s in

@@ -1,0 +1,200 @@
+{
+  "ris_id": "55649",
+  "title": "Multi-objective Ranking using Bootstrap Resampling",
+  "year": "2024",
+  "authors": [
+    "Rook, Jeroen",
+    "Hoos, Holger H.",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1145/3638530.3654436",
+  "landing_url": "https://doi.org/10.1145/3638530.3654436",
+  "allowed_publisher_hosts": [
+    "dl.acm.org"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/55649.pdf",
+  "local_pdf_source": "https://ris.utwente.nl/ws/files/464832456/3638530.3654436.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nMulti-objective Ranking using Bootstrap Resampling\nJeroen Rook\nj.g.rook@utwente.nl\nUniversity of Twente\nThe Netherlands\nHolger H. Hoos\nhh@aim.rwth-aachen.de\nRWTH Aachen University\nLeiden University\nGermany & The Netherlands\nHeike Trautmann\nheike.trautmann@uni-paderborn.de\nPaderborn University\nUniversity of Twente\nGermany & The Netherlands\nABSTRACT\nBenchmarking and related competitions are widely used for as-\nsessing and comparing solver performances. However, underlying\nuncertainty due to the composition of the instance set and bias\ninduced by choosing speciﬁc performance criteria is often not suf-\nﬁciently addressed. Moreover, performance assessment is almost\nalways multi-objective in nature and no objective, totally neutral\napproach to it exists. We build on recent work of robust ranking\nfor single-objective solver performance assessment based on boot-\nstrap resampling and introduce a multi-objective robust ranking\nextension shown to provide new and promising perspectives onto\nexisting competition rankings.\nCCS CONCEPTS\n• Mathematics of computing →Probability and statistics; •\nTheory of computation →Design and analysis of algorithms;\n• Computing methodologies →Search methodologies.\nKEYWORDS\nAlgorithm Benchmarking, Robust Ranking, Multi-Objective Perfor-\nmance Measurement\nACM Reference Format:\nJeroen Rook, Holger H. Hoos, and Heike Trautmann. 2024. Multi-objective\nRanking using Bootstrap Resampling. In Genetic and Evolutionary Com-\nputation Conference (GECCO ’24 Companion), July 14–18, 2024, Melbourne,\nVIC, Australia. ACM, New York, NY, USA, 4 pages. https://doi.org/10.1145/\n3638530.3654436\n1\nINTRODUCTION\nCompetitions are a popular means of assessing the overall perfor-\nmance of algorithms and of comparing their performance. More\nwidely, competitions can be considered as a qualitative compari-\nson between algorithms, which occurs often many times in meta-\nalgorithmic settings, e.g., when comparing two parameter conﬁg-\nurations of an algorithm in an automated algorithm conﬁgurator.\nAlso when, for example, facing an optimisation problem where\nthe observations are noisy – a property which holds for almost\nany real-world scenario (e.g., due to simulation or measurement) –\nusually multiple evaluations of a solution are carried out to more\nprecisely measure actual performance.\nPermission to make digital or hard copies of all or part of this work for personal or\nclassroom use is granted without fee provided that copies are not made or distributed\nfor proﬁt or commercial advantage and that copies bear this notice and the full citation\non the ﬁrst page. Copyrights for third-party components of this work must be honored.\nFor all other uses, contact the owner/author(s).\nGECCO ’24 Companion, July 14–18, 2024, Melbourne, VIC, Australia\n© 2024 Copyright held by the owner/author(s).\nACM ISBN 979-8-4007-0495-6/24/07\nhttps://doi.org/10.1145/3638530.3654436\nTraditionally – especially in a competition or benchmarking\nsetting – competing algorithms are evaluated on various problem\ninstances, over which the performance measurements are aggre-\ngated into a singular overall score, e.g., the arithmetic mean. The\ncompeting algorithms are then ranked based on the overall perfor-\nmance score and a winner is proclaimed. The problem, however,\nis that quite often a (small) perturbation in the instance set can\nchange the resulting ranking. This raises the question to which\nextent empirical performance rankings are aﬀected by a particu-\nlar instance set rather than being more broadly reﬂective of the\nrelative performance of the given set of algorithms. One solution\nto this problem has been proposed by Fawcett et al. [5], who used\nbootstrap resampling [3] to create many instantiations of a given\ncompetition from which rankings were obtained that declare ties\nbetween algorithms whose performance does not diﬀer in a statis-\ntically signiﬁcant manner.\nAnother complication with competitions is that performance is\nrarely captured by only one metric, leading to multiple performance\nobjectives of interest [11]. We note that, even when there is only\none aspect measured when solving individual problem instances,\nthese performance metrics can be aggregated in multiple ways,\ne.g., in the form of median performance and expected running\ntime [1]. Comparing overall solver performance using multiple\nobjectives raises the challenge of incomparable performance, i.e.,\nsituations in which one solver is better than another one w.r.t. one\nobjective, but worse w.r.t. others. More formally, by using the notion\nof Pareto dominance, we say that solver 푥dominates solver 푦, where\n®푥, ®푦:∈R푛when ∀푖∈{1..푛} : 푥푖≤푦푖and ∃푖∈{1..푛} : 푥푖< 푦푖,\ndenoted as ®푥≻®푦. ®푥and ®푦are incomparable when neither ®푥≻®푦\nnor ®푦≻®푥and is denoted as ®푥∥®푦. Here, and throughout the rest of\nthe paper, w.l.o.g., the objectives are to be minimised.\nIn the context of multi-objective optimisation under uncertainty,\nseveral ranking methods have been proposed in the literature [4, 7].\nThese methods primarily deal with accounting for the stochastic\nbehaviour when solving a single problem instance. Another method\nfocused on obtaining a statistically robust set of Pareto-optimal\nsolvers in the context of algorithm racing [12]; however, no explicit\nranking method has been proposed. More recently, Feurer et al.\n[6] proposed a generalisation metric called approximation gap, by\nmeasuring the gap between a pessimistic and optimistic Pareto front,\nbut no statistical guarantees were given. Similarly, empirical attain-\nment functions [9] can be considered to obtain an understanding\nof the eﬀect of uncertainty on the resulting non-dominated set of\nsolvers in the objective space.\nIn this work, we describe a modiﬁed bootstrap resampling strat-\negy for the robust ranking of solvers with multiple objectives, build-\ning on the work of Fawcett et al. [5]. This results in a statistically\nrobust multi-objective ranking method that is measured on the\n155\n\n--- page 2 ---\nGECCO ’24 Companion, July 14–18, 2024, Melbourne, VIC, Australia\nRook et al.\nactual overall performance of the subjected algorithms.1 We illus-\ntrate our approach by applying it to two prominent benchmark\ncompetitions.\n2\nRANKING WITH BOOTSTRAP RESAMPLING\nWe closely follow the notation of Fawcett et al. [5] and also detail\ntheir proposed bootstrap ranking method. Given a set of solvers\nS, a set of problem instances I and a set R ⊆I × N of solver\nruns on individual instances. In a competition, each combination\nof 푠∈S and (푖,푠푒푒푑) ∈R is evaluated by 푒푣푎푙(푠,푖,푠푒푒푑) ↦→®푝.\nThe performance vector ®푝holds the individual performance scores;\n®푝can hold multiple values. In a competition there is usually an\naggregation method to compute the overall performance score over\nall recorded evaluations for 푠based on the performance vectors ®푝,\ndenoted as푠푐표푟푒(푠, R) ↦→®푞, where |®푞| is the number of performance\nobjectives. By sampling runs uniformly at random from R, with\nreplacement, we can create an alternative set of runs R′, with\n|R′| = |R|. We then compute the aggregated performance score ®푞\nfor each bootstrap sample. We note that each bootstrap sample can\nbe considered a replicate of the actual competition. We obtain 푘=\n10 000 bootstrap samples from R – a commonly used sample size [3]\n– which gives us the bootstrap distribution D =\n\u0010\nR\n′\n1, . . . , R\n′\n푘\n\u0011\n.\nBootstrap hypothesis testing. Given 푘bootstrap replicates of\na competition involving two solvers 푠1 and 푠2, we want to con-\nduct a one-sided signiﬁcance test for the null hypothesis 퐻0 :\n푠푐표푟푒(푠1, D) ≥푠푐표푟푒(푠2, D), considering (for the time being) a\nsingle performance objective that is to be minimised. If, and only\nif, the ratio between the number of times the performance of 푠1\nis smaller than 푠2 in all samples in D is less than the signiﬁcance\nthreshold 훼, we reject 퐻0 with a 푝-value equal to that ratio. If 퐻0 is\nrejected, 푠1 is considered to be statistically signiﬁcantly better than\n푠2; otherwise, they are considered to be equal or worse.\nRobust ranking. We now describe the procedure to obtain a\nrobust ranking using the statistical test. S initially holds all the\nsolvers. From 푆a winner 푠∗is selected, based on the largest pro-\nportion of wins in all samples in D, with ties broken uniformly\nat random. The winner is removed from S and statistical tests are\nperformed between 푠∗and all remaining solvers in S. The Holm-\nBonferonni multiple testing correction is applied to 훼, after which\nwe can decide for which solvers 퐻0 can be rejected. The solvers\nfor which 퐻0 is not rejected are considered to be statistically tied\nto the winner; these are removed from S and assigned the same\nrank as 푠∗. We then iterate the procedure on the set of remaining\nsolvers until S is empty. In accordance with common practice, we\nset 훼= 0.05.\n3\nROBUST RANKING WITH MULTIPLE\nOBJECTIVES\nThe single-objective robust ranking procedure does not directly\nwork for competitions with multiple objectives. A straightforward\nsolution is to summarise solver performance using a single scalar\nvalue. However, scalarisation can easily lead to the loss of important\ninformation regarding the performance of solvers relative to each\n1Source code of single- and multi-objective robust ranking methods is available at\nhttps://github.com/jeroenrook/robustranking\nA\nB\nC\nD\nE\nF\nFigure 1: Example situation with multiple performance ob-\njectives. Each point represents the aggregated performance\nof a solver on the original competition sample. Blue and red\npoints are the non-dominated and dominated points, respec-\ntively.\nother and regularly requires additional (preference) information.\nThis ambiguity is also reﬂected in the multitude of methods that\nhave been proposed to summarise multi-objective performance by\na single scalar.\nInstead, our approach focuses on the non-dominated (ND) sort-\ning ranking [2]. By using Pareto dominance, we can obtain a set of\nsolvers that are not dominated by any other, also known as the ﬁrst\nnon-dominated layer. When these solvers are ignored, other solvers\nwill be not dominated, representing a second layer. The rank score\nfor each solver corresponds to the number of layers that have to be\nremoved until it is not dominated anymore. Our goal is to obtain a\nrobust ND ranking, and to achieve this goal, we determine the ND\nrank of each solver in each bootstrap sample.\nFinding winners. In contrast to the situation in single-objective\nranking, ﬁnding a winning solver is more complicated due to in-\ncomparable (∥) solvers that can be spread out across the ﬁrst non-\ndominated layer. Therefore, we change the procedure to allow for\nallowing multiple winners in each round. Ideally, the set of winners\nrepresents the non-dominated solvers because our hypothesis test,\ndescribed below, only tests for dominance.\nTo obtain these, the number of times a solver is found in the ﬁrst\nnon-dominated layer in each bootstrap sample is used to assign\nthe ﬁrst winner. By looking at the example situation in Figure 1, 퐴\nand 퐶are likely always on the ND front in all bootstrap samples\nand, therefore, are both considered winners. However, when in\na single replicate 퐶is dominated by another solver, they are not\ntied anymore. Also, 퐵and 퐷are close to each other, which likely\ndecreases the occurrences of 퐵being found in the ﬁrst domination\nlayer of the replicates. In other words, the selection of a winner is\naﬀected. To account for this dynamic, we also consider solvers to\nbe a winner if they are in the ﬁrst domination layers at least 50% of\nthe times the ﬁrst selected winner is. This threshold is chosen such\nthat it approximately selects solvers that are beyond the median\nempirical attainment surface [9]. For each winner, we then proceed\nwith the statistical testing against all non-winners with a modiﬁed\ntest.\nModiﬁed hypothesis test. Since we expect the winners to\nrepresent the non-dominated set given the bootstrap uncertainties,\nwe only test if another solver dominates the winner (and thus\nexplicitly omit from testing if they are incomparable), resulting\n156\n",
+  "tasks": [
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Benchmarking and related competitions are widely used for assessing and comparing solver performances. However, underlying uncertainty due to the composition of the instance set and bias induced by choosing specific performance criteria is often not sufficiently addressed. Moreover, performance assessment is almost always multi-objective in nature and no objective, totally neutral approach to it exists. We build on recent work of robust ranking for single-objective solver performance assessment based on bootstrap resampling and introduce a multi-objective robust ranking extension shown to provide new and promising perspectives onto existing competition rankings.",
+          "families": [
+            "copy",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "New York, NY, USA",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "bronze",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Rook, Jeroen",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Twente, Enschede, Netherlands"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Hoos, Holger H.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "RTWH Aachen University, Aachen, Germany",
+            "Leiden University, Leiden, Netherlands"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Paderborn, Paderborn, Germany",
+            "University of Twente, Enschede, Netherlands"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Proceedings of the Genetic and Evolutionary Computation Conference Companion, GECCO 2024, Melbourne, VIC, Australia, July 14-18, 2024",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Proceedings of the Genetic and Evolutionary Computation Conference Companion"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3638530.3654436"
+          ]
+        },
+        {
+          "value": "Genetic and Evolutionary Computation Conference Companion (GECCO Companion)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4401213608"
+          ]
+        }
+      ]
+    }
+  ]
+}

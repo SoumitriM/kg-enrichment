@@ -1,0 +1,698 @@
+{
+  "ris_id": "46341",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46341.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-030-16148-4_22",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22",
+          "evidence": "DOI = \"10.1007/978-3-030-16148-4_22\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-030-16148-4_22",
+          "source_url": "https://api.openalex.org/works/W2905318875",
+          "evidence": "doi = \"https://doi.org/10.1007/978-3-030-16148-4_22\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/978-3-030-16148-4_22",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22",
+          "evidence": "publisher = \"Springer International Publishing\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-16148-4_22",
+          "evidence": "publisherName = \"Springer International Publishing\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Yang, Qiang",
+            "Zhou, Zhi-Hua",
+            "Gong, Zhiguo",
+            "Zhang, Min-Ling",
+            "Huang, Sheng-Jun"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-16148-4_22",
+          "evidence": "bookEditors = ['Yang, Qiang', 'Zhou, Zhi-Hua', 'Gong, Zhiguo', 'Zhang, Min-Ling', 'Huang, Sheng-Jun']"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W2905318875",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783030161477",
+            "9783030161484"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22",
+          "evidence": "ISBN = ['9783030161477', '9783030161484'], isbn-type = [{'value': '9783030161477', 'type': 'print'}, {'value': '9783030161484', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-030-16147-7",
+            "978-3-030-16148-4"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-16148-4_22",
+          "evidence": "printIsbn = 978-3-030-16147-7, electronicIsbn = 978-3-030-16148-4"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-030-16148-4_22",
+          "source_url": "https://doi.org/10.1007/978-3-030-16148-4_22",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-030-16148-4_22",
+          "source_url": "https://api.openalex.org/works/W2905318875",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-030-16148-4_22\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2905318875",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Carnein, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2905318875",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2905318875",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Customer segmentation",
+            "Market segmentation",
+            "Stream clustering",
+            "Data streams",
+            "Machine learning"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Carnein, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6117-626X",
+          "source_url": "https://api.openalex.org/works/W2905318875",
+          "evidence": "openalex author ORCID 0000-0001-6117-626X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Customer Segmentation Based on Transactional Data Using Stream Clustering",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Customer Segmentation Based on Transactional Data Using Stream Clustering",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Customer Segmentation Based on Transactional Data Using Stream Clustering",
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Customer Segmentation Based on Transactional Data Using Stream Clustering",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Customer Segmentation Based on Transactional Data Using Stream Clustering",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2019",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2019,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2019,
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2019",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2019",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Carnein",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Carnein",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Carnein",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Carnein",
+            "Trautmann"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the 23$^rd$ Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD ’19)",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Advances in Knowledge Discovery and Data Mining"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+          ]
+        },
+        {
+          "value": "Advances in Knowledge Discovery and Data Mining",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-030-16148-4_22"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "280",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "280",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "280",
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "280",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "292",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "292",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "292",
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "292",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Customer Segmentation aims to identify groups of customers that share similar interest or behaviour. It is an essential tool in marketing and can be used to target customer segments with tailored marketing strategies. Customer segmentation is often based on clustering techniques. This analysis is typically performed as a snapshot analysis where segments are identified at a specific point in time. However, this ignores the fact that customer segments are highly volatile and segments change over time. Once segments change, the entire analysis needs to be repeated and strategies adapted. In this paper we explore stream clustering as a tool to alleviate this problem. We propose a new stream clustering algorithm which allows to identify and track customer segments over time. The biggest challenge is that customer segmentation often relies on the transaction history of a customer. Since this data changes over time, it is necessary to update customers which have already been incorporated into the clustering. We show how to perform this step incrementally, without the need for periodic re-computations. As a result, customer segmentation can be performed continuously, faster and is more scalable. We demonstrate the performance of our algorithm using a large real-life case study.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Customer Segmentation aims to identify groups of customers that share similar interest or behaviour. It is an essential tool in marketing and can be used to target customer segments with tailored marketing strategies. Customer segmentation is often based on clustering techniques. This analysis is typically performed as a snapshot analysis where segments are identified at a specific point in time. However, this ignores the fact that customer segments are highly volatile and segments change over time. Once segments change, the entire analysis needs to be repeated and strategies adapted. In this paper we explore stream clustering as a tool to alleviate this problem. We propose a new stream clustering algorithm which allows to identify and track customer segments over time. The biggest challenge is that customer segmentation often relies on the transaction history of a customer. Since this data changes over time, it is necessary to update customers which have already been incorporated into the clustering. We show how to perform this step incrementally, without the need for periodic re-computations. As a result, customer segmentation can be performed continuously, faster and is more scalable. We demonstrate the performance of our algorithm using a large real-life case study.",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Customer Segmentation aims to identify groups of customers that share similar interest or behaviour. It is an essential tool in marketing and can be used to target customer segments with tailored marketing strategies. Customer segmentation is often based on clustering techniques. This analysis is typically performed as a snapshot analysis where segments are identified at a specific point in time. However, this ignores the fact that customer segments are highly volatile and segments change over time. Once segments change, the entire analysis needs to be repeated and strategies adapted. In this paper we explore stream clustering as a tool to alleviate this problem. We propose a new stream clustering algorithm which allows to identify and track customer segments over time. The biggest challenge is that customer segmentation often relies on the transaction history of a customer. Since this data changes over time, it is necessary to update customers which have already been incorporated into the clustering. We show how to perform this step incrementally, without the need for periodic re-computations. As a result, customer segmentation can be performed continuously, faster and is more scalable. We demonstrate the performance of our algorithm using a large real-life case study.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Carnein, Matthias",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Matthias Carnein",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Matthias Carnein",
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Carnein, Matthias",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-030-16148-4_22"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-16148-4_22.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2905318875"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

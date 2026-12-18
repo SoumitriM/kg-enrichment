@@ -1,0 +1,710 @@
+{
+  "ris_id": "66254",
+  "pdf": "output/runs/sample20/review_pdfs/66254.pdf",
+  "pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "168",
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028",
+          "evidence": "page = \"168-178\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "168",
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "biblio.first_page = \"168\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "178",
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028",
+          "evidence": "page = \"168-178\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "178",
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "biblio.last_page = \"178\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Timeliness is an important feature for many embedded systems. Although soft real-time embedded systems can tolerate and allow certain deadline misses, it is still important to quantify them to justify whether the considered systems are acceptable. In this paper, we provide a way to safely over-approximate the expected deadline miss rate for a specific sporadic real-time task under fixed-priority preemptive scheduling in uniprocessor systems. Our approach is compatible with the existing results in the literature that calculate the probability of deadline misses either based on the convolution-based approaches or analytically. We demonstrate our approach by considering randomly generated task sets with an execution behavior that simulates jobs that are subjected to soft errors incurred by hardware transient faults under a given fault rate. To empirically gather the deadline miss rates, we implemented an event-based simulator with a fault-injection module and release the scripts. With extensive simulations under different fault rates, we evaluate the efficiency and the pessimism of our approach. The evaluation results show that our approach is effective to derive an upper bound of the expected deadline miss rate and efficient with respect to the required computation time.",
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Timeliness is an important feature for many embedded systems. Although soft real-time embedded systems can tolerate and allow certain deadline misses, it is still important to quantify them to justify whether the considered systems are acceptable. In this paper, we provide a way to safely over-approximate the expected deadline miss rate for a specific sporadic real-time task under fixed-priority preemptive scheduling in uniprocessor systems. Our approach is compatible with the existing results in the literature that calculate the probability of deadline misses either based on the convolution-based approaches or analytically. We demonstrate our approach by considering randomly generated task sets with an execution behavior that simulates jobs that are subjected to soft errors incurred by hardware transient faults under a given fault rate. To empirically gather the deadline miss rates, we implemented an event-based simulator with a fault-injection module and release the scripts. With extensive simulations under different fault rates, we evaluate the efficiency and the pessimism of our approach. The evaluation results show that our approach is effective to derive an upper bound of the expected deadline miss rate and efficient with respect to the required computation time.",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/rtcsa.2018.00028",
+          "source_url": "https://doi.org/10.1109/rtcsa.2018.00028",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1109/rtcsa.2018.00028",
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1109/rtcsa.2018.00028\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/rtcsa.2018.00028",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Chen, Kuan-Hsun",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Informatics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Informatics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Von Der Bruggen, Georg",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8137-3612",
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "openalex author ORCID 0000-0002-8137-3612"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8137-3612",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8137-3612/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Von Der Bruggen, Georg",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Informatics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Informatics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Chen, Jian-Jia",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8114-9760",
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "openalex author ORCID 0000-0001-8114-9760"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-8114-9760",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-8114-9760/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Chen, Jian-Jia",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Informatics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2910692850",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Informatics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Soft Real-Time Systems",
+            "Deadline Miss Rate"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Analysis of Deadline Miss Rates for Uniprocessor Fixed-Priority Scheduling",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Analysis of Deadline Miss Rates for Uniprocessor Fixed-Priority Scheduling",
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Analysis of Deadline Miss Rates for Uniprocessor Fixed-Priority Scheduling",
+          "source_url": "https://api.openalex.org/works/W2910692850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Analysis of Deadline Miss Rates for Uniprocessor Fixed-Priority Scheduling",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2019",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": 2018,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+          ]
+        },
+        {
+          "value": 2018,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2910692850"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Chen",
+        "Von Der Bruggen",
+        "Chen"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chen",
+            "Von Der Bruggen",
+            "Chen"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chen",
+            "Brüggen",
+            "Chen"
+          ],
+          "source_url": "https://api.openalex.org/works/W2910692850"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1109/rtcsa.2018.00028",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/rtcsa.2018.00028",
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/rtcsa.2018.00028",
+          "source_url": "https://api.openalex.org/works/W2910692850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1109/rtcsa.2018.00028",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_paper_veto",
+      "value": "2018 IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2018 IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2018 IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "IEEE International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2910692850"
+          ]
+        }
+      ]
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "IEEE",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE",
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "IEEE",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2910692850"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2910692850"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Chen, Kuan-Hsun",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Kuan-Hsun Chen",
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Kuan-Hsun Chen",
+          "source_url": "https://api.openalex.org/works/W2910692850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Chen, Kuan-Hsun",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-7110-921X",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7110-921X",
+          "source_url": "https://api.openalex.org/works/W2910692850"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7110-921X",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7110-921X/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Von Der Bruggen, Georg",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Georg Von Der Bruggen",
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Georg von der Brüggen",
+          "source_url": "https://api.openalex.org/works/W2910692850"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Chen, Jian-Jia",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jian-Jia Chen",
+          "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jian-Jia Chen",
+          "source_url": "https://api.openalex.org/works/W2910692850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Chen, Jian-Jia",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

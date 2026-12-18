@@ -1,0 +1,183 @@
+{
+  "ris_id": "3174",
+  "title": "Managing {LTL} properties in Event-B refinement",
+  "year": "2014",
+  "authors": [
+    "Schneider, Steve",
+    "Treharne, Helen",
+    "Wehrheim, Heike",
+    "M. Williams, David"
+  ],
+  "doi": "10.1007/978-3-319-10181-1_14",
+  "landing_url": "https://doi.org/10.1007/978-3-319-10181-1_14",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/sample20/review_pdfs/3174.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-10181-1_14.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nManaging LTL Properties in Event-B\nReﬁnement\nSteve Schneider1, Helen Treharne1,\nHeike Wehrheim2, and David M. Williams3\n1 University of Surrey, England, UK\n2 University of Paderborn, Germany\n3 VU University Amsterdam\nAbstract. Reﬁnement in Event-B supports the development of systems\nvia proof based step-wise reﬁnement of events. This reﬁnement approach\nensures safety properties are preserved, but additional reasoning is re-\nquired in order to establish liveness and fairness properties. In this paper\nwe present results which allow a closer integration of two formal meth-\nods, Event-B and linear temporal logic. In particular we show how a\nclass of temporal logic properties can carry through a reﬁnement chain\nof machines. Reﬁnement steps can include introduction of new events,\nevent renaming and event splitting. We also identify a general liveness\nproperty that holds for the events of the initial system of a reﬁnement\nchain. The approach will aid developers in enabling them to verify linear\ntemporal logic properties at early stages of a development, knowing they\nwill be preserved at later stages. We illustrate the results via a simple\ncase study.\n1\nIntroduction\nEvent-B [1] is a step-wise development method with excellent tools: Rodin plat-\nform [2] providing proof support and ProB [11] providing model checking. As\nHoang and Abrial [10] clearly state the focus of veriﬁcation within Event-B has\nbeen on the safety properties of a system to ensure that “something (bad) never\nhappens”. Typically, this has been done via the discharging of proof obligations.\nNonetheless, the use of linear temporal logic (LTL) to specify temporal liveness\nproperties has also been prevelant, for example in its application within the ProB\ntool [12]. The challenge is to identify more natural ways of integrating Event-B\nand LTL, so that LTL properties can be preserved by Event-B reﬁnement, which\nis not currently the case in general.\nEvent-B describes systems in terms of machines with state, and events which\nare used to update the state. Events also have guards, which are conditions\nfor the event to be enabled. One (abstract) machine may be reﬁned by another\n(concrete) machine, using a reﬁnement step. A linking invariant captures how the\nabstract and concrete states are related, and each abstract event must be reﬁned\nby one or more concrete events whose state transformations match the abstract\none in the sense of preserving the linking invariant. Reﬁnement is transitive, so\nE. Albert and E. Sekerinski (Eds.): IFM 2014, LNCS 8739, pp. 221–237, 2014.\nc\n⃝Springer International Publishing Switzerland 2014\n\n--- page 2 ---\n222\nS. Schneider et al.\na sequence of reﬁnement steps, known as a reﬁnement chain, will result in a\nconcrete machine which is a reﬁnement of the original abstract one.\nA particular feature provided by Event-B is the introduction of new events in\na reﬁnement step—events which do not reﬁne any abstract event. This allows\nfor reﬁnements to add ﬁner levels of granularity and concretisation as the design\ndevelops; there are many examples in [1]. These new events are invisible at\nthe abstract level (they correspond to the abstract state not changing), and we\ngenerally need to verify that they cannot occur forever. Event-B makes use of\nlabels to keep track of the status of events as a reﬁnement chain progresses.\nEvent-B labels are anticipated, convergent and ordinary. The labelling of events\nin Event-B form part of the core of a system description but their inclusion\nis primarily to support the proof of safety properties and ensuring that events\ncannot occur forever: convergent events must decrease a variant and anticipated\nevents cannot increase it. In this paper all newly introduced events must be\nconvergent or anticipated, and anticipated events must become convergent at\nsome stage. As an initial example, consider a Lift machine with two events top\nand ground, representing movement to the top and to the ground ﬂoor. This can\nbe reﬁned by a machine Lift′ introducing two new anticipated events openDoors\nand closeDoors. The events top and ground are blocked when the doors are open,\nbut enabled when the doors are closed.\nLinear temporal logic provides a speciﬁcation language for capturing proper-\nties of executions of systems, and is appropriate for reasoning about liveness and\nfairness. For example, we might verify for Lift that whenever top occurs, then\neventually ground will occur. However, this is not guaranteed for its reﬁnement\nLift′: it may be that the doors open and close repeatedly forever following the\ntop event, thus never reaching the next ground event. Alternatively it may be\nthat the system deadlocks with the doors open, again preventing ground from\noccurring. Hence we see that LTL properties are not automatically preserved\nby Event-B reﬁnement. In the ﬁrst case we would require some assurance that\nopenDoors and closeDoors cannot repeat forever without the lift moving; in the\nsecond case we require some liveness property on closeDoors to prevent termi-\nnation with the doors open.\nIn this paper we present results for when temporal logic properties can be\ncarried through Event-B reﬁnement chains. The results generalise to events that\nare split—reﬁned by several events—during a reﬁnement chain. We also identify\nconditions on temporal logic properties that make them suitable for use in a re-\nﬁnement chain, since some properties are not preserved by Event-B reﬁnement\n(for example, the property “closeDoor never occurs” holds for Lift but not for\nits reﬁnement Lift′). The results are underpinned by our process algebra un-\nderstanding of the Event-B semantics, in particular the traces, divergences and\ninﬁnite traces semantics used for CSP and applied to Event-B in [15].\nThe paper is organised as follows: Section 2 provides the necessary Event-B\nreﬁnement background and the reﬁnement strategy we use in the paper. Section 3\nintroduces a running example. Section 4 deﬁnes the LTL we use. Sections 5 and 6\npresent and illustrate the main theoretical results. For reasons of space we do\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Schneider, Steve",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Surrey, Surrey, England, UK"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Treharne, Helen",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Surrey, Surrey, England, UK"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Wehrheim, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "M. Williams, David",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "VU University Amsterdam, Amsterdam, Netherlands"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issue",
+      "field": "issue",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Model Check",
+            "Linear Temporal Logic",
+            "Proof Obligation",
+            "Anticipate Event",
+            "Liveness Property"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Wehrheim, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-2385-7512",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "M. Williams, David",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0009-9137-1416",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

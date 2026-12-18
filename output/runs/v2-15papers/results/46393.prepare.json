@@ -1,0 +1,753 @@
+{
+  "ris_id": "46393",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46393.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-642-37140-0_10",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10",
+          "evidence": "DOI = \"10.1007/978-3-642-37140-0_10\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-642-37140-0_10",
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "doi = \"https://doi.org/10.1007/978-3-642-37140-0_10\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "7811",
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "biblio.volume = \"7811\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "7811",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-642-37140-0_10",
+          "source_url": "https://doi.org/10.1007/978-3-642-37140-0_10",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-642-37140-0_10",
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-642-37140-0_10\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://inria.hal.science/hal-00807867"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Wagner, Tobias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Machining Technology (ISF), TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institute of Machining Technology (ISF), TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Statistics Department, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics Department, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Brockhoff, Dimo",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "DOLPHIN Team, INRIA Lille - Nord Europe, Villeneuve d’Ascq, France"
+          ],
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/02kvxyf05",
+              "name": "Institut national de recherche en sciences et technologies du numérique"
+            },
+            {
+              "ror": "https://ror.org/04eej9726",
+              "name": "Centre Inria de l'Université de Lille"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "DOLPHIN Team, INRIA Lille - Nord Europe, Villeneuve d’Ascq, France"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Weight Vector",
+            "Pareto Front",
+            "Target Direction",
+            "Weight Space",
+            "Target Vector"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_10",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Wagner, Tobias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5064-0960",
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "openalex author ORCID 0000-0001-5064-0960"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Brockhoff, Dimo",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3566-9989",
+          "source_url": "https://api.openalex.org/works/W114258432",
+          "evidence": "openalex author ORCID 0000-0003-3566-9989"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Preference Articulation by Means of the R2 Indicator",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Preference Articulation by Means of the R2 Indicator",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Preference Articulation by Means of the R2 Indicator",
+          "source_url": "https://api.openalex.org/works/W114258432"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Preference Articulation by Means of the R2 Indicator",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Preference Articulation by Means of the R2 Indicator",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2013",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2013,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2013,
+          "source_url": "https://api.openalex.org/works/W114258432"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2013",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2013",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Wagner",
+        "Trautmann",
+        "Brockhoff"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Wagner",
+            "Trautmann",
+            "Brockhoff"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Wagner",
+            "Trautmann",
+            "Brockhoff"
+          ],
+          "source_url": "https://api.openalex.org/works/W114258432"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Wagner",
+            "Trautmann",
+            "Brockhoff"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Evolutionary Multi-Criterion Optimization",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Evolutionary Multi-Criterion Optimization"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Evolutionary Multi-Criterion Optimization",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_10"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-642-37140-0"
+      ],
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783642371394",
+            "9783642371400"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-642-37139-4",
+            "978-3-642-37140-0"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_10"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "81",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "81",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "81",
+          "source_url": "https://api.openalex.org/works/W114258432"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "81",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "95",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "95",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "95",
+          "source_url": "https://api.openalex.org/works/W114258432"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "95",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Springer Berlin Heidelberg",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_10"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W114258432"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "In multi-objective optimization, set-based performance indicators have become the state of the art for assessing the quality of Pareto front approximations. As a consequence, they are also more and more used within the design of multi-objective optimization algorithms. The R2 and the Hypervolume (HV) indicator represent two popular examples. In order to understand the behavior and the approximations preferred by these indicators and algorithms, a comprehensive knowledge of the indicator’s properties is required. Whereas this knowledge is available for the HV, we presented a first approach in this direction for the R2 indicator just recently. In this paper, we build upon this knowledge and enhance the considerations with respect to the integration of preferences into the R2 indicator. More specifically, we analyze the effect of the reference point, the domain of the weights, and the distribution of weight vectors on the optimization of $\\mu$ solutions with respect to the R2 indicator. By means of theoretical findings and empirical evidence, we show the potentials of these three possibilities using the optimal distribution of $\\mu$ solutions for exemplary setups.",
+      "families": [
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "In multi-objective optimization, set-based performance indicators have become the state of the art for assessing the quality of Pareto front approximations. As a consequence, they are also more and more used within the design of multi-objective optimization algorithms. The R 2 and the Hypervolume (HV) indicator represent two popular examples. In order to understand the behavior and the approximations preferred by these indicators and algorithms, a comprehensive knowledge of the indicator’s properties is required. Whereas this knowledge is available for the HV, we presented a first approach in this direction for the R 2 indicator just recently. In this paper, we build upon this knowledge and enhance the considerations with respect to the integration of preferences into the R 2 indicator. More specifically, we analyze the effect of the reference point, the domain of the weights, and the distribution of weight vectors on the optimization of μ solutions with respect to the R 2 indicator. By means of theoretical findings and empirical evidence, we show the potentials of these three possibilities using the optimal distribution of μ solutions for exemplary setups.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-37140-0_10"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W114258432"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Wagner, Tobias",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Tobias Wagner",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Tobias Wagner",
+          "source_url": "https://api.openalex.org/works/W114258432"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Wagner, Tobias",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W114258432"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W114258432"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Brockhoff, Dimo",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Dimo Brockhoff",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-37140-0_10"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Dimo Brockhoff",
+          "source_url": "https://api.openalex.org/works/W114258432"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Brockhoff, Dimo",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-37140-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

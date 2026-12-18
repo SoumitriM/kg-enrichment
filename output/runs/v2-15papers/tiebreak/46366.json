@@ -1,0 +1,37 @@
+{
+  "ris_id": "46366",
+  "title": "Understanding Characteristics of Evolved Instances for State-of-the-Art Inexact TSP Solvers with Maximum Performance Difference",
+  "year": "2016",
+  "authors": [
+    "Bossek, Jakob",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-319-49130-1_1",
+  "landing_url": "https://doi.org/10.1007/978-3-319-49130-1_1",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46366.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-49130-1_1.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nUnderstanding Characteristics of Evolved\nInstances for State-of-the-Art Inexact TSP\nSolvers with Maximum Performance Diﬀerence\nJakob Bossek(B) and Heike Trautmann\nInformation Systems and Statistics Group, University of Münster, Münster, Germany\n{bossek,trautmann}@wi.uni-muenster.de\nAbstract. State of the Art inexact solvers of the NP-hard Traveling\nSalesperson Problem (TSP) are known to mostly yield high-quality solu-\ntions in reasonable computation times. With the purpose of understand-\ning diﬀerent levels of instance diﬃculties, instances for the current State\nof the Art heuristic TSP solvers LKH+restart and EAX+restart are pre-\nsented which are evolved using a sophisticated evolutionary algorithm.\nMore speciﬁcally, the performance diﬀerences of the respective solvers\nare maximized resulting in instances which are easier to solve for one\nsolver and much more diﬃcult for the other. Focusing on both optimiza-\ntion directions, instance features are identiﬁed which characterize both\ntypes of instances and increase the understanding of solver performance\ndiﬀerences.\nKeywords: Transportation · Metaheuristics · Combinatorial optimiza-\ntion · TSP · Instance hardness\n1\nIntroduction\nIn the Traveling Salesperson Problem (TSP) we aim to ﬁnd a minimal cost\nroundtrip tour in an edge-weighted graph, which visits each node exactly once\nand returns to the starting node. A plethora of algorithmic approaches for this\nfamous NP-hard combinatorial problem was developed in the past decades. Inex-\nact solvers for the TSP are known to produce high-quality solutions in reasonable\ntime compared to exact solvers such as Concorde [1]. Recently, the EAX solver [2]\nwas shown to be competitive to the well-known State of the Art LKH algorithm\n[3], more speciﬁcally respective restart variants LKH+restart and EAX+restart\neven improve the original versions [4] on the Euclidean TSP. However, there is\nno single inexact solver which operates best on all possible problem instances\nregarding solution quality. In this work, we investigate performance diﬀerences\nof the current State of the Art TSP solvers on speciﬁcally evolved instances.\nEﬃcient algorithm selection approaches [5] in this ﬁeld are conducted in\na feature- and instance-based fashion. TSP features, e.g. in [6–9]1, are com-\nputed on benchmark instances and related to algorithm performance allowing for\n1 These feature sets are available in the R-package salesperson [10].\nc\n⃝Springer International Publishing AG 2016\nG. Adorni et al. (Eds.): AI*IA 2016, LNAI 10037, pp. 3–12, 2016.\nDOI: 10.1007/978-3-319-49130-1 1\n\n--- page 2 ---\n4\nJ. Bossek and H. Trautmann\nconstructing algorithm selection models for unseen instances based on machine\nlearning techniques.\nUnderstanding which instance characteristics pose a speciﬁc level of diﬃculty\nonto high-performing TSP solvers is an active research ﬁeld, see e.g. [4,11]. In\nthis paper, we speciﬁcally address LKH+restart compared to EAX+restart as\nthe two current State of the Art TSP solvers with potential for improving their\nstandalone application by means of a portfolio approach [4]. We are speciﬁcally\ninterested in instances on which both solvers exhibit maximum performance\ndiﬀerence, i.e., which are much harder to solve for one of the solvers, while we\nfocus both directions. Thus, the performance ratio is used as ﬁtness function of\na sophisticated evolutionary algorithm for evolving instances which was already\nused in a similar fashion for single solvers in [7,8,12,13]. Two variants of solver\nperformance are contrasted. The classical mean par10 score is supplemented by\nfocussing on the median solver runtime over a ﬁxed number of runs diminishing\nthe inﬂuence of timeouts in individual runs. Moreover, the inﬂuence of rounding\ninstances to a grid structure is analysed systematically. Additionally, we contrast\ncharacteristics of instances which are much harder or much easier for one solver\nw.r.t. the other.\nSection 2 details the evolutionary algorithm. Experimental results are then\npresented in Sect. 3. Conclusions and an outlook on future research are given in\nSect. 4.\n2\nEA for Evolving Instances\nAlgorithm 1 reﬂects the process of the evolutionary algorithm in terms of\npseudocode. The core parameter of the EA is the kind of ﬁtness function used.\nAs the EA aims at generating instances with maximum performance diﬀerence\nof two solvers, we deﬁne the ﬁtness function as the performance ratio P(A,B)(I)\nfor a pair of solvers A and B, i.e.\nP(A,B)(I) = PA(I)\nPB(I)\non a speciﬁc instance I, where PA(I) and PB(I) are the solver performances\nof solver A and B on instance I. Solver performance in our scenario is either\ndetermined by the standard indicator penalized average runtime or by the penal-\nized median runtime. The former repeatedly measures the runtime of the solver\non an instance until the optimal tour (pre-computed by Concorde) has been\nfound and computes the arithmetic mean subsequently. In case the cutoﬀtime\ntimeLimit is reached, ten times the cutoﬀtime is used for further computations\nas a penalty. However, inside the EA, the actual cutoﬀtime is used ensuring\nthat the probability of removal of such a solution at later algorithm stages is\nnot unreasonably low. The evaluation at the ﬁnal generation uses the classical\npar10 score with the full penalty. The median score is much more insensitive to\noutliers and maximum ratio in medians is much harder to obtain.\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

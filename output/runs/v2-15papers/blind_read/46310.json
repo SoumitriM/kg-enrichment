@@ -1,0 +1,60 @@
+{
+ "title": "A study on the effects of normalized TSP features for automated algorithm selection",
+ "year": "2023",
+ "authors": [
+  {
+   "name": "Jonathan Heins",
+   "affiliations": [
+    "Big Data Analytics in Transportation TU Dresden, Dresden, Germany"
+   ]
+  },
+  {
+   "name": "Jakob Bossek",
+   "affiliations": [
+    "AI Methodology, RWTH Aachen University, Aachen, Germany"
+   ]
+  },
+  {
+   "name": "Janina Pohl",
+   "affiliations": [
+    "Statistics and Optimization, University of Muenster, Muenster, Germany"
+   ]
+  },
+  {
+   "name": "Moritz Seiler",
+   "affiliations": [
+    "Statistics and Optimization, University of Muenster, Muenster, Germany"
+   ]
+  },
+  {
+   "name": "Heike Trautmann",
+   "affiliations": [
+    "Statistics and Optimization, University of Muenster, Muenster, Germany"
+   ]
+  },
+  {
+   "name": "Pascal Kerschke",
+   "affiliations": [
+    "Big Data Analytics in Transportation TU Dresden, Dresden, Germany"
+   ]
+  }
+ ],
+ "doi": "10.1016/j.tcs.2022.10.019",
+ "venue": "Theoretical Computer Science",
+ "volume": "940",
+ "issue": null,
+ "first_page": "123",
+ "last_page": "145",
+ "publisher": "Elsevier B.V.",
+ "publisher_place": null,
+ "issn": [
+  "0304-3975"
+ ],
+ "isbn": [],
+ "keywords": [
+  "Feature normalization",
+  "Algorithm selection",
+  "Traveling salesperson problem"
+ ],
+ "abstract": "Classic automated algorithm selection (AS) for (combinatorial) optimization problems heavily relies on so-called instance features, i.e., numerical characteristics of the problem at hand ideally extracted with computationally low-demanding routines. For the traveling salesperson problem (TSP) a plethora of features have been suggested. Most of these features are, if at all, only normalized imprecisely raising the issue of feature values being strongly affected by the instance size. Such artifacts may have detrimental effects on algorithm selection models. We propose a normalization for two feature groups which stood out in multiple AS studies on the TSP: (a) features based on a minimum spanning tree (MST) and (b) nearest neighbor relationships of the input instance. To this end we theoretically derive minimum and maximum values for properties of MSTs and k-nearest neighbor graphs (NNG) of Euclidean graphs. We analyze the differences in feature space between normalized versions of these features and their unnormalized counterparts. Our empirical investigations on various TSP benchmark sets point out that the feature scaling succeeds in eliminating the effect of the instance size. A proof-of-concept AS-study shows promising results: models trained with normalized features tend to outperform those trained with the respective vanilla features."
+}

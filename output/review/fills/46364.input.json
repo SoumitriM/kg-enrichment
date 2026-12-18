@@ -1,0 +1,81 @@
+{
+ "ris_id": "46364",
+ "title": "MO-ParamILS: A Multi-objective Automatic Algorithm Configuration Framework",
+ "doi": "10.1007/978-3-319-50349-3_3",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46364.pdf",
+ "rows": [
+  {
+   "row_id": "46364|ISSN|",
+   "field": "ISSN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "0302-9743; 1611-3349",
+   "sources": "openalex, crossref"
+  },
+  {
+   "row_id": "46364|ISBN|",
+   "field": "ISBN",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "9783319503486; 9783319503493",
+   "sources": "crossref, springer"
+  },
+  {
+   "row_id": "46364|Keywords|",
+   "field": "Keywords",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "Algorithm configuration; Parameter tuning; Multiobjective optimisation; Local search algorithms",
+   "sources": "paper (PDF)"
+  },
+  {
+   "row_id": "46364|ORCID|2",
+   "field": "ORCID",
+   "author_position": 2,
+   "author_name": "Hoos, H",
+   "kg_before": "",
+   "after": "0000-0003-0629-0099",
+   "sources": "openalex"
+  },
+  {
+   "row_id": "46364|Affiliation at publication|1",
+   "field": "Affiliation at publication",
+   "author_position": 1,
+   "author_name": "Blot, A",
+   "kg_before": "",
+   "after": "Université de Lille, Inria, CNRS, UMR 9189 – CRIStAL, Lille, France; École Normale Supérieure de Rennes, Rennes, France; University of British Columbia, Vancouver, BC, Canada",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46364|Affiliation at publication|2",
+   "field": "Affiliation at publication",
+   "author_position": 2,
+   "author_name": "Hoos, H",
+   "kg_before": "",
+   "after": "University of British Columbia, Vancouver, BC, Canada",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46364|Affiliation at publication|3",
+   "field": "Affiliation at publication",
+   "author_position": 3,
+   "author_name": "Jourdan, L",
+   "kg_before": "",
+   "after": "Université de Lille, Inria, CNRS, UMR 9189 – CRIStAL, Lille, France",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46364|Affiliation at publication|4",
+   "field": "Affiliation at publication",
+   "author_position": 4,
+   "author_name": "Marmion, M",
+   "kg_before": "",
+   "after": "Université de Lille, Inria, CNRS, UMR 9189 – CRIStAL, Lille, France",
+   "sources": "paper (PDF)"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nMO-ParamILS: A Multi-objective Automatic\nAlgorithm Conﬁguration Framework\nAymeric Blot1,2,3(B), Holger H. Hoos3(B), Laetitia Jourdan1,\nMarie-Éléonore Kessaci-Marmion1, and Heike Trautmann4\n1 Université de Lille, Inria, CNRS, UMR 9189 – CRIStAL, Lille, France\naymeric.blot@inria.fr,\n{laetitia.jourdan,me.kessaci}@univ-lille1.fr\n2 École Normale Supérieure de Rennes, Rennes, France\n3 University of British Columbia, Vancouver, BC, Canada\nhoos@cs.ubc.ca\n4 University of Münster, Münster, Germany\ntrautmann@wi.uni-munster.de\nAbstract. Automated algorithm conﬁguration procedures play an\nincreasingly important role in the development and application of algo-\nrithms for a wide range of computationally challenging problems. Until\nvery recently, these conﬁguration procedures were limited to optimis-\ning a single performance objective, such as the running time or solution\nquality achieved by the algorithm being conﬁgured. However, in many\napplications there is more than one performance objective of interest.\nThis gives rise to the multi-objective automatic algorithm conﬁguration\nproblem, which involves ﬁnding a Pareto set of conﬁgurations of a given\ntarget algorithm that characterises trade-oﬀs between multiple perfor-\nmance objectives. In this work, we introduce MO-ParamILS, a multi-\nobjective extension of the state-of-the-art single-objective algorithm con-\nﬁguration framework ParamILS, and demonstrate that it produces good\nresults on several challenging bi-objective algorithm conﬁguration sce-\nnarios compared to a base-line obtained from using a state-of-the-art\nsingle-objective algorithm conﬁgurator.\nKeywords: Algorithm conﬁguration · Parameter tuning · Multi-\nobjective optimisation · Local search algorithms\n1\nIntroduction\nThe performance of many algorithms strongly depends on the setting of their\nparameters. In particular, state-of-the-art solvers for prominent NP-hard com-\nbinatorial decision and optimisation problems, such as propositional satisﬁabil-\nity, scheduling, vehicle routing and mixed integer programming critically rely\non conﬁgurable heuristics whose parameters have a strong impact on the over-\nall performance achieved on a given class of problem instances. In many cases,\nthese parameters interact with each other in complex and non-intuitive ways,\nc\n⃝Springer International Publishing AG 2016\nP. Festa et al. (Eds.): LION 2016, LNCS 10079, pp. 32–47, 2016.\nDOI: 10.1007/978-3-319-50349-3 3\n\n--- page 2 ---\nMO-ParamILS: Multi-objective Automatic Algorithm Conﬁguration\n33\nand manually conﬁguring them to optimise performance on a particular class of\ninstances is a diﬃcult and tedious task.\nState-of-the-art automatic algorithm conﬁguration procedures from the lit-\nerature, such as ParamILS [6], SMAC [5] and irace [2], only consider a single\nperformance objective when optimising the conﬁguration of an algorithm; they\nare particularly frequently used for minimisation of running time or maximisa-\ntion of solution quality. However, there are many situations in which multiple\ncompeting performance objectives matter when conﬁguring a given algorithm,\nsuch as running time and memory consumption, and running time and solution\nquality, and there are well-known beneﬁts in exploring the tradeoﬀs between\nsuch competing objectives.\nTo the best of our knowledge, automatic conﬁguration for multiple perfor-\nmance objectives has been studied only recently, and only in the context of\nracing algorithms [13,14]. In this work, we introduce MO-ParamILS, an exten-\nsion of the prominent ParamILS algorithm conﬁguration framework [6,7] that\nallows us to deal with multiple performance objectives. Like the single-objective\nParamILS framework that inspired it, MO-ParamILS implements two conﬁgu-\nration procedures: MO-BasicILS and MO-FocusedILS. As we will demonstrate,\nboth are eﬀective in dealing with ﬁve bi-objective conﬁguration scenarios, with\nMO-FocusedILS producing better results than MO-BasicILS.\nThe remainder of this paper is organised as follows. Section 2 describes the\nsingle- and multi-objective algorithm conﬁguration problems and introduces def-\ninitions and notation required later. Section 3 presents the MO-ParamILS frame-\nwork along with the MO-BasicILS and MO-FocusedILS multi-objective conﬁgu-\nration procedures implemented within it. Section 4 presents an empirical evalua-\ntion of these conﬁgurators on ﬁve bi-objective conﬁguration scenarios involving\nprominent solvers for MIP and SAT. Finally, Sect. 5 provides conclusions and an\noutlook on future work.\n2\nAutomatic Algorithm Conﬁguration\nAutomatic algorithm conﬁguration deals with the optimisation of the perfor-\nmance of an algorithm through the automatic conﬁguration of its parameters.\nIn the following, we ﬁrst describe the general context of algorithm conﬁguration,\nbefore giving a formal deﬁnition of the algorithm conﬁguration problem and its\nextension to a multi-objective setting.\n2.1\nGeneral Context\nComplex algorithms, especially ones for solving hard computational problems,\noften expose numerous parameters that can be optimised to achieve good perfor-\nmance in diﬀerent application scenarios. General-purpose solvers for problems\nsuch as mixed integer programming (MIP) or propositional satisﬁability (SAT)\nare usually designed to perform well across a broad range of instance types, but\ncan be tuned manually for performance on particular sets of problem instances.\n"
+}

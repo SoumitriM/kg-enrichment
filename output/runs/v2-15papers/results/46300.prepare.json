@@ -5,6 +5,25 @@
   "pdf_note": "title found in the PDF (publisher)",
   "pdf_kind": "publisher",
   "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "„Hassrede“ ist bereits seit Jahrzehnten und Jahrhunderten Teil der Gesellschaft; auch im Internet sind solche Stimmen seit dem Beginn der öffentlichen Nutzung präsent. Durch den zunehmenden Wandel zum interaktiven Internet – oder auch Web 2.0 – hat sich diese Präsenz jedoch verstärkt und wird zusätzlich durch den Deckmantel der Anonymität genährt. Soziale Netzwerke, aber auch Medienhäuser stehen zunehmend unter dem Druck, Nutzer*innen eine offene Dis- kussionsplattform zu bieten, diese jedoch gleichzeitig von problematischen Inhalten frei zu halten und so rechtliche Konsequenzen abzuwehren. Vielfach beugen sich Anbieter*innen dem ökonomischen Druck und deaktivieren solche Diskussionsorte, da diese oftmals mit menschlicher Moderation kaum wirtschaftlich zu betreiben sind. Zur Entlastung der menschlichen Moderator*innen bedienen sich Praktiker*innen und Wissenschaftler*innen der Werkzeuge der sich rasch entwickelnden Domänen des Machine Learning und des Natural Language Processing. Basierend auf dort entwickelten Algorithmen und Methoden wird versucht, Lösungen zu entwickeln, welche teilautomatisiert problematische Texte identifizieren können. Damit gehen diverse Probleme einher, welche von der Erstellung geeigneter Lerndaten über die Auswahl passender Algorithmen bis hin zu der wirtschaftlichen Bereitstellung einer solchen Lösung reichen. Zwar ist dieser Forschungsbereich noch recht jung, dennoch gibt es bereits vielversprechende Forschungsergebnisse inklusive neuartiger, digitaler Geschäftsmodelle, die die verfügbaren Erkenntnisse einer breiten Masse von Medienunternehmen zugänglich machen sollen.",
+          "source_url": "https://link.springer.com/10.1007/978-3-658-35658-3_13",
+          "evidence": "abstract"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
     "full-text / landing-page url": {
       "gap": {
         "target": "paper",
@@ -73,10 +92,25 @@
             "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
           ],
           "source_url": "https://api.openalex.org/works/W4285160552",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -94,10 +128,25 @@
             "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
           ],
           "source_url": "https://api.openalex.org/works/W4285160552",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:affiliation at time of publication": {
       "gap": {
@@ -115,10 +164,25 @@
             "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
           ],
           "source_url": "https://api.openalex.org/works/W4285160552",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author4:orcid": {
       "gap": {
@@ -162,10 +226,29 @@
             "Institut für Wirtschafts- und Verwaltungsinformatik, Universität Koblenz-Landau, Koblenz, Deutschland"
           ],
           "source_url": "https://api.openalex.org/works/W4285160552",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01j9f6752",
+              "name": "University of Koblenz and Landau"
+            },
+            {
+              "ror": "https://ror.org/0433e6t24",
+              "name": "Universität Koblenz"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institut für Wirtschafts- und Verwaltungsinformatik, Universität Koblenz-Landau, Koblenz, Deutschland"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author5:affiliation at time of publication": {
       "gap": {
@@ -183,10 +266,25 @@
             "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
           ],
           "source_url": "https://api.openalex.org/works/W4285160552",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author6:affiliation at time of publication": {
       "gap": {
@@ -204,21 +302,25 @@
             "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
           ],
           "source_url": "https://api.openalex.org/works/W4285160552",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institut für Wirtschaftsinformatik, Westfälische Wilhelms-Universität Münster, Münster, Deutschland"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-658-35658-3_13.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
-    },
-    "abstract": {
-      "gap": {
-        "target": "paper",
-        "field": "abstract",
-        "author_position": null,
-        "author_name": null,
-        "level": "required"
-      },
-      "candidates": [],
-      "after_code": "review_missing"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -228,8 +330,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Kommentarmoderation",
+            "Automatisierung",
+            "Maschinelles Lernen",
+            "Automatisierte Erkennung von Hassrede",
+            "Kommentar-Annotation"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-658-35658-3_13",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
     },
     "volume": {
       "gap": {
@@ -326,6 +442,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -342,6 +459,12 @@
           "source_url": "https://api.openalex.org/works/W4285160552"
         },
         {
+          "family": "springer",
+          "source": "springer",
+          "value": "(Semi-)Automatische Kommentarmoderation zur Erhaltung Konstruktiver Diskurse",
+          "source_url": "https://link.springer.com/10.1007/978-3-658-35658-3_13"
+        },
+        {
           "family": "vor",
           "source": "paper_pdf",
           "value": "(Semi-)Automatische Kommentarmoderation zur Erhaltung Konstruktiver Diskurse",
@@ -356,7 +479,8 @@
       "value": "2022",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "springer"
       ],
       "support": [
         {
@@ -370,6 +494,12 @@
           "source": "openalex",
           "value": 2022,
           "source_url": "https://api.openalex.org/works/W4285160552"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2022",
+          "source_url": "https://link.springer.com/10.1007/978-3-658-35658-3_13"
         }
       ],
       "alternatives": []
@@ -453,7 +583,7 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_agreement",
+      "status": "review_disagreement",
       "value": "Hate Speech — Definitionen, Ausprägungen, Lösungen",
       "families": [
         "crossref"
@@ -469,7 +599,17 @@
           "source_url": "https://api.crossref.org/works/10.1007/978-3-658-35658-3_13"
         }
       ],
-      "alternatives": []
+      "alternatives": [
+        {
+          "value": "Hate Speech",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-658-35658-3_13"
+          ]
+        }
+      ]
     },
     "isbn": {
       "status": "verified_agreement",
@@ -477,7 +617,8 @@
         "978-3-658-35658-3"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -488,6 +629,15 @@
             "9783658356583"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-658-35658-3_13"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-658-35657-6",
+            "978-3-658-35658-3"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-658-35658-3_13"
         }
       ],
       "alternatives": []
@@ -542,7 +692,8 @@
       "status": "verified_agreement",
       "value": "VS Verlag für Sozialwissenschaften",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -550,6 +701,12 @@
           "source": "crossref",
           "value": "Springer Fachmedien Wiesbaden",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-658-35658-3_13"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Fachmedien Wiesbaden",
+          "source_url": "https://link.springer.com/10.1007/978-3-658-35658-3_13"
         }
       ],
       "alternatives": []

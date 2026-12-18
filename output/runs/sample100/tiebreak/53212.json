@@ -1,0 +1,232 @@
+{
+  "ris_id": "53212",
+  "title": "Data-driven simulation-based decision support system for resource allocation in industry 4.0 and smart manufacturing",
+  "year": "2024",
+  "authors": [
+    "Mahmoodi, Ehsan",
+    "Fathi, Masood",
+    "Tavana, Madjid",
+    "Ghobakhloo, Morteza",
+    "Ng, Amos H.C."
+  ],
+  "doi": "10.1016/j.jmsy.2023.11.019",
+  "landing_url": "https://doi.org/10.1016/j.jmsy.2023.11.019",
+  "allowed_publisher_hosts": [
+    "linkinghub.elsevier.com",
+    "sciencedirect.com"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/53212.pdf",
+  "local_pdf_source": "https://content.openalex.org/works/W4389636518.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nJournal of Manufacturing Systems 72 (2024) 287–307\nAvailable online 12 December 2023\n0278-6125/© 2023 The Author(s). Published by Elsevier Ltd on behalf of The Society of Manufacturing Engineers. This is an open access article under the CC BY\nlicense (http://creativecommons.org/licenses/by/4.0/).\nTechnical paper \nData-driven simulation-based decision support system for resource \nallocation in industry 4.0 and smart manufacturing \nEhsan Mahmoodi a, Masood Fathi a,b,*, Madjid Tavana c,d, Morteza Ghobakhloo b, \nAmos H.C. Ng a,b \na Division of Intelligent Production Systems, School of Engineering Science, University of Skövde, 54128 Skövde, Sweden \nb Division of Industrial Engineering and Management, Uppsala University, PO Box 534, Uppsala 75121, Sweden \nc Business Systems and Analytics Department, Distinguished Chair of Business Analytics, La Salle University, Philadelphia, USA \nd Business Information Systems Department, Faculty of Business Administration and Economics, University of Paderborn, Paderborn, Germany   \nA R T I C L E I N F O  \nKeywords: \nResource allocation \nHigh-mix low-volume \nMulti-objective optimization \nData-driven simulation \nDecision support system \nIndustry 4.0 \nMeta-learning \nA B S T R A C T  \nData-driven simulation (DDS) is fundamental to analytical and decision-support technologies in Industry 4.0 and \nsmart manufacturing. This study investigates the potential of DDS for resource allocation (RA) in high-mix, low- \nvolume smart manufacturing systems with mixed automation levels. A DDS-based decision support system (DDS- \nDSS) is developed by incorporating two RA strategies: simulation-based bottleneck analysis (SB-BA) and \nsimulation-based multi-objective optimization (SB-MOO). To enhance the performance of SB-MOO, a unique \nmeta-learning mechanism featuring memory, dynamic orthogonal array, and learning rate is integrated into the \nNSGA-II, resulting in a modified version of the NSGA-II with meta-learning (i.e., NSGA-II-ML). The proposed DSS \nalso benefits from a post-optimality analysis that leverages a clustering algorithm to derive actionable insights. A \nreal-life marine engine manufacturing application study is presented to demonstrate the applicability and exhibit \nefficacy of the proposed DSS and NSGA-II-ML. To this aim, NSGA-II-ML was tested against the original NSGA-II \nand differential evolution (DE) algorithm across a set of test problems. The results revealed that NSGA-II-ML \nsurpassed the other two in terms of the number of non-dominated solutions and hypervolume, particularly in \nmedium and large-sized problems. Furthermore, NSGA-II-ML achieved a 24% improvement in the best \nthroughput found in the real case problem, outperforming SB-BA, NSGA-II, and DE. The post-optimality analysis \nled to the extraction of valuable knowledge about the key, influencing decision variables on the throughput.   \nIntroduction \nThe fourth industrial revolution (I4.0), characterized by integrating \ninnovative technologies and cutting-edge design principles, has sub­\nstantially changed the conventional industrial landscape [1,2]. The \nimplications of I4.0 on the manufacturing sector are extensive and \nprofound, most notably a substantial enhancement in productivity and \nflexibility [3,4]. Moreover, the advent of I4.0 has precipitated a para­\ndigm shift towards advanced operations management and analytical \nstrategies [5]. Among the array of evolving analytical methodologies, \ndata-driven simulation (DDS) has emerged as an effective and flexible \napproach for decision analytics and support in complex manufacturing \nenvironments [6,7]. \nDDS \nleverages \nthe \nabundant \ndata \ngenerated \nwithin \nthe \nmanufacturing environment to create accurate and dynamic models of \nmanufacturing processes [8,9]. DDS can be considered a digital repre­\nsentation of the physical world [10] and can be utilized to predict system \nbehavior, thereby offering foresight into potential issues and enabling \nthe implementation of preemptive measures [11]. Moreover, they pro­\nvide a risk-free environment for assessing different scenarios, thus \nfacilitating the examination of various strategies and approaches [12, \n13]. Additionally, DDSs enhance decision-making processes by offering \ndata-supported insights and recommendations [14]. \nA crucial aspect of manufacturing wherein DDS proves invaluable is \nresource allocation (RA), a process inherently complex due to the dy­\nnamic nature of manufacturing operations [15]. RA refers to the sys­\ntematic process of distributing resources among various performing \nunits to achieve one or more objectives [16]. Appropriate RA is crucial \nto align with changes in the production plan and ensure its successful \nexecution [17]. RA decisions significantly impact the most critical \n* Corresponding author at: Division of Intelligent Production Systems, School of Engineering Science, University of Skövde, 54128 Skövde, Sweden. \nE-mail address: masood.fathi@his.se (M. Fathi).  \nContents lists available at ScienceDirect \nJournal of Manufacturing Systems \njournal homepage: www.elsevier.com/locate/jmansys \nhttps://doi.org/10.1016/j.jmsy.2023.11.019 \nReceived 8 August 2023; Received in revised form 2 November 2023; Accepted 27 November 2023   \n\n--- page 2 ---\nJournal of Manufacturing Systems 72 (2024) 287–307\n288\nperformance measure of production, namely throughput [18,19], and \nfinding the appropriate allocation of resources to maximize throughout \nresults in a highly complex decision-making problem known as the RA \nproblem. \nThis study primarily focuses on exploring two critical applications of \nDDS in the domain of RA within manufacturing systems: simulation- \nbased bottleneck analysis (SB-BA) and simulation-based multi-objec­\ntive optimization (SB-MOO). SB-BA is a process that involves identifying \nresources or processes that are the constraints limiting the overall per­\nformance of the system [20]. This analysis is vital in any manufacturing \nsetup as it aids in identifying areas that require improvement or modi­\nfication to enhance system efficiency and productivity [21]. Conversely, \nSB-MOO aims to determine the most effective allocation of resources to \nmaximize system performance. DDS in both these applications can offer \na detailed and dynamic representation of the manufacturing system. It \ncan support the evaluation of various allocation strategies and facilitate \nthe identification of optimal solutions, enabling a more informed \ndecision-making process. \nThe RA problem addressed in this study arises in industries with \nhighly customized and complex products, such as marine and automo­\ntive engine manufacturers. Such products are manufactured by a mix of \nautomated and manual processes, with production often involving high \ncustomization to meet specific customer requirements. This results in \nvarious product specifications and relatively low production volumes, as \neach product is unique and not mass-produced. The key to enhancing \nthroughput in these systems lies in the strategic allocation of mobile \nresources across different segments of the production line. The pro­\nduction plans in these industries are dynamic and subject to frequent \nchanges to accommodate varying product specifications. Therefore, a \nflexible RA strategy that can adapt to the changing needs of the pro­\nduction line is required. According to their flexibility and ease of real­\nlocation, this study focused on mobile resources, namely operators and \nautomated forklifts (AFLs), which can be easily reassigned according to \nthe changing production plan. \nIn this paper, a DDS-based Decision-Support system (DDS-DSS) is \nproposed for the effective allocation of mobile resources in response to \nchanging production plans and constraints imposed by the availability \nof resources. The proposed DDS-DSS is empowered by two mechanisms, \nnamely simulation-based bottleneck analysis (SB-BA) and simulation- \nbased multi-objective optimization (SB-MOO). However, each of these \nmechanisms, SB-BA and SB-MOO, face their own unique challenges \nwhen applied to resource allocation (RA), particularly in high-mix low- \nvolume (HMLV) production systems [21]. \nOne of the key challenges lies in the scalability of SB-BA [22,23]. As \nthe complexity of the manufacturing system increases, the ability of \nSB-BA to effectively identify bottlenecks and constraints becomes a \nsignificant concern. Furthermore, given the complexity and frequency of \nRA problems in HMLVs, the performance of MOO algorithms is another \ncritical issue. The need for efficient and high-quality solutions in a \ntimely manner is paramount, yet achieving this in a constantly changing \nenvironment is a daunting task. Among the potential improvement \nmechanisms, the application of meta-learning stands out [24]. \nMeta-learning, as a higher-level learning approach, learns from past \noptimization experiences and applies this knowledge to improve the \nperformance of the algorithm [25]. This approach can potentially \nimprove the efficiency and quality of solutions in large optimization \nproblems [26]. However, the application of meta-learning techniques, \nparticularly in the context of RA, remains largely unexplored, especially \nwithin the HMLV production environments. This gap in research un­\nderscores the need for further investigation into the potential benefits \nand applications of meta-learning in this context. \nThis study aims to develop a DDS-DSS that efficiently addresses \nshort-term resource allocation in HMLV production environments, \nparticularly in industries with highly customized and complex products. \nThus, the following research questions have been formulated to guide \nthis study: (1) How can a DDS-based Decision-Support system (DDS- \nDSS) be developed to efficiently address short-term RA in HMLV pro­\nduction environments, particularly in industries with highly customized \nand complex products? (2) In the context of optimizing RA in HMLV \nproduction environments, how do the SB-BA and SB-MOO compare in \nterms of scalability and performance?”. \nMoreover, as an integrated part of the proposed DDS-DSS, the \napplication of a clustering algorithm, namely density-based spatial \nclustering of applications with noise (DBSCAN), is investigated for \nperforming post-analysis and extracting knowledge on the results of \nmulti-objective optimization (MOO). The DBSCAN clusters the decision \nspace into several regions of similar solutions, amongst which the \ndecision-maker can choose the most desired region. \nGiven that the output of this study is an artifact composed of three \ndistinct components - a simulation model, a bottleneck analysis tool, and \nan optimization algorithm – the methodology of design science (DS) is \nemployed. DS is a research methodology that involves creating and \nevaluating artifacts designed to meet specific goals or solve particular \nproblems. It is particularly suited to this study as it allows for the \ndevelopment and assessment of each component individually and their \nintegration into a cohesive whole. DS methodology is characterized by \niterative refinement, where the artifacts are continually evaluated and \nimproved based on their performance in meeting the set objectives. This \niterative process ensures that the final artifact effectively achieves its \nintended purpose and is robust in its design [27]. \nThe rest of this paper is structured as follows. Section 2 presents a \nliterature review to find and summarize the relevant research. Section 3 \ndescribes the problem addressed in detail. The detailed structure of the \nproposed DDS-DSS is elaborated in Section 4. The implication of the \nproposed DDS-DSS in a real-life application study is expounded in Sec­\ntion 5. The results of SB-BA and SB-MOO, including the performance \nevaluation of NSGA-II-ML, are respectively explained in Section 6. \nSection 7 further explains the post-optimality analysis and managerial \ninsights. Finally, Section 8 provides a conclusion and highlights the in­\nsights gained from the study. \nLiterature review \nThis section reviews the existing research focusing on the DDS \napproach for RA in manufacturing industries. \nPierce and Yurtsever [28] introduced a data-driven system in the \nmanufacturing \ncontext. \nThey \ndetailed \nMotorola’s \ngraphical \nmanufacturing monitoring system (i.e., GraMMS). This data-driven \nsystem facilitated real-time visual monitoring of manufacturing data, \nincluding work-in-process (WIP), throughput, and dispatch rankings. \nThe system enhanced wafer fab throughput by 15% and reduced cycle \ntime by 20%, resulting in significant time and resource savings. Koyuncu \net al. [29] developed a real-time dynamic, multi-scale simulation model \nthat adaptively adjusted simulation fidelity by incorporating dynamic \ndata. This model, applied in semiconductor manufacturing supply chain \noperations, utilized four heuristic algorithms for efficient computational \nresource management and inter-operable communication. Segura \nVelandia et al. [30] proposed a database system for handling the big \ndata generated in printed circuit board manufacturing to improve \nproduct and process life cycle management. The proposed data storage \nand analysis approach improved the performance of their proposed \nsimulation-based decision support system (DSS). This system improved \ndata-exchange practices in the electronics manufacturing industry and \nwas compatible with various tools and standards. Hussaini and Lahrman \n[31] demonstrated the effectiveness of a data-driven approach in solving \nreal-life manufacturing problems through a comprehensive simulation \nmodel of a manufacturing facility. They emphasized the importance of \nDDS in the medical device industry, particularly for RA, performance \nevaluation, and operations excellence. Rashid et al. [32] presented an \nRA framework for modular construction, using a discrete event simu­\nlation (DES) model and a genetic algorithm (GA) to optimize worker \nassignments. Despite the challenges of MOO and adaptive GA for \nE. Mahmoodi et al.                                                                                                                                                                                                                             \n",
+  "tasks": [
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Data-driven simulation (DDS) is fundamental to analytical and decision-support technologies in Industry 4.0 and smart manufacturing. This study investigates the potential of DDS for resource allocation (RA) in high-mix, low-volume smart manufacturing systems with mixed automation levels. A DDS-based decision support system (DDS-DSS) is developed by incorporating two RA strategies: simulation-based bottleneck analysis (SB-BA) and simulation-based multi-objective optimization (SB-MOO). To enhance the performance of SB-MOO, a unique meta-learning mechanism featuring memory, dynamic orthogonal array, and learning rate is integrated into the NSGA-II, resulting in a modified version of the NSGA-II with meta-learning (i.e., NSGA-II-ML). The proposed DSS also benefits from a post-optimality analysis that leverages a clustering algorithm to derive actionable insights. A real-life marine engine manufacturing application study is presented to demonstrate the applicability and exhibit efficacy of the proposed DSS and NSGA-II-ML. To this aim, NSGA-II-ML was tested against the original NSGA-II and differential evolution (DE) algorithm across a set of test problems. The results revealed that NSGA-II-ML surpassed the other two in terms of the number of non-dominated solutions and hypervolume, particularly in medium and large-sized problems. Furthermore, NSGA-II-ML achieved a 24% improvement in the best throughput found in the real case problem, outperforming SB-BA, NSGA-II, and DE. The post-optimality analysis led to the extraction of valuable knowledge about the key, influencing decision variables on the throughput.",
+          "families": [
+            "copy",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "hybrid",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Mahmoodi, Ehsan",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Division of Intelligent Production Systems, School of Engineering Science, University of Skövde, 54128 Skövde, Sweden"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Fathi, Masood",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Division of Industrial Engineering and Management, Uppsala University, PO Box 534, Uppsala 75121, Sweden",
+            "Division of Intelligent Production Systems, School of Engineering Science, University of Skövde, 54128 Skövde, Sweden"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Tavana, Madjid",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Business Information Systems Department, Faculty of Business Administration and Economics, University of Paderborn, Paderborn, Germany",
+            "Business Systems and Analytics Department, Distinguished Chair of Business Analytics, La Salle University, Philadelphia, USA"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Ghobakhloo, Morteza",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Division of Industrial Engineering and Management, Uppsala University, PO Box 534, Uppsala 75121, Sweden"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Ng, Amos H.C.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Division of Industrial Engineering and Management, Uppsala University, PO Box 534, Uppsala 75121, Sweden",
+            "Division of Intelligent Production Systems, School of Engineering Science, University of Skövde, 54128 Skövde, Sweden"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issue",
+      "field": "issue",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Fathi, Masood",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-5530-3517",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Ghobakhloo, Morteza",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-9341-2690",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Ng, Amos H.C.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-0111-1776",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2024",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": 2023,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4389636518"
+          ]
+        }
+      ]
+    }
+  ]
+}

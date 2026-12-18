@@ -1,0 +1,960 @@
+{
+  "ris_id": "46398",
+  "pdf": "output/runs/v2-nospringer/review_pdfs/46398.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9",
+          "evidence": "ISSN = ['0302-9743', '1611-3349'], issn-type = [{'value': '0302-9743', 'type': 'print'}, {'value': '1611-3349', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0302-9743",
+            "1611-3349"
+          ],
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "primary_location.source.issn = ['0302-9743', '1611-3349']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-642-34413-8_9",
+          "source_url": "https://doi.org/10.1007/978-3-642-34413-8_9",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-642-34413-8_9",
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-642-34413-8_9\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-642-34413-8_9",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "openalex author ORCID 0000-0002-7720-4939"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7720-4939/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Bossek, Jakob",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Statistics Faculty, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Wagner, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3124-0061",
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "openalex author ORCID 0000-0002-3124-0061"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-3124-0061",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-3124-0061/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Wagner, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Computer Science, The University of Adelaide, Australia"
+          ],
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "School of Computer Science, The University of Adelaide, Australia"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Neumann, Frank",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2721-3618",
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "openalex author ORCID 0000-0002-2721-3618"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-2721-3618",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-2721-3618/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Neumann, Frank",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Computer Science, The University of Adelaide, Australia"
+          ],
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "School of Computer Science, The University of Adelaide, Australia"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TSP",
+            "2-opt",
+            "Classification",
+            "Feature Selection",
+            "MARS"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://api.openalex.org/works/W19784850",
+          "evidence": "openalex author ORCID 0000-0001-6002-6980"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Local Search and the Traveling Salesman Problem: A Feature-Based Characterization of Problem Hardness",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Local Search and the Traveling Salesman Problem: A Feature-Based Characterization of Problem Hardness",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Local Search and the Traveling Salesman Problem: A Feature-Based Characterization of Problem Hardness",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Local Search and the Traveling Salesman Problem: A Feature-Based Characterization of Problem Hardness",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2012",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2012,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2012,
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2012",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Mersmann",
+        "Bischl",
+        "Bossek",
+        "Trautmann",
+        "Wagner",
+        "Neumann"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Mersmann",
+            "Bischl",
+            "Bossek",
+            "Trautmann",
+            "Wagner",
+            "Neumann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Mersmann",
+            "Bischl",
+            "Bossek",
+            "Trautmann",
+            "Wagner",
+            "Neumann"
+          ],
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Mersmann",
+            "Bischl",
+            "Bossek",
+            "Trautmann",
+            "Wagner",
+            "Neumann"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "https://doi.org/10.1007/978-3-642-34413-8_9",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-642-34413-8_9",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-642-34413-8_9",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Learning and Intelligent Optimization",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Learning and Intelligent Optimization"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-642-34413-8"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783642344121",
+            "9783642344138"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "115",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "115",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "115",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "115",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "129",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "129",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "129",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "129",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Springer Berlin Heidelberg",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "With this paper we contribute to the understanding of the success of 2-opt based local search algorithms for solving the traveling salesman problem (TSP). Although 2-opt is widely used in practice, it is hard to understand its success from a theoretical perspective. We take a statistical approach and examine the features of TSP instances that make the problem either hard or easy to solve. As a measure of problem difficulty for 2-opt we use the approximation ratio that it achieves on a given instance. Our investigations point out important features that make TSP instances hard or easy to be approximated by 2-opt.",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "With this paper we contribute to the understanding of the success of 2-opt based local search algorithms for solving the traveling salesman problem (TSP). Although 2-opt is widely used in practice, it is hard to understand its success from a theoretical perspective. We take a statistical approach and examine the features of TSP instances that make the problem either hard or easy to solve. As a measure of problem difficulty for 2-opt we use the approximation ratio that it achieves on a given instance. Our investigations point out important features that make TSP instances hard or easy to be approximated by 2-opt.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Mersmann, Olaf",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Mersmann, Olaf",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Bischl, Bernd",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Bischl, Bernd",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Bossek, Jakob",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jakob Bossek",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jakob Bossek",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Bossek, Jakob",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-4121-4668",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4121-4668",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-4121-4668",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-4121-4668/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Wagner, Markus",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Markus Wagner",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Markus Wagner",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Wagner, Markus",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Neumann, Frank",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Frank Neumann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-34413-8_9"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Frank Neumann",
+          "source_url": "https://api.openalex.org/works/W19784850"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Neumann, Frank",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

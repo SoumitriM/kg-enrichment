@@ -19,197 +19,38 @@
   "allowed_publisher_hosts": [
     "journals.sagepub.com"
   ],
-  "local_pdf": null,
-  "local_pdf_source": null,
-  "local_pdf_kind": null,
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46316.pdf",
+  "local_pdf_source": "https://content.openalex.org/works/W3164059432.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nOriginal Manuscript\nBenchmarking Crisis in Social\nMedia Analytics: A Solution for\nthe Data-Sharing Problem\nDennis Assenmacher1,2, Derek Weber3,4, Mike Preuss5,\nAndré Calero Valdez6, Alison Bradshaw7, Bjor̈n Ross8,\nStefano Cresci9, Heike Trautmann1, Frank Neumann3,\nand Christian Grimme1\nAbstract\nComputational social science uses computational and statistical methods in order to evaluate social\ninteraction. The public availability of data sets is thus a necessary precondition for reliable and\nreplicable research. These data allow researchers to benchmark the computational methods they\ndevelop, test the generalizability of their findings, and build confidence in their results. When social\nmedia data are concerned, data sharing is often restricted for legal or privacy reasons, which makes\nthe comparison of methods and the replicability of research results infeasible. Social media analytics\nresearch, consequently, faces an integrity crisis. How is it possible to create trust in computational\nor statistical analyses, when they cannot be validated by third parties? In this work, we explore this\nwell-known, yet little discussed, problem for social media analytics. We investigate how this problem\ncan be solved by looking at related computational research areas. Moreover, we propose and\nimplement a prototype to address the problem in the form of a new evaluation framework that\nenables the comparison of algorithms without the need to exchange data directly, while maintaining\nflexibility for the algorithm design.\nKeywords\nsocial media analytics, benchmarking, social computing, reproducibility\n1 University of Mun̈ster, Germany\n2 Queensland University of Technology (QUT), Brisbane, Australia\n3 University of Adelaide, South Australia, Australia\n4 Defence Science and Technology Group, Department of Defence, Canberra, Australian Capital Territory, Australia\n5 Universiteit Leiden, the Netherlands\n6 RWTH Aachen University, Germany\n7 Alison Bradshaw Legal, Glenside, South Australia, Australia\n8 University of Edinburgh, United Kingdom\n9 Institute of Informatics and Telematics (IIT-CNR), Pisa, Italy\nCorresponding Author:\nDennis Assenmacher, University of Mun̈ster, Mun̈ster 48149, Germany.\nEmail: dennis.assenmacher@wi.uni-muenster.de\nSocial Science Computer Review\n1-27\nª The Author(s) 2021\nArticle reuse guidelines:\nsagepub.com/journals-permissions\nDOI: 10.1177/08944393211012268\njournals.sagepub.com/home/ssc\n\n--- page 2 ---\nSocial media platforms such as Twitter, Facebook, and Instagram have become an integral part of\nmodern life. Nowadays, people use these platforms not only for private social interaction but also for\ncivic, educational, and political purposes, such as following global or local news and for participat-\ning in discussions of controversial political and social issues in an open manner (Zhang et al., 2010).\nConsequently, journalists have long employed these platforms as channels for identifying trending\nstories and topics and as an outlet for their own professional content; politicians consider these\nchannels valuable for listening “to the people,” distributing their views and policies and running\ntheir campaigns; and “the people” share content and their opinions, participating in the global\nexchange of information. However, the social media ecosystem is also a data vault, which contains\nvaluable information about all participants and their behavior. Commercial players use social media\nas marketing platforms, building customer profiles from the data they hold in order to generate\nprofits through targeted advertising; the financial sector tries to infer sentiment on stocks or infor-\nmation on (future) trading behavior in order to optimize portfolios and profit; and researchers\nconsider these platforms as environments in which to observe human behaviors from a variety of\nperspectives and scales, from the opinions of individuals to the evolution of groups, up to societal\nprocesses.\nParticularly since the first reports of political astroturfing in 2010 (Metaxas & Mustafaraj, 2012),\nthe focus of research has shifted to the “dark side” of social media. Instead of strengthening\nparticipation, social media is increasingly considered the medium of choice for spreading disin-\nformation, fake news and propaganda, for running automated accounts (e.g., social bots), and for\nmanipulating society in general (Cresci, 2020; Da San Martino et al., 2020; Persily & Tucker, 2020).\nAn enormous amount of research based on the analysis of data gathered from social media platforms\nhas been published. This research has often addressed fundamental questions of human interaction\nand behavior, as well as implications for politics, government policies and regulations, the economy,\nand society more broadly. This suggests the rise of a new branch of data-driven research, which is\nincreasingly important in decision making and for understanding online human behavior, including\nhow it relates to off-line behavior.\nIt is therefore imperative that members of this emerging research community constantly reflect on\ntheir methodological foundations as a way to ensure good scientific practice. This work provides a\ncritical view of this topic, specifically focusing on the comparison and benchmarking of computa-\ntional methods on social media data and the replicability of research results. The authors of this work\nare active representatives of the social media analytics community and perform research on fake\nnews, cyberhate, the analysis of social media content and sentiment, artificial intelligence, and\nautomation in social media, as well as on manipulation and disinformation campaigns. Many of\nthe authors met at the 2020 Human Computer Interaction International Conference held (virtually)\nin Copenhagen, Denmark, and discussed the topic of replicability and comparability of research\nusing social media data. This discussion highlighted a serious problem with two aspects in the field,\nwhich both relate to the availability of data, namely the ability to access representative data and the\nability to easily share it to facilitate benchmarking. One may ask: How could there be a problem with\ndata? There is so much data available on social media platforms! And once you have a copy, is it not\navailable for all? The answer to these questions is sadly very simple: Almost all research in social\nmedia completely depends on the goodwill of the (commercial) platforms to share or provide data\nand permit its use.\nThe targets of research in social media analytics are the commercial platforms and their users, and\nthe relevant data reside within the physical and legal domain of the platforms themselves. As a\nconsequence, access is provided and controlled by the platforms alone. It is made available (and\nconstrained) via mechanisms such as Application Programming Interfaces (APIs) and data streams,\noften with a monetary cost required for greater access. Sharing of entire data sets is commonly\nforbidden by the platforms’ terms and conditions or at least very restricted.1 Furthermore, data\n2\nSocial Science Computer Review XX(X)\n",
   "tasks": [
     {
-      "key": "author1:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 1,
-      "author_name": "Assenmacher, Dennis",
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
       "why": "read from the paper",
       "values_so_far": [
         {
-          "value": [
-            "University of Münster, Germany",
-            "Queensland University of Technology (QUT), Brisbane, Australia"
-          ],
+          "value": "SAGE Publications",
           "families": [
-            "crossref",
-            "openalex"
+            "crossref"
           ]
         }
       ]
     },
     {
-      "key": "author2:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 2,
-      "author_name": "Weber, Derek",
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
       "why": "read from the paper",
       "values_so_far": [
         {
-          "value": [
-            "University of Adelaide, South Australia, Australia",
-            "Defence Science and Technology Group, Department of Defence, Canberra, Australian Capital Territory, Australia"
-          ],
+          "value": "hybrid",
           "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author3:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 3,
-      "author_name": "Preuss, Mike",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Universiteit Leiden, the Netherlands"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author4:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 4,
-      "author_name": "Valdez, André Calero",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "RWTH Aachen University, Germany"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author5:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 5,
-      "author_name": "Bradshaw, Alison",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Alison Bradshaw Legal, Glenside, South Australia, Australia"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author6:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 6,
-      "author_name": "Ross, Björn",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "University of Edinburgh, United Kingdom"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author7:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 7,
-      "author_name": "Cresci, Stefano",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Institute of Informatics and Telematics (IIT-CNR), Pisa, Italy"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author8:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 8,
-      "author_name": "Trautmann, Heike",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "University of Münster, Germany"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author9:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 9,
-      "author_name": "Neumann, Frank",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "University of Adelaide, South Australia, Australia"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author10:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 10,
-      "author_name": "Grimme, Christian",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "University of Münster, Germany"
-          ],
-          "families": [
-            "crossref",
             "openalex"
           ]
         }
@@ -221,8 +62,68 @@
       "target": "paper",
       "author_position": null,
       "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "social media analytics",
+            "benchmarking",
+            "social computing",
+            "reproducibility"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Weber, Derek",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-3830-9014",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Preuss, Mike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-4681-1346",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Valdez, André Calero",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-6214-1461",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
     },
     {
       "key": "author5:orcid",
@@ -232,6 +133,54 @@
       "author_name": "Bradshaw, Alison",
       "why": "review_missing",
       "values_so_far": []
+    },
+    {
+      "key": "author7:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Cresci, Stefano",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-0170-2445",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author9:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 9,
+      "author_name": "Neumann, Frank",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-2721-3618",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author10:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 10,
+      "author_name": "Grimme, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-8608-8773",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
     }
   ]
 }

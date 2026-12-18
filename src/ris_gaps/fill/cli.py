@@ -50,6 +50,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         m = sub.add_parser(name, help=text)
         m.add_argument("ids", nargs="+")
         m.add_argument("--contact")
+        if name == "finalize":
+            m.add_argument("--no-agent", action="store_true", help="decide without the vor-checker's answers (test)")
     sub.add_parser("judge-merge", help="store the verdicts both equivalence judges agree on (D40)")
     return p.parse_args(argv)
 
@@ -98,7 +100,7 @@ def main(argv: list[str] | None = None) -> int:
         return run_judge_merge()
     if args.cmd == "prepare":
         return run_prepare(out_dir, out_dir, report, raw, args.ids, args.contact)
-    return run_finalize(out_dir, out_dir, args.ids)
+    return run_finalize(out_dir, out_dir, args.ids, no_agent=args.no_agent)
 
 
 if __name__ == "__main__":

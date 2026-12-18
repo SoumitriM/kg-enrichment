@@ -1,0 +1,475 @@
+{
+  "ris_id": "38293",
+  "title": "Polarization mode dispersion compensation at 10, 20, and 40 Gb/s with various optical equalizers",
+  "year": "1999",
+  "authors": [
+    "Noé, Reinhold",
+    "Sandel, D",
+    "Yoshida-Dierolf, M",
+    "Hinz, S",
+    "Mirvoda, V",
+    "Schopflin, A",
+    "Glingener, C",
+    "Gottwald, E",
+    "Scheerer, C",
+    "Fischer, G",
+    "Weyrauch, T",
+    "Haase, W"
+  ],
+  "doi": "10.1109/50.788566",
+  "landing_url": "https://doi.org/10.1109/50.788566",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/38293.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\n1602\nJOURNAL OF LIGHTWAVE TECHNOLOGY, VOL. 17, NO. 9, SEPTEMBER 1999\nPolarization Mode Dispersion Compensation at 10,\n20, and 40 Gb/s with Various Optical Equalizers\nReinhold Noé, David Sandel, M. Yoshida-Dierolf, Stephan Hinz, V. Mirvoda, A. Schöpﬂin, C. Glingener,\nE. Gottwald, C. Scheerer, G. Fischer, Thomas Weyrauch, and Wolfgang Haase\nAbstract— Polarization mode dispersion (PMD), especially in\n“old” ﬁbers, is considered harmful for installation and upgrading\nof trunk lines. An optical PMD equalizer should have several or\nmany differential group delay (DGD) sections with polarization\ntransformers in between which can endlessly transform any input\npolarization into a principal state of the following DGD section.\nThe sections must practically have ﬁxed DGD’s unless there is\nonly one section. The small-signal baseband transfer function for\nPMD, higher order PMD, and the necessary number of sections\nas well as their control by the output signals of an electrical ﬁlter\nbank in the receiver are also discussed in this context. Several\nPMD equalizers have been realized and successfully tested in\ntransmission systems with bit rates of 10, 20, and 40 Gb/s. The\nsystems operated stably with well-opened eye diagrams for DGD’s\nranging between 0 and 1.7 bit durations. Best performance is\nobtained from a distributed PMD equalizer with one piece of\npolarization-maintaining ﬁber twisted by 64 stepper motors. The\nprinciple can also be realized in LiNbO3.\nIndex Terms— Compensation, equalizers, optical ﬁber com-\nmunication, optical polarization mode dispersion, polarization,\npolarization mode dispersion.\nI. INTRODUCTION\nP\nOLARIZATION mode dispersion (PMD) [1] relates to the\nrandom anisotropy of long lengths of single-mode ﬁber,\ncaused by noncircular cores and transversal stress due to bend-\ning and cabling. There exist principal states-of-polarization\n(PSP’s) which have the maximum possible group delay differ-\nence or differential group delay (DGD). If a PSP is excited\nat the ﬁber input impulses will propagate undistorted, and\nthe signal will stay completely polarized because the output\npolarization remains constant to ﬁrst order as a function\nof optical frequency. If the signal polarization is a mixture\nbetween the PSP’s impulse broadening occurs in the time\ndomain, and the signal becomes depolarized in the frequency\ndomain.\nAfter ﬁber attenuation and chromatic dispersion, polariza-\ntion mode dispersion is the next obstacle in the development of\nManuscript received February 18, 1999; revised April 23, 1999. The\nwork on ferroelectric liquid crystals (FLC’s) was supported by Deutsche\nForschungsgemelnschaft.\nR. Noé, D. Sandel, M. Yoshida-Dierolf, S. Hinz, and V. Mirvoda are\nwith the Departments of Electrical Engineering, Optical Communications,\nand High-Frequency Engineering, University of Paderborn, Paderborn 33098\nGermany.\nA. Schöpﬂin, C. Glingener, E. Gottwald, C. Scheerer, and G. Fischer\nare with Siemens AG, Information and Communication Networks, München\n81359 Germany.\nT. Weyrauch and W. Haase are with Darmstadt University of Technology,\nInstitute of Physical Chemistry, Darmstadt 64287 Germany.\nPublisher Item Identiﬁer S 0733-8724(99)07115-7.\nhigh-capacity, long-haul optical communication systems [2].\nPMD is intricate to tackle because it may vary as a function\nof time or ﬁber temperature. In the optical domain, previous\nwork to compensate PMD has focused on selecting a PSP\nof the transmission line by input polarization control [3] or\nimplementing a compensator consisting of a small number of\nDGD sections, separated by polarization transformers [4]–[6].\nIn the former case the control speed is limited by the propa-\ngation delay and complicated by the required back channel. In\nthe latter case which this paper is about speed and insertion\nloss of polarization transformers, and possibly a variation of\na DGD section are key issues. In the electrical part of an\noptical receiver, PMD can be equalized by transversal ﬁlters or\nquantized feedback [7]. Since the photocurrent is proportional\nto the squared ﬁeld vector magnitude not all PMD distortions\ncan be undone electronically, and we concentrate therefore on\nthe optical solutions.\nWe explain the optical and electrical requirements for an\nautomatic PMD compensation system (Section II), present\nvarious optical equalizers (Section III), describe transmission\nexperiments with automatic PMD compensation (Section IV),\nand ﬁnally compare the relative merits of the different com-\nponents and systems (Section V).\nII. DESIGN CONSIDERATIONS FOR\nA PMD COMPENSATION SYSTEM\nA. Structure and Function of an Optical Equalizer\nIn order to be able to compensate PMD a suitable equal-\nizer structure must be found. In this subsection, we will\nderive the necessary properties of polarization transformers\nand differential group delay sections. Transmission span and\nequalizer are assumed to consist of lossless optical retarders,\nand isotropic propagation delays are neglected. The retarders\ncan be described by unitary 2\n2 Jones matrices or by reduced\nMueller matrices in which the ﬁrst row and column has been\neliminated, i.e., orthogonal 3\n3 matrices. The latter rotation\nmatrices turn input normalized Stokes vectors\non the Poincaré sphere surface into output normalized Stokes\nvectors.\nThe most general retarder is an endless elliptical retarder\n(ER). It is described by (1) and (2) shown at the bottom of\nthe next page in Jones and Mueller formulation, respectively.\nRelative strengths of 0\n45\nand circular birefringence are\ngiven by\nand\nrespectively. These as well as the\nretardation\ncan vary endlessly. EM (Jones or\n0733–8724/99$10.00 1999 IEEE\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:42:29 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nNOÉ et al.: PMD COMPENSATION WITH VARIOUS OPTICAL EQUALIZERS\n1603\nnormalized Stokes vector) is one of the eigenmodes, the faster\none for positive\nIts polarization ellipse is characterized\nby azimuth angle\nand ellipticity angle\nAngles\nand\nare spherical coordinates\non the Poincaré sphere and allow for endless variations of\nthe eigenmodes. Linear birefringence (core ellipticity, bending,\ntransverse stress) and ﬁber twist (optical activity) may coexist\nand may vary along a singlemode ﬁber. A ﬁber should or even\nmust therefore be represented by an ER at a given optical\nfrequency.\nBoth Jones and Mueller matrices of optical components can\nbe multiplied in reversed order of light propagation to describe\ntheir concatenation. This means expressions (3)–(11) are valid\nfor Jones matrices (1) and for (reduced) Mueller matrices (2).\nWe use the nomenclature\n(endless) phase shifter\nPS\n(ﬁnite) mode converter\nMC\n(endless) Soleil–Babinet compensator\nSBC\n(endless) Soleil–Babinet analogon\nSBA\n(3)\nto deﬁne some special cases of an ER. We call the last\nexample a Soleil–Babinet analogon because it is related to the\nfamiliar Soleil–Babinet compensator, a rotatable waveplate of\nadjustable retardation, by cyclical shifts of rows and columns\nof the reduced Mueller matrix. A rotating SBC\nconverts circular input polarization partly or fully into its\northogonal including a frequency shift by\nA “rotating” SBA\ndoes the same thing to an\n-polarized input signal.\nAn SBA can endlessly transform\npolarization at its input\ninto any output polarization or vice versa. An SBA can be\nreplaced by a phase shifter, a mode converter, and another\nphase shifter of opposite retardation\nSBA\nPS\nMC\nPS\n(4)\nAn ER is equivalent of a sequence of a quarterwave plate,\na halfwave plate, and another quarterwave plate, each of them\nFig. 1.\nTransmission span (TS) with elliptical retarders (ER) and DGD\nsections. Suitable equalizer (EQ) with Soleil–Babinet analogons (SBA; see\ntext) and DGD sections, each of which may be accompanied by arbitrary\ndifferential phase shifts.\nendlessly rotatable [8]. We have veriﬁed that an ER may also\nbe realized by an endlessly rotatable halfwave plate and an\nSBC. Alternatively, an ER can be replaced by a phase shifter,\na mode converter, and another phase shifter [9]. In a lengthy\nproof we have found that the mode converter needs only a\nﬁnite retardation in the range\nThis means the ER can\nalso be substituted by an SBA, preceded or followed by one\nPS:\nER\nPS\nMC\nPS\nPS\nSBA\nSBA\nPS\n(5)\nComparison of the last two expressions shows that a phase\nshifter may be “pushed” from left to right through a SBA if\nthe SBA orientation angle is increased by the transferred phase\nshift. At an angular optical frequency\nwe represent a ﬁber\nsection having a differential group delay\nby a phase shifter\nPS\nIts eigenmodes and principal states-of-polarization\n(PSP) coincide. The whole transmission span TS may consist\nof an inﬁnite sequence of alternating ER’s and DGD sections.\nIn practice, we limit ourselves to\nDGD sections and\nER’s which are passed by the light signal in ascending order\nof index\n(Fig. 1)\nTS\nER PS\nER\nSBA\nPS\nER\n(6)\nER\nEM\n(1)\nor\nER\nEM\n(2)\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:42:29 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Polarization mode dispersion (PMD), especially in \"old\" fibers, is considered harmful for installation and upgrading of trunk lines. An optical PMD equalizer should have several or many differential group delay (DGD) sections with polarization transformers in between which can endlessly transform any input polarization into a principal state of the following DGD section. The sections must practically have fixed DGDs unless there is only one section. The small-signal baseband transfer function for PMD, higher order PMD, and the necessary number of sections as well as their control by the output signals of an electrical filter bank in the receiver are also discussed in this context. Several PMD equalizers have been realized and successfully tested in transmission systems with bit rates of 10, 20, and 40 Gb/s. The systems operated stably with well-opened eye diagrams for DGDs ranging between 0 and 1.7 bit durations. Best performance is obtained from a distributed PMD equalizer with one piece of polarization-maintaining fiber twisted by 64 stepper motors. The principle can also be realized in LiNbO/sub 3/.",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Noé, Reinhold",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany",
+            "[Dept. of Electr. Eng., Paderborn Univ., Germany]"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Sandel, D",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Yoshida-Dierolf, M",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Hinz, S",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Mirvoda, V",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Schopflin, A",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Information and Communication Networks, Siemens AG, Munchen, Germany",
+            "Information and Communication Networks, Siemens AG, München, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author8:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 8,
+      "author_name": "Gottwald, E",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Information and Communication Networks, Siemens AG, Munchen, Germany",
+            "Information and Communication Networks, Siemens AG, München, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author9:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 9,
+      "author_name": "Scheerer, C",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Information and Communication Networks, Siemens AG, Munchen, Germany",
+            "Information and Communication Networks, Siemens AG, München, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author10:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 10,
+      "author_name": "Fischer, G",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Information and Communication Networks, Siemens AG, Munchen, Germany",
+            "Information and Communication Networks, Siemens AG, München, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author11:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 11,
+      "author_name": "Weyrauch, T",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institute of Physical Chemistry, Darmstadt University of Technology, Darmstadt, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author12:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 12,
+      "author_name": "Haase, W",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institute of Physical Chemistry, Darmstadt University of Technology, Darmstadt, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Sandel, D",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Yoshida-Dierolf, M",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Hinz, S",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-7323-9800",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Mirvoda, V",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author6:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Schopflin, A",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author7:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Glingener, C",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author7:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Glingener, C",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author8:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 8,
+      "author_name": "Gottwald, E",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author9:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 9,
+      "author_name": "Scheerer, C",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author10:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 10,
+      "author_name": "Fischer, G",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author11:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 11,
+      "author_name": "Weyrauch, T",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author12:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 12,
+      "author_name": "Haase, W",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-3276-3614",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:authors",
+      "field": "authors",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "Noé",
+            "Sandel",
+            "Yoshida-Dierolf",
+            "Hinz",
+            "Mirvoda",
+            "Schopflin",
+            "Glingener",
+            "Gottwald",
+            "Scheerer",
+            "Fischer",
+            "Weyrauch",
+            "Haase"
+          ],
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Noe",
+            "Sandel",
+            "Yoshida-Dierolf",
+            "Hinz",
+            "Mirvoda",
+            "Schopflin",
+            "Gungener",
+            "Gottwald",
+            "Scheerer",
+            "Fischer",
+            "Weyrauch",
+            "Haase"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/50.788566"
+          ]
+        },
+        {
+          "value": [
+            "Noé",
+            "Sandel",
+            "Yoshida-Dierolf",
+            "Hinz",
+            "Mirvoda",
+            "Schöpflin",
+            "Gungener",
+            "Gottwald",
+            "Scheerer",
+            "Fischer",
+            "Weyrauch",
+            "Haase"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2105780687"
+          ]
+        }
+      ]
+    }
+  ]
+}

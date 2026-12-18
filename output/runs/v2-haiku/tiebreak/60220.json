@@ -1,0 +1,143 @@
+{
+  "ris_id": "60220",
+  "title": "Deep-ELA: Deep Exploratory Landscape Analysis with Self-Supervised Pretrained Transformers for Single- and Multi-Objective Continuous Optimization Problems ",
+  "year": "2025",
+  "authors": [
+    "Seiler, Moritz",
+    "Kerschke, Pascal",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1162/evco_a_00367",
+  "landing_url": "https://doi.org/10.1162/evco_a_00367",
+  "allowed_publisher_hosts": [
+    "direct.mit.edu",
+    "mitpressjournals.org"
+  ],
+  "local_pdf": "output/runs/v2-haiku/review_pdfs/60220.pdf",
+  "local_pdf_source": "https://arxiv.org/pdf/2401.01192",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nDeep-ELA: Deep Exploratory Landscape\nAnalysis with Self-Supervised Pretrained\nTransformers for Single- and Multi-Objective\nContinuous Optimization Problems\nMoritz Vinzent Seiler\nmoritz.seiler@uni-paderborn.de\nMachine Learning and Optimisation, Paderborn University, Germany\nPascal Kerschke\npascal.kerschke@tu-dresden.de\nBig Data Analytics in Transportation, TU Dresden, Germany;\nScaDS.AI Dresden/Leipzig, Germany\nHeike Trautmann\nheike.trautmann@uni-paderborn.de\nMachine Learning and Optimisation, Paderborn University, Germany;\nData Management and Biometrics Group, University of Twente, Netherlands\nAbstract\nIn many recent works, the potential of Exploratory Landscape Analysis (ELA) features to\nnumerically characterize, in particular, single-objective continuous optimization prob-\nlems has been demonstrated. These numerical features provide the input for all kinds\nof machine learning tasks on continuous optimization problems, ranging, i.a., from\nHigh-level Property Prediction to Automated Algorithm Selection and Automated Algorithm\nConfiguration. Without ELA features, analyzing and understanding the characteristics\nof single-objective continuous optimization problems is — to the best of our knowl-\nedge — very limited.\nYet, despite their usefulness, as demonstrated in several past works, ELA features\nsuffer from several drawbacks.\nThese include, in particular, (1.)\na strong correla-\ntion between multiple features, as well as (2.) its very limited applicability to multi-\nobjective continuous optimization problems. As a remedy, recent works proposed\ndeep learning-based approaches as alternatives to ELA. In these works, e.g., point-\ncloud transformers were used to characterize an optimization problem’s fitness land-\nscape. However, these approaches require a large amount of labeled training data.\nWithin this work, we propose a hybrid approach, Deep-ELA, which combines (the ben-\nefits of) deep learning and ELA features. Specifically, we pre-trained four transformers\non millions of randomly generated optimization problems to learn deep representa-\ntions of the landscapes of continuous single- and multi-objective optimization prob-\nlems. Our proposed framework can either be used out-of-the-box for analyzing single-\nand multi-objective continuous optimization problems, or subsequently fine-tuned to\nvarious tasks focussing on algorithm behavior and problem understanding.\nKeywords\nDeep Learning, Exploratory Landscape Analysis, Single-Objective Optimization,\nMulti-Objective Optimization, Automated Algorithm Selection, High-level Property\nPrediction\n©201X by the Massachusetts Institute of Technology\nEvolutionary Computation x(x): xxx-xxx\narXiv:2401.01192v2  [cs.LG]  29 Jul 2024\n\n--- page 2 ---\nM.V. Seiler et al.\n1\nIntroduction and Related Work\nOptimization problems, often found at the heart of numerous scientific and industrial\napplications, present challenges that necessitate robust and efficient problem-solving\nmethodologies. A central concern in this field is the analysis and characterization of\noptimization problems’ landscapes, i.e. continuous single objective problems but also\ni.a. combinatorial optimization, mixed-integer or multi-objective optimization. One\nmethodological concept that has emerged as particularly significant for such a charac-\nterization is Exploratory Landscape Analysis (ELA; Mersmann et al., 2011). ELA facilitates\na numerical representation of single-objective continuous optimization problems, pro-\nviding insights into their intrinsic characteristics. The numerical features harvested\nfrom ELA serve as the foundation for various machine-learning tasks pertinent to con-\ntinuous optimization. Such tasks include, but are not limited to, High-level Property\nPrediction (HL2P; Mersmann et al., 2011; Seiler et al., 2022; Volz et al., 2023), Automated\nAlgorithm Selection (AAS; Rice, 1976; Kerschke et al., 2019), and Automated Algorithm\nConfiguration (AAC; Hutter et al., 2009; Huang et al., 2019; Schede et al., 2022).\nWhile ELA has undoubtedly transformed how researchers approach single-\nobjective continuous optimization problems, it is not without its challenges. Two of\nthe most pronounced limitations include the strong correlations between numerous\nfeatures and their restricted use in the multi-objective domain. The advent of deep\nlearning has ushered in a myriad of solutions across disciplines. Recent studies have\nproposed leveraging deep learning, specifically point-cloud transformers, as a poten-\ntial remedy to the shortcomings of ELA (Seiler et al., 2022; Prager et al., 2022). However,\nsuch approaches, while promising, come with their own set of challenges, most notably\nthe requirement of vast amounts of labeled training data.\nGiven the strengths and weaknesses of both, ELA and deep learning-based\nmethodologies, there is a compelling case to be made for a synthesis of the two. This\npaper seeks to bridge this gap by introducing a hybrid approach, capitalizing on the\nmerits of both paradigms. We thus present a novel method that employs four pre-\ntrained transformer models tailored to extract deep representations of the landscapes\nof both single- and multi-objective continuous optimization problems. This innovative\napproach promises enhanced flexibility and efficacy of optimization problem analy-\nsis and understanding as these models can be used out-of-the-box without the need\nfor additional feature selection or normalization. In addition, learned features do not\nrequire expertise to design meaningful feature sets. Instead, one can simply fine-tune\nDeep ELA on novel optimization problems that are not meaningfully represented by\nclassical ELA .\nWe introduce these pre-trained transformers as Deep Exploratory Landscape Analy-\nsis (Deep-ELA).1 The strengths of Deep-ELA are prominently seen in its inherent adapt-\nability to multi-objective continuous optimization problems and the reduced correla-\ntion among its learned features. We demonstrate the straightforward adaptability of\nDeep-ELA by applying it to rigorous tests across three distinct case studies that show-\ncase their efficacy:\n1. A classification task involving problem instances from the Black-box Optimization\nBenchmarking Suite (BBOB; Hansen et al., 2009). Here, we focus on modeling and\npredicting their High-Level Properties, effectively revisiting the experiments previ-\nously conducted by Mersmann et al. (2011) and Seiler et al. (2022).\n1An extension of Deep-ELA to the pflacco package can be found here: https://github.com/\nmvseiler/deep_ela.git.\n2\nEvolutionary Computation\nVolume x, Number x\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "MIT Press",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "Deep Learning",
+            "Exploratory Landscape Analysis",
+            "Single-Objective Optimization",
+            "Multi-Objective Optimization",
+            "Automated Algorithm Selection",
+            "High-level Property Prediction"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "1",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "513",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00367"
+          ]
+        },
+        {
+          "value": "513",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4407128374"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "27",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "540",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1162/evco_a_00367"
+          ]
+        },
+        {
+          "value": "540",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4407128374"
+          ]
+        }
+      ]
+    }
+  ]
+}

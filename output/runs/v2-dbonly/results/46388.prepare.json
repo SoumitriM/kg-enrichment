@@ -1,0 +1,798 @@
+{
+  "ris_id": "46388",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/2460239.2460253",
+          "source_url": "https://doi.org/10.1145/2460239.2460253",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/2460239.2460253",
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/2460239.2460253\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/2460239.2460253",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Nallaperuma, Samadhi",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "The University of Adelaide, Adelaide, Australia"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "The University of Adelaide, Adelaide, Australia"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Wagner, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3124-0061",
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "openalex author ORCID 0000-0002-3124-0061"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-3124-0061",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-3124-0061/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Wagner, Markus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "The University of Adelaide, Adelaide, Australia"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "The University of Adelaide, Adelaide, Australia"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Neumann, Frank",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2721-3618",
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "openalex author ORCID 0000-0002-2721-3618"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-2721-3618",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-2721-3618/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Neumann, Frank",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "The University of Adelaide, Adelaide, Australia"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "The University of Adelaide, Adelaide, Australia"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Nallaperuma, Samadhi",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "openalex author ORCID 0000-0001-6002-6980"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://api.openalex.org/works/W2031283589",
+          "evidence": "openalex author ORCID 0000-0002-7720-4939"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "A Feature-Based Comparison of Local Search and the Christofides Algorithm for the Travelling Salesperson Problem",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "A feature-based comparison of local search and the christofides algorithm for the travelling salesperson problem",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A feature-based comparison of local search and the christofides algorithm for the travelling salesperson problem",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2013",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2013,
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2013,
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Nallaperuma",
+        "Wagner",
+        "Neumann",
+        "Bischl",
+        "Mersmann",
+        "Trautmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Nallaperuma",
+            "Wagner",
+            "Neumann",
+            "Bischl",
+            "Mersmann",
+            "Trautmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Nallaperuma",
+            "Wagner",
+            "Neumann",
+            "Bischl",
+            "Mersmann",
+            "Trautmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/2460239.2460253",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/2460239.2460253",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/2460239.2460253",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Proceedings of the Twelfth Workshop on Foundations of Genetic Algorithms XII",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Proceedings of the twelfth workshop on Foundations of genetic algorithms XII"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_one_source",
+      "value": [
+        "9781450319904"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "147",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "147",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "147",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "160",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "160",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "160",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "review_disagreement",
+      "value": "Association for Computing Machinery",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "ACM",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/2460239.2460253"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "Understanding the behaviour of well-known algorithms for classical NP-hard optimisation problems is still a difficult task. With this paper, we contribute to this research direction and carry out a feature based comparison of local search and the well-known Christofides approximation algorithm for the Traveling Salesperson Problem. We use an evolutionary algorithm approach to construct easy and hard instances for the Christofides algorithm, where we measure hardness in terms of approximation ratio. Our results point out important features and lead to hard and easy instances for this famous algorithm. Furthermore, our cross-comparison gives new insights on the complementary benefits of the different approaches.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Understanding the behaviour of well-known algorithms for classical NP-hard optimisation problems is still a difficult task. With this paper, we contribute to this research direction and carry out a feature based comparison of local search and the well-known Christofides approximation algorithm for the Traveling Salesperson Problem. We use an evolutionary algorithm approach to construct easy and hard instances for the Christofides algorithm, where we measure hardness in terms of approximation ratio. Our results point out important features and lead to hard and easy instances for this famous algorithm. Furthermore, our cross-comparison gives new insights on the complementary benefits of the different approaches.",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Nallaperuma, Samadhi",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Samadhi Nallaperuma",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Samadhi Nallaperuma",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Wagner, Markus",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Markus Wagner",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Markus Wagner",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Neumann, Frank",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Frank Neumann",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Frank Neumann",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Bischl, Bernd",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Mersmann, Olaf",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/2460239.2460253"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2031283589"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

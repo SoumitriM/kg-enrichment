@@ -64,14 +64,14 @@ KG data model: [docs/schema/](docs/schema/).
 
 | Step | What | Who |
 |---|---|---|
-| 1 `apis` | Crossref, OpenAlex, ORCID for each paper | Python, free |
-| 2 `fetch-pdfs` | the publisher's PDF from the DOI (UPB VPN), else a free copy OpenAlex (or, failing that, Semantic Scholar) knows; a free copy is shown but doesn't count (D44) | Python, free |
+| 1 `apis` | Crossref, OpenAlex, ORCID for each paper; Scopus's author affiliations for any paper with a DOI (needs `ELSEVIER_API_KEY` and the UPB network; Scopus confirms a value, it never overrules one, D65); for Springer DOIs (10.1007/…) also Springer Nature's Meta API, read in `prepare` (needs `SPRINGER_META_KEY` in `.env`, D52) | Python, free |
+| 2 `fetch-pdfs` | first the RIS record's own file links (a DOI in a link goes through its publisher, a Zenodo record gives its PDF; D64), then the publisher's PDF from the DOI (UPB VPN), else a free copy OpenAlex (or, failing that, Semantic Scholar) knows (for a HAL record OpenAlex gives only as a landing page, its `/document` PDF), and last the PDF OpenAlex hosts itself (content.openalex.org, needs `OPENALEX_KEY`, 100 credits each, D56); for Elsevier DOIs (10.1016/…) the publisher's PDF comes from Elsevier's article API (needs `ELSEVIER_API_KEY` in `.env` and the VPN, D63); for a paper with no DOI, the free copy Semantic Scholar has for exactly that title (D64); a free copy is shown but doesn't count (D44) | Python, free |
 | 3 `prepare` | code looks each value up in the PDF text; writes the agent's tasks | Python, free |
-| 4 `vor-checker` | reads PDF pages 1–2 for what is left (always affiliations, keywords, editors, peer-reviewed) | 1 agent per paper |
-| 5 `finalize` | the paper is always right when it shows the value; otherwise accepted when one source (RIS, Crossref, OpenAlex, ORCID works list) has it or several agree, review when they disagree (D44) | Python |
+| 4 `vor-checker` | reads the text of PDF pages 1–2 (`pdf_text` in its task file; the PDF itself only when scanned or unclear) for what is left: affiliations and keywords code did not find printed, editors (D48) | 1 agent per paper |
+| 5 `finalize` | the paper is always right when it shows the value; otherwise accepted when one source (RIS, Crossref, OpenAlex, ORCID works list, Springer) has it or several agree, review when they disagree (D44). Without the publisher's PDF, Springer's record stands in for the paper (D52) | Python |
 | 6 `ris-kg-audit extract` | the KG's values for each paper (SPARQL, UPB VPN) | Python |
 | 7 `build_excel.py` | Excel: workflow values, sources, hand-check columns, KG vs. checked values. Steps 1–5 keep differently written names apart; here the name pairs code can't match (sources against each other, and the KG's value against the workflow's) go to the judges | Python |
-| 7a `equivalence-judge` ×2, `judge-merge` | publisher, venue and affiliation pairs: two agents say same / different / unsure, a verdict counts only when both give it and both pass 24 known-answer pairs; stored for all runs in `output/equivalence/verdicts.json` (D40). Then `finalize` and `build_excel.py` again | 2 agents per run, Python |
+| 7a `equivalence-judge` ×2, `judge-merge` | publisher, venue and affiliation pairs: two agents say same / different / unsure, a verdict counts only when both give it and both pass 24 known-answer pairs; stored for all runs in `output/equivalence/verdicts.json` (D40). Then `finalize` and `build_excel.py` again | 2 Haiku agents per run, Python |
 | 7b `kg_corrections_excel.py`, `kg-correction-reviewer` | sheets of the wrong and the missing KG values (before, after, sources), re-checked row by row by a reviewer agent against the PDF and live Crossref / OpenAlex / RIS (Verdict yes / no) | Python, 1 agent per few papers |
 
 The recipe is [.claude/skills/fill-gaps/SKILL.md](.claude/skills/fill-gaps/SKILL.md), the agent's instructions
@@ -81,7 +81,7 @@ The recipe is [.claude/skills/fill-gaps/SKILL.md](.claude/skills/fill-gaps/SKILL
 ```bash
 uv sync --group reports
 uv run ris-fill apis --ids 46297,46298                 # → output/runs/v2-15papers/work/
-uv run --group reports ris-fill fetch-pdfs 46297 46298 # → output/runs/v2-15papers/review_pdfs/ (UPB VPN for licensed PDFs)
+uv run --group reports ris-fill fetch-pdfs 46297 46298 # → output/runs/v2-15papers/review_pdfs/ (UPB VPN for licensed PDFs); at most 10 downloads a run, run it again until no paper says "run again"; a paper tried without a PDF is skipped (delete its review_pdfs/<id>.json to retry)
 uv run --group reports ris-fill prepare 46297 46298    # → output/runs/v2-15papers/tiebreak/, then the vor-checker agent
 uv run --group reports ris-fill finalize 46297 46298   # → output/runs/v2-15papers/final_metadata.json (+ unsettled_pairs.json)
 uv run ris-kg-audit extract --ids 46297,46298            # → output/kg/papers/ (UPB VPN; or --oldest 10)
@@ -90,7 +90,11 @@ uv run ris-fill judge-merge                             # after the two equivale
 uv run --group reports python scripts/compare_methods.py   # earlier method vs this one → reports/archive/method-v1-vs-v2.xlsx
 uv run --group reports python scripts/kg_corrections_excel.py [--fills]   # wrong (or, --fills, missing: filled or why empty) KG values: before, disagreeing values, after, sources, reviewer verdict → reports/kg-corrections-v2.xlsx / reports/kg-fills-v2.xlsx
 #   reviewer: kg-correction-reviewer agent per paper on output/review/{corrections,fills}/<id>.input.json, then re-run the script
-uv run --group reports python scripts/openalex_eval.py --out reports/openalex-eval-45papers.xlsx --data output/openalex-eval-45papers   # OpenAlex alone vs the workflow on the run's papers (needs OPENALEX_KEY in .env; defaults: reports/openalex-eval-15papers.xlsx, output/openalex-eval/)
+uv run python scripts/vor_single_call.py --run output/runs/opt-20papers   # dev test: the vor-checker step as one model call per paper (no tools, like the API) via `claude -p`; writes <run>/single_call/, compares with the agent, records API-rate cost
+uv run --with pymupdf --group reports python scripts/component_stats.py --run output/runs/v2-15papers   # precision / recall / accuracy of the code PDF check, the vor-checker and the two judges against automatic references (an Opus blind read of each PDF, the 24 known-answer pairs); writes <run>/blind_read/ and <run>/component_stats.json (--no-read: no model calls); its `openalex_wrong_paper_cells` lists every cell where OpenAlex differs from what the paper prints, beside the workflow's value (--openalex /nonexistent: OpenAlex's values as the run fetched them, as the dashboard uses)
+uv run --group reports python scripts/nopdf_stats.py --run output/runs/v2-dbonly   # papers without PDF text: the workflow without PDF and agent (prepare with an empty review_pdfs/, then `finalize --no-agent`) vs OpenAlex alone; answer = publisher record, else 2 sources agree, else 1 non-OpenAlex source; the JSON also lists `openalex_wrong_cells`, each cell OpenAlex gets wrong with the answer and the rule that gave it
+uv run python scripts/orcid_check.py   # every accepted ORCID against the name on its public ORCID record -> <run>/orcid_check.json, used by the stats scripts (D57)
+uv run --group reports python scripts/openalex_eval.py --out reports/openalex-eval-156papers.xlsx --data output/openalex-eval-156papers   # OpenAlex alone vs the workflow on the run's papers (needs OPENALEX_KEY in .env; defaults: reports/openalex-eval-15papers.xlsx, output/openalex-eval/)
 ```
 
 **OpenAlex-only evaluation** (`scripts/openalex_eval.py`): reads the run's `kg_comparison.json` and `final_metadata.json`
@@ -98,7 +102,14 @@ uv run --group reports python scripts/openalex_eval.py --out reports/openalex-ev
 search), and grades every value with the workflow's own comparison rules. Ground truth = the workflow's accepted
 values, except those whose only source was OpenAlex (circular). Three datasets, the raw OpenAlex answers and its own
 name-pair verdicts (`eval_verdicts.json`, D20/D22) go to the `--data` folder; `output/equivalence/` is left alone. Papers with no KG
-node get rows with an empty KG value. Where OpenAlex hosts the PDF (content.openalex.org, 100 credits each), code
+node get rows with an empty KG value. Per-author values (name, ORCID, affiliation) are paired with OpenAlex's author
+by surname (shared surname: same first initial, then the nearest position), not by RIS position, since RIS order is not
+always the printed order (46300 lists authors 5 and 6 swapped). OpenAlex's affiliations are reduced to one text per institution, and two affiliation texts with the same words in any order count as the same (D58). OpenAlex's "Last, First" display names give the part before the comma as surname, and author lists in different name forms (surnames only, "Last, First", "First Last") are compared name by name (D61). A city or postal address around the printed institution, and OpenAlex affiliation texts with no institution link beside a linked one (HAL team names), don't make an affiliation wrong (D62). To apply the OpenAlex rules (D58, D61) to a saved run without re-running it: `uv run python scripts/apply_openalex_affiliations.py --run output/runs/v2-15papers --raw output/ris/raw_records.json`, then the stats again. Where OpenAlex hosts the PDF (content.openalex.org, 100 credits each), code
+To add Scopus's affiliations (D65) to a saved run: `uv run python scripts/apply_scopus_affiliations.py --run output/runs/<run> --raw <raw_records.json>`.
+To fix swapped RIS names, author lists of wrong surnames (D68) and names in review only for their form (D70) in a saved run: `uv run python scripts/apply_author_names.py --run output/runs/<run>` (finalize does it for new runs).
+The stats dashboard's datasets (allstats, judges, coverage): `uv run --group reports python scripts/export_dashboard.py output/runs/v2-15papers <out dir> "output/runs/sample20:output/ris/sample20/raw_records.json:Stratified 20" "output/runs/sample100:output/ris/sample100/raw_records.json:Stratified 100" "output/runs/sample_years:output/ris/sample_years/raw_records.json:2024–2026"`.
+The user's marks on the audit page (D66) are kept in `output/audit/openalex_marks.json` and decide OpenAlex's cells in both stats scripts; after new marks, export them again and re-run the stats.
+For papers without PDF text, `scripts/publisher_page_tasks.py` and `scripts/publisher_page_meta.py` (or the `page-reader` agent) read the publisher's page for cells no two sources settle (D67).
 searches its text for values the metadata lacks (sheet 7: an upper bound, since it searches for the known answer).
 
 **Outputs**: `reports/heike-tested-papers-v2.xlsx` (one row per paper, each key one column. Sheets: KG, the KG value plus a
@@ -117,7 +128,7 @@ in `output/runs/v1-15papers/results/`, `output/kg/` and the hand-check workbook 
 earlier method.
 
 **Publisher PDFs and the VPN**: `fetch-pdfs` runs locally, so on the UPB VPN publishers (Springer, IEEE, ACM,
-T&F, Wiley) recognise the university IP. No login is needed; do **not** put UPB credentials in `.env` or any
+T&F, Wiley, and Elsevier through its API) recognise the university IP. No login is needed; do **not** put UPB credentials in `.env` or any
 file here. Publishers forbid bulk downloads, so it fetches at most 10 PDFs per run, 5 s apart. MIT Press and
 Taylor & Francis refuse scripted downloads even on the VPN: save those PDFs by hand as
 `output/runs/v2-15papers/review_pdfs/<id>.pdf`. PDFs stay local (`.gitignore`).

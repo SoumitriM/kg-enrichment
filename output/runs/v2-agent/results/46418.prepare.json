@@ -1,0 +1,861 @@
+{
+  "ris_id": "46418",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46418.pdf",
+  "pdf_source": "https://scholarlypublications.universiteitleiden.nl/download/1887/81138/1?col=81522199450002711",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "MIT Press - Journals",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403",
+          "evidence": "publisher = \"MIT Press - Journals\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1162/evco.2009.17.4.17403",
+          "source_url": "https://doi.org/10.1162/evco.2009.17.4.17403",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1162/evco.2009.17.4.17403",
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1162/evco.2009.17.4.17403\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1162/evco.2009.17.4.17403",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://scholarlypublications.universiteitleiden.nl/download/1887/81138/1?col=81522199450002711"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Computational Statistics, TU Dortmund University, Germany."
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Computational Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Wagner, T.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Institute of Machining Technology (ISF), TU Dortmund University, Germany."
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Machining Technology (ISF), TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Naujoks, B.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8969-4795",
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "openalex author ORCID 0000-0002-8969-4795"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8969-4795",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8969-4795/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Naujoks, B.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Log!n GmbH, Schwelm, Germany."
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Log!n GmbH, Schwelm, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Preuss, M.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "openalex author ORCID 0000-0003-4681-1346"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4681-1346",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4681-1346/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Preuss, M.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Chair of Algorithm Engineering, TU Dortmund University, Germany."
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Algorithm Engineering, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Mehnen, J.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6625-436X",
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "openalex author ORCID 0000-0001-6625-436X"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6625-436X",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6625-436X/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Mehnen, J.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Decision Engineering Centre, Cranfield University, UK."
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Decision Engineering Centre, Cranfield University, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2162590226",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Wagner, T.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Statistical Methods for Convergence Detection of Multi-Objective Evolutionary Algorithms",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Statistical Methods for Convergence Detection of Multi-Objective Evolutionary Algorithms",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Statistical Methods for Convergence Detection of Multi-Objective Evolutionary Algorithms",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Statistical Methods for Convergence Detection of Multi-Objective Evolutionary Algorithms",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/81138/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2009",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2009,
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2009,
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Trautmann",
+        "Wagner",
+        "Naujoks",
+        "Preuss",
+        "Mehnen"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Trautmann",
+            "Wagner",
+            "Naujoks",
+            "Preuss",
+            "Mehnen"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Trautmann",
+            "Wagner",
+            "Naujoks",
+            "Preuß",
+            "Mehnen"
+          ],
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Trautmann",
+            "Wagner",
+            "Naujoks",
+            "Preuss",
+            "Mehnen"
+          ],
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/81138/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1162/evco.2009.17.4.17403",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1162/evco.2009.17.4.17403",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1162/evco.2009.17.4.17403",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Evolutionary Computation",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Evolutionary Computation"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Evolutionary Computation",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "1063-6560"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1063-6560",
+            "1530-9304"
+          ],
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 17,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "17",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "17",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "4",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "493",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "493",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "493",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "509",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "509",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "509",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "In this paper, two approaches for estimating the generation in which a multi-objective evolutionary algorithm (MOEA) shows statistically significant signs of convergence are introduced. A set-based perspective is taken where convergence is measured by performance indicators. The proposed techniques fulfill the requirements of proper statistical assessment on the one hand and efficient optimisation for real-world problems on the other hand. The first approach accounts for the stochastic nature of the MOEA by repeating the optimisation runs for increasing generation numbers and analysing the performance indicators using statistical tools. This technique results in a very robust offline procedure. Moreover, an online convergence detection method is introduced as well. This method automatically stops the MOEA when either the variance of the performance indicators falls below a specified threshold or a stagnation of their overall trend is detected. Both methods are analysed and compared for two MOEA and on different classes of benchmark functions. It is shown that the methods successfully operate on all stated problems needing less function evaluations while preserving good approximation quality at the same time.",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "In this paper, two approaches for estimating the generation in which a multi-objective evolutionary algorithm (MOEA) shows statistically significant signs of convergence are introduced. A set-based perspective is taken where convergence is measured by performance indicators. The proposed techniques fulfill the requirements of proper statistical assessment on the one hand and efficient optimisation for real-world problems on the other hand. The first approach accounts for the stochastic nature of the MOEA by repeating the optimisation runs for increasing generation numbers and analysing the performance indicators using statistical tools. This technique results in a very robust offline procedure. Moreover, an online convergence detection method is introduced as well. This method automatically stops the MOEA when either the variance of the performance indicators falls below a specified threshold or a stagnation of their overall trend is detected. Both methods are analysed and compared for two MOEA and on different classes of benchmark functions. It is shown that the methods successfully operate on all stated problems needing less function evaluations while preserving good approximation quality at the same time.",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "In this paper, two approaches for estimating the generation in which a multi-objective evolutionary algorithm (MOEA) shows statistically significant signs of convergence are introduced. A set-based perspective is taken where convergence is measured by performance indicators. The proposed techniques fulfill the requirements of proper statistical assessment on the one hand and efficient optimisation for real-world problems on the other hand. The first approach accounts for the stochastic nature of the MOEA by repeating the optimisation runs for increasing generation numbers and analysing the performance indicators using statistical tools. This technique results in a very robust offline procedure. Moreover, an online convergence detection method is introduced as well. This method automatically stops the MOEA when either the variance of the performance indicators falls below a specified threshold or a stagnation of their overall trend is detected. Both methods are analysed and compared for two MOEA and on different classes of benchmark functions. It is shown that the methods successfully operate on all stated problems needing less function evaluations while preserving good approximation quality at the same time.",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "In this paper, two approaches for estimating the generation in which a multi-objective evolutionary algorithm (MOEA) shows statistically significant signs of convergence are introduced. A set-based perspective is taken where convergence is measured by performance indicators. The proposed techniques fulfill the requirements of proper statistical assessment on the one hand and efficient optimisation for real-world problems on the other hand. The first approach accounts for the stochastic nature of the MOEA by repeating the optimisation runs for increasing generation numbers and analysing the performance indicators using statistical tools. This technique results in a very robust offline procedure. Moreover, an online convergence detection method is introduced as well. This method automatically stops the MOEA when either the variance of the performance indicators falls below a specified threshold or a stagnation of their overall trend is detected. Both methods are analysed and compared for two MOEA and on different classes of benchmark functions. It is shown that the methods successfully operate on all stated problems needing less function evaluations while preserving good approximation quality at the same time.",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/81138/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H. Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Wagner, T.",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "T. Wagner",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "T. Wagner",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Wagner, T.",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/81138/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Naujoks, B.",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "B. Naujoks",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Boris Naujoks",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Naujoks, B.",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/81138/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Preuss, M.",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M. Preuss",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mike Preuß",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Preuss, M.",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/81138/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Mehnen, J.",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "J. Mehnen",
+          "source_url": "https://api.crossref.org/works/10.1162/evco.2009.17.4.17403"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jörn Mehnen",
+          "source_url": "https://api.openalex.org/works/W2162590226"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Mehnen, J.",
+          "source_url": "https://scholarlypublications.universiteitleiden.nl/download/1887/81138/1?col=81522199450002711",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

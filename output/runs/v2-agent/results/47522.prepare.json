@@ -1,0 +1,1057 @@
+{
+  "ris_id": "47522",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1145/3594805.3607136",
+          "source_url": "https://doi.org/10.1145/3594805.3607136",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1145/3594805.3607136",
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1145/3594805.3607136\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1145/3594805.3607136",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "bronze",
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "open_access.oa_status = \"bronze\", oa_url = https://dl.acm.org/doi/pdf/10.1145/3594805.3607136"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "crossref author ORCID 0000-0003-1237-4248"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "openalex author ORCID 0000-0003-1237-4248"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1237-4248",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1237-4248/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Prager, Raphael Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Münster, NRW, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Münster, NRW, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Dietrich, Konstantin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-5383-7475",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "crossref author ORCID 0000-0002-5383-7475"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5383-7475",
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "openalex author ORCID 0000-0002-5383-7475"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-5383-7475",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-5383-7475/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Dietrich, Konstantin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dresden & Center for Scalable, Data Analytics and Artificial Intelligence (ScaDS.AI), Dresden, Saxony, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dresden & Center for Scalable, Data Analytics and Artificial Intelligence (ScaDS.AI), Dresden, Saxony, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Schneider, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-4152-5308",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "crossref author ORCID 0000-0003-4152-5308"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4152-5308",
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "openalex author ORCID 0000-0003-4152-5308"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4152-5308",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4152-5308/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Schneider, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "LMU Munich & Munich Center for Machine Learning (MCML), Munich, Bavaria, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LMU Munich & Munich Center for Machine Learning (MCML), Munich, Bavaria, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "crossref author ORCID 0000-0003-3929-7465"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "openalex author ORCID 0000-0003-3929-7465"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3929-7465",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3929-7465/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Schäpermeier, Lennart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dresden & Center for Scalable Data Analytics and Artificial Intelligence (ScaDS.AI), Dresden, Saxony, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dresden & Center for Scalable Data Analytics and Artificial Intelligence (ScaDS.AI), Dresden, Saxony, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "crossref author ORCID 0000-0001-6002-6980"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "openalex author ORCID 0000-0001-6002-6980"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-6002-6980",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-6002-6980/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Bischl, Bernd",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "LMU Munich & Munich Center for Machine Learning (MCML), Munich, Bavaria, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "LMU Munich & Munich Center for Machine Learning (MCML), Munich, Bavaria, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "crossref author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "openalex author ORCID 0000-0003-2862-1418"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2862-1418",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2862-1418/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Kerschke, Pascal",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TU Dresden & Center for Scalable Data Analytics and Artificial Intelligence (ScaDS.AI), Dresden, Saxony, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dresden & Center for Scalable Data Analytics and Artificial Intelligence (ScaDS.AI), Dresden, Saxony, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "University of Münster, Münster, NRW, Germany, University of Twente, Enschede, Overijssel, Netherlands"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Münster, Münster, NRW, Germany, University of Twente, Enschede, Overijssel, Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "crossref author ORCID 0000-0002-7720-4939"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "openalex author ORCID 0000-0002-7720-4939"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7720-4939",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7720-4939/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Mersmann, Olaf",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "TH Köln, Gummersbach, NRW, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TH Köln, Gummersbach, NRW, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385437088",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Neural Networks as Black-Box Benchmark Functions Optimized for Exploratory Landscape Features",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Neural Networks as Black-Box Benchmark Functions Optimized for Exploratory Landscape Features",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Neural Networks as Black-Box Benchmark Functions Optimized for Exploratory Landscape Features",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2023",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2023,
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2023,
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Prager",
+        "Dietrich",
+        "Schneider",
+        "Schäpermeier",
+        "Bischl",
+        "Kerschke",
+        "Trautmann",
+        "Mersmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Prager",
+            "Dietrich",
+            "Schneider",
+            "Schäpermeier",
+            "Bischl",
+            "Kerschke",
+            "Trautmann",
+            "Mersmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Prager",
+            "Dietrich",
+            "Schneider",
+            "Schäpermeier",
+            "Bischl",
+            "Kerschke",
+            "Trautmann",
+            "Mersmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1145/3594805.3607136",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1145/3594805.3607136",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1145/3594805.3607136",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Proceedings of the 17th ACM/SIGEVO Conference on Foundations of Genetic Algorithms",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Proceedings of the 17th ACM/SIGEVO Conference on Foundations of Genetic Algorithms"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Foundations of Genetic Algorithms",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4385437088"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_one_source",
+      "value": [
+        "9798400702020"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "129",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "129",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "129",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "139",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "139",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "139",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "review_disagreement",
+      "value": "Association for Computing Machinery",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "ACM",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3594805.3607136"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "Artificial benchmark functions are commonly used in optimization research because of their ability to rapidly evaluate potential solutions, making them a preferred substitute for real-world problems. However, these benchmark functions have faced criticism for their limited resemblance to real-world problems. In response, recent research has focused on automatically generating new benchmark functions for areas where established test suites are inadequate. These approaches have limitations, such as the difficulty of generating new benchmark functions that exhibit exploratory landscape analysis (ELA) features beyond those of existing benchmarks.The objective of this work is to develop a method for generating benchmark functions for single-objective continuous optimization with user-specified structural properties. Specifically, we aim to demonstrate a proof of concept for a method that uses an ELA feature vector to specify these properties in advance. To achieve this, we begin by generating a random sample of decision space variables and objective values. We then adjust the objective values using CMA-ES until the corresponding features of our new problem match the predefined ELA features within a specified threshold. By iteratively transforming the landscape in this way, we ensure that the resulting function exhibits the desired properties. To create the final function, we use the resulting point cloud as training data for a simple neural network that produces a function exhibiting the target ELA features. We demonstrate the effectiveness of this approach by replicating the existing functions of the well-known BBOB suite and creating new functions with ELA feature values that are not present in BBOB.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Artificial benchmark functions are commonly used in optimization research because of their ability to rapidly evaluate potential solutions, making them a preferred substitute for real-world problems. However, these benchmark functions have faced criticism for their limited resemblance to real-world problems. In response, recent research has focused on automatically generating new benchmark functions for areas where established test suites are inadequate. These approaches have limitations, such as the difficulty of generating new benchmark functions that exhibit exploratory landscape analysis (ELA) features beyond those of existing benchmarks. The objective of this work is to develop a method for generating benchmark functions for single-objective continuous optimization with user-specified structural properties. Specifically, we aim to demonstrate a proof of concept for a method that uses an ELA feature vector to specify these properties in advance. To achieve this, we begin by generating a random sample of decision space variables and objective values. We then adjust the objective values using CMA-ES until the corresponding features of our new problem match the predefined ELA features within a specified threshold. By iteratively transforming the landscape in this way, we ensure that the resulting function exhibits the desired properties. To create the final function, we use the resulting point cloud as training data for a simple neural network that produces a function exhibiting the target ELA features. We demonstrate the effectiveness of this approach by replicating the existing functions of the well-known BBOB suite and creating new functions with ELA feature values that are not present in BBOB.",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Prager, Raphael Patrick",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Raphael Patrick Prager",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Dietrich, Konstantin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Konstantin Dietrich",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Konstantin Dietrich",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Schneider, Lennart",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lennart Schneider",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lennart Schneider",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Schäpermeier, Lennart",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lennart Schäpermeier",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lennart Schäpermeier",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Bischl, Bernd",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernd Bischl",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Kerschke, Pascal",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Pascal Kerschke",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_agreement",
+      "value": "Mersmann, Olaf",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.crossref.org/works/10.1145/3594805.3607136"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Olaf Mersmann",
+          "source_url": "https://api.openalex.org/works/W4385437088"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

@@ -1,0 +1,757 @@
+{
+  "ris_id": "64266",
+  "pdf": "output/runs/sample_years/review_pdfs/64266.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s00208-026-03453-1",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1",
+          "evidence": "DOI = \"10.1007/s00208-026-03453-1\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s00208-026-03453-1",
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "doi = \"https://doi.org/10.1007/s00208-026-03453-1\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/s00208-026-03453-1",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0025-5831",
+            "1432-1807"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1",
+          "evidence": "ISSN = ['0025-5831', '1432-1807'], issn-type = [{'value': '0025-5831', 'type': 'print'}, {'value': '1432-1807', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0025-5831",
+            "1432-1807"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "primary_location.source.issn = ['0025-5831', '1432-1807']"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "0025-5831",
+            "1432-1807"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1",
+          "evidence": "issn = 0025-5831, eIssn = 1432-1807"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "We study the large-time asymptotic behavior of solutions to the discrete-time heat equation, i.e., caloric functions, on affine buildings, including those without transitive group actions. For each $$p \\in [1, \\infty ]$$ p ∈ [ 1 , ∞ ] , we introduce a notion of a p -mass function and prove that caloric functions with initial data belonging to certain weighted- $$\\ell ^1$$ ℓ 1 spaces or to the radial $$\\ell ^1$$ ℓ 1 class, asymptotically decouple as the product of this mass function and the heat kernel. These results extend classical analogues from Euclidean spaces and symmetric spaces of non-compact type to the non-Archimedean setting, and remain valid even for exotic buildings beyond the Bruhat–Tits framework. We characterize the spatial concentration of heat kernels in p -norms and describe the geometry of associated critical regions. Our results highlight substantial differences in the asymptotic regimes depending on the value of p , and clarify the interplay between volume growth and heat diffusion.",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1",
+          "evidence": "abstract (JATS)"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "We study the large-time asymptotic behavior of solutions to the discrete-time heat equation, i.e., caloric functions, on affine buildings, including those without transitive group actions. For each $$p \\in [1, \\infty ]$$ p ∈ [1, ∞], we introduce a notion of a p -mass function and prove that caloric functions with initial data belonging to certain weighted- $$\\ell ^1$$ ℓ 1 spaces or to the radial $$\\ell ^1$$ ℓ 1 class, asymptotically decouple as the product of this mass function and the heat kernel. These results extend classical analogues from Euclidean spaces and symmetric spaces of non-compact type to the non-Archimedean setting, and remain valid even for exotic buildings beyond the Bruhat–Tits framework. We characterize the spatial concentration of heat kernels in p -norms and describe the geometry of associated critical regions. Our results highlight substantial differences in the asymptotic regimes depending on the value of p, and clarify the interplay between volume growth and heat diffusion.",
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "We study the large-time asymptotic behavior of solutions to the discrete-time heat equation, i.e., caloric functions, on affine buildings, including those without transitive group actions. For each $$p \\in [1, \\infty ]$$ p ∈ [ 1 , ∞ ] , we introduce a notion of a p -mass function and prove that caloric functions with initial data belonging to certain weighted- $$\\ell ^1$$ ℓ 1 spaces or to the radial $$\\ell ^1$$ ℓ 1 class, asymptotically decouple as the product of this mass function and the heat kernel. These results extend classical analogues from Euclidean spaces and symmetric spaces of non-compact type to the non-Archimedean setting, and remain valid even for exotic buildings beyond the Bruhat–Tits framework. We characterize the spatial concentration of heat kernels in p -norms and describe the geometry of associated critical regions. Our results highlight substantial differences in the asymptotic regimes depending on the value of p , and clarify the interplay between volume growth and heat diffusion.",
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "We study the large-time asymptotic behavior of solutions to the discrete-time heat equation, i.e., caloric functions, on affine buildings, including those without transitive group actions. For each $$p \\in [1, \\infty ]$$ p ∈ [ 1 , ∞ ] , we introduce a notion of a p -mass function and prove that caloric functions with initial data belonging to certain weighted- $$\\ell ^1$$ ℓ 1 spaces or to the radial $$\\ell ^1$$ ℓ 1 class, asymptotically decouple as the product of this mass function and the heat kernel. These results extend classical analogues from Euclidean spaces and symmetric spaces of non-compact type to the non-Archimedean setting, and remain valid even for exotic buildings beyond the Bruhat–Tits framework. We characterize the spatial concentration of heat kernels in p -norms and describe the geometry of associated critical regions. Our results highlight substantial differences in the asymptotic regimes depending on the value of p , and clarify the interplay between volume growth and heat diffusion.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "We study the large-time asymptotic behavior of solutions to the discrete-time heat equation, i.e., caloric functions, on affine buildings, including those without transitive group actions. For each $$p \\in [1, \\infty ]$$ p ∈ [1, ∞], we introduce a notion of a p -mass function and prove that caloric functions with initial data belonging to certain weighted- $$\\ell ^1$$ ℓ 1 spaces or to the radial $$\\ell ^1$$ ℓ 1 class, asymptotically decouple as the product of this mass function and the heat kernel. These results extend classical analogues from Euclidean spaces and symmetric spaces of non-compact type to the non-Archimedean setting, and remain valid even for exotic buildings beyond the Bruhat–Tits framework. We characterize the spatial concentration of heat kernels in p -norms and describe the geometry of associated critical regions. Our results highlight substantial differences in the asymptotic regimes depending on the value of p, and clarify the interplay between volume growth and heat diffusion.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s00208-026-03453-1",
+          "source_url": "https://doi.org/10.1007/s00208-026-03453-1",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s00208-026-03453-1",
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s00208-026-03453-1\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Papageorgiou, Efthymia",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0001-8475-3226",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1",
+          "evidence": "crossref author ORCID 0000-0001-8475-3226"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8475-3226",
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "openalex author ORCID 0000-0001-8475-3226"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-8475-3226",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-8475-3226/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Papageorgiou, Efthymia",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institut für Mathematik, Universität Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institut für Mathematik, Universität Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Trojan, Bartosz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-4242-1754",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1",
+          "evidence": "crossref author ORCID 0000-0003-4242-1754"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4242-1754",
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "openalex author ORCID 0000-0003-4242-1754"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4242-1754",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4242-1754/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trojan, Bartosz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Wydział Matematyki, Politechnika Wrocławska, Wyb. Wyspiańskiego 27, 50-370, Wrocław, Poland"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/008fyn775",
+              "name": "Wrocław University of Science and Technology"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Wydział Matematyki, Politechnika Wrocławska, Wyb. Wyspiańskiego 27, 50-370, Wrocław, Poland"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "30",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1",
+          "evidence": "article-number = \"30\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "30",
+          "source_url": "https://api.openalex.org/works/W4417539458",
+          "evidence": "biblio.first_page = \"30\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "1",
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1",
+          "evidence": "startingPage = \"1\""
+        }
+      ],
+      "after_code": "review_disagreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "30",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1",
+          "evidence": "article-number = \"30\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "56",
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1",
+          "evidence": "endingPage = \"56\""
+        }
+      ],
+      "after_code": "review_disagreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Primary 35K08",
+            "35B40",
+            "51E24",
+            "58J35",
+            "60B15",
+            "Secondary 20E42",
+            "20F55",
+            "22E35",
+            "43A90",
+            "60G50"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1",
+          "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1",
+          "evidence": "publisherName = \"Springer Berlin Heidelberg\""
+        }
+      ],
+      "after_code": "review_disagreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Mass Functions and Asymptotic Behavior of Caloric Functions on Affine Buildings",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mass functions and asymptotic behavior of caloric functions on affine buildings",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mass functions and asymptotic behavior of caloric functions on affine buildings",
+          "source_url": "https://api.openalex.org/works/W4417539458"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Mass functions and asymptotic behavior of caloric functions on affine buildings",
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Mass Functions and Asymptotic Behavior of Caloric Functions on Affine Buildings",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2026",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2026,
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2026,
+          "source_url": "https://api.openalex.org/works/W4417539458"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2026",
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2026",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Papageorgiou",
+        "Trojan"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Papageorgiou",
+            "Trojan"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Papageorgiou",
+            "Trojan"
+          ],
+          "source_url": "https://api.openalex.org/works/W4417539458"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Papageorgiou",
+            "Trojan"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Mathematische Annalen",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Mathematische Annalen"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mathematische Annalen",
+          "source_url": "https://api.openalex.org/works/W4417539458"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Mathematische Annalen",
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Mathematische Annalen",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 395,
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "395",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "395",
+          "source_url": "https://api.openalex.org/works/W4417539458"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "395",
+          "source_url": "https://link.springer.com/10.1007/s00208-026-03453-1"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "review_disagreement",
+      "value": "30",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "2",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+          ]
+        },
+        {
+          "value": "2",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4417539458"
+          ]
+        },
+        {
+          "value": "2",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s00208-026-03453-1"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4417539458"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4417539458"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Papageorgiou, Efthymia",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Effie Papageorgiou",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Effie Papageorgiou",
+          "source_url": "https://api.openalex.org/works/W4417539458"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trojan, Bartosz",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bartosz Trojan",
+          "source_url": "https://api.crossref.org/works/10.1007/s00208-026-03453-1"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bartosz Trojan",
+          "source_url": "https://api.openalex.org/works/W4417539458"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trojan, Bartosz",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00208-026-03453-1.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

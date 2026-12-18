@@ -18,7 +18,10 @@ HOST_INTERVAL = {
     "pub.orcid.org": 0.2,
     "api.semanticscholar.org": 3.0,  # no key: shared, strict rate limit
     "doi.org": 0.3,
+    "api.springernature.com": 1.0,
+    "api.elsevier.com": 0.2,  # Scopus: weekly quota per key (D65)
 }
+SECRET_PARAMS = {"api_key"}
 
 
 class ApiClient:
@@ -42,13 +45,15 @@ class ApiClient:
     def __exit__(self, *exc):
         self.close()
 
-    def get_json(self, url: str, params: dict | None = None) -> dict | None:
-        """GET a JSON document; None on 404. Responses (including 404s) are cached on disk."""
+    def get_json(self, url: str, params: dict | None = None, headers: dict | None = None) -> dict | None:
+        """GET a JSON document; None on 404. Responses (including 404s) are cached on disk. headers (an API key) are
+        sent but never cached or part of the cache key."""
         params = dict(params or {})
         host = urlparse(url).hostname or ""
         if self.contact and host in ("api.openalex.org", "api.crossref.org"):
             params["mailto"] = self.contact
-        key = hashlib.sha1((url + json.dumps(params, sort_keys=True)).encode()).hexdigest()
+        public = {k: v for k, v in params.items() if k not in SECRET_PARAMS}  # API keys never reach the cache
+        key = hashlib.sha1((url + json.dumps(public, sort_keys=True)).encode()).hexdigest()
         path = self.cache_dir / f"{key}.json"
         if path.exists():
             return json.loads(path.read_text(encoding="utf-8"))["body"]
@@ -57,7 +62,7 @@ class ApiClient:
             wait = HOST_INTERVAL.get(host, 0.5) - (time.monotonic() - self._last.get(host, 0.0))
             if wait > 0:
                 time.sleep(wait)
-            resp = self._http.get(url, params=params)
+            resp = self._http.get(url, params=params, headers=headers)
             self._last[host] = time.monotonic()
             self.calls[host] = self.calls.get(host, 0) + 1
             if resp.status_code in (429, 500, 502, 503, 504) and attempt < 4:
@@ -67,8 +72,10 @@ class ApiClient:
             if resp.status_code in (404, 422):
                 body = None
             else:
-                resp.raise_for_status()
+                if resp.is_error:  # the message names the URL without its key
+                    raise RuntimeError(f"HTTP {resp.status_code} for {resp.url.copy_remove_param('api_key')}")
                 body = resp.json()
-            path.write_text(json.dumps({"url": str(resp.url), "body": body}, ensure_ascii=False), encoding="utf-8")
+            shown = resp.url.copy_remove_param("api_key") if "api_key" in params else resp.url
+            path.write_text(json.dumps({"url": str(shown), "body": body}, ensure_ascii=False), encoding="utf-8")
             return body
         raise RuntimeError("unreachable")

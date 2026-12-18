@@ -1,0 +1,1321 @@
+{
+  "ris_id": "38293",
+  "pdf": "output/runs/sample100/review_pdfs/38293.pdf",
+  "pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Polarization mode dispersion (PMD), especially in \"old\" fibers, is considered harmful for installation and upgrading of trunk lines. An optical PMD equalizer should have several or many differential group delay (DGD) sections with polarization transformers in between which can endlessly transform any input polarization into a principal state of the following DGD section. The sections must practically have fixed DGDs unless there is only one section. The small-signal baseband transfer function for PMD, higher order PMD, and the necessary number of sections as well as their control by the output signals of an electrical filter bank in the receiver are also discussed in this context. Several PMD equalizers have been realized and successfully tested in transmission systems with bit rates of 10, 20, and 40 Gb/s. The systems operated stably with well-opened eye diagrams for DGDs ranging between 0 and 1.7 bit durations. Best performance is obtained from a distributed PMD equalizer with one piece of polarization-maintaining fiber twisted by 64 stepper motors. The principle can also be realized in LiNbO/sub 3/.",
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566",
+          "evidence": "publisher = \"Institute of Electrical and Electronics Engineers (IEEE)\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1109/50.788566",
+          "source_url": "https://doi.org/10.1109/50.788566",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1109/50.788566",
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1109/50.788566\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1109/50.788566",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Noé, Reinhold",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Sandel, D",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Yoshida-Dierolf, M",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Hinz, S",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Mirvoda, V",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Departments of Electrical Engineering, Optical Communications, and High-Frequency Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Schopflin, A",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information and Communication Networks, Siemens AG, Munchen, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/059mq0909",
+              "name": "Siemens (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Gottwald, E",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information and Communication Networks, Siemens AG, Munchen, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/059mq0909",
+              "name": "Siemens (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Scheerer, C",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information and Communication Networks, Siemens AG, Munchen, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/059mq0909",
+              "name": "Siemens (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author10:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 10,
+        "author_name": "Fischer, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Information and Communication Networks, Siemens AG, Munchen, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/059mq0909",
+              "name": "Siemens (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author11:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 11,
+        "author_name": "Weyrauch, T",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Physical Chemistry, Darmstadt University of Technology, Darmstadt, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05n911h24",
+              "name": "Technische Universität Darmstadt"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author12:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 12,
+        "author_name": "Haase, W",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Physical Chemistry, Darmstadt University of Technology, Darmstadt, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05n911h24",
+              "name": "Technische Universität Darmstadt"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Compensation",
+            "equalizers",
+            "optical fiber communication",
+            "optical polarization mode dispersion",
+            "polarization",
+            "polarization mode dispersion"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Sandel, D",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Yoshida-Dierolf, M",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Hinz, S",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7323-9800",
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "openalex author ORCID 0000-0002-7323-9800"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Mirvoda, V",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Schopflin, A",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Glingener, C",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Glingener, C",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Gottwald, E",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Scheerer, C",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author10:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 10,
+        "author_name": "Fischer, G",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author11:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 11,
+        "author_name": "Weyrauch, T",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author12:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 12,
+        "author_name": "Haase, W",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3276-3614",
+          "source_url": "https://api.openalex.org/works/W2105780687",
+          "evidence": "openalex author ORCID 0000-0002-3276-3614"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Polarization mode dispersion compensation at 10, 20, and 40 Gb/s with various optical equalizers",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Polarization mode dispersion compensation at 10, 20, and 40 Gb/s with various optical equalizers",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Polarization mode dispersion compensation at 10, 20, and 40 Gb/s with various optical equalizers",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Polarization mode dispersion compensation at 10, 20, and 40 Gb/s with various optical equalizers",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "1999",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 1999,
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 1999,
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "1999",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "review_disagreement",
+      "value": [
+        "Noé",
+        "Sandel",
+        "Yoshida-Dierolf",
+        "Hinz",
+        "Mirvoda",
+        "Schopflin",
+        "Glingener",
+        "Gottwald",
+        "Scheerer",
+        "Fischer",
+        "Weyrauch",
+        "Haase"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Noe",
+            "Sandel",
+            "Yoshida-Dierolf",
+            "Hinz",
+            "Mirvoda",
+            "Schopflin",
+            "Gungener",
+            "Gottwald",
+            "Scheerer",
+            "Fischer",
+            "Weyrauch",
+            "Haase"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/50.788566"
+          ]
+        },
+        {
+          "value": [
+            "Noé",
+            "Sandel",
+            "Yoshida-Dierolf",
+            "Hinz",
+            "Mirvoda",
+            "Schöpflin",
+            "Gungener",
+            "Gottwald",
+            "Scheerer",
+            "Fischer",
+            "Weyrauch",
+            "Haase"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2105780687"
+          ]
+        }
+      ]
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1109/50.788566",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/50.788566",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/50.788566",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "JOURNAL OF LIGHTWAVE TECHNOLOGY",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Journal of Lightwave Technology"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Journal of Lightwave Technology",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "JOURNAL OF LIGHTWAVE TECHNOLOGY",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_with_vor",
+      "value": [
+        "0733-8724"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0733-8724"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0733-8724",
+            "1558-2213"
+          ],
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "0733-8724"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_with_vor",
+      "value": 17,
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "17",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "17",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": 17,
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_with_vor",
+      "value": "9",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "9",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "9",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "9",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1602",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1602",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1602",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1616",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1616",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1616",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Noé, Reinhold",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "R. Noe",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "R. Noé",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-5839-7616",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5839-7616",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Sandel, D",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "D. Sandel",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "D. Sandel",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Sandel, D",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Yoshida-Dierolf, M",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M. Yoshida-Dierolf",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "M. Yoshida-Dierolf",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Yoshida-Dierolf, M",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Hinz, S",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "S. Hinz",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Stefan Hinz",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Hinz, S",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Mirvoda, V",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "V. Mirvoda",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Vitali Mirvoda",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Mirvoda, V",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Schopflin, A",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "A. Schopflin",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A. Schöpflin",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_paper_veto",
+      "value": "Glingener, C",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Glingener, C",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "C. Gungener",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/50.788566"
+          ]
+        },
+        {
+          "value": "C. Gungener",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2105780687"
+          ]
+        }
+      ]
+    },
+    "author8:name": {
+      "status": "verified_with_vor",
+      "value": "Gottwald, E",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "E. Gottwald",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Erich Gottwald",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Gottwald, E",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_with_vor",
+      "value": "Scheerer, C",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "C. Scheerer",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "C. Scheerer",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Scheerer, C",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author10:name": {
+      "status": "verified_with_vor",
+      "value": "Fischer, G",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "G. Fischer",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "G. Fischer",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Fischer, G",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author11:name": {
+      "status": "verified_with_vor",
+      "value": "Weyrauch, T",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "T. Weyrauch",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Thomas Weyrauch",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Weyrauch, T",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author12:name": {
+      "status": "verified_with_vor",
+      "value": "Haase, W",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "W. Haase",
+          "source_url": "https://api.crossref.org/works/10.1109/50.788566"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "W. Haase",
+          "source_url": "https://api.openalex.org/works/W2105780687"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Haase, W",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=788566",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

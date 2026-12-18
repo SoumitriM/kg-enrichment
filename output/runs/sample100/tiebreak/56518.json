@@ -1,0 +1,194 @@
+{
+  "ris_id": "56518",
+  "title": "Similarity-based relaxed instance queries",
+  "year": "2015",
+  "authors": [
+    "Ecke, Andreas",
+    "Peñaloza, Rafael",
+    "Turhan, Anni-Yasmin"
+  ],
+  "doi": "10.1016/j.jal.2015.01.002",
+  "landing_url": "https://doi.org/10.1016/j.jal.2015.01.002",
+  "allowed_publisher_hosts": [
+    "linkinghub.elsevier.com",
+    "sciencedirect.com"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/56518.pdf",
+  "local_pdf_source": "https://content.openalex.org/works/W2046601421.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nJournal of Applied Logic 13 (2015) 480–508\nContents lists available at ScienceDirect\nJournal of Applied Logic\nwww.elsevier.com/locate/jal\nSimilarity-based relaxed instance queries\nAndreas Ecke a,∗, Rafael Peñaloza a,b, Anni-Yasmin Turhan a\na Institute for Theoretical Computer Science, Technische Universität Dresden, Germany\nb Center for Advancing Electronics Dresden, Germany\na r t i c l e \ni n f o\na b s t r a c t\nArticle history:\nReceived 16 February 2014\nAvailable online 19 January 2015\nKeywords:\nDescription Logics\nInstance queries\nConcept similarity measures\nIn Description Logics (DL) knowledge bases (KBs), information is typically captured \nby clear-cut concepts. For many practical applications querying the KB by crisp \nconcepts is too restrictive; a user might be willing to lose some precision in the \nquery, in exchange of a larger selection of answers. Similarity measures can oﬀer a \ncontrolled way of gradually relaxing a query concept within a user-speciﬁed limit.\nIn this paper we formalize the task of instance query answering for DL KBs \nusing concepts relaxed by concept similarity measures (CSMs). We investigate \ncomputation algorithms for this task in the DL EL, their complexity and properties \nfor the CSMs employed regarding whether unfoldable or general TBoxes are used. \nFor the case of general TBoxes we deﬁne a family of CSMs that take the full TBox \ninformation into account, when assessing the similarity of concepts.\n© 2015 Published by Elsevier B.V.\n1. Introduction\nDescription Logics (DLs) are a family of knowledge representation formalisms that have unambiguous \nlogic-based semantics. Each particular DL is characterized by a set of concept constructors, which allow \nto build complex concepts. Intuitively, concepts characterize categories from an application domain. In \naddition, binary relations on the domain of interest can be captured by roles. These in turn can be used to \nbuild more complex concepts with the help of a class of concept constructors. The terminological knowledge \nof an application domain is stored in the TBox, that expresses the relationships between concepts. Facts \nfrom the application domain and relations between them are represented by assertions about individuals in \nthe ABox. TBox and ABox together form the DL knowledge base (KB).\nThe formal semantics of DLs allow the deﬁnition of a variety of reasoning services. The most prominent \nones are subsumption, i.e. to compute whether a sub-concept relationship holds between two concepts and \n* Corresponding author.\nE-mail addresses: ecke@tcs.inf.tu-dresden.de (A. Ecke), penaloza@tcs.inf.tu-dresden.de (R. Peñaloza), \nturhan@tcs.inf.tu-dresden.de (A.-Y. Turhan).\nhttp://dx.doi.org/10.1016/j.jal.2015.01.002\n1570-8683/© 2015 Published by Elsevier B.V.\n\n--- page 2 ---\nA. Ecke et al. / Journal of Applied Logic 13 (2015) 480–508\n481\ninstance query answering, where for a given concept all individuals from an ABox that are instances of \nthe query concept are computed. These reasoning services are implemented in highly optimized reasoning \nsystems, see for example [18,19,24,25].\nDLs of varying expressivity are the underlying logics for the W3C standardized ontology language OWL 2 \nand its proﬁles [26]. This standardization has led to an increased use of DLs and DL reasoning systems in the \nrecent years in many application areas. By now there is a large collection of KBs written in these languages. \nHowever, many applications need to query the knowledge base in a more relaxed manner. For instance, in the \napplication area of service matching OWL TBoxes are employed to describe types of services. Here, a user \nrequest for a service speciﬁes several requirements for the desired service. These conditions are represented \nby a complex concept. For such a concept the OWL ABox that contains the individual services is searched \nfor a service matching the speciﬁed request by performing instance query answering. In cases where an exact \nmatch with the provided requirements is not possible, a ‘feasible’ alternative should be retrieved from the \nABox containing the services to be able to oﬀer an alternative. Essentially, for a given query concept, the \nsystem should retrieve all those individuals of the ABox that fulﬁll the main requirements, while allowing \na relaxation of some of the less crutial requirements.\nA natural idea on how to relax the notion of instance query answering is to simply employ fuzzy DLs \nand perform query answering on a fuzzy variant of the initial query concept. However, on the one hand \nreasoning in fuzzy DLs easily becomes undecidable [7–9] and on the other hand depending on the user and \non the request, diﬀerent ways of relaxing the query concept are needed. For instance, for a request to a car \nrental company to rent a particular car model in Beijing, it might be acceptable to get an oﬀer for a similar \ncar model to be rented in Beijing, instead of getting the oﬀer to rent the requested car model in London. \nWhereas for a handicapped user in a wheelchair it might not be acceptable to relax the requested car model \nfrom a two-door one to a four-door one. Fuzzy concepts would relax the initial concept in an unspeciﬁc and \nuniform way. In contrast, relaxed instance query answering should allow to\n1. choose which aspects of the query concept can be relaxed and\n2. choose the degree to how much these aspects can be relaxed.\nThe reasoning service addressed in this paper is a relaxed notion of instance querying, such that it allows \nfor a given query concept the selective and gradual extension of the answer set of individuals. We develop \na formal deﬁnition of this reasoning service in Section 3.\nThe selective and gradual relaxation of the answer sets returned by instance query answering is achieved \nby the use of concept similarity measures. A concept similarity measure (CSM) yields, for a pair of concepts, \na value from the interval [0, 1]—indicating how similar the concepts are. To answer a relaxed instance query \nis to compute for a given concept C, a CSM ∼and a degree t between 0 and 1, a set of concepts such that \neach of these concepts is similar to C by a degree of at least t, if measured by the CSM ∼, and then ﬁnding \nall their instances.\nConcept similarity measures are widely used in ontology-based applications. In the bio-medical ﬁeld, for \nexample the Gene ontology [10], they are employed to discover functional similarities of genes (see e.g. [21,\n30]). Furthermore, CSMs are used in ontology alignment algorithms [17]. For DLs there exists a whole \nrange of CSMs, which could be employed for the task of answering relaxed instance queries [6,11,20,34]. In \nparticular the CSMs generated by the framework described in [20] allow users to specify which part of the \nvocabulary used in their knowledge base is to be regarded more important when it comes to the assessment \nof similarity of concepts. Thus, the measures generated by this framework naturally allow users to select \nimportant features of the query concept and which aspect of the query concept to relax.\nWe investigate algorithms for computing answers to instance queries relaxed by CSMs for the light-weight \nDL EL. Our choice for the DL EL is motivated by the fact that reasoning in EL has good computational \nproperties—most standard reasoning problems can be solved in polynomial time [4]. Large, well-known \n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Elsevier BV",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "bronze",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Ecke, Andreas",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institute for Theoretical Computer Science, Technische Universität Dresden, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Peñaloza, Rafael",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Center for Advancing Electronics Dresden, Germany",
+            "Institute for Theoretical Computer Science, Technische Universität Dresden, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Turhan, Anni-Yasmin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institute for Theoretical Computer Science, Technische Universität Dresden, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Ecke, Andreas",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-9971-8925",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Turhan, Anni-Yasmin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-6336-335X",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "J. Appl. Log.",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Journal of Applied Logic"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1016/j.jal.2015.01.002"
+          ]
+        },
+        {
+          "value": "Journal of Applied Logic",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2046601421"
+          ]
+        }
+      ]
+    }
+  ]
+}

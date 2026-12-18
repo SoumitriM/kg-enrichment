@@ -1,0 +1,271 @@
+{
+  "ris_id": "46383",
+  "title": "An Aspiration Set EMOA Based on Averaged Hausdorff Distances",
+  "year": "2014",
+  "authors": [
+    "Rudolph, Günter",
+    "Grimme, Christian",
+    "Schütze, Oliver",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-319-09584-4_15",
+  "landing_url": "https://doi.org/10.1007/978-3-319-09584-4_15",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46383.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-09584-4_15.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nAn Aspiration Set EMOA Based on Averaged\nHausdorﬀDistances\nGünter Rudolph1(B), Oliver Schütze2, Christian Grimme3,\nand Heike Trautmann3\n1 Department of Computer Science, TU Dortmund University,\nDortmund, Germany\nguenter.rudolph@tu-dortmund.de\n2 Department of Computer Science, CINVESTAV, Mexico City, Mexico\nschuetze@cs.cinvestav.mx\n3 Department of Information Systems, University of Münster,\nMünster, Germany\n{christian.grimme,trautmann}@uni-muenster.de\nAbstract. We propose an evolutionary multiobjective algorithm that\napproximates multiple reference points (the aspiration set) in a single\nrun using the concept of the averaged Hausdorﬀdistance.\nKeywords: Multi-objective optimization · Aspiration set · Preferences\nBackground. In the following we consider unconstrained multiobjective opti-\nmization problems (MOPs) of the form min{f(x) : x ∈Rn} where f(x) =\n(f1(x), . . . , fd(x))′ is a vector-valued mapping with d ≥2 objective functions\nfi : Rn →R for i = 1, . . . , d that are to be minimized simultaneously. The\noptimality of a MOP is deﬁned by the concept of dominance.\nLet u, v ∈F ⊆Rd where F is equipped with the partial order ⪯deﬁned by\nu ⪯v ⇔∀i = 1, . . . d : ui ≤vi. If u ≺v ⇔u ⪯v ∧u̸ = v then v is said to be\ndominated by u. An element u is termed nondominated relative to V ⊆F if there\nis no v ∈V that dominates u. The set ND(V, ⪯) = {u ∈V |̸ ∃v ∈V : v ≺u} is\ncalled the nondominated set relative to V .\nIf F = f(X) is the objective space of some MOP with decision space X ⊆Rn\nand objective function f(·) then the set F ∗= ND(f(X), ⪯) is called the Pareto\nfront (PF). Elements x ∈X with f(x) ∈F ∗are termed Pareto-optimal and\nthe set X∗of all Pareto-optimal points is called the Pareto set (PS). Moreover,\nfor some X ⊆Rn and f : X →Rd the set NDf(X, ⪯) = {x ∈X : f(x) ∈\nND(f(X), ⪯)} contains those elements from X whose images are nondominated\nin image space f(X) = {f(x) : x ∈X} ⊆Rd.\nIf we are not interested in ﬁnding an approximation of the entire PF a refer-\nence point method [8] can be used to ﬁnd a solution that is closest to a so-called\nreference point gathering the user-given level of aspiration for each objective.\nA modiﬁed version [1] does not only oﬀer a single solution but also some addi-\ntional solutions in its neighborhood, whereas multiple reference points can be\nc\n⃝Springer International Publishing Switzerland 2014\nP.M. Pardalos et al. (Eds.): LION 2014, LNCS 8426, pp. 153–156, 2014.\nDOI: 10.1007/978-3-319-09584-4 15\n\n--- page 2 ---\n154\nG. Rudolph et al.\nused to approximate larger parts of the PF by running the original method in\nparallel for each reference point [3]. Here, we propose an alternative method\nto approximate only desired parts of the PF (which we call aspiration set)\nthat is a marriage between a set-based version of the original reference point\nmethod [8] and the averaged Hausdorﬀdistance [6] as selection criterion. The\nvalue Δp(A, B) = max(GDp(A, B), IGDp(A, B)) with p > 0,\nGDp(A, B) =\n\u0002\n1\n|A|\n\u0003\na∈A\nd(a, B)p\n\u00041/p\nand IGDp(A, B) =\n\u0002\n1\n|B|\n\u0003\nb∈B\nd(b, A)p\n\u00041/p\nis termed the averaged Hausdorﬀdistance between sets A and B, where d(u, A)=\ninf{∥u −v∥: v ∈A} for u, v ∈Rn and a vector norm ∥· ∥. In our previous work\n[2,4,5,7] we successfully used the concept of the averaged Hausdorﬀdistance in\ndesigning EMOAs that ﬁnd an evenly spaced approximation of the PF.\nAlgorithm. The AS-EMOA was designed for approximating the aspiration set:\nWe applied a weighted normalization for each candidate solution,\nf̃(x)j = f(x)j −minj\nmaxj −minj\n· wj, j ∈{1, 2} with w1 = max1 −min1\nmax2 −min2\nand w2 = 1/w1,\nin objective space during Δ1 computation in order to focus on the given aspira-\ntion set and to avoid biases due to its orientation in objective space. Here, minj\nand maxj denote the minimal and maximal value attained for objective fj over\nall elements in the aspiration set. The value p = 1 is recommended due to its\nrobustness to outlier points [4].\nAS-EMOA\nRequire: aspiration set R\n1: initialize population P\nwith |P| = μ\n2: P = NDf(P, ⪯)\n3: while termination criterion\nnot fulﬁlled do\n4:\ngenerate oﬀspring x\nby variation of parents\nfrom P\n5:\nP = Δ1-update(P, x; R)\n6: end while\nΔ1-update\n(line 8: ties are broken at random)\nRequire: archive set A, new x, aspiration set R\n1: A = NDf(A ∪{x}, ⪯)\n2: if |A| > NR := |R| then\n3:\nfor all a ∈A do\n4:\nh(a) = Δ1(A \\ {a}, R)\n5:\nend for\n6:\nA∗= {a∗∈A : a∗= argmin{h(a) : a ∈A}}\n7:\nif |A∗| > 1 then\n8:\na∗= argmin{GD1(A \\ {a}, R) : a ∈A∗}\n9:\nend if\n10:\nA = A \\ {a∗}\n11: end if\nExperiments and Results. The AS-EMOA has been evaluated for four well\nknown bi-objective test problems (SPHERE: convex, n = 2, DTLZ2: concave,\nn = 10, DENT: convex-concave, n = 2, ZDT3: disconnected, n = 20) [4]. Aspira-\ntion sets were generated in the utopian objective space (“before PF”) and in the\ndominated objective space (“behind PF”), see Fig. 1. AS-EMOA was executed 20\ntimes per test problem and considered aspiration sets for 50,000 function evalua-\ntions (FE) with SBX crossover (px = 0.9) and polynomial mutation (pm = 1/n).\n",
+  "tasks": [
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Pardalos, Panos M.",
+            "Resende, Mauricio G.C.",
+            "Vogiatzis, Chrysafis",
+            "Walteros, Jose L."
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Rudolph, Günter",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Computer Science, TU Dortmund University, Dortmund, Germany",
+            "TU Dortmund University"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Grimme, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Information Systems, University of Münster, Münster, Germany",
+            "#N##TAB##TAB##TAB##TAB# University of Münster#N##TAB##TAB##TAB#"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Schütze, Oliver",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "CINVESTAV#TAB#"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Information Systems, University of Münster, Münster, Germany",
+            "#N##TAB##TAB##TAB##TAB# University of Münster#N##TAB##TAB##TAB#"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Multi-objective optimization",
+            "Aspiration set",
+            "Preferences"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Rudolph, Günter",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-4223-5257",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Grimme, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-8608-8773",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:authors",
+      "field": "authors",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "Rudolph",
+            "Grimme",
+            "Schütze",
+            "Trautmann"
+          ],
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Rudolph",
+            "Schütze",
+            "Grimme",
+            "Trautmann"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-319-09584-4_15"
+          ]
+        },
+        {
+          "value": [
+            "Rudolph",
+            "Schütze",
+            "Grimme",
+            "Trautmann"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W206784648"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Proceedings of the Learning and Intelligent OptimizatioN Conference (LION 8)",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "Learning and Intelligent Optimization",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-319-09584-4_15"
+          ]
+        },
+        {
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Learning and Intelligent Optimization"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-319-09584-4_15"
+          ]
+        }
+      ]
+    }
+  ]
+}

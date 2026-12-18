@@ -1,0 +1,258 @@
+{
+  "ris_id": "67342",
+  "title": "ASTRA: Adaptive Structure-Aware Post-Hoc Alignment of Knowledge Graph Embeddings",
+  "year": "2026",
+  "authors": [
+    "Ekinci Birol, Duygu",
+    "Kouagou, N’Dah Jean",
+    "Sharma, Shivam",
+    "Khomich, Albert",
+    "Sherif, Mohamed Ahmed",
+    "Ngonga Ngomo, Axel-Cyrille"
+  ],
+  "doi": "10.1007/978-3-032-37657-2_26",
+  "landing_url": "https://doi.org/10.1007/978-3-032-37657-2_26",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/sample_years/review_pdfs/67342.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-032-37657-2_26.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nASTRA: Adaptive Structure-Aware \nPost-Hoc Alignment of Knowledge Graph \nEmbeddings \nDuygu Ekinci(B), N’Dah Jean Kouagou, Shivam Sharma, Albert Khomich, \nMohamed Ahmed Sherif, and Axel-Cyrille Ngonga Ngomo\nData Science Group (DICE), Heinz Nixdorf Institute, Department of Computer \nScience, Paderb orn University, Paderborn, Germany\n{duygu.ekinci.birol,ndah.jean.kouagou,sshivam,akhomich, \nmohamed.sherif,axel.ngonga}@upb.de \nAbstract. Many existing knowledge graph embedding (KGE) algo-\nrithms learn vector representations of entities on a single knowledge \ngraph (KG), which can be leveraged for downstream tasks such as link \nprediction, entity typing, and multi-hop query answering. However, when \nembeddings are trained separately on diﬀerent KGs, even using the \nsame KGE model, they are located in separate vector spaces, which \nmakes them unsuitable for cross-KG tasks such as entity disambigua-\ntion, nearest neighbor search, or cross-domain recommendation. One \ncommon strategy to address this challenge is to fuse multiple KGs into a \nuniﬁed KG prior to KGE training; however, this approach introduces \nsubstantial computational overhead and becomes infeasible for large-\nscale KGs due to hardware limitations. To overcome these limitations, \nwe propose AstrA (Adaptive Structure-Aware Post-Hoc Alignment), \na m odel-agnostic framework that aligns independently trained KGEs\nwithout requiring KGE retraining or KG fusion. By learning adaptive\nstructure-aware non-linear transformations, AstrA preserves the origi-\nnal domain-speciﬁc semantics while enabling consistent cross-KG infer-\nence. Experiments on benchmark datasets for entity alignment and link\nprediction show that AstrA substantially improves post-hoc alignment\nquality while producing embeddings that remain usable for cross-KG\ninference.\nKeywords: Knowledge Graph Embeddings · Entity Alignment · \nOrthogonal Pro crustes · Neural Representation Alignment\n1\nIntroduction \nKnowledge graph embedding (KGE) models have been used for many appli-\ncations [9] including link prediction [20,35], entity resolution [17], and entity \nclassiﬁcation [36]. In recent years, numerous methods have been proposed to \ngenerate KGEs, e.g., TransE [1], DistMult [33], ComplEx [29], DualE [3], \nc The Author(s), under exclusive license to Springer Nature Switzerland AG 2027 \nM. Ceci et al. (Eds.): ECML PKDD 2026, LNAI 16942, pp. 465–482, 2027. \nhttps://doi.org/10.1007/978-3-032-37657-2_26\n\n--- page 2 ---\n466\nD. Ekinci et al.\nand DeCal [27]. Although the same embedding model is applied across diﬀer-\nent knowledge graphs (KGs), independent training on each graph often results \nin disjoint vector spaces. Therefore, equivalent entities across these KGs are rep-\nresented diﬀerently, which limits the applicability of such embeddings beyond\nthe KGs on which they are trained [14]. \nJoint-training entity alignment approaches compute aligned embeddings for \nmultilingual KGs by leveraging available owl:sameAs links be tween equiva-\nlent entities [5,23,30]. However, joint training on large-scale KGs such as the\nDBpedia-Wikidata datasets [15], which comprise approximately 180 million enti-\nties, 15 thousand relations, and 1.2 billion triples, poses signiﬁcant computational \nchallenges, which would be further exacerbated when dealing with even larger \nKGs. In our experiments on DGX nodes (8× A100 GPUs, 320 GB) and stan-\ndard GPU nodes (4× A100, 160 GB), training on a 22.4 TB KG exceeds hardware\ncapacities and job-time limits. These results underscore that training on fused\nKGs requires signiﬁcant memory and computational resources, posing challenges\nfor many practical applications.\nAdditionally, in many practical settings, pretrained embeddings already exist \nand cannot be easily recomputed. Diﬀerent organizations may maintain inde-\npendent KGs and share only embeddings rather than raw triples due to privacy, \nregulatory, or ownership constraints. Similarly, large industrial KGs are often \nembedded using computationally expensive pipelines that are executed only peri-\nodically. In such settings, introducing new alignment links or enabling cross-KG\nreasoning through joint retraining may be impractical.\nTo address these challenges, we propose AstrA, a model-agnostic framework \nfor post-hoc entity alignment of embeddings generated from separately trained \nKGs. Unlike previous metho ds that train a single embedding model over fused\nKGs [15] or rely on joint-training [10,19], AstrA post-hoc aligns independently \ntrained embeddings, generated using the same KGE model into a shared space \nthrough non-linear transformations. This approach provides an adaptable align-\nment method by dynamically learning the t ransformation function, which is more\neﬀective than static linear transformations like Procrustes alignment [21]. \nAstrA supports both entity alignment and link prediction within a uniﬁed \nframework. For entity alignment, it learns structure-aware transformations that \npreserve cross-KG semantic equivalence and is evaluated using top-k nearest \nneighbor retrieval. For link prediction, alignment is incorporated into an iter-\native ﬁne-tuning process where relational feedback reﬁnes the transformation \nparameters, enabling cross-KG inference without merged training. The post-hoc\nentity alignment of AstrA provides a ﬂexible alternative by operating directly\non pretrained embeddings while preserving compatibility with existing down-\nstream applications.\nWe structure the rest of the paper as follows. Section 2 introduces the nec-\nessary background and notation, while Sect. 3 discusses related work on entity \nalignment, distinguishing between joint-training and post-hoc entity alignment \ntechniques. Building on this discussion, Sect. 4 presents AstrA, our proposed \npost-hoc entity alignment framework. Section 5 describes the datasets, experi-\n",
+  "tasks": [
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Ceci, Michelangelo",
+            "Kocev, Dragi",
+            "Monreale, Anna",
+            "Vens, Celine",
+            "Flach, Peter",
+            "Manco, Giuseppe",
+            "Spiliopoulou, Myra",
+            "Masciari, Elio"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Cham",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Ekinci Birol, Duygu",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0004-0684-1844",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Kouagou, N’Dah Jean",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-4217-897X",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Sharma, Shivam",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0006-0070-3162",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Khomich, Albert",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0006-9466-1783",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Ngonga Ngomo, Axel-Cyrille",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-7112-3516",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2026",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": 2027,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26"
+          ]
+        },
+        {
+          "value": "2027",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-032-37657-2_26"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:authors",
+      "field": "authors",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "Ekinci Birol",
+            "Kouagou",
+            "Sharma",
+            "Khomich",
+            "Sherif",
+            "Ngonga Ngomo"
+          ],
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Ekinci",
+            "Kouagou",
+            "Sharma",
+            "Khomich",
+            "Sherif",
+            "Ngonga Ngomo"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-032-37657-2_26"
+          ]
+        },
+        {
+          "value": [
+            "Ekinci",
+            "Kouagou",
+            "Sharma",
+            "Albert",
+            "Sherif",
+            "Ngomo"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7211911371"
+          ]
+        }
+      ]
+    }
+  ]
+}

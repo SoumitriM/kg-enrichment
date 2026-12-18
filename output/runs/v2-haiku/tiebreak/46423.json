@@ -1,0 +1,100 @@
+{
+  "ris_id": "46423",
+  "title": "On the Distribution of the Desirability Index using Harrington’s Desirability Function",
+  "year": "2006",
+  "authors": [
+    "Trautmann, Heike",
+    "Weihs, C"
+  ],
+  "doi": "10.1007/s00184-005-0012-0",
+  "landing_url": "https://doi.org/10.1007/s00184-005-0012-0",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-haiku/review_pdfs/46423.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/s00184-005-0012-0.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nMetrika (2006) 63: 207–213\nDOI 10.1007/s00184-005-0012-0\nORIGINAL ARTICLE\nHeike Trautmann · Claus Weihs\nOn the distribution of the desirability index\nusing Harrington’s desirability function\nReceived: 31 October 2003 / Accepted: 9 November 2004 / Published online: 28 October 2005\n© Springer-Verlag 2005\nAbstract The concept of desirability is a means for complexity reduction of multi-\nvariate quality optimization. This paper provides a theoretical breakthrough regar-\nding desirability indices, which application ﬁelds were formerly limited primarily\nby the lack of its distribution. Focussed are the distributions of Harrington’s desi-\nrability functions and different types of the desirability index.\nKeywords Desirability index · Desirability Function · Multicriteria optimization ·\nDouble lognormal distribution · Geometric mean\n1 Introduction\nThe concept of desirability, introduced by Harrington (1965), is a method for mul-\nticriteria optimization in industrial quality management. Via desirability functions\n(DFs), which allow for comparing different scales of the quality measures (QMs)\nby mapping them to [0, 1], and the desirability index (DI) the multivariate optimi-\nzation problem is converted into a univariate one. Based on design of experiment\nmethods optimal levels of process inﬂuencing factors can be determined that opti-\nmize all often competing QMs simultaneously. Modiﬁcations came up either in\nterms of more ﬂexible DFs (e.g. Derringer and Suich 1980; Castillo et al. 1996)\nor in terms of different DIs (e.g. Kim and Lin 2000). Although the Harrington and\nDerringer-Suich approaches for the DI became widely accepted (e.g. Averill et al.\n2001; Ben-Gal and Bukchin 2002; Tuyev and Fedchenko 1997; Wu et al. 2000),\ndue to the lack of its distribution other applications like process control or conﬁ-\ndence statements were not accessible. Now, we eventually succeeded in setting up\nthis distribution for Harrington’s DFs (Trautmann 2004a), which is outlined in the\nfollowing.\nH. Trautmann (B) · C. Weihs\nDepartment of Computer-Aided Statistics, University of Dortmund, Dortmund Germany\nE-mail: trautmann@statistik.uni-dortmund.de\n\n--- page 2 ---\n208\nH. Trautmann and C. Weihs\n2 Harrington’s desirability functions and the desirability index\nHarrington introduced two types of DFs which transform the QMs onto (0, 1].\nOne aims at maximization of the QM (one-sided speciﬁcation) whereas the other\none reﬂects a target value problem (two-sided speciﬁcation). Concerning the lat-\nter the transformation requires two speciﬁcation limits (LSL, USL) for a QM Y\nsymmetrically around the target value, which are associated with a desirability of\n1/e. Then the DF d is deﬁned as\nd(Y ′) = e−|Y ′|n\nwith\nY ′ = 2Y −(USL + LSL)\nUSL −LSL\n.\n(1)\nThe parameter n > 0 is to be chosen so that the resulting kurtosis of the function\nadequately meets the expert’s preferences. The one-sided DF uses a special form\nof the Gompertz-curve, where the kurtosis of the function is determined by the\nsolution (b0, b1) of a system of two linear equations that require two values of Y\nand related values of d:\nd(Y ′) = e−e−Y′\nwith\nY ′ = −[ln(−ln d)] = b0 + b1Y.\n(2)\nThe DI combines k individual desirability functions di into one overall quality\nvalue by\nD := (\nk\u0001\ni=1\ndi)1/k or as a modiﬁcation of Harrington’s approach\n(3)\nD :=\nmin\ni=1,... ,k di (Kim and Lin 2000).\n(4)\n3 Distribution of the desirability function\nThe analysis of the distribution of the DF is based on the assumption of a QM\nYi ∼N(µi, σ 2\ni ). Focussing on the one-sided speciﬁcation using (2) it is obvious\nthat\nZi := e−Y ′\ni ∼Lognormal( ˜µi, ˜σ 2\ni ) with ˜µi =−(b0i + b1i · µi) and ˜σ 2\ni =(b1i)2. (5)\nThus the application of the density transformation theorem (DTT) (Mood et al.\n1974, p 200) to the random variable (RV) Di := exp(−Zi) leads to the following\ntheorem\nTheorem 1 (One-sided speciﬁcation) Given a QM Yi ∼N(µi, σ 2\ni ) Harrington’s\nDF (2) has the double lognormal distribution (DLN) (Holland and Ahsanullah\n1989):\nfDi(di) = −\n1\n√\n2π · ˜σi · log(di) · di\n· exp\n\u0002\n−1\n2 ˜σ 2\ni\n· (log(−log(di)) −˜µi)2\n\u0003\n,\n(6)\nFDi(di) = 1 −\u0003[(log(−log(di)) −˜µi)/˜σi],\n0 < di < 1;\n(7)\n\u0003(x) := Distribution function of N(0, 1) in x.\n(8)\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Springer Science and Business Media LLC",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
+            "University of Dortmund"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Weihs, C",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
+            "University of Dortmund"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Weihs, C",
+      "why": "review_missing",
+      "values_so_far": []
+    }
+  ]
+}

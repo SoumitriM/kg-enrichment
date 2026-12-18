@@ -16,6 +16,7 @@
   "local_pdf": "output/runs/v2-15papers/review_pdfs/52759.pdf",
   "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-031-56852-7_20.pdf",
   "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nOn the Potential of Multi-objective\nAutomated Algorithm Conﬁguration\non Multi-modal Multi-objective\nOptimisation Problems\nOliver Ludger Preuß1(B)\n, Jeroen Rook2\n, and Heike Trautmann1,2\n1 Machine Learning and Optimisation, Paderborn University, Paderborn, Germany\n{oliver.preuss,heike.trautmann}@uni-paderborn.de\n2 Data Management and Biometrics, University of Twente, Enschede,\nThe Netherlands\nj.g.rook@utwente.nl\nAbstract. The complexity of Multi-Objective (MO) continuous opti-\nmisation problems arises from a combination of diﬀerent characteristics,\nsuch as the level of multi-modality. Earlier studies revealed that there\nis a conﬂict between solver convergence in objective space and solution\nset diversity in the decision space, which is especially important in the\nmulti-modal setting. We build on top of this observation and investi-\ngate this trade-oﬀin a multi-objective manner by using multi-objective\nautomated algorithm conﬁguration (MO-AAC) on evolutionary multi-\nobjective algorithms (EMOA). Our results show that MO-AAC is able\nto ﬁnd conﬁgurations that outperform the default conﬁguration as well\nas conﬁgurations found by single-objective AAC in regards to objective\nspace convergence and diversity in decision space, leading to new recom-\nmendations for high-performing default settings.\nKeywords: Automated Algorithm Conﬁguration · Multi-Objective\nOptimisation · Multimodality · Evolutionary Computation\n1\nIntroduction\nMulti-objective optimisation (MOO) aims at solving multi-objective optimisa-\ntion problems (MOPs). The goal is to ﬁnd a set of solutions that form an opti-\nmal trade-oﬀbetween multiple conﬂicting objectives, i.e. the Pareto set (PS)\nin decision and the Pareto front (PF) in objective space, respectively. Popular\nalgorithms to solve MOPs, are evolutionary multi-objective optimisation algo-\nrithms (EMOA) [7] which are inspired by concepts of variation and selection\nfrom natural evolution. However, EMOAs usually only ﬁnd an approximation of\nthe true PF [12], and their performance is sensitive to underlying parameter set-\ntings. For respective optimal conﬁguration, automated algorithm conﬁguration\n(AAC) [14,22] is promising and will be shown to be highly eﬀective.\nA challenge that often needs to be faced in MOO is multi-modality, i.e. the\npresence of multiple local and global optima. The multi-global case, which we will\nc\n⃝The Author(s), under exclusive license to Springer Nature Switzerland AG 2024\nS. Smith et al. (Eds.): EvoApplications 2024, LNCS 14634, pp. 305–321, 2024.\nhttps://doi.org/10.1007/978-3-031-56852-7_20\n\n--- page 2 ---\n306\nO. L. Preußet al.\nfocus on, is characterised by diﬀerent solutions in decision space corresponding\nto the same point in objective space [12] (Fig. 1).\nFig. 1. Multi-modal MOPs: multi-global case (left), multi-modal case (right). (Fig.\ntaken from [13])\nThereby, it is not suﬃcient to solely focus on convergence of EMOAs towards\nthe PF but also to ﬁnd at best all solutions in the decision space that map\nto the PF. This trade-oﬀstrongly depends on the conﬁguration used for the\nchosen EMOA. Rook et al. [22] showed that conﬁgurations favouring conver-\ngence in objective space negatively aﬀect diversity in decision space and vice\nversa leading to a multi-objective algorithm conﬁguration problem. We will thus\nsimultaneously optimise for both performance criteria, reﬂected by the Dom-\ninated Hypervolume (HV, [30]) and the Solow-Polasky measure (SP, [26,27]),\nusing multi-objective automated algorithm conﬁguration (MO-AAC, [21]).\nThree diﬀerent research questions (RQs) will be answered: 1) How competi-\ntive are EMOAs conﬁgured for both convergence towards the PF and diversity\nin decision space compared to EMOAs solely conﬁgured for a respective single\nperformance objective? 2) How conﬁgurable are EMOAs in terms of versatility\nand competitiveness? And 3) How does the trade-oﬀbetween both performance\ncriteria look like when conﬁguring for both simultaneously?\nWe will speciﬁcally show that in sum, this study has led to the proposition\nof new default conﬁgurations for all examined EMOAs, which have been found\nto enhance their eﬃcacy pertaining to both performance indices concurrently.\nThereby, the EMOA Omni-Optimizer [8] experimentally outperforms competing\nEMOAs regarding versatility and competitiveness.\nSection 2 provides details on MOO and respective performance measures,\nfollowed by an overview of MO-AAC approaches in Sect. 3. We will then discuss\nexperimental results in Sect. 4 and conclude with Sect. 5 including an outlook on\nfuture research perspectives.\n2\nMulti-objective (Evolutionary) Optimisation\nThe goal of (continuous) MOO is to simultaneously optimise multiple (conﬂict-\ning) objective functions fi : X →R, i ∈[m] := {1, ..., m}, m ≥2; w.l.o.g.\nminimisation of all objectives is assumed. Ranking of solutions in the multi-\nobjective setting poses a challenge since multiple objectives usually are conﬂict-\ning. Thus the notion of (Pareto-)dominance needs to be introduced. Given two\n",
   "tasks": [
     {
       "key": "open-access status",
@@ -34,86 +35,24 @@
       ]
     },
     {
-      "key": "author1:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 1,
-      "author_name": "Preuß, Oliver Ludger",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Machine Learning and Optimisation, Paderborn University, Paderborn, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author2:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 2,
-      "author_name": "Rook, Jeroen",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Data Management and Biometrics, University of Twente, Enschede, The Netherlands"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author3:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 3,
-      "author_name": "Trautmann, Heike",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Data Management and Biometrics, University of Twente, Enschede, The Netherlands",
-            "Machine Learning and Optimisation, Paderborn University, Paderborn, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
       "key": "editors",
       "field": "editors",
       "target": "paper",
       "author_position": null,
       "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
-    },
-    {
-      "key": "abstract",
-      "field": "abstract",
-      "target": "paper",
-      "author_position": null,
-      "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
-    },
-    {
-      "key": "keywords",
-      "field": "keywords",
-      "target": "paper",
-      "author_position": null,
-      "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Smith, Stephen",
+            "Correia, João",
+            "Cintrano, Christian"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
     },
     {
       "key": "volume",

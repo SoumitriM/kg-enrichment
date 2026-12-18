@@ -82,7 +82,22 @@
             "University of Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4292103359",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "after_code": "verified_agreement"
@@ -112,7 +127,22 @@
             "University of Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4292103359",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "after_code": "verified_agreement"
@@ -168,7 +198,22 @@
             "TU Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4292103359",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "TU Dresden, Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "after_code": "verified_agreement"
@@ -198,7 +243,17 @@
             "University of Münster, Germany and University of Twente, The Netherlands"
           ],
           "source_url": "https://api.openalex.org/works/W4292103359",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -211,8 +266,21 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Deep Learning",
+            "Fitness Landscape",
+            "Exploratory Landscape Analysis",
+            "Continuous Black-Box Optimization"
+          ],
+          "source_url": "https://arxiv.org/pdf/2204.05752",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "review_single_source"
     },
     "editors": {
       "gap": {
@@ -416,10 +484,11 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "review_disagreement",
+      "status": "verified_agreement",
       "value": "Proceedings of the Genetic and Evolutionary Computation Conference",
       "families": [
-        "crossref"
+        "crossref",
+        "openalex"
       ],
       "support": [
         {
@@ -429,19 +498,15 @@
             "Proceedings of the Genetic and Evolutionary Computation Conference"
           ],
           "source_url": "https://api.crossref.org/works/10.1145/3512290.3528834"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Genetic and Evolutionary Computation Conference (GECCO)",
+          "source_url": "https://api.openalex.org/works/W4292103359"
         }
       ],
-      "alternatives": [
-        {
-          "value": "Genetic and Evolutionary Computation Conference (GECCO)",
-          "families": [
-            "openalex"
-          ],
-          "sources": [
-            "https://api.openalex.org/works/W4292103359"
-          ]
-        }
-      ]
+      "alternatives": []
     },
     "isbn": {
       "status": "verified_one_source",

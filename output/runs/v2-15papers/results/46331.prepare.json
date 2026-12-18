@@ -120,10 +120,25 @@
             "Information Systems and Statistics, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3013829496",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9207338",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -141,10 +156,25 @@
             "Information Systems and Statistics, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3013829496",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9207338",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:orcid": {
       "gap": {
@@ -188,10 +218,25 @@
             "Information Systems and Statistics, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3013829496",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9207338",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -201,8 +246,20 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Deep Learning",
+            "Adversarial Training",
+            "Multi-step Adversaries"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9207338",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "editors": {
       "gap": {
@@ -393,18 +450,18 @@
     "venue (journal / proceedings / book title)": {
       "status": "review_disagreement",
       "value": "Proceedings of the International Joint Conference on Neural Networks (IJCNN)",
-      "families": [],
-      "support": [],
-      "alternatives": [
+      "families": [
+        "openalex"
+      ],
+      "support": [
         {
+          "family": "openalex",
+          "source": "openalex",
           "value": "International Joint Conference on Neural Networks (IJCNN)",
-          "families": [
-            "openalex"
-          ],
-          "sources": [
-            "https://api.openalex.org/works/W3013829496"
-          ]
-        },
+          "source_url": "https://api.openalex.org/works/W3013829496"
+        }
+      ],
+      "alternatives": [
         {
           "value": [
             "2020 International Joint Conference on Neural Networks (IJCNN)"

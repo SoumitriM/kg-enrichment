@@ -1,0 +1,115 @@
+{
+  "ris_id": "66254",
+  "title": "Analysis of Deadline Miss Rates for Uniprocessor Fixed-Priority Scheduling",
+  "year": "2019",
+  "authors": [
+    "Chen, Kuan-Hsun",
+    "Von Der Bruggen, Georg",
+    "Chen, Jian-Jia"
+  ],
+  "doi": "10.1109/rtcsa.2018.00028",
+  "landing_url": "https://doi.org/10.1109/rtcsa.2018.00028",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/sample20/review_pdfs/66254.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8607246",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nAnalysis of Deadline Miss Rates for Uniprocessor Fixed-Priority Scheduling\nKuan-Hsun Chen, Georg von der Brüggen, and Jian-Jia Chen\nDepartment of Informatics, TU Dortmund University, Germany\nE-mail: {kuan-hsun.chen, georg.von-der-brueggen, jian-jia.chen} @tu-dortmund.de\nAbstract—Timeliness is an important feature for many\nembedded systems. Although soft real-time embedded systems\ncan tolerate and allow certain deadline misses, it is still\nimportant to quantify them to justify whether the considered\nsystems are acceptable. In this paper, we provide a way\nto safely over-approximate the expected deadline miss rate\nfor a speciﬁc sporadic real-time task under ﬁxed-priority\npreemptive scheduling in uniprocessor systems. Our approach\nis compatible with the existing results in the literature that\ncalculate the probability of deadline misses either based on the\nconvolution-based approaches or analytically. We demonstrate\nour approach by considering randomly generated task sets with\nan execution behavior that simulates jobs that are subjected to\nsoft errors incurred by hardware transient faults under a given\nfault rate. To empirically gather the deadline miss rates, we\nimplemented an event-based simulator with a fault-injection\nmodule and release the scripts. With extensive simulations\nunder different fault rates, we evaluate the efﬁciency and the\npessimism of our approach. The evaluation results show that\nour approach is effective to derive an upper bound of the\nexpected deadline miss rate and efﬁcient with respect to the\nrequired computation time.\nKeywords - Soft Real-Time Systems; Deadline Miss Rate\nI. INTRODUCTION\nTimeliness is an important feature for many embedded\nsystems. Speciﬁcally, for safety-critical systems, hard real-\ntime guarantees are of importance to ensure that the results\nare not just functionally correct but also always delivered\nwithin given timing constraints. In such hard real-time\nsystems, it is assumed that any deadline miss can lead\nto a catastrophe and must be avoided. By contrast, soft\nreal-time systems can tolerate a certain amount of deadline\nmisses. However, intuitively, deadline misses in soft real-\ntime systems should still be avoided as much as possible,\nand it is important to quantify the deadline misses to justify\nwhether the considered systems are acceptable.\nThe existing approaches can in general be classiﬁed into\nstatic and statistical approaches. A static approach, e.g.,\n[10], quantiﬁes the maximum tardiness (or lateness) of a task,\ndeﬁned as the difference between the worst-case response\ntime of the task and its relative deadline. Such a static\nquantiﬁcation provides a means to justify the maximum\nover-run with respect to the deadline, but it does not provide\nthe frequency of deadline misses. Alternatively, a statistical\napproach provides statistical quantiﬁcation such as deadline\nmiss rates, e.g., [16], probabilistic response-time analyses,\ne.g., [2, 3, 11, 19, 22], and the probability of deadline misses,\ne.g., [8, 19, 24].\nBoth the deadline miss rate as well as the probability\nof deadline misses are important performance indicators\nto evaluate the extent of requirements compliance for soft\nreal-time systems. Nevertheless, existing probabilistic ap-\nproaches, i.e., [2, 3, 11, 19, 22], focus on ﬁnding the proba-\nbility of the ﬁrst deadline miss, and it is assumed that after\na deadline miss the system either discards the job missing\nits deadline or reboots itself. Therefore, the probability of\none deadline miss directly relates to the deadline miss rate\nsince all jobs can be considered individually. However, those\nvery restrictive assumptions often do not hold in practice, as\naborting jobs or rebooting the system after a deadline miss\nis not always an option. If this is the case, the additional\nworkload due to a deadline miss may trigger further deadline\nmisses. Hence, the actual deadline miss rate may be greater\nthan the probability of the ﬁrst deadline miss as shown in\nthe following example.\nConsider two implicit-deadline periodic tasks τ1 and τ2\nunder ﬁxed-priority preemptive scheduling. Task τ1 has a\nworst-case execution time (WCET) of 2 and a period of\n3. Task τ2 has a period of 5 and two distinct versions\nidentiﬁed by the different resulting WCETs, which is either\n1 or 2.25. Assume that for each job of τ2 one of the two\nversions is executed with 50% probability. Since the ﬁrst\njob of τ2 will meet its deadline if it is executed for 1 time\nunit and miss the deadline if it is executed for 2.25 time\nunits, the probability of deadline miss for the ﬁrst job is\n50%. However, as shown in Figure 1, once the ﬁrst job\nof τ2 executes 2.25 time units, which leads to its deadline\nmiss, the second job deﬁnitely misses its deadline as well.\nIn this example, the probability that the ﬁrst job of τ2\nmisses its deadline is 50% and therefore at least 2 of the\n3 jobs of τ2 miss their deadline in this case. Obviously,\nthe occurrence of a pattern that leads to a greater deadline\nmiss rate than 50% does not mean the actual miss rate is\ngreater than 50% as well, since all other possible patterns\nand the related possibility must be considered. Furthermore,\na deadline miss at time 15 will propagate into the next\nhyper-period1, which complicates the calculation. Hence,\nto estimate the actual deadline miss rate in the displayed\nscenario, we deployed the aforementioned setting in our\n1The hyper-period is the least common multiple of all task periods.\n168\n2018 IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)\n2325-1301/18/$31.00 ©2018 IEEE\nDOI 10.1109/RTCSA.2018.00028\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 09,2026 at 18:50:44 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nτ1\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\nτ2\nτ2 misses the deadline two times!\nFigure 1: An example schedule showing that a deadline miss of the ﬁrst job of τ2 (at time 5) directly leads to an additional\ndeadline miss of the second job of τ2 (at time 10). For τ2, same color blocks represent the same j-th job. The upward arrows\nrepresent the arrival time for each job, whereas the next downward arrow represent the related deadline.\nevent-based simulator (to be detailed in Section VI). The\nempirical results show that the deadline miss rate on average\nwas 93.04% over 100 simulations where in each simulation\nﬁve million jobs of τ2 were considered. This shows that it is\nnecessary to analyze more than just the ﬁrst deadline miss of\na task when considering the deadline miss rate if aborting\njobs or rebooting the system after a deadline miss is not\npossible.\nRegarding the deadline miss rate, most results in this\ndirection, e.g., [5, 12, 13, 15, 21], consider measurement-\nbased evaluations. They assume ﬁxed job arrival times and\nhave to run the system up to a signiﬁcant number of jobs\nto reach a statistically meaningful conclusion. Therefore,\nsuch evaluations are time consuming and may be difﬁcult\nto be applied in practice. To the best of our knowledge, the\nonly exception is the convolution-based analysis in [16], in\nwhich Manolache et al. quantiﬁed the deadline miss rate\nanalytically. However, their convolution-based analysis is\nonly applicable for a very restrictive model, i.e., the tasks\nin the considered system are strictly periodic and sched-\nuled under non-preemptive ﬁxed-priority scheduling. Under\nthese restrictions, the deadline miss rate can be derived\nby enumerating all possible transitions with convolution-\nbased analyses. However, as recently shown in [8, 24],\nconvolution-based analyses are computationally expensive\nwhen determining the deadline miss probability of a task.\nThis implies that calculating the deadline miss rate with a\nconvolution based approach suffers from the high compu-\ntational complexity as well. A more detailed review of the\nrelated work can be found in Section II.\nOverall, most existing approaches only focus on the\nprobability of one deadline miss, but do not to provide any\nquantiﬁcation on the deadline miss rate. An intuitive way\nis to deploy a simulation to exhaustively derive a tight but\nsafe estimation of the deadline miss rate, i.e, close to the\nreal value without under estimating it. However, as Butler\nand Finelli stated in [6], Life-testing of ultrareliable software\nis infeasible, i.e., the amount of time needed to perform the\nsimulations is too large. Therefore, a statistical quantiﬁcation\nthat can efﬁciently derive the deadline miss rate is desired.\nTo the best of our knowledge, this is the ﬁrst paper providing\na safe upper bound on the expected deadline miss rate of\na speciﬁc task. Through extensive simulations, we evaluate\nthe analysis time and the results of our approach, compared\nto our event-based simulator, under different fault rates.\nContributions: In this paper, we consider the deadline miss\nrate for soft real-time task system without rebooting after\ndeadline misses. We demonstrate our approach considering\nsoft errors incurred by transient faults. Our main contribu-\ntions are listed as follows:\n• To analyze the deadline miss rate, we show how jobs\nof a speciﬁc task in all possible schedules can be\npartitioned into busy intervals with different numbers\nof consecutive deadline misses in Section IV.\n• In Section V we ﬁrst show how this probability can\nbe over-approximated. Afterwards, we discuss how to\nleverage on approaches in the literature that over-\napproximate the deadline miss probability of individual\njobs to derive a safe upper bound on the expected\ndeadline miss rate.\n• To empirically gather deadline miss rates, we also im-\nplement an event-driven simulator with the distributed\nexecution times among tasks in Section VI.\n• Considering randomized task sets where each task has\ntwo distinct WCETs, we analyze the expected miss\nrates derived by our approach and compare them to\nthe empirical deadline miss rates derived by the event-\ndriven simulator under different settings for the system\nutilization and the fault rate in Section VII.\nII. RELATED WORK\nSeveral results that based on probabilistic response-time\nanalyses approximate the probability that the system has a\ndeadline miss can be found in the literature [2, 3, 11, 19, 22].\nFor periodic real-time task systems, Diaz et al. [11] provided\na framework to determine the deadline miss probability.\nTanasa et al. [22] adopted the Weierstrass Approximation\nand applied a customized decomposition procedure to de-\nrive the deadline miss probability among all the possible\ncombinations. However, both of them only work for small\nexamples, i.e., 7 and 25 jobs in the hyper-period, respec-\ntively. For sporadic real-time task systems, Axer et al. [2]\niterated over the activations of released jobs to evaluate the\nresponse-time distribution for non-preemptive ﬁxed-priority\nscheduling. Maxim and Cucu-Grosjean [19] proposed a\nprobabilistic response time analysis and probabilistic min-\nimum inter-arrival times based on job-level convolution.\n169\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 09,2026 at 18:50:44 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2019",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": 2018,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/rtcsa.2018.00028"
+          ]
+        },
+        {
+          "value": 2018,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2910692850"
+          ]
+        }
+      ]
+    }
+  ]
+}

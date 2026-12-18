@@ -1,0 +1,1001 @@
+{
+  "ris_id": "46356",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46356.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-319-54157-0_28",
+          "source_url": "https://doi.org/10.1007/978-3-319-54157-0_28",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-319-54157-0_28",
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-319-54157-0_28\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-319-54157-0_28",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "open_access.oa_status = \"green\", oa_url = http://hdl.handle.net/10400.8/15356"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Li, L",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, 2333CA, Leiden, The Netherlands",
+            "School of Electronic Science and Engineering, National University of Defense Technology, Changsha, 410073, Hunan, China"
+          ],
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            },
+            {
+              "ror": "https://ror.org/05d2yfz11",
+              "name": "National University of Defense Technology"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, 2333CA, Leiden, The Netherlands",
+            "School of Electronic Science and Engineering, National University of Defense Technology, Changsha, 410073, Hunan, China"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Yevseyeva, I",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Technology, School of Computer Science and Informatics, De Montfort University, Leicester, LE1 9BH, UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/0312pnr83",
+              "name": "De Montfort University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Faculty of Technology, School of Computer Science and Informatics, De Montfort University, Leicester, LE1 9BH, UK"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Basto-Fernandes, V",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4269-5114",
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "openalex author ORCID 0000-0003-4269-5114"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4269-5114",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4269-5114/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Basto-Fernandes, V",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Instituto Universitário de Lisboa (ISCTE-IUL), University Institute of Lisbon, ISTAR-IUL, Av. das Forças Armadas, 1649-026, Lisbon, Portugal",
+            "School of Technology and Management, Computer Science and Communications Research Centre, Polytechnic Institute of Leiria, 2411-901, Leiria, Portugal"
+          ],
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/014837179",
+              "name": "Iscte – Instituto Universitário de Lisboa"
+            },
+            {
+              "ror": "https://ror.org/010dvvh94",
+              "name": "Universidade de Leiria e Oeste"
+            },
+            {
+              "ror": "https://ror.org/03r76m759",
+              "name": "Centro de Investigação em Informática e Comunicações"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Instituto Universitário de Lisboa (ISCTE-IUL), University Institute of Lisbon, ISTAR-IUL, Av. das Forças Armadas, 1649-026, Lisbon, Portugal",
+            "School of Technology and Management, Computer Science and Communications Research Centre, Polytechnic Institute of Leiria, 2411-901, Leiria, Portugal"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Information Systems, University of Münster, 48149, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Jing, N",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Electronic Science and Engineering, National University of Defense Technology, Changsha, 410073, Hunan, China"
+          ],
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/05d2yfz11",
+              "name": "National University of Defense Technology"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "School of Electronic Science and Engineering, National University of Defense Technology, Changsha, 410073, Hunan, China"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Emmerich, M",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7342-2090",
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "openalex author ORCID 0000-0002-7342-2090"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7342-2090",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7342-2090/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Emmerich, M",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, 2333CA, Leiden, The Netherlands"
+          ],
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/027bh9e22",
+              "name": "Leiden University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, 2333CA, Leiden, The Netherlands"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Preference",
+            "Evolutionary Multiobjective Optimization",
+            "Multicriteria decision making",
+            "OWL ontology",
+            "Prot ́eg ́e"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Li, L",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6347-6108",
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "openalex author ORCID 0000-0002-6347-6108"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Yevseyeva, I",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1627-7624",
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "openalex author ORCID 0000-0002-1627-7624"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Jing, N",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3445-6658",
+          "source_url": "https://api.openalex.org/works/W2588955868",
+          "evidence": "openalex author ORCID 0000-0003-3445-6658"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Building and Using an Ontology of Preference-Based Multiobjective Evolutionary Algorithms",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Building and Using an Ontology of Preference-Based Multiobjective Evolutionary Algorithms",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Building and Using an Ontology of Preference-Based Multiobjective Evolutionary Algorithms",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Building and Using an Ontology of Preference-Based Multiobjective Evolutionary Algorithms",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Building and Using an Ontology of Preference-Based Multiobjective Evolutionary Algorithms",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2017",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2017,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2017,
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2017",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2017",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Li",
+        "Yevseyeva",
+        "Basto-Fernandes",
+        "Trautmann",
+        "Jing",
+        "Emmerich"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Li",
+            "Yevseyeva",
+            "Basto-Fernandes",
+            "Trautmann",
+            "Jing",
+            "Emmerich"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Li",
+            "Yevseyeva",
+            "Basto-Fernandes",
+            "Trautmann",
+            "Jing",
+            "Emmerich"
+          ],
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Li",
+            "Yevseyeva",
+            "Basto-Fernandes",
+            "Trautmann",
+            "Jing",
+            "Emmerich"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-319-54157-0_28",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-319-54157-0_28",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-319-54157-0_28",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Evolutionary Multi-Criterion Optimization: 9$^th$ International Conference, EMO 2017, Münster, Germany, March 19-22, 2017, Proceedings",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Evolutionary Multi-Criterion Optimization"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Evolutionary Multi-Criterion Optimization",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-319-54157-0_28"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-319-54157-0"
+      ],
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783319541563",
+            "9783319541570"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-319-54156-3",
+            "978-3-319-54157-0"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-319-54157-0_28"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "406",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "406",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "406",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "406",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "421",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "421",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "421",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "421",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer International Publishing",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer International Publishing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Integrating user preferences in Evolutionary Multiobjective Optimization (EMO) is currently a prevalent research topic. There is a large variety of preference handling methods (originated from Multicriteria decision making, MCDM) and EMO methods, which have been combined in various ways. This paper proposes a Web Ontology Language (OWL) ontology to model and systematize the knowledge of preference-based multiobjective evolutionary algorithms (PMOEAs). Detailed procedure is given on how to build and use the ontology with the help of Protégé. Different use-cases, including training new learners, querying and reasoning are exemplified and show remarkable benefit for both EMO and MCDM communities.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Integrating user preferences in Evolutionary Multiobjective Optimization (EMO) is currently a prevalent research topic. There is a large variety of preference handling methods (originated from Multicriteria decision making, MCDM) and EMO methods, which have been combined in various ways. This paper proposes a Web Ontology Language (OWL) ontology to model and systematize the knowledge of preference-based multiobjective evolutionary algorithms (PMOEAs). Detailed procedure is given on how to build and use the ontology with the help of Protégé. Different use-cases, including training new learners, querying and reasoning are exemplified and show remarkable benefit for both EMO and MCDM communities.",
+          "source_url": "https://link.springer.com/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Integrating user preferences in Evolutionary Multiobjective Optimization (EMO) is currently a prevalent research topic. There is a large variety of preference handling methods (originated from Multicriteria decision making, MCDM) and EMO methods, which have been combined in various ways. This paper proposes a Web Ontology Language (OWL) ontology to model and systematize the knowledge of preference-based multiobjective evolutionary algorithms (PMOEAs). Detailed procedure is given on how to build and use the ontology with the help of Protégé. Different use-cases, including training new learners, querying and reasoning are exemplified and show remarkable benefit for both EMO and MCDM communities.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Li, L",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Longmei Li",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Longmei Li",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Li, L",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Yevseyeva, I",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Iryna Yevseyeva",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Iryna Yevseyeva",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Basto-Fernandes, V",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Vitor Basto-Fernandes",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Vítor Basto-Fernandes",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Jing, N",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ning Jing",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ning Jing",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Emmerich, M",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Michael Emmerich",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-319-54157-0_28"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Michael Emmerich",
+          "source_url": "https://api.openalex.org/works/W2588955868"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Emmerich, M",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-319-54157-0_28.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

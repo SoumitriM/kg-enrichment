@@ -1,0 +1,541 @@
+{
+  "ris_id": "63258",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1090/proc/16867",
+          "source_url": "https://doi.org/10.1090/proc/16867",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1090/proc/16867",
+          "source_url": "https://api.openalex.org/works/W4393901919",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1090/proc/16867\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1090/proc/16867",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4393901919",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Tao, Youshan",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Mathematical Sciences, CMA-Shanghai, Shanghai Jiao Tong University, Shanghai 200240, People’s Republic of China"
+          ],
+          "source_url": "https://api.openalex.org/works/W4393901919",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/0220qvk04",
+              "name": "Shanghai Jiao Tong University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Winkler, Michael",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Universität Paderborn, Institut für Mathematik, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4393901919",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Tao, Youshan",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Winkler, Michael",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-3151-064X",
+          "source_url": "https://api.openalex.org/works/W4393901919",
+          "evidence": "openalex author ORCID 0000-0002-3151-064X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Global smooth solutions in a chemotaxis system modeling immune response to a solid tumor",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Global smooth solutions in a chemotaxis system modeling immune response to a solid tumor",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Global smooth solutions in a chemotaxis system modeling immune response to a solid tumor",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2024",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2024,
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2024,
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Tao",
+        "Winkler"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Tao",
+            "Winkler"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Tao",
+            "Winkler"
+          ],
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1090/proc/16867",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1090/proc/16867",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1090/proc/16867",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Proceedings of the American Mathematical Society",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Proceedings of the American Mathematical Society"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Proceedings of the American Mathematical Society",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0002-9939",
+        "1088-6826"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1088-6826",
+            "0002-9939"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0002-9939",
+            "1088-6826"
+          ],
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 152,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "152",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "152",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "10",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "4325",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4325",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4325",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "4341",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4341",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4341",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "American Mathematical Society (AMS)",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "American Mathematical Society (AMS)",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "<p>This manuscript studies a no-flux initial-boundary value problem for a four-component chemotaxis system that has been proposed as a model for the response of cytotoxic T-lymphocytes to a solid tumor. In contrast to classical Keller-Segel type situations focusing on two-component interplay of chemotaxing populations with a signal directly secreted by themselves, the presently considered system accounts for a certain indirect mechanism of attractant evolution. Despite the presence of a zero-order exciting nonlinearity of quadratic type that forms a core mathematical feature of the model, the manuscript asserts the global existence of classical solutions for initial data of arbitrary size in three-dimensional domains.</p>",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "This manuscript studies a no-flux initial-boundary value problem for a four-component chemotaxis system that has been proposed as a model for the response of cytotoxic T-lymphocytes to a solid tumor. In contrast to classical Keller-Segel type situations focusing on two-component interplay of chemotaxing populations with a signal directly secreted by themselves, the presently considered system accounts for a certain indirect mechanism of attractant evolution. Despite the presence of a zero-order exciting nonlinearity of quadratic type that forms a core mathematical feature of the model, the manuscript asserts the global existence of classical solutions for initial data of arbitrary size in three-dimensional domains.",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "This manuscript studies a no-flux initial-boundary value problem for a four-component chemotaxis system that has been proposed as a model for the response of cytotoxic T-lymphocytes to a solid tumor. In contrast to classical Keller-Segel type situations focusing on two-component interplay of chemotaxing populations with a signal directly secreted by themselves, the presently considered system accounts for a certain indirect mechanism of attractant evolution. Despite the presence of a zero-order exciting nonlinearity of quadratic type that forms a core mathematical feature of the model, the manuscript asserts the global existence of classical solutions for initial data of arbitrary size in three-dimensional domains.",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Tao, Youshan",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Youshan Tao",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Youshan Tao",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Winkler, Michael",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Michael Winkler",
+          "source_url": "https://api.crossref.org/works/10.1090/proc/16867"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Michael Winkler",
+          "source_url": "https://api.openalex.org/works/W4393901919"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

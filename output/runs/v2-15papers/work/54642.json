@@ -85,6 +85,17 @@
     },
     {
       "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "Exploratory landscape analysis (ELA) is a well-established tool to characterize optimization problems via numerical features. ELA is used for problem comprehension, algorithm design, and applications such as automated algorithm selection and configuration. Until recently, however, ELA was limited to search spaces with either continuous or discrete variables, neglecting problems with mixed variable types. This gap was addressed in a recent study that uses an approach based on target-encoding to compute exploratory landscape features for mixed-variable problems. In this work, we investigate an alternative encoding scheme based on SHAP values. While these features do not lead to better results in the algorithm selection setting considered in previous work, the two different encoding mechanisms exhibit complementary performance. Combining both feature sets into a hybrid approach outperforms each encoding mechanism individually. Finally, we experiment with two different ways of meta-selecting between the two feature sets. Both approaches are capable of taking advantage of the performance complementarity of the models trained on target-encoded and SHAP-encoded feature sets, respectively.",
+      "source": "springer",
+      "source_url": null,
+      "evidence": "abstract",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
       "field": "issn",
       "level": "optional",
       "value": [
@@ -110,8 +121,10 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-031-70068-2_10",
       "evidence": "ISBN = ['9783031700675', '9783031700682'], isbn-type = [{'value': '9783031700675', 'type': 'print'}, {'value': '9783031700682', 'type': 'electronic'}]",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -170,13 +183,12 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Big Data Analytics in Transportation, TU Dresden, Dresden, Germany",
-        "ScaDS.AI, Dresden, Germany",
-        "TU Dresden - Technische Universität Dresden = Dresden University of Technology (TU Dresden 01062 Dresden - Germany)"
+        "TU Dresden - Technische Universität Dresden = Dresden University of Technology (TU Dresden 01062 Dresden - Germany)",
+        "ScaDS.AI, Dresden, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4402289639",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -206,7 +218,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4402289639",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -237,7 +249,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4402289639",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -253,18 +265,12 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4402289639",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
   ],
   "web_gaps": [
-    {
-      "target": "paper",
-      "field": "abstract",
-      "level": "required",
-      "reason": "empty"
-    },
     {
       "target": "paper",
       "field": "keywords",

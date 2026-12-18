@@ -1,0 +1,680 @@
+{
+  "ris_id": "48699",
+  "pdf": "output/runs/sample100/review_pdfs/48699.pdf",
+  "pdf_source": "https://content.openalex.org/works/W3181644287.pdf",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1111/ejn.15383",
+          "source_url": "https://doi.org/10.1111/ejn.15383",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1111/ejn.15383",
+          "source_url": "https://api.openalex.org/works/W3181644287",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1111/ejn.15383\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1111/ejn.15383",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W3181644287",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/ejn.15383"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Krause, Daniel",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Psychology and Movement Science, Department of Sport and Health, Faculty of Science Paderborn University Paderborn Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Psychology and Movement Science, Department of Sport and Health, Faculty of Science, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3181644287",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Richert, Benjamin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Psychology and Movement Science, Department of Sport and Health, Faculty of Science Paderborn University Paderborn Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Psychology and Movement Science, Department of Sport and Health, Faculty of Science, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3181644287",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Weigelt, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Psychology and Movement Science, Department of Sport and Health, Faculty of Science Paderborn University Paderborn Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Psychology and Movement Science, Department of Sport and Health, Faculty of Science, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W3181644287",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Richert, Benjamin",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Weigelt, Matthias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0348-9097",
+          "source_url": "https://api.openalex.org/works/W3181644287",
+          "evidence": "openalex author ORCID 0000-0002-0348-9097"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Neurophysiology of embodied mental rotation: Event‐related potentials in a mental rotation task with human bodies as compared to alphanumeric stimuli",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Neurophysiology of embodied mental rotation: Event‐related potentials in a mental rotation task with human bodies as compared to alphanumeric stimuli",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Neurophysiology of embodied mental rotation: Event‐related potentials in a mental rotation task with human bodies as compared to alphanumeric stimuli",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Neurophysiology of embodied mental rotation: Event‐related potentials in a mental rotation task with human bodies as compared to alphanumeric stimuli",
+          "source_url": "https://content.openalex.org/works/W3181644287.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2021",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2021,
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2021,
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Krause",
+        "Richert",
+        "Weigelt"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Krause",
+            "Richert",
+            "Weigelt"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Krause",
+            "Richert",
+            "Weigelt"
+          ],
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Krause",
+            "Richert",
+            "Weigelt"
+          ],
+          "source_url": "https://content.openalex.org/works/W3181644287.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1111/ejn.15383",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1111/ejn.15383",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1111/ejn.15383",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "European Journal of Neuroscience",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "European Journal of Neuroscience"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "European Journal of Neuroscience",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0953-816X",
+        "1460-9568"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0953-816X",
+            "1460-9568"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0953-816X",
+            "1460-9568"
+          ],
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 54,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "54",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "54",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "4",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "4",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "4",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "5384",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "5384",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "5384",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "5403",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "5403",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "5403",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Wiley",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Wiley",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "<jats:title>Abstract</jats:title><jats:p>The present study examines if the neural signature of information processing in mental rotation tasks is moderated by stimulus characteristics (e.g., body‐related vs. non‐body‐related stimuli). In the present experiment, stimulus sets of human figures (back view; left vs. right arm abduction) and alphanumeric characters (‘R’; normal vs. mirrored view) were scrutinized with event‐related potentials (ERPs) in the electroencephalography (EEG). Participants had to judge parity between an upright (0° orientation) and a comparison stimulus (stimulus disparity; 0°, 45°, 90°, 135° or 180°). There was a main effect of stimulus disparity for the behavioural (response time and error rates), as well as for the neural data (rotation‐related negativity, RRN). The interaction of stimulus disparity and stimulus type was significant for the RRN, but not for the response time. Lower RRN amplitudes for letters indicate a more pronounced use of alternative processes (e.g., memory retrieval), which seems to be reflected in higher N350 amplitudes. Moreover, the increase of the RRN amplitude and the increase in response time as a function of disparity were positively correlated. Task differences were evident for several ERP components (i.e., N150, P150 and N250), being independent of disparity, which might reflect differences in early and late object cognition prior to the mental rotation process itself. This might be associated with the task‐dependent activation of embodied cognition processes in mental rotation tasks.</jats:p>",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "The present study examines if the neural signature of information processing in mental rotation tasks is moderated by stimulus characteristics (e.g., body‐related vs. non‐body‐related stimuli). In the present experiment, stimulus sets of human figures (back view; left vs. right arm abduction) and alphanumeric characters (‘R’; normal vs. mirrored view) were scrutinized with event‐related potentials (ERPs) in the electroencephalography (EEG). Participants had to judge parity between an upright (0° orientation) and a comparison stimulus (stimulus disparity; 0°, 45°, 90°, 135° or 180°). There was a main effect of stimulus disparity for the behavioural (response time and error rates), as well as for the neural data (rotation‐related negativity, RRN). The interaction of stimulus disparity and stimulus type was significant for the RRN, but not for the response time. Lower RRN amplitudes for letters indicate a more pronounced use of alternative processes (e.g., memory retrieval), which seems to be reflected in higher N350 amplitudes. Moreover, the increase of the RRN amplitude and the increase in response time as a function of disparity were positively correlated. Task differences were evident for several ERP components (i.e., N150, P150 and N250), being independent of disparity, which might reflect differences in early and late object cognition prior to the mental rotation process itself. This might be associated with the task‐dependent activation of embodied cognition processes in mental rotation tasks.",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The present study examines if the neural signature of information processing in mental rotation tasks is moderated by stimulus characteristics (e.g., body-related vs. non-body-related stimuli). In the present experiment, stimulus sets of human figures (back view; left vs. right arm abduction) and alphanumeric characters ('R'; normal vs. mirrored view) were scrutinized with event-related potentials (ERPs) in the electroencephalography (EEG). Participants had to judge parity between an upright (0° orientation) and a comparison stimulus (stimulus disparity; 0°, 45°, 90°, 135° or 180°). There was a main effect of stimulus disparity for the behavioural (response time and error rates), as well as for the neural data (rotation-related negativity, RRN). The interaction of stimulus disparity and stimulus type was significant for the RRN, but not for the response time. Lower RRN amplitudes for letters indicate a more pronounced use of alternative processes (e.g., memory retrieval), which seems to be reflected in higher N350 amplitudes. Moreover, the increase of the RRN amplitude and the increase in response time as a function of disparity were positively correlated. Task differences were evident for several ERP components (i.e., N150, P150 and N250), being independent of disparity, which might reflect differences in early and late object cognition prior to the mental rotation process itself. This might be associated with the task-dependent activation of embodied cognition processes in mental rotation tasks.",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Krause, Daniel",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Daniel Krause",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Daniel Krause",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Krause, Daniel",
+          "source_url": "https://content.openalex.org/works/W3181644287.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "review_disagreement",
+      "value": "orcid.org/0000-0001-5391-885X",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "0000-0001-5391-885X",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1111/ejn.15383"
+          ]
+        },
+        {
+          "value": "0000-0001-5391-885X",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3181644287"
+          ]
+        }
+      ]
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Richert, Benjamin",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Benjamin Richert",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Benjamin Richert",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Richert, Benjamin",
+          "source_url": "https://content.openalex.org/works/W3181644287.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Weigelt, Matthias",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Matthias Weigelt",
+          "source_url": "https://api.crossref.org/works/10.1111/ejn.15383"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Matthias Weigelt",
+          "source_url": "https://api.openalex.org/works/W3181644287"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Weigelt, Matthias",
+          "source_url": "https://content.openalex.org/works/W3181644287.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

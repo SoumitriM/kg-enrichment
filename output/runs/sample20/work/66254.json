@@ -1,0 +1,246 @@
+{
+  "ris_id": "66254",
+  "ris_url": "https://ris.uni-paderborn.de/record/66254",
+  "type": "conference",
+  "year": "2019",
+  "title": "Analysis of Deadline Miss Rates for Uniprocessor Fixed-Priority Scheduling",
+  "venue": "2018 IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)",
+  "ris_doi": "10.1109/rtcsa.2018.00028",
+  "authors": [
+    {
+      "position": 1,
+      "first_name": "Kuan-Hsun",
+      "last_name": "Chen",
+      "orcid": "0000-0002-7110-921X"
+    },
+    {
+      "position": 2,
+      "first_name": "Georg",
+      "last_name": "Von Der Bruggen",
+      "orcid": null
+    },
+    {
+      "position": 3,
+      "first_name": "Jian-Jia",
+      "last_name": "Chen",
+      "orcid": null
+    }
+  ],
+  "ris_values": {
+    "publication": "2018 IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)",
+    "publisher": "IEEE"
+  },
+  "match": {
+    "status": "found",
+    "doi": "10.1109/rtcsa.2018.00028",
+    "openalex_id": "https://openalex.org/W2910692850",
+    "crossref_doi": "10.1109/rtcsa.2018.00028",
+    "canonical_link": "https://doi.org/10.1109/rtcsa.2018.00028",
+    "identity": {
+      "openalex": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      },
+      "crossref": {
+        "title_ratio": 1.0,
+        "year_ok": true,
+        "first_author_ok": true,
+        "passed": true
+      }
+    },
+    "api_record_urls": {
+      "crossref": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028",
+      "openalex": "https://api.openalex.org/works/W2910692850",
+      "doi": "https://doi.org/10.1109/rtcsa.2018.00028"
+    },
+    "container_title": [
+      "2018 IEEE 24th International Conference on Embedded and Real-Time Computing Systems and Applications (RTCSA)"
+    ]
+  },
+  "api_candidates": [
+    {
+      "target": "paper",
+      "field": "first page (or article number)",
+      "level": "required",
+      "value": "168",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028",
+      "evidence": "page = \"168-178\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "last page (or article number)",
+      "level": "required",
+      "value": "178",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1109/rtcsa.2018.00028",
+      "evidence": "page = \"168-178\"",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "Timeliness is an important feature for many embedded systems. Although soft real-time embedded systems can tolerate and allow certain deadline misses, it is still important to quantify them to justify whether the considered systems are acceptable. In this paper, we provide a way to safely over-approximate the expected deadline miss rate for a specific sporadic real-time task under fixed-priority preemptive scheduling in uniprocessor systems. Our approach is compatible with the existing results in the literature that calculate the probability of deadline misses either based on the convolution-based approaches or analytically. We demonstrate our approach by considering randomly generated task sets with an execution behavior that simulates jobs that are subjected to soft errors incurred by hardware transient faults under a given fault rate. To empirically gather the deadline miss rates, we implemented an event-based simulator with a fault-injection module and release the scripts. With extensive simulations under different fault rates, we evaluate the efficiency and the pessimism of our approach. The evaluation results show that our approach is effective to derive an upper bound of the expected deadline miss rate and efficient with respect to the required computation time.",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2910692850",
+      "evidence": "abstract_inverted_index (rebuilt)",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
+      "field": "full-text / landing-page url",
+      "level": "optional",
+      "value": "https://doi.org/10.1109/rtcsa.2018.00028",
+      "source": "doi",
+      "source_url": "https://doi.org/10.1109/rtcsa.2018.00028",
+      "evidence": "canonical DOI link",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": true,
+      "spot_check": true
+    },
+    {
+      "target": "paper",
+      "field": "open-access status",
+      "level": "optional",
+      "value": "closed",
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2910692850",
+      "evidence": "open_access.oa_status = \"closed\", oa_url = None",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Chen, Kuan-Hsun",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Department of Informatics, TU Dortmund University, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2910692850",
+      "evidence": "authorships[].raw_affiliation_strings",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Von Der Bruggen, Georg",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0002-8137-3612",
+      "source": "orcid",
+      "source_url": "https://pub.orcid.org/v3.0/0000-0002-8137-3612/works",
+      "evidence": "ORCID works list contains this paper",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Von Der Bruggen, Georg",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Department of Informatics, TU Dortmund University, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2910692850",
+      "evidence": "authorships[].raw_affiliation_strings",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Chen, Jian-Jia",
+      "field": "orcid",
+      "level": "author",
+      "value": "0000-0001-8114-9760",
+      "source": "orcid",
+      "source_url": "https://pub.orcid.org/v3.0/0000-0001-8114-9760/works",
+      "evidence": "ORCID works list contains this paper",
+      "agreeing_sources": [
+        "openalex"
+      ],
+      "skip_verifier": false
+    },
+    {
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Chen, Jian-Jia",
+      "field": "affiliation at time of publication",
+      "level": "author",
+      "value": [
+        "Department of Informatics, TU Dortmund University, Germany"
+      ],
+      "source": "openalex",
+      "source_url": "https://api.openalex.org/works/W2910692850",
+      "evidence": "authorships[].raw_affiliation_strings",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    }
+  ],
+  "web_gaps": [
+    {
+      "target": "paper",
+      "field": "keywords",
+      "level": "required",
+      "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "editors",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "issn",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "isbn",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "volume",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "publisher place",
+      "level": "optional",
+      "reason": "empty"
+    },
+    {
+      "target": "paper",
+      "field": "peer-reviewed flag",
+      "level": "optional",
+      "reason": "unreliable_for_field"
+    }
+  ],
+  "not_searched": []
+}

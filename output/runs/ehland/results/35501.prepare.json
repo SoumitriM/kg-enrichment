@@ -1,0 +1,250 @@
+{
+  "ris_id": "35501",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1163/9789004313378",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004313378",
+          "evidence": "DOI = \"10.1163/9789004313378\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1163/9789004313378",
+          "source_url": "https://api.openalex.org/works/W4231367250",
+          "evidence": "doi = \"https://doi.org/10.1163/9789004313378\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1163/9789004313378",
+          "source_url": "https://doi.org/10.1163/9789004313378",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1163/9789004313378",
+          "source_url": "https://api.openalex.org/works/W4231367250",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1163/9789004313378\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4231367250",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Scholars of the middlebrow have demonstrated that the preferences and choices of both women writers and women readers have suffered considerably from the dismissive attitude of earlier critics. George Eliot’s famous attack on ‘Silly Novels by Lady Novelists’ set the tone for the long tradition of gendered disputes over the literary merit of works of fiction – a controversy which eventually coalesced with a class-based hegemony of taste in the so-called Battle of the Brows. The new research presented in this volume demonstrates that this gendered inflection of the critical debate is not only one-sided but tends to obfuscate the significance the middlebrow literary spectrum had for the wider dissemination of new concepts of gender. By exploring the scope of middlebrow media culture between 1890 and 1945, from household magazines to popular novels, the essays in this volume give evidence of the relative proximity that existed between middlebrow writers and the avant-garde in their concern for gender issues. Contributors: Nicola Bishop, Elke D’hoker, Petra Dierkes-Thrun, Stephanie Eggermont, Christoph Ehland, Wendy Gan, Emma Grundy Haigh, Kate Macdonald, Louise McDonald, Tara MacDonald, Isobel Maddison, Ann Rea, Cornelia Wächter, Alice Wood",
+          "source_url": "https://api.openalex.org/works/W4231367250",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "edition": {
+      "gap": {
+        "target": "paper",
+        "field": "edition",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Middlebrow and Gender: 1890-1945",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Middlebrow and Gender, 1890-1945",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004313378"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Middlebrow and Gender, 1890-1945",
+          "source_url": "https://api.openalex.org/works/W4231367250"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2016",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2016,
+          "source_url": "https://api.crossref.org/works/10.1163/9789004313378"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2016,
+          "source_url": "https://api.openalex.org/works/W4231367250"
+        }
+      ],
+      "alternatives": []
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "9789004313361"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9789004313378",
+            "9789004313361"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1163/9789004313378"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Brill",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "BRILL",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004313378"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4231367250"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "review_disagreement",
+      "value": "book_editor",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "monograph",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1163/9789004313378"
+          ]
+        },
+        {
+          "value": "book",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4231367250"
+          ]
+        }
+      ]
+    }
+  }
+}

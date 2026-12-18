@@ -1,0 +1,168 @@
+{
+  "ris_id": "46309",
+  "title": "Process-Oriented Stream Classification Pipeline: A Literature Review",
+  "year": "2022",
+  "authors": [
+    "Clever, Lena",
+    "Pohl, Janina Susanne",
+    "Bossek, Jakob",
+    "Kerschke, Pascal",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.3390/app12189094",
+  "landing_url": "https://doi.org/10.3390/app12189094",
+  "allowed_publisher_hosts": [
+    "mdpi.com"
+  ],
+  "local_pdf": "output/runs/v2-springer/review_pdfs/46309.pdf",
+  "local_pdf_source": "https://www.mdpi.com/2076-3417/12/18/9094/pdf?version=1663661718",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nCitation: Clever, L.; Pohl, J.S.;\nBossek, J.; Kerschke, P.; Trautmann,\nH. Process-Oriented Stream\nClassiﬁcation Pipeline: A Literature\nReview. Appl. Sci. 2022, 12, 9094.\nhttps://doi.org/10.3390/\napp12189094\nAcademic Editor: Luoyi Fu\nReceived: 1 August 2022\nAccepted: 6 September 2022\nPublished: 9 September 2022\nPublisher’s Note: MDPI stays neutral\nwith regard to jurisdictional claims in\npublished maps and institutional afﬁl-\niations.\nCopyright:\n© 2022 by the authors.\nLicensee MDPI, Basel, Switzerland.\nThis article is an open access article\ndistributed\nunder\nthe\nterms\nand\nconditions of the Creative Commons\nAttribution (CC BY) license (https://\ncreativecommons.org/licenses/by/\n4.0/).\napplied  \nsciences\nReview\nProcess-Oriented Stream Classiﬁcation Pipeline:\nA Literature Review\nLena Clever 1,*, Janina Susanne Pohl 1\n, Jakob Bossek 2, Pascal Kerschke 3 and Heike Trautmann 1,4\n1\nDepartment of Information Systems, University of Münster, 48149 Münster, Germany\n2\nDepartment of Computer Science, RWTH Aachen University, 52062 Aachen, Germany\n3\n“Friedrich List” Faculty of Transport and Trafﬁc Sciences, TU Dresden, 01062 Dresden, Germany\n4\nData Management & Biometrics Group, University of Twente, 7522 NB Enschede, The Netherlands\n*\nCorrespondence: lena.clever@wi.uni-muenster.de\nFeatured Application: Nowadays, many applications and disciplines work on the basis of stream\ndata. Common examples are the IoT sector (e.g., sensor data analysis), or video, image, and text\nanalysis applications (e.g., in social media analytics or astronomy). With our work, we gather\ndifferent approaches and terminology, and give a broad overview over the topic. Our main target\ngroups are practitioners and newcomers to the ﬁeld of data stream classiﬁcation.\nAbstract: Due to the rise of continuous data-generating applications, analyzing data streams has\ngained increasing attention over the past decades. A core research area in stream data is stream\nclassiﬁcation, which categorizes or detects data points within an evolving stream of observations.\nAreas of stream classiﬁcation are diverse—ranging, e.g., from monitoring sensor data to analyzing a\nwide range of (social) media applications. Research in stream classiﬁcation is related to developing\nmethods that adapt to the changing and potentially volatile data stream. It focuses on individual\naspects of the stream classiﬁcation pipeline, e.g., designing suitable algorithm architectures, an\nefﬁcient train and test procedure, or detecting so-called concept drifts. As a result of the many different\nresearch questions and strands, the ﬁeld is challenging to grasp, especially for beginners. This survey\nexplores, summarizes, and categorizes work within the domain of stream classiﬁcation and identiﬁes\ncore research threads over the past few years. It is structured based on the stream classiﬁcation\nprocess to facilitate coordination within this complex topic, including common application scenarios\nand benchmarking data sets. Thus, both newcomers to the ﬁeld and experts who want to widen their\nscope can gain (additional) insight into this research area and ﬁnd starting points and pointers to\nmore in-depth literature on speciﬁc issues and research directions in the ﬁeld.\nKeywords: data mining; big data; stream classiﬁcation; data stream analysis; supervised learning;\nmachine learning\n1. Introduction\nThe analysis of stream data has become increasingly important in recent years. For in-\nstance, applications based on real-time sensor data or images have become indispensable\nin the Internet of Things (IoT). The characteristic of stream data is that it comes in large\nquantities and at a high speed. Moreover, this kind of data often is of relatively large dimen-\nsionality, i.e., it contains numerous features and observations [1]. Manual data processing\nis infeasible; thus, a broad ﬁeld of data stream mining methods has emerged over the years.\nAs in the static environment, the core tasks include unsupervised and supervised learning.\nIn this work, we address research questions and challenges of supervised learning methods\nthat are exposed to data streams—concretely, we focus on stream classiﬁcation. Data stream\nclassiﬁcation ﬁnds several application areas. These include, for example, the detection of\nspeciﬁc gestures or elements in video data, the interpretation of a device’s sensor data,\nor the analysis of telescope data [2,3].\nAppl. Sci. 2022, 12, 9094. https://doi.org/10.3390/app12189094\nhttps://www.mdpi.com/journal/applsci\n\n--- page 2 ---\nAppl. Sci. 2022, 12, 9094\n2 of 43\nRegardless of the speciﬁc application, the process of data stream classiﬁcation consists\nof several steps and modiﬁcation options. Next to typical classiﬁcation steps, such as data\npreprocessing and training and testing the classiﬁer model, other essential tasks open up in\nthe streaming scenario. While the initial training can occur in an ofﬂine mode, the validation\nneeds to be performed during the whole lifetime of an online process. Changes in the data,\nsuch as the shift of feature distributions, or the emergence of new classes, can weaken the\nalgorithm’s quality over time. If a change in the data is detected and the performance of\nclassiﬁcation results decreases substantially, the model needs to be updated immediately.\nFor good model quality, update procedures must guarantee continuous adaptation to the\ndata stream without neglecting the actual classiﬁcation task. During the entire usage cycle,\nfast processing of new incoming data points must be ensured.\nDue to these numerous challenges, a broad ﬁeld of work on stream classiﬁcation has\nemerged over the years. Methodologically, the ﬁeld is vast. On the one hand, there is\nwork on developing and further reﬁning (classiﬁcation) algorithms. On the other hand,\nresearchers examine closely related topics such as drift detection and adaption techniques.\nDiverse research ﬁelds produced problem-tailored solution approaches as well as termi-\nnology and taxonomies. Thus, the ﬁeld also grew in summary papers and comparative\nwork. Benchmark studies, for example, deal with the comparison of different algorithms\nconcerning efﬁciency and speed. Survey papers structure the ﬁeld of data stream mining\nand bring the notations and wordings of the different disciplines to a common understand-\ning. Due to the size of the research ﬁeld, it is striking that the works often deal only with\na partial aspect of the stream classiﬁcation process. For example, they focus on change\ndetection or algorithm structure [4,5]. Newcomers or interested researchers thus have to\nnavigate through various papers to gain a holistic overview. Our main contribution is to\nprovide a road map in stream classiﬁcation literature. Thus, for better comprehensibility,\nwe structure the research ﬁeld from a process-centered point of view along a stream classi-\nﬁcation pipeline (see Figure 1). For each process step, we refer to relevant, comparative,\nand summary works and future research directions. Our underlying literature base spans\napproximately 320 papers from the stream classiﬁcation discipline between 1984 and 2021.\nWe speciﬁcally searched for summary papers and recent publications in the ﬁeld.\nData \nSources\n[Section 3]\nClassification \nResult\nSetup\n[Section 5]\nMaintenance\nPredictions\nConfiguration\nData\nProcessing\n[Section 4]\n[Section 6]\n[Section 7.5]\nFigure 1. Scheme of the process that is employed by most stream classiﬁcation algorithms.\nThe remainder of this work is structured as follows: In Section 2, we provide an\noverview of the underlying problem description, the literature base as well as the stream\nclassiﬁcation pipeline, which is the underlying structure of this work. Following the stream\nclassiﬁcation pipeline, the subsequent sections are organized accordingly: Data Sources\nand Application Scenarios (Section 3), Process Data (Section 4), Classiﬁer Algorithms and\nArchitectures (Section 5), as well as Classiﬁer Maintenance (Section 6). We group the\ndiscussed topics in a decision tree to support the reader’s understanding in each section.\nIn Section 7, we bring the individual components together and highlight the latest and\nfuture research directions.\n2. Background and Stream Classiﬁcation Pipeline\nIn the following, we will ﬁrst deﬁne stream classiﬁcation and its requirements. Second,\nwe will introduce our stream classiﬁcation pipeline, which serves as a structure for this\nwork. Finally, we report on our literature search procedure.\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "MDPI AG",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "gold",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "data mining",
+            "big data",
+            "stream classification",
+            "data stream analysis",
+            "supervised learning",
+            "machine learning"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:issue",
+      "field": "issue",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "8",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "18",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.3390/app12189094"
+          ]
+        },
+        {
+          "value": "18",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4295548218"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "1",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "9094",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.3390/app12189094"
+          ]
+        },
+        {
+          "value": "9094",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4295548218"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "44",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "9094",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4295548218"
+          ]
+        }
+      ]
+    }
+  ]
+}

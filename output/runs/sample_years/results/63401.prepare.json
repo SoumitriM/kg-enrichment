@@ -1,0 +1,653 @@
+{
+  "ris_id": "63401",
+  "pdf": "output/runs/sample_years/review_pdfs/63401.pdf",
+  "pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Research has shown that default settings can substantially influence pro-environmental behavior. While prior studies have largely focused on individual, one-time decisions in private households, little is known about the persistence of such effects in professional contexts. This paper examines how default settings affect business procurement decisions in cargo transportation and how these effects evolve over time. We analyze field data from more than 200,000 transportation bookings over a 15-month period on an online platform where customers could choose to offset their CO 2 -emissions. The platform changed its default option from opt-in to opt-out for CO 2 offsetting. Following this change, offsetting rates increased sharply from about 12 % to about 85 % of all bookings. After roughly 12 weeks, the effect stabilized at around 50 % and remained steady thereafter. Additional analyses show that CO 2 offsetting was not related to the sender’s regional environmental consciousness, local emission levels, or inattentive purchasing behavior (e.g., nighttime bookings), but was instead associated with the perceived pro-environmental orientation of recipients. Moreover, the default change did not reduce the cargo firm’s revenues. These findings indicate that implementing opt-out defaults can effectively foster lasting behavioral change even among professional decision-makers.",
+          "source_url": "https://api.openalex.org/works/W7116664966",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Research has shown that default settings can substantially influence pro-environmental behavior. While prior studies have largely focused on individual, one-time decisions in private households, little is known about the persistence of such effects in professional contexts. This paper examines how default settings affect business procurement decisions in cargo transportation and how these effects evolve over time. We analyze field data from more than 200,000 transportation bookings over a 15-month period on an online platform where customers could choose to offset their CO 2 -emissions. The platform changed its default option from opt-in to opt-out for CO 2 offsetting. Following this change, offsetting rates increased sharply from about 12 % to about 85 % of all bookings. After roughly 12 weeks, the effect stabilized at around 50 % and remained steady thereafter. Additional analyses show that CO 2 offsetting was not related to the sender’s regional environmental consciousness, local emission levels, or inattentive purchasing behavior (e.g., nighttime bookings), but was instead associated with the perceived pro-environmental orientation of recipients. Moreover, the default change did not reduce the cargo firm’s revenues. These findings indicate that implementing opt-out defaults can effectively foster lasting behavioral change even among professional decision-makers.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1016/j.tra.2025.104838",
+          "source_url": "https://doi.org/10.1016/j.tra.2025.104838",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1016/j.tra.2025.104838",
+          "source_url": "https://api.openalex.org/works/W7116664966",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1016/j.tra.2025.104838\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1016/j.tra.2025.104838",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W7116664966",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://doi.org/10.1016/j.tra.2025.104838"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Thommes, Kirsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-8057-7162",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838",
+          "evidence": "crossref author ORCID 0000-0002-8057-7162"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8057-7162",
+          "source_url": "https://api.openalex.org/works/W7116664966",
+          "evidence": "openalex author ORCID 0000-0002-8057-7162"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8057-7162",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8057-7162/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Thommes, Kirsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Organizational Behavior, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116664966",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Chair of Organizational Behavior, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Mehic, Miro",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Organizational Behavior, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116664966",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Chair of Organizational Behavior, Paderborn University, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Default settings",
+            "CO2 offsetting",
+            "Professional decision-maker"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Mehic, Miro",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0006-5399-8443",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838",
+          "evidence": "crossref author ORCID 0009-0006-5399-8443"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0006-5399-8443",
+          "source_url": "https://api.openalex.org/works/W7116664966",
+          "evidence": "openalex author ORCID 0009-0006-5399-8443"
+        }
+      ],
+      "after_code": "verified_agreement"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "The persistence of default effects: Evidence from CO2 offsetting in cargo transportation",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "The persistence of default effects: Evidence from CO2 offsetting in cargo transportation",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The persistence of default effects: Evidence from CO2 offsetting in cargo transportation",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The persistence of default effects: Evidence from CO2 offsetting in cargo transportation",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_paper_veto",
+      "value": "2026",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2026,
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2026",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": 2025,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7116664966"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Thommes",
+        "Mehic"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Thommes",
+            "Mehic"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Thommes",
+            "Mehic"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Thommes",
+            "Mehic"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1016/j.tra.2025.104838",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1016/j.tra.2025.104838",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1016/j.tra.2025.104838",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1016/j.tra.2025.104838",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Transportation Research Part A: Policy and Practice",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Transportation Research Part A: Policy and Practice"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Transportation Research Part A Policy and Practice",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_with_vor",
+      "value": [
+        "0965-8564"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0965-8564"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0965-8564",
+            "1879-2375"
+          ],
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "0965-8564"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 204,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "204",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "204",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "104838",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "104838",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "104838",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "104838",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "104838",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "104838",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Elsevier BV",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elsevier BV",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Thommes, Kirsten",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Kirsten Thommes",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Kirsten Thommes",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Thommes, Kirsten",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Mehic, Miro",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Miro Mehic",
+          "source_url": "https://api.crossref.org/works/10.1016/j.tra.2025.104838"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Miro Mehic",
+          "source_url": "https://api.openalex.org/works/W7116664966"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Mehic, Miro",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.tra.2025.104838?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

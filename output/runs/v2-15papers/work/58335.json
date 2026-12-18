@@ -71,6 +71,17 @@
   "api_candidates": [
     {
       "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "Per-instance automated algorithm selection (AAS) aims at leveraging the complementarity of optimization algorithms with respect to different problem types. State-of-the-art AAS methods for numerical black-box optimization rely on supervised learning techniques that are supported by exploratory landscape analysis (ELA) feature sets. Recent works question the generalization ability of popular AAS approaches, which motivated the design of alternative feature sets. In this work, we take a closer look at the recently proposed set of Deep ELA features and investigate the ways in which Deep ELA complements the classical ELA feature sets. To this end, we first study the correlation between the two feature collections, both through pairwise classification and through regression models. The complementarity observed in these analyses is confirmed by an AAS study, where models combining deep and classical features outperform those that are restricted to selecting from only of the two collections.",
+      "source": "springer",
+      "source_url": null,
+      "evidence": "abstract",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
       "field": "issn",
       "level": "optional",
       "value": [
@@ -96,8 +107,10 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-031-75623-8_29",
       "evidence": "ISBN = ['9783031756221', '9783031756238'], isbn-type = [{'value': '9783031756221', 'type': 'print'}, {'value': '9783031756238', 'type': 'electronic'}]",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -142,12 +155,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
-        "University of Paderborn (Warburger Straße 100 33098 Paderborn - Allemagne)"
+        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4399757791",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -173,12 +185,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
-        "University of Paderborn (Warburger Straße 100 33098 Paderborn - Allemagne)"
+        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4399757791",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -209,7 +220,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4399757791",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -221,24 +232,16 @@
       "level": "author",
       "value": [
         "DMB Group, University of Twente, Enschede, Netherlands",
-        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany",
-        "University of Paderborn (Warburger Straße 100 33098 Paderborn - Allemagne)",
-        "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Pays-Bas)"
+        "Machine Learning and Optimisation, University of Paderborn, Paderborn, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4399757791",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
   ],
   "web_gaps": [
-    {
-      "target": "paper",
-      "field": "abstract",
-      "level": "required",
-      "reason": "empty"
-    },
     {
       "target": "paper",
       "field": "keywords",

@@ -1,0 +1,95 @@
+{
+  "ris_id": "46311",
+  "title": "Multi^3: Optimizing Multimodal Single-Objective Continuous Problems in the Multi-Objective Space by Means of Multiobjectivization",
+  "year": "2021",
+  "authors": [
+    "Aspar, Pelin",
+    "Kerschke, Pascal",
+    "Steinhoff, Vera",
+    "Trautmann, Heike",
+    "Grimme, Christian"
+  ],
+  "doi": "10.1007/978-3-030-72062-9_25",
+  "landing_url": "https://doi.org/10.1007/978-3-030-72062-9_25",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/46311.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-030-72062-9_25.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nMulti3: Optimizing Multimodal\nSingle-Objective Continuous Problems\nin the Multi-objective Space by Means\nof Multiobjectivization\nPelin Aspar1,2(B)\n, Pascal Kerschke1(B)\n, Vera Steinhoﬀ1(B)\n,\nHeike Trautmann1(B)\n, and Christian Grimme1(B)\n1 Statistics and Optimization Group, University of Münster, Münster, Germany\n{asparp,kerschke,v.steinhoff,trautmann,christian.grimme}@uni-muenster.de\n2 LIACS, University of Leiden, Leiden, The Netherlands\nAbstract. In this work we examine the inner mechanisms of the recently\ndeveloped sophisticated local search procedure SOMOGSA. This method\nsolves multimodal single-objective continuous optimization problems by\nﬁrst expanding the problem with an additional objective (e.g., a sphere\nfunction) to the bi-objective space, and subsequently exploiting local\nstructures and ridges of the resulting landscapes. Our study particularly\nfocusses on the sensitivity of this multiobjectivization approach w.r.t. (i)\nthe parametrization of the artiﬁcial second objective, as well as (ii) the\nposition of the initial starting points in the search space.\nAs SOMOGSA is a modular framework for encapsulating local search,\nwe integrate Gradient and Nelder-Mead local search (as optimizers in the\nrespective module) and compare the performance of the resulting hybrid\nlocal search to their original single-objective counterparts. We show that\nthe SOMOGSA framework can signiﬁcantly boost local search by mul-\ntiobjectivization. Combined with more sophisticated local search and\nmetaheuristics this may help in solving highly multimodal optimization\nproblems in future.\nKeywords: Multiobjectivization · Multimodal optimization · Local\nsearch\n1\nIntroduction\nThe basic idea of multiobjectivization for single-objective (SO) optimization\nproblems is simple [13,19]: instead of optimizing the desired objective alone,\nintroduce a second objective and solve the resulting multi-objective (MO) – more\nprecisely bi-objective – optimization problem using MO solvers (e.g., EMOAs).\nThere are multiple reasons for doing this: First and foremost, local optima are\nobstacles in search space, which may lead to premature convergence of SO local\nsearch methods. And even for global methods, multimodality can be a curse [17].\nc\n⃝Springer Nature Switzerland AG 2021\nH. Ishibuchi et al. (Eds.): EMO 2021, LNCS 12654, pp. 311–322, 2021.\nhttps://doi.org/10.1007/978-3-030-72062-9_25\n\n--- page 2 ---\n312\nP. Aspar et al.\nA ﬁrst promising report on the beneﬁts of transforming SO problems into the\nMO domain was provided by Knowles et al. [13]. The authors empirically showed\nthat multiobjectivization can reduce the amount of local optima in search space.\nFollow-up studies showed that helper-objectives can be beneﬁcial [8], while others\ntheoretically demonstrate that an additional objective can improve the search\nbehavior of evolutionary algorithms [16].\nA second reason for multiobjectivization is to exploit the power of EMOAs,\nwhich are capable of solving many diﬃcult problems [21]. However, the result\nof multiobjectivization may be ambivalent, and thus have positive and negative\neﬀects on an algorithm’s performance [1,5]. Still, a central property of multiob-\njectivization remains: if we introduce an additional objective, there is often more\ninformation available that may help in guiding the search. Some authors even\nreport on plateau networks that may level out local optima and make it easier\nto avoid them [2]. Using new visual representations of MO landscapes [4,10], we\nwere recently able to show that MO landscapes in fact comprise structures that\ncan be exploited to escape local optima [20]. In that work, we not only described\nthe observations in the MO landscapes, but also integrated this behavior in a\nlocal search method and demonstrated the general working principle.\nGiven a SO problem f1(x) that is to be optimized, with x ∈Rn, we addition-\nally introduce a sphere function f2(x) = (x1 −y∗\n1)2 + · · · + (xn −y∗\nn)2 as second\nobjective, with y∗∈Rn denoting the position of the sphere’s center and thus only\noptimum of f2. Then, the resulting bi-objective problem F(x) = (f1(x), f2(x))T\nis solved by a multi-objective local search approach called multi-objective gra-\ndient sliding algorithm (MOGSA) [3], which essentially moves from a starting\npoint in decision space towards the nearest local eﬃcient set (in the MO sense),\nexplores that local eﬃcient set, and moves on to the next (and dominating)\nlocally eﬃcient set of F(x). Therefore, it exploits the special structure of MO\nlandscapes (for details, see Sect. 2). Tracing the search path from multiple start-\ning points, we were able to show in [20], that we pass better local optima for f1\nin that process than standard local search mechanisms (like Nelder-Mead [15])\ncould possibly reach for many starting points. Depending on the structure of f1,\nthose trajectories oftentimes even crossed the global optimum.\nIn this work, we extend the aforementioned approach (presented in detail\nin [20]) towards an eﬀective SO local search mechanism. By combining multiob-\njectivization and MOGSA, our modularized heuristic enables boosting of simple\nSO local search mechanisms like Gradient Search (GS) and Nelder-Mead (NM).\nTo assess the performance gain caused by our approach, we evaluate the\nmethod for two highly multimodal BBOB problems [6], as well as for the classical\nRastrigin function [7]. All three functions posses multiple local optima, which\ncertainly are traps for GS and NM. Using speciﬁcally developed measures to\nsystematically examine the behaviour of our approach, we show that the SO\nvariant of MOGSA (SOMOGSA) signiﬁcantly outperforms both local search\nmechanisms. Our systematic study of starting points in search space, as well\nas the examinations of the approach’s sensitivity to diﬀerent positions of the\nhelper objective f2, suggests that further, possibly more advanced, SO local\n",
+  "tasks": [
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "9783030720612",
+            "9783030720629"
+          ],
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Evolutionary Multi-Criterion Optimization: 11$^th$ International Conference, EMO 2021, Shenzhen, China, March 28–31, 2021, Proceedings",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Lecture Notes in Computer Science",
+            "Evolutionary Multi-Criterion Optimization"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-030-72062-9_25"
+          ]
+        }
+      ]
+    }
+  ]
+}

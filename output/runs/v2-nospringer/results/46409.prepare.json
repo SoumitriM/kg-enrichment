@@ -1,0 +1,633 @@
+{
+  "ris_id": "46409",
+  "pdf": "output/runs/v2-nospringer/review_pdfs/46409.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-642-15871-1_27",
+          "source_url": "https://doi.org/10.1007/978-3-642-15871-1_27",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-642-15871-1_27",
+          "source_url": "https://api.openalex.org/works/W1543317465",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-642-15871-1_27\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-642-15871-1_27",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W1543317465",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Voß, Thomas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institut für Neuroinformatik, Ruhr-Universität Bochum, Germany",
+            "Institut für Neuroinformatik, Ruhr-Universität Bochum, Germany#TAB#"
+          ],
+          "source_url": "https://api.openalex.org/works/W1543317465",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1543317465",
+          "evidence": "authorships[].raw_affiliation_strings"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Igel, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institut für Neuroinformatik, Ruhr-Universität Bochum, Germany",
+            "Institut für Neuroinformatik, Ruhr-Universität Bochum, Germany#TAB#"
+          ],
+          "source_url": "https://api.openalex.org/works/W1543317465",
+          "evidence": "authorships[].raw_affiliation_strings"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Voß, Thomas",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Igel, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2868-0856",
+          "source_url": "https://api.openalex.org/works/W1543317465",
+          "evidence": "openalex author ORCID 0000-0003-2868-0856"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "New Uncertainty Handling Strategies in Multi-objective Evolutionary Optimization",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "New Uncertainty Handling Strategies in Multi-objective Evolutionary Optimization",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "New Uncertainty Handling Strategies in Multi-objective Evolutionary Optimization",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "New Uncertainty Handling Strategies in Multi-objective Evolutionary Optimization",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2010",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2010,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2010,
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2010",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Voß",
+        "Trautmann",
+        "Igel"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Voß",
+            "Trautmann",
+            "Igel"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Voß",
+            "Trautmann",
+            "Igel"
+          ],
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Voß",
+            "Trautmann",
+            "Igel"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "https://doi.org/10.1007/978-3-642-15871-1_27",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-642-15871-1_27",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-642-15871-1_27",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Parallel Problem Solving from Nature, PPSN XI",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Parallel Problem Solving from Nature, PPSN XI"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Springer eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W1543317465"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "978-3-642-15871-1"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783642158704",
+            "9783642158711"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "260",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "260",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "260",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "260",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "269",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "269",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "269",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "269",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Springer Berlin Heidelberg",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Since many real-world optimization problems are noisy, vector optimization algorithms that can cope with noise and uncertainty are required. We propose new, robust selection strategies for evolutionary multi-objective optimization in the presence of noise. We apply new measures of uncertainty for estimating the recently introduced Pareto-dominance for uncertain and noisy environments (PDU). The first measure is the inter-quartile range of the outcomes of repeated function evaluations. The second is based on axis-aligned bounding boxes around the upper and lower quantiles of the sampled fitness values in objective space. Experiments on real and artificial problems show promising results.",
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Since many real-world optimization problems are noisy, vector optimization algorithms that can cope with noise and uncertainty are required. We propose new, robust selection strategies for evolutionary multi-objective optimization in the presence of noise. We apply new measures of uncertainty for estimating the recently introduced Pareto-dominance for uncertain and noisy environments (PDU). The first measure is the inter-quartile range of the outcomes of repeated function evaluations. The second is based on axis-aligned bounding boxes around the upper and lower quantiles of the sampled fitness values in objective space. Experiments on real and artificial problems show promising results.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Voß, Thomas",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Thomas Voß",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Thomas Voß",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Voß, Thomas",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Igel, Christian",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Igel",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15871-1_27"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Igel",
+          "source_url": "https://api.openalex.org/works/W1543317465"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Igel, Christian",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

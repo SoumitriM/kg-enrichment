@@ -1,0 +1,109 @@
+{
+  "ris_id": "46330",
+  "title": "Deep Learning as a Competitive Feature-Free Approach for Automated Algorithm Selection on the Traveling Salesperson Problem",
+  "year": "2020",
+  "authors": [
+    "Seiler, Moritz",
+    "Pohl, Janina",
+    "Bossek, Jakob",
+    "Kerschke, Pascal",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1007/978-3-030-58112-1_4",
+  "landing_url": "https://doi.org/10.1007/978-3-030-58112-1_4",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-haiku/review_pdfs/46330.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-030-58112-1_4.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nDeep Learning as a Competitive\nFeature-Free Approach for Automated\nAlgorithm Selection on the Traveling\nSalesperson Problem\nMoritz Seiler1(B), Janina Pohl1, Jakob Bossek2, Pascal Kerschke1,\nand Heike Trautmann1\n1 Statistics and Optimization Group, University of Münster, Münster, Germany\n{moritz.seiler,janina.pohl,kerschke,trautmann}@uni-muenster.de\n2 Optimisation and Logistics, The University of Adelaide, Adelaide, Australia\njakob.bossek@adelaide.edu.au\nAbstract. In this work we focus on the well-known Euclidean Traveling\nSalesperson Problem (TSP) and two highly competitive inexact heuristic\nTSP solvers, EAX and LKH, in the context of per-instance algorithm\nselection (AS). We evolve instances with 1 000 nodes where the solvers\nshow strongly diﬀerent performance proﬁles. These instances serve as a\nbasis for an exploratory study on the identiﬁcation of well-discriminating\nproblem characteristics (features). Our results in a nutshell: we show\nthat even though (1) promising features exist, (2) these are in line with\nprevious results from the literature, and (3) models trained with these\nfeatures are more accurate than models adopting sophisticated feature\nselection methods, the advantage is not close to the virtual best solver\nin terms of penalized average runtime and so is the performance gain\nover the single best solver. However, we show that a feature-free deep\nneural network based approach solely based on visual representation of\nthe instances already matches classical AS model results and thus shows\nhuge potential for future studies.\nKeywords: Automated algorithm selection · Traveling Salesperson\nProblem · Feature-based approaches · Deep learning\n1\nIntroduction\nThe Traveling Salesperson Problem (TSP) is a classical NP-hard optimization\nproblem of utmost relevance, e.g., in transportation logistics, bioinformatics or\ncircuit board fabrication. The goal is to route a salesperson through a set of cities\nsuch that each city is visited exactly once and the tour is of minimal length. In\nthe past decades tremendous progress has been made in the development of high-\nperforming heuristic TSP solvers. The local search-based Lin-Kernigham Heuris-\ntic (LKH) [14] and the genetic algorithm Edge-Assembly-Crossover (EAX) [35],\nc\n⃝Springer Nature Switzerland AG 2020\nT. Bäck et al. (Eds.): PPSN 2020, LNCS 12269, pp. 48–64, 2020.\nhttps://doi.org/10.1007/978-3-030-58112-1_4\n\n--- page 2 ---\nDeep Learning for Feature-Free Algorithm Selection on the TSP\n49\nalong with their respective restart versions introduced in Kotthoﬀet al. [25],\nundeniably pose the state-of-the-art in inexact TSP solving.\nAutomated Algorithm Selection (AS), originally proposed by Rice [39] back\nin 1976, is a powerful framework to predict the best-performing solver(s) from a\nportfolio of candidate solvers by means of machine learning. It has been success-\nfully applied to a wide spectrum of challenging optimization problems in both\nthe combinatorial [24,29,30,40,48] and continuous domain [4,21] with partly\nastonishing performance gains – see the recent survey by Kerschke et al. [19] for\na comprehensive overview. In particular, the TSP was subject to several success-\nful AS-studies [20,25,33,34,37] which exploited the complementary performance\nproﬁles of simple heuristics on the one hand and the state-of-the-art solvers LKH\nand EAX on classical TSP benchmark sets on the other hand.\nIn the classic setting, AS relies on characteristic problem instance proper-\nties, termed (instance) features. These features are used as predictor variables\nfor classical machine learning algorithms, e.g., random forests or support vector\nmachines. The key idea – and ideal outcome – is that these features can easily\nbe used to automatically derive decision rules that are well-suited to partition\nthe instance space into ideally disjoint sub-spaces of instances, and which then\nare uniquely solved best by diﬀerent solvers. However, features have many draw-\nbacks: they are usually hand-crafted in a tedious process [15], partly require\ntime-consuming calculations (which need to be taken into account by the model\nﬁtting step) and are problem-tailored (or at least speciﬁc to a problem domain,\ne.g., graph problems). Moreover, we usually prefer light-weight models with few\nfeatures. Hence, training AS models is frequently combined with automated fea-\nture selection methods [11,36,46] or dimensionality reduction techniques [12].\nRecently, Alissa et al. [1] took a promising new path after exploring ﬁrst\napproaches to avoid manual feature-crafting [42,43]. The authors proposed a\ndeep learning based approach which does not rely on any a-priori calculated fea-\nture proﬁles. Instead, in their study on the 1D-Bin-Packing Problem (BPP) the\nneural network is given temporal sequence data of the BPP instance as the only\ninput. They were able to achieve drastic improvements. In this paper we adopt\nand adapt this idea for the TSP. To this end, we evolve a set of instances where\nLKH and EAX show strongly diﬀerent behaviour in terms of Penalized Average\nRuntime1 (PAR10; [2]). We show that with classical AS we can clearly beat the\nSingle Best Solver (SBS; the solver with best average performance). However,\nthe gap to the Virtual Best Solver (VBS; perfectly predicting oracle) can only\nbe reduced slightly with much room for improvement. This holds true even in\nthe case when we enrich the machine learning pipeline with (1) hand-selected\nfeature subsets (based on exploratory data analysis), (2) diﬀerent feature selec-\ntion methods, or (3) a combination of both. After that, we propose a feature-free\ndeep learning approach where the neural networks are trained on the plain image\n1 The PAR10-score is a common measure in AS for combinatorial optimization prob-\nlems. For a stochastic algorithm A and an instances I it is deﬁned as the average of\nthe running times of A on I where runs which did not reach the optimum within a\ngiven time limit T are penalised by a factor of 10 · T.\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Springer International Publishing",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "9783030581114",
+            "9783030581121"
+          ],
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Seiler, Moritz",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-1750-9060",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Pohl, Janina",
+      "why": "review_missing",
+      "values_so_far": []
+    }
+  ]
+}

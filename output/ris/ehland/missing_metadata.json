@@ -1,0 +1,2194 @@
+{
+  "generated_at": "2026-12-09T16:42:31+00:00",
+  "tool": "ris-gaps 0.1.0",
+  "query": {
+    "limit": 100,
+    "sort": "id.asc",
+    "person_id": "20734",
+    "cql": "person=20734"
+  },
+  "schema_source": "UPB knowledge graph, http://upbkg.data.dice-research.org/sparql",
+  "not_checked": {
+    "upbv:publicationType / upbv:documentType": "derived from RIS `type`, always present",
+    "schema:about": "OpenAlex topic IRIs added by the KG pipeline, no RIS equivalent",
+    "schema:alternateName": "alternative title, only applies to a few papers",
+    "schema:codeRepository": "rare (<1% of KG papers), no stable RIS field",
+    "dcterms:license": "rare (<1% of KG papers)"
+  },
+  "summary": {
+    "records": 16,
+    "records_by_type": {
+      "book_chapter": 10,
+      "book_editor": 4,
+      "journal_article": 2
+    },
+    "records_complete": 0,
+    "average_completeness": 0.738,
+    "missing_required_counts": {
+      "keywords": 16,
+      "doi": 12,
+      "abstract": 12,
+      "isbn": 9,
+      "issn": 2
+    },
+    "missing_optional_counts": {
+      "full-text / landing-page url": 16,
+      "open-access status": 16,
+      "volume": 8,
+      "doi": 4,
+      "abstract": 4,
+      "edition": 4,
+      "publisher": 2
+    },
+    "authors_checked": 18,
+    "author_missing_counts": {
+      "affiliation at time of publication": 18,
+      "orcid": 16
+    },
+    "authors_with_initials_only": 0,
+    "unknown_types": []
+  },
+  "records": [
+    {
+      "ris_id": "35497",
+      "ris_url": "https://ris.uni-paderborn.de/record/35497",
+      "type": "book_editor",
+      "type_known": true,
+      "year": "2020",
+      "title": "Imperial Middlebrow",
+      "doi": null,
+      "completeness": 0.857,
+      "missing_required": [
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "schema:bookEdition",
+          "field": "edition",
+          "ris_fields": [
+            "edition"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:numberOfPages",
+          "field": "number of pages",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": []
+    },
+    {
+      "ris_id": "35499",
+      "ris_url": "https://ris.uni-paderborn.de/record/35499",
+      "type": "book_editor",
+      "type_known": true,
+      "year": "2018",
+      "title": "Resistance and the City: Challenging Urban Space",
+      "doi": null,
+      "completeness": 0.857,
+      "missing_required": [
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "schema:bookEdition",
+          "field": "edition",
+          "ris_fields": [
+            "edition"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:numberOfPages",
+          "field": "number of pages",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": []
+    },
+    {
+      "ris_id": "35500",
+      "ris_url": "https://ris.uni-paderborn.de/record/35500",
+      "type": "book_editor",
+      "type_known": true,
+      "year": "2018",
+      "title": "Resistance and the City: Negotiating Urban Identities – Race, Class, and Gender",
+      "doi": null,
+      "completeness": 0.857,
+      "missing_required": [
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "schema:bookEdition",
+          "field": "edition",
+          "ris_fields": [
+            "edition"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:numberOfPages",
+          "field": "number of pages",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": []
+    },
+    {
+      "ris_id": "35501",
+      "ris_url": "https://ris.uni-paderborn.de/record/35501",
+      "type": "book_editor",
+      "type_known": true,
+      "year": "2016",
+      "title": "Middlebrow and Gender: 1890-1945",
+      "doi": null,
+      "completeness": 0.857,
+      "missing_required": [
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "schema:bookEdition",
+          "field": "edition",
+          "ris_fields": [
+            "edition"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:numberOfPages",
+          "field": "number of pages",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": []
+    },
+    {
+      "ris_id": "35503",
+      "ris_url": "https://ris.uni-paderborn.de/record/35503",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2022",
+      "title": "'The Continent is Isolated‘. Britische Europavorstellungen zwischen Mythos und Wahrheit.",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "35505",
+      "ris_url": "https://ris.uni-paderborn.de/record/35505",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2020",
+      "title": "Happiness Against All Odds: Incestuous Desires in John Ford’s ’Tis Pity She’s a Whore",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "35508",
+      "ris_url": "https://ris.uni-paderborn.de/record/35508",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2020",
+      "title": "Rubens in England",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "35509",
+      "ris_url": "https://ris.uni-paderborn.de/record/35509",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2020",
+      "title": "Introduction: Cross-cultural Encounters and Expressions of Power in Middlebrow Literature and Culture, 1890-1940 and the present",
+      "doi": null,
+      "completeness": 0.769,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Gohrisch, Jana",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "35510",
+      "ris_url": "https://ris.uni-paderborn.de/record/35510",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2020",
+      "title": "Beyond ‘the Miasma of London’: John Keats as Tourist",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "35511",
+      "ris_url": "https://ris.uni-paderborn.de/record/35511",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2019",
+      "title": "John Ford, ’Tis Pity She's a Whore",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "35513",
+      "ris_url": "https://ris.uni-paderborn.de/record/35513",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2018",
+      "title": "Civic Subversion in London’s Public Rituals in the Seventeenth Century",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "35514",
+      "ris_url": "https://ris.uni-paderborn.de/record/35514",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2017",
+      "title": "London Remembers: The Bomber Command Memorial and Recent Memories of War in the British Capital",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "35515",
+      "ris_url": "https://ris.uni-paderborn.de/record/35515",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2017",
+      "title": "The Scott Monument and Scottish Cultural Memory",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "49920",
+      "ris_url": "https://ris.uni-paderborn.de/record/49920",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2020",
+      "title": "Barock im Norden: Kulturtransfer und Transferkultur",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Münzmay, Andreas",
+          "ris_person_id": "61139",
+          "orcid": "0000-0002-8373-4055",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 3,
+          "full_name": "Schmitz, Sabine",
+          "ris_person_id": "21675",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 4,
+          "full_name": "Süßmann, Johannes",
+          "ris_person_id": "16220",
+          "orcid": "0000-0001-5716-0863",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 5,
+          "full_name": "van Laak, Lothar",
+          "ris_person_id": "42976",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "51361",
+      "ris_url": "https://ris.uni-paderborn.de/record/51361",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2022",
+      "title": "Splendid Consultation: Jochen Buchsteiner reports on Brexit and Britain",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "51362",
+      "ris_url": "https://ris.uni-paderborn.de/record/51362",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2020",
+      "title": "Cross-Cultural Encounters and Expressions of Power in Middlebrow Literature and Culture, 1890-1940 and the Present",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ehland, Christoph",
+          "ris_person_id": "20734",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Gohrisch, Jana",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "ris_id": "43594",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0163-1829",
+            "1095-3795"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114",
+          "evidence": "ISSN = ['0163-1829', '1095-3795'], issn-type = [{'value': '0163-1829', 'type': 'print'}, {'value': '1095-3795', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0163-1829",
+            "1095-3795"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "primary_location.source.issn = ['0163-1829', '1095-3795']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Meier, Torsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik und Wissenschaftliches Zentrum für Materialwissenschaften, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Jahnke, F.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3384-1060",
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "openalex author ORCID 0000-0003-3384-1060"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3384-1060",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3384-1060/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Jahnke, F.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik und Wissenschaftliches Zentrum für Materialwissenschaften, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Koch, M.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik und Wissenschaftliches Zentrum für Materialwissenschaften, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Feldmann, J.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik und Wissenschaftliches Zentrum für Materialwissenschaften, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Schäfer, W.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik und Wissenschaftliches Zentrum für Materialwissenschaften, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany",
+            "Forschungszentrum Jülich, 52425 Jülich, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            },
+            {
+              "ror": "https://ror.org/02nv7yv05",
+              "name": "Forschungszentrum Jülich"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Thomas, P.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik und Wissenschaftliches Zentrum für Materialwissenschaften, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Koch, S.W.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik und Wissenschaftliches Zentrum für Materialwissenschaften, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Göbel, E.O.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik und Wissenschaftliches Zentrum für Materialwissenschaften, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Nickel, H.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik und Wissenschaftliches Zentrum für Materialwissenschaften, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany",
+            "Deutsche Bundespost, Telekom, Ferntechnisches Zentralamt, 64295 Darmstadt, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            },
+            {
+              "ror": "https://ror.org/0150tj573",
+              "name": "Deutsche Bundespost"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Koch, M.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5584-7549",
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "openalex author ORCID 0000-0001-5584-7549"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Feldmann, J.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9816-5596",
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "openalex author ORCID 0000-0002-9816-5596"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Schäfer, W.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Thomas, P.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6888-6483",
+          "source_url": "https://api.openalex.org/works/W2072672093",
+          "evidence": "openalex author ORCID 0000-0001-6888-6483"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Koch, S.W.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Göbel, E.O.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Nickel, H.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Simultaneous influence of disorder and Coulomb interaction on photon echoes in semiconductors",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Simultaneous influence of disorder and Coulomb interaction on photon echoes in semiconductors",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Simultaneous influence of disorder and Coulomb interaction on photon echoes in semiconductors",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "1994",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 1994,
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 1994,
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "review_disagreement",
+      "value": [
+        "Meier",
+        "Jahnke",
+        "Koch",
+        "Feldmann",
+        "Schäfer",
+        "Thomas",
+        "Koch",
+        "Göbel",
+        "Nickel"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Jahnke",
+            "Koch",
+            "Meier",
+            "Feldmann",
+            "Schäfer",
+            "Thomas",
+            "Koch",
+            "Göbel",
+            "Nickel"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+          ]
+        },
+        {
+          "value": [
+            "Jahnke",
+            "Koch",
+            "Meier",
+            "Feldmann",
+            "Schäfer",
+            "Thomas",
+            "Koch",
+            "Göbel",
+            "Nickel"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2072672093"
+          ]
+        }
+      ]
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1103/PhysRevB.50.8114",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1103/physrevb.50.8114",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1103/physrevb.50.8114",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Physical Review B",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Physical Review B"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Physical review. B, Condensed matter",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2072672093"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 50,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "50",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "50",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "11",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "11",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "11",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "8114",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "8114",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "8114",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "8117",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "8117",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "8117",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "American Physical Society",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "American Physical Society (APS)",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "The effects of disorder and many-body interaction on the four-wave-mixing signal in semiconductor quantum wells are studied experimentally and theoretically. For weakly disordered samples it is shown that the combined influence of Coulomb and disorder effects leads to a characteristic photon-echo signal in time-resolved measurements and to oscillations in the time-integrated signal. Convincing agreement between experiment and theory is demonstrated.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The effects of disorder and many-body interaction on the four-wave-mixing signal in semiconductor quantum wells are studied experimentally and theoretically. For weakly disordered samples it is shown that the combined influence of Coulomb and disorder effects leads to a characteristic photon-echo signal in time-resolved measurements and to oscillations in the time-integrated signal. Convincing agreement between experiment and theory is demonstrated.",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Meier, Torsten",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "T. Meier",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "T. Meier",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0001-8864-2072",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8864-2072",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-8864-2072",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-8864-2072/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Jahnke, F.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "F. Jahnke",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "F. Jahnke",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Koch, M.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M. Koch",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Martín Koch",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Feldmann, J.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "J. Feldmann",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jochen Feldmann",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Schäfer, W.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "W. Schäfer",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Wilfried Schäfer",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Thomas, P.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "P. Thomas",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "P. Thomas",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Koch, S.W.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "S.W. Koch",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Stephan W. Koch",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_agreement",
+      "value": "Göbel, E.O.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "E.O. Göbel",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ernst Otto Göbel",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_agreement",
+      "value": "Nickel, H.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H. Nickel",
+          "source_url": "https://api.crossref.org/works/10.1103/physrevb.50.8114"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heinrich. Nickel",
+          "source_url": "https://api.openalex.org/works/W2072672093"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

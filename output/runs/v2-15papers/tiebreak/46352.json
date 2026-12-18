@@ -1,0 +1,118 @@
+{
+  "ris_id": "46352",
+  "title": "Leveraging TSP Solver Complementarity through Machine Learning",
+  "year": "2018",
+  "authors": [
+    "Kerschke, Pascal",
+    "Kotthoff, Lars",
+    "Bossek, Jakob",
+    "Hoos, Holger H.",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1162/evco_a_00215",
+  "landing_url": "https://doi.org/10.1162/evco_a_00215",
+  "allowed_publisher_hosts": [
+    "direct.mit.edu",
+    "mitpressjournals.org"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46352.pdf",
+  "local_pdf_source": "https://scholarlypublications.universiteitleiden.nl/download/1887/68314/1?col=81522199450002711",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nLeveraging TSP Solver Complementarity\nthrough Machine Learning\nPascal Kerschke\nkerschke@uni-muenster.de\nInformation Systems and Statistics, University of Münster, 48149 Münster, Germany\nLars Kotthoff\nlarsko@cs.ubc.ca\nDepartment of Computer Science, University of British Columbia, Vancouver, B.C.,\nV6T 1Z4, Canada\nJakob Bossek\nbossek@uni-muenster.de\nInformation Systems and Statistics, University of Münster, 48149 Münster, Germany\nHolger H. Hoos\nhoos@cs.ubc.ca\nDepartment of Computer Science, University of British Columbia, Vancouver, B.C.,\nV6T 1Z4, Canada\nHeike Trautmann\ntrautmann@uni-muenster.de\nInformation Systems and Statistics, University of Münster, 48149 Münster, Germany\ndoi:10.1162/EVCO_a_00215\nAbstract\nThe Travelling Salesperson Problem (TSP) is one of the best-studied NP-hard prob-\nlems. Over the years, many different solution approaches and solvers have been\ndeveloped. For the first time, we directly compare five state-of-the-art inexact solvers—\nnamely, LKH, EAX, restart variants of those, and MAOS—on a large set of well-known\nbenchmark instances and demonstrate complementary performance, in that different\ninstances may be solved most effectively by different algorithms. We leverage this com-\nplementarity to build an algorithm selector, which selects the best TSP solver on a per-\ninstance basis and thus achieves significantly improved performance compared to the\nsingle best solver, representing an advance in the state of the art in solving the Eu-\nclidean TSP. Our in-depth analysis of the selectors provides insight into what drives\nthis performance improvement.\nKeywords\nTravelling Salesperson Problem, automated algorithm selection, performance model-\ning, machine learning.\n1\nIntroduction\nThe Travelling Salesperson Problem (TSP) is arguably the most prominent NP-hard\ncombinatorial optimisation problem. Given a set of n locations—which, by convention,\nare called cities—and pairwise distances between those cities, the objective in the TSP is\nto find the shortest round-trip or tour through all cities, that is, a sequence in which ev-\nery city is visited exactly once, the start and end cities are identical, and the total length\nof the tour is minimal. Here, we consider the 2D Euclidean TSP, in which the cities corre-\nspond to points in the Euclidean plane and the distances are Euclidean distances. This\nis the most commonly studied special case of the TSP, and, like the general TSP, it is\nManuscript received: 11 April 2017; revised: 27 June 2017; accepted: 10 August 2017.\n© 2017 Massachusetts Institute of Technology\nEvolutionary Computation 26(4): 597–620\n\n--- page 2 ---\nP. Kerschke et al.\nknown to be NP-hard. The Euclidean TSP has important applications, for example, in\nthe fabrication of printed circuit boards as well as in transportation and logistics.\nThere are two types of TSP algorithms: exact algorithms, which are guaranteed to\nfind an optimal solution to any TSP instance when run to completion and produce\na proof of optimality; and inexact algorithms, which cannot guarantee or prove the\noptimality of the solutions found. Intriguingly, the state of the art for both types of\nalgorithms has been defined by a single solver each for many years: the exact solver\nConcorde (Applegate et al., 2007) and the inexact solver LKH (Helsgaun, 2009). Further-\nmore, LKH typically finds high-quality and even optimal solutions much more quickly\nthan Concorde. For instance, Dubois-Lacoste et al. (2015) showed that LKH outperforms\nConcorde on rather small instances (consisting of 1 500 cities), and recently, Mu et al.\n(2017) demonstrated that the performance gap increases with instance size. Therefore,\nfor the purpose of finding such optimal solutions, per-instance algorithm selection tech-\nniques (see, e.g., Kotthoff, 2014) were previously inapplicable to the TSP.\nMore recently, improvements in the state of the art in inexact TSP solving in the\nform of a new evolutionary algorithm, EAX (Nagata and Kobayashi, 2013), and a new\nmulti-agent optimization approach, MAOS (Xie and Liu, 2009), have made per-instance\nalgorithm selection approaches feasible.\nIn our previous work (Kotthoff et al., 2015), we showed for the first time that per-\ninstance algorithm selection techniques can be used to improve the state of the art in\ninexact TSP solving. Here, we expand this preliminary study by including the MAOS\nsolver, additional instance features, and structured instance sets. We furthermore per-\nform cost-sensitive feature selection for the algorithm selection models. We will show\nthat this step is crucial to achieve good performance, as otherwise the single best solver\n(the restart variant of EAX) dominates. The best selector we achieve substantially im-\nproves over this single best solver—by a factor of two when aggregated over our in-\nstance set, and up to an order of magnitude on individual instances.\nAfter providing background information on algorithm selection in Section 2, we\ndescribe the solvers, the TSP instance sets, and the features we use as the basis for per-\ninstance selection in Section 3. We then define our benchmark in Section 4 and describe\nthe experimental setup in Section 5. We report the performance improvements we have\nachieved (Section 6), before concluding with some general observations and directions\nfor future work (Section 7).\n2\nBackground on Automated Algorithm Selection\nThe per-instance algorithm selection problem (Rice, 1976) involves selecting from a\nset of candidate algorithms the one expected to perform best on a given problem in-\nstance. Similar to parallel algorithm portfolios (Huberman et al., 1997; Gomes and Sel-\nman, 2001), per-instance algorithm selection leverages complementarity within a set of\nsolvers.\nAlgorithm selection systems typically use machine learning to forecast how well the\nalgorithms in a given set will perform on a given problem instance based on features of\nthat instance. Some approaches predict the algorithm to use directly, while others aggre-\ngate performance predictions to select one or more algorithms from the given set to be\nrun sequentially or in parallel. Here, we consider the case where exactly one algorithm\nis selected per instance.\nOne of the most prominent and successful systems that employs this approach\nis SATzilla (Xu et al., 2008, 2012), which for many years defined the state of the art\nin solving the propositional satisfiability problem (SAT), one of the widely studied\n598\nEvolutionary Computation\nVolume 26, Number 4\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "MIT Press - Journals",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "Travelling Salesperson Problem",
+            "automated algorithm selection",
+            "performance modeling",
+            "machine learning"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Hoos, Holger H.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-0629-0099",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2018",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": 2017,
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2734645630"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "ris_id": "42905",
+  "pdf": "output/runs/sample100/review_pdfs/42905.pdf",
+  "pdf_source": "https://content.openalex.org/works/W3110046908.pdf",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.5771/9783748920922-37",
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37",
+          "evidence": "DOI = \"10.5771/9783748920922-37\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.5771/9783748920922-37",
+          "source_url": "https://api.openalex.org/works/W3110046908",
+          "evidence": "doi = \"https://doi.org/10.5771/9783748920922-37\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783748920922"
+          ],
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37",
+          "evidence": "ISBN = ['9783748920922'], isbn-type = [{'value': '9783748920922', 'type': 'print'}]"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "37",
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37",
+          "evidence": "page = \"37-46\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "37",
+          "source_url": "https://api.openalex.org/works/W3110046908",
+          "evidence": "biblio.first_page = \"37\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "46",
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37",
+          "evidence": "page = \"37-46\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "46",
+          "source_url": "https://api.openalex.org/works/W3110046908",
+          "evidence": "biblio.last_page = \"46\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.5771/9783748920922-37",
+          "source_url": "https://doi.org/10.5771/9783748920922-37",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.5771/9783748920922-37",
+          "source_url": "https://api.openalex.org/works/W3110046908",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.5771/9783748920922-37\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W3110046908",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://www.nomos-elibrary.de/10.5771/9783748920922-37.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "semanticscholar",
+          "source": "semanticscholar",
+          "value": "Der Text fragt, was es bedeutet, wenn Mediennutzung in medizinischen Begriffen, wie süchtig, gesund oder krank diskutiert wird. Er zeigt, dass Mediensucht nicht nur eine medizinische Forschungsfrage ist, sondern auch soziale, kulturelle oder ökonomische Auseinandersetzungen in und durch medikalisierte Diskurse geführt werden können. Das Phänomen der Medikalisierung stellt dar, dass die Verhandlung individueller und sozialer Werte sowie Praktiken durch Medien durch vermeintlich objektive, medizinische Aussagen verschleiert werden kann.1",
+          "evidence": "abstract",
+          "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.5771/9783748920922-37"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Der Text fragt, was es bedeutet, wenn Mediennutzung in medizinischen Begriffen, wie süchtig, gesund oder krank diskutiert wird. Er zeigt, dass Mediensucht nicht nur eine medizinische Forschungsfrage ist, sondern auch soziale, kulturelle oder ökonomische Auseinandersetzungen in und durch medikalisierte Diskurse geführt werden können. Das Phänomen der Medikalisierung stellt dar, dass die Verhandlung individueller und sozialer Werte sowie Praktiken durch Medien durch vermeintlich objektive, medizinische Aussagen verschleiert werden kann.1",
+          "source_url": "https://content.openalex.org/works/W3110046908.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Matzner, Tobias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1439-2418",
+          "source_url": "https://api.openalex.org/works/W3110046908",
+          "evidence": "openalex author ORCID 0000-0002-1439-2418"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Matzner, Tobias",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Mediensucht? Über die Medikalisierung der Mediennutzung in Suchtdebatten",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mediensucht? Über die Medikalisierung der Mediennutzung in Suchtdebatten",
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mediensucht? Über die Medikalisierung der Mediennutzung in Suchtdebatten",
+          "source_url": "https://api.openalex.org/works/W3110046908"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Mediensucht? Über die Medikalisierung der Mediennutzung in Suchtdebatten",
+          "source_url": "https://content.openalex.org/works/W3110046908.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2020",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2020,
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2020,
+          "source_url": "https://api.openalex.org/works/W3110046908"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Matzner"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Matzner"
+          ],
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Matzner"
+          ],
+          "source_url": "https://api.openalex.org/works/W3110046908"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Matzner"
+          ],
+          "source_url": "https://content.openalex.org/works/W3110046908.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Die dunklen Seiten des Konsums – Alte Probleme, neue Herausforderungen",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Die dunklen Seiten des Konsums"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.5771/9783748920922-37"
+          ]
+        },
+        {
+          "value": "Nomos Verlagsgesellschaft mbH & Co. KG eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3110046908"
+          ]
+        }
+      ]
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Nomos",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Nomos Verlagsgesellschaft mbH & Co. KG",
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "ger"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "de",
+          "source_url": "https://api.openalex.org/works/W3110046908"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W3110046908"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Matzner, Tobias",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Tobias Matzner",
+          "source_url": "https://api.crossref.org/works/10.5771/9783748920922-37"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Tobias Matzner",
+          "source_url": "https://api.openalex.org/works/W3110046908"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Matzner, Tobias",
+          "source_url": "https://content.openalex.org/works/W3110046908.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

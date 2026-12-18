@@ -1,0 +1,751 @@
+{
+  "ris_id": "66640",
+  "pdf": "output/runs/sample_years/review_pdfs/66640.pdf",
+  "pdf_source": "https://arxiv.org/pdf/2603.23124",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1103/mflc-2mzq",
+          "source_url": "https://doi.org/10.1103/mflc-2mzq",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1103/mflc-2mzq",
+          "source_url": "https://api.openalex.org/works/W7140305312",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1103/mflc-2mzq\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1103/mflc-2mzq",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "gold",
+          "source_url": "https://api.openalex.org/works/W7140305312",
+          "evidence": "open_access.oa_status = \"gold\", oa_url = https://doi.org/10.1103/mflc-2mzq"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Aßbrock, Tim",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0007-5628-8006",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq",
+          "evidence": "crossref author ORCID 0009-0007-5628-8006"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0007-5628-8006",
+          "source_url": "https://api.openalex.org/works/W7140305312",
+          "evidence": "openalex author ORCID 0009-0007-5628-8006"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0007-5628-8006",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0007-5628-8006/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Aßbrock, Tim",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Theoretical Quantum Science, Institute for Photonic Quantum Systems (PhoQS), Paderborn University, Warburger Straße 100, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7140305312",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Theoretical Quantum Science, Institute for Photonic Quantum Systems (PhoQS), Paderborn University, Warburger Straße 100, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/2603.23124",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Sperling, Jan",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Theoretical Quantum Science, Institute for Photonic Quantum Systems (PhoQS), Paderborn University, Warburger Straße 100, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7140305312",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Theoretical Quantum Science, Institute for Photonic Quantum Systems (PhoQS), Paderborn University, Warburger Straße 100, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/2603.23124",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Ares, Laura",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-2804-6241",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq",
+          "evidence": "crossref author ORCID 0000-0002-2804-6241"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2804-6241",
+          "source_url": "https://api.openalex.org/works/W7140305312",
+          "evidence": "openalex author ORCID 0000-0002-2804-6241"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-2804-6241",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-2804-6241/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Ares, Laura",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paderborn University"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Theoretical Quantum Science, Institute for Photonic Quantum Systems (PhoQS), Paderborn University, Warburger Straße 100, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7140305312",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Theoretical Quantum Science, Institute for Photonic Quantum Systems (PhoQS), Paderborn University, Warburger Straße 100, 33098 Paderborn, Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/2603.23124",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Quantum speedup from nonclassical polarization",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Quantum speedup from nonclassical polarization",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Quantum speedup from nonclassical polarization",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Quantum speedup from nonclassical polarization",
+          "source_url": "https://arxiv.org/pdf/2603.23124",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2026",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2026,
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2026,
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Aßbrock",
+        "Sperling",
+        "Ares"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Aßbrock",
+            "Sperling",
+            "Ares"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Aßbrock",
+            "Sperling",
+            "Ares"
+          ],
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Aßbrock",
+            "Sperling",
+            "Ares"
+          ],
+          "source_url": "https://arxiv.org/pdf/2603.23124",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1103/mflc-2mzq",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1103/mflc-2mzq",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1103/mflc-2mzq",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Physical Review Research",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Physical Review Research"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Physical Review Research",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "2643-1564"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2643-1564"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2643-1564"
+          ],
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 8,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "8",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "8",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "3",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "L032018",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "L032018",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "L032018",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "L032018",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "L032018",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "American Physical Society (APS)",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "American Physical Society (APS)",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "review_disagreement",
+      "value": "<jats:p>\r\n                    We develop a framework for identifying nonclassical speedups in systems with polarization, likewise spin degrees of freedom. By confining the dynamics to the manifold of angular momentum coherent states, which act as the classical reference in this case, we compute the speed limit that bounds the rate of change of the state achievable without generating quantum coherence. A comparison with the unrestricted quantum speed limit enables the quantitative identification of speedups arising from polarization nonclassicality. We apply this framework to the cross-Kerr interaction, demonstrating a persistent speedup scaling as\r\n                    <a:math xmlns:a=\"http://www.w3.org/1998/Math/MathML\">\r\n                      <a:mrow>\r\n                        <a:mi mathvariant=\"script\">O</a:mi>\r\n                        <a:mo>(</a:mo>\r\n                        <a:msqrt>\r\n                          <a:mi>N</a:mi>\r\n                        </a:msqrt>\r\n                        <a:mo>)</a:mo>\r\n                      </a:mrow>\r\n                    </a:math>\r\n                    with the photon number\r\n                    <c:math xmlns:c=\"http://www.w3.org/1998/Math/MathML\">\r\n                      <c:mi>N</c:mi>\r\n                    </c:math>\r\n                    , with a parity effect in favor of even photon numbers. The results establish polarization nonclassicality as a genuine dynamical resource, linking quantum coherence to quantum-enhanced evolution speeds in nonlinear photonic systems.\r\n                  </jats:p>",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "We develop a framework for identifying nonclassical speedups in systems with polarization, likewise spin degrees of freedom. By confining the dynamics to the manifold of angular momentum coherent states, which act as the classical reference in this case, we compute the speed limit that bounds the rate of change of the state achievable without generating quantum coherence. A comparison with the unrestricted quantum speed limit enables the quantitative identification of speedups arising from polarization nonclassicality. We apply this framework to the cross-Kerr interaction, demonstrating a persistent speedup scaling as O ( N ) with the photon number N , with a parity effect in favor of even photon numbers. The results establish polarization nonclassicality as a genuine dynamical resource, linking quantum coherence to quantum-enhanced evolution speeds in nonlinear photonic systems.",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1103/mflc-2mzq"
+          ]
+        },
+        {
+          "value": "We develop a framework for identifying nonclassical speedups in systems with polarization, likewise spin degrees of freedom. By confining the dynamics to the manifold of angular momentum coherent states, which act as the classical reference in this case, we compute the speed limit that bounds the rate of change of the state achievable without generating quantum coherence. A comparison with the unrestricted quantum speed limit enables the quantitative identification of speedups arising from polarization nonclassicality. We apply this framework to the cross-Kerr interaction, demonstrating a persistent speedup scaling as O (N) with the photon number N, with a parity effect in favor of even photon numbers. The results establish polarization nonclassicality as a genuine dynamical resource, linking quantum coherence to quantum-enhanced evolution speeds in nonlinear photonic systems.",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7140305312"
+          ]
+        }
+      ]
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Aßbrock, Tim",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Tim Aßbrock",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Tim Aßbrock",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Aßbrock, Tim",
+          "source_url": "https://arxiv.org/pdf/2603.23124",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Sperling, Jan",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jan Sperling",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jan Sperling",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Sperling, Jan",
+          "source_url": "https://arxiv.org/pdf/2603.23124",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-5844-3205",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-5844-3205",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5844-3205",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-5844-3205",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-5844-3205/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Ares, Laura",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Laura Ares",
+          "source_url": "https://api.crossref.org/works/10.1103/mflc-2mzq"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Laura Ares",
+          "source_url": "https://api.openalex.org/works/W7140305312"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Ares, Laura",
+          "source_url": "https://arxiv.org/pdf/2603.23124",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

@@ -92,10 +92,25 @@
             "Optimisation and Logistics, The University of Adelaide, Adelaide, Australia"
           ],
           "source_url": "https://api.openalex.org/works/W3013630346",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00892tw58",
+              "name": "The University of Adelaide"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Optimisation and Logistics, The University of Adelaide, Adelaide, Australia"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9185613",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:orcid": {
       "gap": {
@@ -139,10 +154,25 @@
             "Information Systems and Statistics, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3013630346",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9185613",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:affiliation at time of publication": {
       "gap": {
@@ -160,10 +190,25 @@
             "Information Systems and Statistics, University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3013630346",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9185613",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -173,8 +218,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "anytime behavior",
+            "traveling salesperson problem",
+            "automated algorithm selection",
+            "performance assessment",
+            "hybridization"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9185613",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "editors": {
       "gap": {
@@ -334,18 +393,18 @@
     "venue (journal / proceedings / book title)": {
       "status": "review_disagreement",
       "value": "Proceedings of the IEEE Congress on Evolutionary Computation (CEC)",
-      "families": [],
-      "support": [],
-      "alternatives": [
+      "families": [
+        "openalex"
+      ],
+      "support": [
         {
+          "family": "openalex",
+          "source": "openalex",
           "value": "IEEE Congress on Evolutionary Computation (CEC)",
-          "families": [
-            "openalex"
-          ],
-          "sources": [
-            "https://api.openalex.org/works/W3013630346"
-          ]
-        },
+          "source_url": "https://api.openalex.org/works/W3013630346"
+        }
+      ],
+      "alternatives": [
         {
           "value": [
             "2020 IEEE Congress on Evolutionary Computation (CEC)"

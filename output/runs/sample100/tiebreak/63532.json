@@ -1,0 +1,765 @@
+{
+  "ris_id": "63532",
+  "title": "Hydrogen-Bonded Organic Framework Enables Phase-Pure Layered Tin Perovskite Nanowires for Room-Temperature Lasing",
+  "year": "2026",
+  "authors": [
+    "Kim, Jeong Hui",
+    "Simon, Jeffrey",
+    "Shao, Wenhao",
+    "Nian, Zhichen",
+    "Yang, Hanjun",
+    "Chen, Peigang",
+    "Triplett, Brandon",
+    "Li, Zhixu",
+    "Wu, Pengfei",
+    "Chen, Yuheng",
+    "Farheen, Henna",
+    "Pagadala, Karthik",
+    "Choi, Kyu Ri",
+    "Fruhling, Colton B.",
+    "Förstner, Jens",
+    "Boltasseva, Alexandra",
+    "Savoie, Brett M.",
+    "Shalaev, Vladimir M.",
+    "Dou, Letian"
+  ],
+  "doi": "10.1021/jacs.5c14431",
+  "landing_url": "https://doi.org/10.1021/jacs.5c14431",
+  "allowed_publisher_hosts": [
+    "pubs.acs.org"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/63532.pdf",
+  "local_pdf_source": "https://content.openalex.org/works/W7118002554.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nHydrogen-Bonded Organic Framework Enables Phase-Pure Layered\nTin Perovskite Nanowires for Room-Temperature Lasing\nJeong Hui Kim,¶ Jeffrey Simon,¶ Wenhao Shao,* Zhichen Nian, Hanjun Yang, Peigang Chen,\nBrandon Triplett, Zhixu Li, Pengfei Wu, Yuheng Chen, Henna Farheen, Karthik Pagadala, Kyu Ri Choi,\nColton B. Fruhling, Jens Förstner, Alexandra Boltasseva, Brett M. Savoie, Vladimir M. Shalaev,*\nand Letian Dou*\nCite This: J. Am. Chem. Soc. 2026, 148, 483−493\nRead Online\nACCESS\nMetrics & More\nArticle Recommendations\n*\nsı\nSupporting Information\nABSTRACT: Room-temperature lasing is a key milestone in the development\nof miniaturized optoelectronic and photonic devices. We present a simple\napproach to synthesize phase-pure quasi-2D layered tin perovskite nanowires\nwith varying quantum well thicknesses (n = 1 to 4). By incorporating a new\norganic spacer capable of forming a hydrogen-bonded organic framework, this\nmethod promoted anisotropic crystal growth and enhanced lattice rigidity.\nFurthermore, introducing molecular intercalants enabled controlled crystal-\nlization into well-defined nanowires that function as Fabry−Pérot cavities.\nCavities made from n = 2 to 4 perovskites support efficient and robust near-\ninfrared, room-temperature optically pumped lasing with the threshold as low\nas 75.8 μJ/cm2, cavity quality factor over 3000, and negligible degradation over\n106 pulses. A cleaved coupled nanolaser was fabricated as a proof-of-concept\ndevice for photonic applications.\n■INTRODUCTION\nRoom-temperature (RT) lasing necessitates efficient gain\nmaterials and high-quality cavity resonators. An effective cavity\nfor nanoscale lasers for use in future integrated photonic\nsystems requires careful control over the cavity geometry, for\nexample, through precisely designed crystallization processes.\nFor instance, vertically structured Group III−V semiconductor\nlaser devices used in telecommunications are manufactured\nwith atomically precise epitaxial growth1,2 to construct cavities\nlike distributed Bragg reflectors (DBRs) or cleaved Fabry−\nPérot (FP) facets.3 However, decreasing the size to create a\nnanolaser is a demanding task: achieving comparable cavity\nperformance at smaller scales requires advanced nano-\nfabrication techniques, including high-resolution lithography\nand etching, which are often costly and time-intensive.4 These\nlimitations drive interest for exploring the capability of low-\ncost fabrication of new gain materials.5−7\nLayered metal halide perovskites, also known as two-\ndimensional (2D) perovskites, have recently emerged as\npromising solution-processable gain materials8,9 with wave-\nlength tunability from ultraviolet (UV), through the visible, to\nthe near-infrared (NIR) spectra.10 With their characteristic\nalternating organic and inorganic lattices resembling quantum\nwells, these materials synergize a wide molecular design space\nand encompass superior electronic and photonic properties\nfrom the inorganic component.11,12 Further, the organic\nlattices shield the inorganic portions against ion migration,\nwater, and oxygen, which cause chemical instability in bulk 3D\nhalide perovskites.13\nNotably, cavity control in 2D perovskites could be achieved\nvia bottom-up lattice design, in contrast to the costly top-down\nnanofabrication required for their III−V counterparts. We\nrecently devised a molecular templating method to control the\nanisotropy within organic lattices, resulting in scalable\nfabrication of 1D nanowires from 2D perovskites acting as\ninherent FP resonators.14 Due to the compositional tunability,\ngain optimization could be subsequently achieved by selecting\nthe tin iodide inorganic lattice instead of lead-based lattices8,15\nand by increasing the number of inorganic layers in the unit\ncell (i.e., n number) beyond 1 to form quasi-2D phases.16,17\nBoth strategies efficiently reduce exciton−phonon interactions,\nwhich are detrimental to optical gain.18\nHowever, nanocrystals of high-n quasi-2D perovskites\ncommonly contain multiple phases with different n numbers\nthat allow for interdomain energy transfer, leading to\nnonradiative losses. Therefore, phase purity is crucial for\nReceived:\nAugust 19, 2025\nRevised:\nDecember 21, 2025\nAccepted:\nDecember 23, 2025\nPublished: January 2, 2026\nArticle\npubs.acs.org/JACS\n© 2026 The Authors. Published by\nAmerican Chemical Society\n483\nhttps://doi.org/10.1021/jacs.5c14431\nJ. Am. Chem. Soc. 2026, 148, 483−493\nThis article is licensed under CC-BY 4.0\nDownloaded via 216.230.31.77 on June 14, 2026 at 16:03:08 (UTC).\nSee https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.\n\n--- page 2 ---\neffective lasing. While top-down exfoliation helps to obtain\nphase-pure layered perovskite flakes by breaking at phase\nboundaries,19,20 the direct and deterministic synthesis of phase-\npure quasi-2D nanowires is more scalable. This remains\ninherently challenging due to the complex interplay of\nchemical, thermodynamic, and kinetic factors governing\nphase-pure quasi-2D nanowire formation energy. Despite the\npotential of low-cost RT nanolasers based on quasi-2D\nperovskites, a precise strategy to simultaneously control their\ncavity morphology and phase purity remains elusive.\nIn this work, molecular templating methods were introduced\nto achieve the scalable synthesis and RT optically pumped\nlasing of phase-pure quasi-2D tin halide perovskite nanowires.\nA new organic spacer, named 2-(3,5-dicarboxyphenoxy)ethan-\n1-aminium (5IPA3), was designed to establish a directional H-\nbonding organic framework (HOF) to both improve the\nstructural rigidity and promote 1D crystal growth. Controlled\ncrystallization was further achieved by introducing intercalants\ninto the HOF. Layered tin-iodide perovskite nanowires with\nvarious quantum well thicknesses (n = 1 to 4) were synthesized\nin a deterministic and scalable fashion with a remarkable phase\npurity. Utilizing these nanowires, we demonstrated RT lasing\nin FP modes under femtosecond laser pumping with low\nthresholds of 92.8, 75.8, and 131.0 μJ/cm2 and reasonable\noptical gains of 350.3, 600.9, and 404.9 cm−1 for n = 2 to 4\nnanowires, respectively, as well as high quality factors (Q)\ngreater than 3000. These lasers exhibited negligible degrada-\ntion over 106 pulses and were stable for nanofabrication. We\ndemonstrated the creation of cleaved-coupled nanowire\nstructures for mode manipulation, where two FP cavities\nformed by adjacent nanowire segments were axially coupled.\nOur study highlights the controlled synthesis of phase-pure\nlayered tin halide perovskite nanowires. Their naturally formed\nhigh-quality cavities make them a promising platform for\nnanoscale electronics and miniaturized photonic devices.\n■RESULTS AND DISCUSSION\nMolecular Design Strategies\nThe bottom-up growth of 1D nanowires of 2D perovskites was\nachieved with carboxylic acid (COOH)-functionalized organic\nspacers. The 1D growth originates from the directional HOF\nthat drives the anisotropic population of dangling COOH on\ngrowth facets and the resulting surface energy modulation in\naqueous media.14 This inspired tuning the connectivity of the\nHOF lattice to enhance the structural stability and rigidity of\nFigure 1. A comparison of the morphology and crystal structure between intercalant-free and intercalated nanowires. (a) Chemical structure of the\n5IPA3 organic spacer. (b) The crystal structure of (5IPA3)2PbBr4 viewed along the [100] direction. Hydrogen atoms were omitted for clarity. (c)\nMorphology of intercalant-free (5IPA3)2SnI4 nanowires under a bright-field optical microscope (scale bar: 10 μm). (d) Intercalated (5IPA3)2SnI4\ncrystal structure along the [010] direction. Hydrogen atoms were omitted for clarity. (e) Morphology of intercalated (5IPA3)2SnI4 nanowires\nunder a bright-field optical microscope (scale bar: 500 μm) and (inset) nanowires suspended in the growth media. (f) SEM image (scale bar: 10\nμm) of the intercalated (5IPA3)2SnI4 nanowire. (g) PL spectrum, (inset) PL image (scale bar: 10 μm), and (h) PXRD data from a large population\nof intercalated crystals.\nJournal of the American Chemical Society\npubs.acs.org/JACS\nArticle\nhttps://doi.org/10.1021/jacs.5c14431\nJ. Am. Chem. Soc. 2026, 148, 483−493\n484\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "hybrid",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Kim, Jeong Hui",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Davidson School of Chemical Engineering",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Davidson School of Chemical Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Simon, Jeffrey",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Birck Nanotechnology Center, West Lafayette, United States",
+            "Elmore Family School of Electrical and Computer Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Shao, Wenhao",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Davidson School of Chemical Engineering",
+            "Purdue University",
+            "Department of Chemistry",
+            "University of Georgia"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Davidson School of Chemical Engineering, West Lafayette, United States",
+            "Department of Chemistry, Athens, United States",
+            "Purdue University, West Lafayette, United States",
+            "University of Georgia, Athens, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Nian, Zhichen",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Davidson School of Chemical Engineering",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Davidson School of Chemical Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Yang, Hanjun",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Chemistry",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Department of Chemistry, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Chen, Peigang",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Birck Nanotechnology Center, West Lafayette, United States",
+            "Elmore Family School of Electrical and Computer Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author7:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Triplett, Brandon",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Birck Nanotechnology Center, West Lafayette, United States",
+            "Elmore Family School of Electrical and Computer Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author8:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 8,
+      "author_name": "Li, Zhixu",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Davidson School of Chemical Engineering",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Davidson School of Chemical Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author9:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 9,
+      "author_name": "Wu, Pengfei",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Davidson School of Chemical Engineering",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Davidson School of Chemical Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author10:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 10,
+      "author_name": "Chen, Yuheng",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Birck Nanotechnology Center, West Lafayette, United States",
+            "Elmore Family School of Electrical and Computer Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author11:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 11,
+      "author_name": "Farheen, Henna",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University",
+            "Theoretical Electrical Engineering, Institute for Photonic Quantum Systems (PhoQs)",
+            "Paderborn University"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author12:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 12,
+      "author_name": "Pagadala, Karthik",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Birck Nanotechnology Center, West Lafayette, United States",
+            "Elmore Family School of Electrical and Computer Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author13:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 13,
+      "author_name": "Choi, Kyu Ri",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University",
+            "Research Institute for Nanoscale Science & Technology",
+            "Chungbuk National University"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author14:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 14,
+      "author_name": "Fruhling, Colton B.",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Birck Nanotechnology Center, West Lafayette, United States",
+            "Elmore Family School of Electrical and Computer Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author15:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 15,
+      "author_name": "Förstner, Jens",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Theoretical Electrical Engineering, Institute for Photonic Quantum Systems (PhoQs)",
+            "Paderborn University"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author16:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 16,
+      "author_name": "Boltasseva, Alexandra",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Birck Nanotechnology Center, West Lafayette, United States",
+            "Elmore Family School of Electrical and Computer Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author17:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 17,
+      "author_name": "Savoie, Brett M.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Chemical and Biomolecular Engineering",
+            "University of Notre Dame"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author18:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 18,
+      "author_name": "Shalaev, Vladimir M.",
+      "why": "review_disagreement",
+      "values_so_far": [
+        {
+          "value": [
+            "Elmore Family School of Electrical and Computer Engineering",
+            "Purdue University",
+            "Birck Nanotechnology Center",
+            "Purdue University"
+          ],
+          "families": [
+            "crossref"
+          ]
+        },
+        {
+          "value": [
+            "Birck Nanotechnology Center, West Lafayette, United States",
+            "Elmore Family School of Electrical and Computer Engineering, West Lafayette, United States",
+            "Purdue University, West Lafayette, United States"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author19:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 19,
+      "author_name": "Dou, Letian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Davidson School of Chemical Engineering",
+            "Purdue University",
+            "Department of Chemistry",
+            "Purdue University",
+            "Department of Chemistry",
+            "Emory University"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Simon, Jeffrey",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-8983-7055",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Nian, Zhichen",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0001-2396-0931",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Chen, Peigang",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-9834-7317",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author7:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Triplett, Brandon",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0000-9842-5725",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author8:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 8,
+      "author_name": "Li, Zhixu",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author10:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 10,
+      "author_name": "Chen, Yuheng",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0009-0008-2896-6831",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author18:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 18,
+      "author_name": "Shalaev, Vladimir M.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-8976-1102",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "jacs.5c14431",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "483",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1021/jacs.5c14431"
+          ]
+        },
+        {
+          "value": "483",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7118002554"
+          ]
+        }
+      ]
+    }
+  ]
+}

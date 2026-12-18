@@ -1,0 +1,56 @@
+{
+ "title": "Per-Instance Configuration of the Modularized CMA-ES by Means of Classifier Chains and Exploratory Landscape Analysis",
+ "year": "2020",
+ "authors": [
+  {
+   "name": "Raphael Patrick Prager",
+   "affiliations": [
+    "Statistics and Optimization, University of Münster, Münster, Germany"
+   ]
+  },
+  {
+   "name": "Heike Trautmann",
+   "affiliations": [
+    "Statistics and Optimization, University of Münster, Münster, Germany"
+   ]
+  },
+  {
+   "name": "Hao Wang",
+   "affiliations": [
+    "LIP6, Sorbonne Université, Paris, France"
+   ]
+  },
+  {
+   "name": "Thomas H. W. Bäck",
+   "affiliations": [
+    "Leiden Institute of Advanced Computer Science, University of Leiden, Leiden, The Netherlands"
+   ]
+  },
+  {
+   "name": "Pascal Kerschke",
+   "affiliations": [
+    "Statistics and Optimization, University of Münster, Münster, Germany"
+   ]
+  }
+ ],
+ "doi": null,
+ "venue": "2020 IEEE Symposium Series on Computational Intelligence (SSCI)",
+ "volume": null,
+ "issue": null,
+ "first_page": "996",
+ "last_page": null,
+ "publisher": "IEEE",
+ "publisher_place": null,
+ "issn": [],
+ "isbn": [
+  "978-1-7281-2547-3"
+ ],
+ "keywords": [
+  "Single-Objective Continuous Optimization",
+  "Algorithm Configuration",
+  "Exploratory Landscape Analysis",
+  "Modularized CMA-ES",
+  "Classifier Chains"
+ ],
+ "abstract": "In this paper, we rely on previous work proposing a modularized version of CMA-ES, which captures several alterations to the conventional CMA-ES developed in recent years. Each alteration provides significant advantages under certain problem properties, e.g., multi-modality, high conditioning. These distinct advancements are implemented as modules which result in 4 608 unique versions of CMA-ES. Previous findings illustrate the competitive advantage of enabling and disabling the aforementioned modules for different optimization problems. Yet, this modular CMA-ES is lacking a method to automatically determine when the activation of specific modules is auspicious and when it is not. We propose a well-performing instance-specific algorithm configuration model which selects an (almost) optimal configuration of modules for a given problem instance. In addition, the structure of this configuration model is able to capture inter-dependencies between modules, e.g., two (or more) modules might only be advantageous in unison for some problem types, making the orchestration of modules a crucial task. This is accomplished by chaining multiple random forest classifiers together into a so-called Classifier Chain based on a set of numerical features extracted by means of Exploratory Landscape Analysis (ELA) to describe the given problem instances."
+}

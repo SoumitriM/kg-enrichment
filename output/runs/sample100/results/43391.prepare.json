@@ -1,0 +1,1057 @@
+{
+  "ris_id": "43391",
+  "pdf": "output/runs/sample100/review_pdfs/43391.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "148",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2",
+          "evidence": "volume = \"148\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "148",
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "biblio.volume = \"148\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "148",
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2",
+          "evidence": "volume = \"148\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "12",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2",
+          "evidence": "issue = \"12\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "12",
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "biblio.issue = \"12\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "12",
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2",
+          "evidence": "number = \"12\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "5687",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2",
+          "evidence": "page = \"5687-5694\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "5687",
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "biblio.first_page = \"5687\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "5687",
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2",
+          "evidence": "startingPage = \"5687\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "5687",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "5694",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2",
+          "evidence": "page = \"5687-5694\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "5694",
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "biblio.last_page = \"5694\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "5694",
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2",
+          "evidence": "endingPage = \"5694\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "5694",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s10973-023-12107-2",
+          "source_url": "https://doi.org/10.1007/s10973-023-12107-2",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s10973-023-12107-2",
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s10973-023-12107-2\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/s10973-023-12107-2",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "hybrid",
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "open_access.oa_status = \"hybrid\", oa_url = https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Paul, Andreas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Technical Thermodynamics, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Technical Thermodynamics, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Baumhögger, Elmar",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Technical Thermodynamics, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Technical Thermodynamics, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Dewerth, Mats-Ole",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Technical Thermodynamics, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Technical Thermodynamics, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Hami Dindar, Iman",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0005-2276-468X",
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "openalex author ORCID 0009-0005-2276-468X"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0005-2276-468X",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0005-2276-468X/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Hami Dindar, Iman",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fluid Process Engineering, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Fluid Process Engineering, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Sonnenrein, Gerrit",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Competence Centre for Sustainable Energy Technology, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Vrabec, Jadran",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Thermodynamics, Technical University of Berlin, Ernst-Reuter-Platz 1, 10587, Berlin, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03v4gjf40",
+              "name": "Technische Universität Berlin"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Thermodynamics, Technical University of Berlin, Ernst-Reuter-Platz 1, 10587, Berlin, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Paul, Andreas",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Baumhögger, Elmar",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-7731-8146",
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "openalex author ORCID 0000-0001-7731-8146"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Dewerth, Mats-Ole",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Sonnenrein, Gerrit",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Vrabec, Jadran",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7947-4051",
+          "source_url": "https://api.openalex.org/works/W4362580188",
+          "evidence": "openalex author ORCID 0000-0002-7947-4051"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Thermal conductivity of solid paraffins and several n-docosane compounds with graphite",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Thermal conductivity of solid paraffins and several n-docosane compounds with graphite",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Thermal conductivity of solid paraffins and several n-docosane compounds with graphite",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Thermal conductivity of solid paraffins and several n-docosane compounds with graphite",
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Thermal conductivity of solid paraffins and several n-docosane compounds with graphite",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2023",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2023,
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2023,
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2023",
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2023",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Paul",
+        "Baumhögger",
+        "Dewerth",
+        "Hami Dindar",
+        "Sonnenrein",
+        "Vrabec"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Paul",
+            "Baumhögger",
+            "Dewerth",
+            "Dindar",
+            "Sonnenrein",
+            "Vrabec"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Paul",
+            "Baumhögger",
+            "Dewerth",
+            "Dindar",
+            "Sonnenrein",
+            "Vrabec"
+          ],
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Paul",
+            "Baumhögger",
+            "Dewerth",
+            "Hami Dindar",
+            "Sonnenrein",
+            "Vrabec"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/s10973-023-12107-2",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s10973-023-12107-2",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s10973-023-12107-2",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/s10973-023-12107-2",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Journal of Thermal Analysis and Calorimetry",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Journal of Thermal Analysis and Calorimetry"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Journal of Thermal Analysis and Calorimetry",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Journal of Thermal Analysis and Calorimetry",
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Journal of Thermal Analysis and Calorimetry",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "1388-6150",
+        "1588-2926"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1388-6150",
+            "1588-2926"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1388-6150",
+            "1572-8943",
+            "1588-2926"
+          ],
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "1388-6150",
+            "1588-2926"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Springer Science and Business Media LLC",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "The technical importance of paraffins as phase change materials (PCM) in heat storage systems increases. Knowledge on the thermal conductivity of paraffins is necessary for the design and optimization of heat storage systems. However, for most paraffins solely the thermal conductivity of the liquid state has been sufficiently investigated. For the solid state, precise thermal conductivity data are only known for a few paraffins, while only generalized values are available for the remainder, some of which contradict each other. In this study, a measurement setup based on the modified guarded hot plate method is developed. It is used to investigate the thermal conductivity of several paraffines in the solid state, including pure n-docosane and its compounds with different types and concentrations of graphite. For n-docosane in the solid state, the thermal conductivity is determined to be 0.49 W/(m K). A particle size of 200 μm with a spherical shape turns out to be optimal to increase the thermal conductivity. This allows the thermal conductivity of a compound with 10% graphite to increase by a factor of three compared to the pure paraffin. Furthermore, significant differences to thermal conductivity data from the literature are found.",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "The technical importance of paraffins as phase change materials (PCM) in heat storage systems increases. Knowledge on the thermal conductivity of paraffins is necessary for the design and optimization of heat storage systems. However, for most paraffins solely the thermal conductivity of the liquid state has been sufficiently investigated. For the solid state, precise thermal conductivity data are only known for a few paraffins, while only generalized values are available for the remainder, some of which contradict each other. In this study, a measurement setup based on the modified guarded hot plate method is developed. It is used to investigate the thermal conductivity of several paraffines in the solid state, including pure n-docosane and its compounds with different types and concentrations of graphite. For n-docosane in the solid state, the thermal conductivity is determined to be 0.49 W m −1 K −1 . A particle size of 200 μm with a spherical shape turns out to be optimal to increase the thermal conductivity. This allows the thermal conductivity of a compound with 10% graphite to increase by a factor of three compared to the pure paraffin. Furthermore, significant differences to thermal conductivity data from the literature are found.",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The technical importance of paraffins as phase change materials (PCM) in heat storage systems increases. Knowledge on the thermal conductivity of paraffins is necessary for the design and optimization of heat storage systems. However, for most paraffins solely the thermal conductivity of the liquid state has been sufficiently investigated. For the solid state, precise thermal conductivity data are only known for a few paraffins, while only generalized values are available for the remainder, some of which contradict each other. In this study, a measurement setup based on the modified guarded hot plate method is developed. It is used to investigate the thermal conductivity of several paraffines in the solid state, including pure n-docosane and its compounds with different types and concentrations of graphite. For n-docosane in the solid state, the thermal conductivity is determined to be 0.49 W m−1 K−1. A particle size of 200 μm with a spherical shape turns out to be optimal to increase the thermal conductivity. This allows the thermal conductivity of a compound with 10% graphite to increase by a factor of three compared to the pure paraffin. Furthermore, significant differences to thermal conductivity data from the literature are found.",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The technical importance of paraffins as phase change materials (PCM) in heat storage systems increases. Knowledge on the thermal conductivity of paraffins is necessary for the design and optimization of heat storage systems. However, for most paraffins solely the thermal conductivity of the liquid state has been sufficiently investigated. For the solid state, precise thermal conductivity data are only known for a few paraffins, while only generalized values are available for the remainder, some of which contradict each other. In this study, a measurement setup based on the modified guarded hot plate method is developed. It is used to investigate the thermal conductivity of several paraffines in the solid state, including pure n-docosane and its compounds with different types and concentrations of graphite. For n-docosane in the solid state, the thermal conductivity is determined to be 0.49 W m^−1 K^−1. A particle size of 200 μm with a spherical shape turns out to be optimal to increase the thermal conductivity. This allows the thermal conductivity of a compound with 10% graphite to increase by a factor of three compared to the pure paraffin. Furthermore, significant differences to thermal conductivity data from the literature are found.",
+          "source_url": "https://link.springer.com/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The technical importance of paraffins as phase change materials (PCM) in heat storage systems increases. Knowledge on the thermal conductivity of paraffins is necessary for the design and optimization of heat storage systems. However, for most paraffins solely the thermal conductivity of the liquid state has been sufficiently investigated. For the solid state, precise thermal conductivity data are only known for a few paraffins, while only generalized values are available for the remainder, some of which contradict each other. In this study, a measurement setup based on the modified guarded hot plate method is developed. It is used to investigate the thermal conductivity of several paraffines in the solid state, including pure n-docosane and its compounds with different types and concentrations of graphite. For n-docosane in the solid state, the thermal conductivity is determined to be 0.49 W/(m K). A particle size of 200 μm with a spherical shape turns out to be optimal to increase the thermal conductivity. This allows the thermal conductivity of a compound with 10% graphite to increase by a factor of three compared to the pure paraffin. Furthermore, significant differences to thermal conductivity data from the literature are found.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Paul, Andreas",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Andreas Paul",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Andreas Paul",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Paul, Andreas",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Baumhögger, Elmar",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elmar Baumhögger",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Elmar Baumhögger",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Baumhögger, Elmar",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Dewerth, Mats-Ole",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mats-Ole Dewerth",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mats-Ole Dewerth",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Dewerth, Mats-Ole",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Hami Dindar, Iman",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Iman Hami Dindar",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Iman Hami Dindar",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Hami Dindar, Iman",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Sonnenrein, Gerrit",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Gerrit Sonnenrein",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Gerrit Sonnenrein",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Sonnenrein, Gerrit",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Vrabec, Jadran",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jadran Vrabec",
+          "source_url": "https://api.crossref.org/works/10.1007/s10973-023-12107-2"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jadran Vrabec",
+          "source_url": "https://api.openalex.org/works/W4362580188"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Vrabec, Jadran",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10973-023-12107-2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

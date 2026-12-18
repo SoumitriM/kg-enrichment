@@ -1,0 +1,221 @@
+{
+  "ris_id": "46308",
+  "title": "The objective that freed me: a multi-objective local search approach for continuous single-objective optimization",
+  "year": "2022",
+  "authors": [
+    "Aspar, Pelin",
+    "Steinhoff, Vera",
+    "Schäpermeier, Lennart",
+    "Kerschke, Pascal",
+    "Trautmann, Heike",
+    "Grimme, Christian"
+  ],
+  "doi": "10.1007/s11047-022-09919-w",
+  "landing_url": "https://doi.org/10.1007/s11047-022-09919-w",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/46308.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/s11047-022-09919-w.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nThe objective that freed me: a multi-objective local search approach\nfor continuous single-objective optimization\nPelin Aspar1,3 • Vera Steinhoff1 • Lennart Schap̈ermeier2 • Pascal Kerschke2 • Heike Trautmann1,4 •\nChristian Grimme1\nAccepted: 25 July 2022 / Published online: 5 September 2022\n\u0002 The Author(s) 2022\nAbstract\nSingle-objective continuous optimization can be challenging, especially when dealing with multimodal problems. This\nwork sheds light on the effects that multi-objective optimization may have in the single-objective space. For this purpose,\nwe examine the inner mechanisms of the recently developed sophisticated local search procedure SOMOGSA. This\nmethod solves multimodal single-objective continuous optimization problems based on ﬁrst expanding the problem with an\nadditional objective (e.g., a sphere function) to the bi-objective domain and subsequently exploiting local structures of the\nresulting landscapes. Our study particularly focuses on the sensitivity of this multiobjectivization approach w.r.t. (1) the\nparametrization of the artiﬁcial second objective, as well as (2) the position of the initial starting points in the search space.\nAs SOMOGSA is a modular framework for encapsulating local search, we integrate Nelder–Mead local search as opti-\nmizer in the respective module and compare the performance of the resulting hybrid local search to its original single-\nobjective counterpart. We show that the SOMOGSA framework can signiﬁcantly boost local search by multiobjec-\ntivization. Hence, combined with more sophisticated local search and metaheuristics, this may help solve highly multi-\nmodal optimization problems in the future.\nKeywords Multiobjectivization \u0002 Multimodal optimization \u0002 Continuous optimization \u0002 Local search\n1 Introduction\nThe basic idea of multiobjectivization for single-objective\n(SO) optimization problems is simple (Knowles et al.\n2001; Segura et al. 2016): instead of optimizing the desired\nobjective alone, introduce a second objective and solve the\nresulting multi-objective (MO)—more precisely bi-objec-\ntive—optimization problem using MO solvers, e.g., evo-\nlutionary multi-objective algorithms (EMOAs). There are\nmultiple reasons for doing this: First and foremost, local\noptima are obstacles in search space, which may lead to\npremature convergence of single-objective (local) search\nmethods. And even for explicitly designed global methods,\nmultimodality can be a curse (Preuss 2015). A ﬁrst\npromising report on the beneﬁts of transforming SO\nproblems into the MO domain was provided by Knowles\net al. (2001). The authors empirically showed that multi-\nobjectivization can reduce the amount of local optima in\nsearch space. Follow-up studies showed that helper-ob-\njectives can be beneﬁcial (Jensen 2004), while others\n& Pelin Aspar\nasparp@uni-muenster.de\n& Christian Grimme\nchristian.grimme@uni-muenster.de\nVera Steinhoff\nvera.steinhoff@uni-muenster.de\nLennart Schap̈ermeier\nlennart.schaepermeier@tu-dresden.de\nPascal Kerschke\npascal.kerschke@tu-dresden.de\nHeike Trautmann\ntrautmann@uni-muenster.de\n1\nStatistics and Optimization Group, University of Mun̈ster,\nMun̈ster, Germany\n2\nBig Data Analytics in Transportation, TU Dresden, Dresden,\nGermany\n3\nLIACS, University of Leiden, Leiden, The Netherlands\n4\nData Management & Biometrics Group, University of\nTwente, Enschede, The Netherlands\n123\nNatural Computing (2023) 22:271–285\nhttps://doi.org/10.1007/s11047-022-09919-w\n(0123456789().,-volV)(0123456789().,-volV)\n\n--- page 2 ---\ntheoretically demonstrate that an additional objective can\nimprove the search behavior of evolutionary algorithms\n(Neumann and Wegener 2008). In the global optimization\ndomain, Dunlavy and O’Leary (2005) proposed a so-called\nhomotopy optimization approach, which integrates a sec-\nond (helper) objective into a homotopy function and min-\nimizes different linear aggregations of both objectives.\nA second reason for the multiobjectivization of single-\nobjective problems is to exploit the power of EMOAs,\nwhich are known to be capable of solving many difﬁcult\nproblems (Tran et al. 2013). However, the result of mul-\ntiobjectivization may be ambivalent and thus have positive\nand negative effects on an algorithm’s performance (Handl\net al. 2008; Brockhoff et al. 2007). Nevertheless, a central\nand beneﬁcial property of multiobjectivization remains: if\nwe add another objective, there is often more information\navailable that may help in guiding the search. Some authors\neven report on plateau networks that may level out local\noptima and make it easier to avoid them (Garza-Fabre et al.\n2015). Using new visual representations of MO landscapes\n(Kerschke and Grimme 2017; Grimme et al. 2019b), we\nwere recently able to show that MO landscapes in fact\ncomprise structures that can be exploited for escaping local\noptima (Steinhoff et al. 2020). In that work, we not only\ndescribed the observations in the MO landscapes, but also\nintegrated this behavior in a local search method and\ndemonstrated the general working principle.\nGiven a single-objective problem f1ðxÞ with x 2 Rn that\nis to be optimized, we additionally introduce a sphere\nfunction f2ðxÞ ¼ ðx1 \u0003 y\u0004\n1Þ2 þ \u0002 \u0002 \u0002 þ ðxn \u0003 y\u0004\nnÞ2 as second\nobjective, with y\u0004 2 Rn denoting the position of the\nsphere’s center and thus the only optimum of f2. Then, the\nresulting bi-objective problem FðxÞ ¼ ðf1ðxÞ; f2ðxÞÞT\nis\nsolved by a multi-objective local search approach called\nmulti-objective\ngradient\nsliding\nalgorithm\n(MOGSA)\n(Grimme et al. 2019a), which essentially moves from a\nstarting point in decision space towards the nearest local\nefﬁcient set (in the MO sense, see 2.1 for terminology),\nexplores that local efﬁcient set, and moves on to the next\n(and dominating) locally efﬁcient set of F(x). Thereby, it\nexploits the special structure of MO landscapes (for details,\nsee Sect. 2). Tracing the search path from multiple starting\npoints, we were able to show in Steinhoff et al. (2020), that\nwe pass better local optima for f1 in that process than\nstandard local search mechanisms (e.g., Nelder and Mead\n1965) could possibly reach for many starting points.\nDepending on the structure of f1, those trajectories often-\ntimes even crossed the global optimum.\nThis paper extends previous work (Aspar et al. 2021), in\nwhich we presented work-in-progress results for the\naforementioned MO search approach based on MOGSA\ntowards an effective SO local search mechanism. By\ncombining multiobjectivization and MOGSA, our modu-\nlarized heuristic enables the boosting of classical single-\nobjective local search mechanisms like Nelder–Mead\n(NM). Speciﬁcally, we extend our experimental setup\ncompared to Aspar et al. (2021) and focus on the single-\nobjective MOGSA search heuristic (SOMOGSA) that\nintegrates Nelder–Mead local search.\nTo assess the beneﬁts of our approach compared with\nthe capabilities of single-objective local search and to\nhighlight the speciﬁc properties and challenges for this\napproach, we evaluate the method for the 24 BBOB\nproblems proposed by Hansen et al. (2009) in two-di-\nmensional search spaces. For those low-dimensional search\nspaces we are able to investigate the positive effect of the\nproposed hybridization visually as well as using new\nmeasures for quality gain. To complement the ﬁndings, we\napply this approach to highly multimodal problem instan-\nces in ﬁve dimensions.\nOur results show that the SO variant of MOGSA\n(SOMOGSA) signiﬁcantly outperforms the considered\nNelder–Mead local search. Our systematic study of starting\npoints in search space, as well as the examination of the\napproach’s sensitivity to different positions of the helper\nobjective f2, suggests that further, possibly more advanced,\nSO local search mechanisms can easily be incorporated\ninto the SOMOGSA framework. Alternatively, our algo-\nrithm could be used within global search procedures to\nsupport global convergence.\nThe remainder of this work is structured as follows:\nSect. 2 starts with providing necessary terminology and\nnotation before we explain the idea of SOMOGSA. Sec-\ntion 3 describes the experimental setup, the conducted\nexperiments and the evaluation strategy. Section 4 details\nthe results, before Sect. 5 summarizes our ﬁndings and\nhighlights perspectives for future work.\n2 Single-objective optimization\nvia multiobjectivization\nWithin this section, we ﬁrst describe the fundamental\nnotion of multi-objective optimization problems as well as\nsome aspects of locality to lay a foundation for further\ndiscussion. Then, we address multiobjectivization in gen-\neral, and detail our respective speciﬁc approach. After-\nwards, the core components of our hybrid and modularized\nlocal search algorithm SOMOGSA (and its hybridization\nwith Nelder–Mead local search) will be outlined.\n2.1 Multi-objective optimization and locality\nWe earlier described the general scheme of converting a\nsingle-objective\noptimization\nproblem\ninto\na\nmulti-\n272\nP. Aspar et al.\n123\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Springer Science and Business Media LLC",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "hybrid",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Aspar, Pelin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-9734-3450",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Steinhoff, Vera",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-6688-9098",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2022",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": 2023,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s11047-022-09919-w"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:volume",
+      "field": "volume",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": 1,
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "22",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s11047-022-09919-w"
+          ]
+        },
+        {
+          "value": "22",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4294612820"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "1",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "271",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s11047-022-09919-w"
+          ]
+        },
+        {
+          "value": "271",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4294612820"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "15",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "285",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s11047-022-09919-w"
+          ]
+        },
+        {
+          "value": "285",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4294612820"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "ris_id": "46410",
+  "title": "Online convergence detection for evolutionary multi-objective algorithms revisited",
+  "year": "2010",
+  "authors": [
+    "Wagner, Tobias",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1109/cec.2010.5586474",
+  "landing_url": "https://doi.org/10.1109/cec.2010.5586474",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/opt-20papers/review_pdfs/46410.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=5586474",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nOnline Convergence Detection for\nEvolutionary Multi-Objective Algorithms Revisited\nTobias Wagner and Heike Trautmann\nAbstract— The design and application of termination criteria\nhas become an important aspect in evolutionary multi-objective\noptimization. Online convergence detection (OCD) determines\nwhen further generations are no longer promising based on\nstatistical tests on a set of performance indicators. The behavior\nof OCD mainly depends on two parameters, the number of\npreceding generations considered in the statistical tests and the\ndesired variance limit. In this paper, guidelines for selecting\nappropriate combinations of these parameters are empirically\nderived based on design-of-experiment methods. Furthermore,\na variant of OCD is introduced which directly operates on\nthe hypervolume indicator – the internal measure of the\nSMS-EMOA. This allows a separated analysis of the variance\ncriterion and reduces the complexity of OCD. Based on the\nexperimental design, a systematic comparison with the classical\nOCD approach is performed and differences between the\nappropriate parameterizations of both variants are highlighted.\nI. INTRODUCTION\nReal-world optimization problems often involve multiple\nconﬂicting objectives and, therefore, are complex to solve. In\ncases where no a-priori preferences can be formulated, evo-\nlutionary multi-objective optimization algorithms (EMOAs)\nhave become the state of the art in order to approximate\nthe set of trade-off solutions – the so-called Pareto front.\nFor the application of EMOAs, the decision when to stop\nthe optimization is mainly based on a predeﬁned limit of\nfunction evaluations (FE). The quality of the approximation\nset is not considered. Thus, it is still an important issue to\nﬁnd a good compromise between the computation time of the\nEMOA, as reﬂected by the number of FE, and the quality\nof the ﬁnal approximation set. More speciﬁc, it is desired\nto maximize the quality of the Pareto-front approximation\nwhile simultaneously minimizing the number of FE.\nFor this purpose, online termination criteria are required\nwhich stop the EMOA in cases where either no signiﬁcant\nimprovement can be obtained by further iterations or where\nthe approximation quality already satisﬁes the requirements\nof the user. Online Convergence Detection (OCD) [1] pro-\nvides the means to make this decision based on statistical\ntests on the performance indicators (PI) computed in the last\nEMOA generations. OCD can be combined with any set-\nbased EMOA and is ﬂexible with respect to different numbers\nand kinds of PI. However, a set of three state-of-the-art PI\nhas been proposed to provide a default setting [1].\nH. Trautmann is with the Statistics Department of TU Dortmund Univer-\nsity, Germany (email: trautmann@statistik.tu-dortmund.de).\nT. Wagner is with the Institute of Machining Technology of TU Dortmund\nUniversity, Germany, (e-mail: wagner@isf.de).\nIn order to allow the quality requirements of the user\nto be expressed, the minimum variance level of OCD can\nbe speciﬁed. Furthermore, the number of preceding gener-\nations was provided as a parameter to the user. In recent\npublications [2], [3], these parameters have been classiﬁed\nas complex and hard to specify. Thus, a systematic anal-\nysis of the parameters effects on the termination behavior\nof OCD is performed in this paper. Based on design-of-\nexperiments methods, empirical models are computed and\nrecommendations for appropriate parameter combinations are\nderived. Moreover, a reduced variant of OCD is introduced\nin order to perform a separated analysis of the variance\ncriterion under optimal conditions. To accomplish this, we\nfocus on the SMS-EMOA [4] and exploit the property of a\nmonotonic increase of the dominated Hypervolume (HV) [5].\nConsequently, the regression test of OCD can be neglected\nby restricting OCD to the HV. A comparison of the classic\nOCD approach and the reduced variant is performed based\non statistically designed experiments in order to evaluate\nthe beneﬁts obtained when certain assumptions about the\nbehavior of the EMOA can be made.\nThe paper is organized as follows. In section II an\noverview about the present state of the art is given. The two\nOCD variants considered in the experiments are described in\nsection III. In this section, also improvements of the classic\nOCD algorithm are presented. The experimental results are\nshown and discussed in section IV. Based on these results,\nconclusions are drawn in section V.\nII. STATE OF THE ART\nIn general, it can be distinguished between mathematical\nconvergence theory on the one hand and empirical guidelines\nfor suitable termination criteria on the other hand. Unfortu-\nnately, only a few asymptotic convergence theories exist due\nto the high complexity of EMOA (e.g. [6]). Thus, the empiri-\ncal convergence analysis is extremely important. Termination\ncriteria are designed in order to balance the trade-off between\ncomputational resources and approximation quality. A com-\nprehensive overview of recent approaches for convergence\nanalysis is provided by Trautmann et al. [7]. In general,\ntwo main approaches exist. On the one hand, statistically\ninspired techniques have been introduced [1], [8] and suc-\ncesfully tested on aerodynamic applications [9]. Moreover, a\ncomparison of these approaches has been given [7]. On the\nother hand, methods based on Kalman ﬁlter techniques have\nbeen proposed and applied [2], [3], [10].\n978-1-4244-8126-2/10/$26.00 ©2010 IEEE\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 11:49:07 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nIII. ONLINE CONVERGENCE DETECTION (OCD)\nThe framework for all OCD variants, the ones already\npresented [1], [7] and the ones proposed in this paper,\nis presented in pseudocode in Algorithm 1. The lines of\ncode have been reduced in order to simplify OCD. Thus,\nin Algorithm 1 and the following ones, the lines of code\nthat have been removed in the current implementation are\nhighlighted in dark gray. The signiﬁcance level α is now\ntreated as a constant α = 0.05. This is a standard level in\nstatistical testing and will not be handled as an adjustable\nor tunable parameter. The lines that are only removed for\nthe reduced variant OCD-HV are marked with a light gray\nbackground.\nAlgorithm 1 Pseudocode for OCD\n(OCD-Classic,OCD-HV)\ndark grey: removed from former OCD Code,\nlight grey: only removed for OCD-HV\nRequire: varLimit{maximum variance limit}\nnPreGen {number of the considered preceding generations}\nmaxGen {maximum generation number}⃗\nPI {performance indicator(s)}⃗\nideal {ideal point for PI}⃗\nref {reference point for PI}\nα {signiﬁcance level of the tests (optional, default 0.05)}\n1: i = 0 {initialize generation number}\n2: repeat\n3:\ni = i + 1\n4:\nCompute d-objective Pareto front PFi of i-th MOEA generation\n5:⃗\nlb = min(⃗lb ∪PFi) {update lower bound vector}\n6:⃗\nub = max(⃗ub ∪PFi) {update upper bound vector}\n7:\nif (i > nPreGen) then\n8:\nPF ′\ni = 1 + (PFi −⃗lb)/(⃗ub −⃗lb) {normalize PFi}\n9:\nfor all k ∈{i −nPreGen, . . . , i −1} do\n10:\nPF ′\nk = 1 + (PFk −⃗lb)/(⃗ub −⃗lb) {normalize PFk}\n11:\nend for\n12:\nfor all j ∈{1, . . . , n} do\n13:⃗\nPIj = (PIj(PF ′\ni−nP reGen, PF ′\ni,⃗ideal,⃗ref), . . . ,\n14:\n(PIj(PF ′\ni−1, PF ′\ni,⃗ideal,⃗ref)))\n{compute⃗PIj using PF ′\ni as reference set}\n15:\npChi2(j, i) = call Chi2(⃗PIj, varLimit) {p-value of χ2\ntest}\n16:\nend for\n17:\npReg(i) = call Reg(⃗PI1, . . . ,⃗PIn)\n{p-value of the t-Test\non the effect of the generation on the⃗PI}\n18:\nend if\n19: until ∀j : (pChi2(j, i) ≤α/n) ∧(pChi2(j, i −1) ≤α/n)\n∨\n(pReg(i) > α) ∧(pReg(i −1) > α)\n∨\ni = maxGen\n20: Terminate MOEA\n21: return T ∈{maxGen, Chi2, Reg } {termination criterion}\ni {generation in which the criterion holds}\nThe internal normalization has been removed in order\nto allow a more adequate speciﬁcation of varLimit. For\nproblems with an objective range that is wide compared\nto the range of the Pareto front, such as GSP [11], Sym-\npart [12], and ZDT4 [13], the normalization could lead\nto low variances, despite no optimal solutions have been\nobtained. Furthermore, it can be assumed that the decision\nmaker would like to deﬁne thresholds in the scale of the\nobjectives. The resulting variant is called OCD-Classic in\nthe following. According to previous papers [1], [7], the\nperformance of the EMOA in OCD-Classic is measured by\nthe three PI: dominated HV [5], additive ε (Eps) [14], and\nR2 indicator [15].\nOCD-HV has been especially designed for the use in\ncombination with the SMS-EMOA. The internal metric of\nthe HV is the only indicator that is considered for con-\nvergence detection. This is done with regard to theoretical\nconvergence analysis, for which it is natural to focus on\nthe criterion that the algorithm aims to optimize. Otherwise\nno asymptotic convergence can be expected, e.g., linear or\nquadratic convergence [16]. Due to the monotonic increase of\nthe HV in the (µ+1)-SMS-EMOA, the regression test would\nonly detect convergence in cases where no improvement can\nbe obtained in the last nPreGen generations. However, in\nthese cases also the variance test would terminate the EMOA.\nConsequently, the regression test can be neglected in OCD-\nHV. Both tests are presented in pseudocode in Algorithms 2\nand 3.\nAlgorithm 2 Chi2: One-Sided χ2-variance test for\nH0 : var(⃗PI) ≥varLimit\nvs.\nH1 : var(⃗PI) < varLimit\nRequire:⃗PI {vector of performance indicator values}\nvarLimit {variance limit}\n1: N = length(⃗PI) −1 {determine degrees of freedom}\n2: Chi = [var(⃗PI) · N]/varLimit {compute test statistic}\n3: p = χ2(Chi, N) {look up χ2 distribution for N degrees of freedom}\n4: return p\nIn the earlier implementations of the regression criterion,\nthe standardization of the⃗X has not been considered. Thus,\nOCD tended to underestimate the regression coefﬁcient β,\nleading to an earlier termination. In the new implementa-\ntions, this issue has been solved. The incorporation of the\nstandardization is indicated by the frame around line 7 of\nAlgorithm 3.\nAlgorithm 3 Reg: Two-sided t-test on the estimation of the trend\nH0 :\nβ = 0\nvs.\nH1 :\nβ̸ = 0\nframe: modiﬁcation compared to former OCD version\nRequire:⃗PIj,\nj = (1, . . . , n) {vector(s) of PI progressions}\n1: N = length(Sn\nj=1⃗PIj) −1 {determine degrees of freedom}\n2: for all j ∈{1, . . . , n} do\n3:⃗\nPI\n′\nj = (⃗PIj −mean(⃗PIj))/std(⃗PIj) {standardize}\n4: end for\n5:⃗Y := concatenate(⃗PI\n′\n1, . . . ,⃗PI\n′\nn) {row vector of all⃗PI\n′\nj}\n6:⃗X = (1, . . . , length(⃗PI1), . . . , 1, . . . , length(⃗PIn))\n{row vector of generations corresponding to each⃗PIj}\n7:⃗\nX = (⃗X −mean(⃗X))/std(⃗X) {standardize}\n8: ˆβ = (⃗X ∗⃗XT )−1 ∗⃗X ∗⃗Y T {linear regression without intercept}\n9: ε =⃗Y −⃗X ∗ˆβ {compute residuals}\n10: s2 = (ε ∗εT )/N {mean squared error of regression}\n11: t =\nˆβ\n√\ns2(⃗X∗⃗XT )−1 {compute test statistic}\n12: p = 2 · min(tN(t), 1 −tN(t))\n{look up t distribution for N degrees of freedom}\n13: return p\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 11:49:07 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Wagner, Tobias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Statistics Department, Technical University Dortmund, Germany",
+            "Statistics Department of TU Dortmund University, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institute of Machining Technology, Technical University Dortmund, Germany",
+            "Institute of Machining Technology of TU Dortmund University, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Wagner, Tobias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-5064-0960",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:issn",
+      "field": "issn",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "1941-0026"
+          ],
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    }
+  ]
+}

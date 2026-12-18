@@ -1,0 +1,61 @@
+{
+ "title": "MO-SMAC: Multiobjective Sequential Model-Based Algorithm Configuration",
+ "year": "2025",
+ "authors": [
+  {
+   "name": "Jeroen G. Rook",
+   "affiliations": [
+    "Data Management & Biometrics, University of Twente, The Netherlands"
+   ]
+  },
+  {
+   "name": "Carolin Benjamins",
+   "affiliations": [
+    "Institute of Artificial Intelligence, Leibniz University Hannover, Germany"
+   ]
+  },
+  {
+   "name": "Jakob Bossek",
+   "affiliations": [
+    "Machine Learning and Optimisation, Paderborn University, Germany"
+   ]
+  },
+  {
+   "name": "Heike Trautmann",
+   "affiliations": [
+    "Machine Learning and Optimisation, Paderborn University, Germany",
+    "Data Management & Biometrics, University of Twente, The Netherlands"
+   ]
+  },
+  {
+   "name": "Holger H. Hoos",
+   "affiliations": [
+    "Artificial Intelligence Methodology, RTWH Aachen University, Germany",
+    "ADA Research Group, Leiden University, The Netherlands",
+    "University of British Columbia, Canada"
+   ]
+  },
+  {
+   "name": "Marius Lindauer",
+   "affiliations": [
+    "Institute of Artificial Intelligence, L3S Research Center Leibniz University Hannover, Germany"
+   ]
+  }
+ ],
+ "doi": "10.1162/evco_a_00371",
+ "venue": "Evolutionary Computation",
+ "volume": "34",
+ "issue": "1",
+ "first_page": "29",
+ "last_page": "52",
+ "publisher": "Massachusetts Institute of Technology",
+ "publisher_place": null,
+ "issn": [],
+ "isbn": [],
+ "keywords": [
+  "Automated algorithm configuration",
+  "multiobjective optimization",
+  "Bayesian optimization"
+ ],
+ "abstract": "Automated algorithm configuration aims at finding well-performing parameter configurations for a given problem, and it has proven to be effective within many AI domains, including evolutionary computation. Initially, the focus was on excelling in one performance objective, but, in reality, most tasks have a variety of (conflicting) objectives. The surging demand for trustworthy and resource-efficient AI systems makes this multiobjective perspective even more prevalent. We propose a new general-purpose multiobjective automated algorithm configurator by extending the widely-used SMAC framework. Instead of finding a single configuration, we search for a nondominated set that approximates the actual Pareto set. We propose a pure multiobjective Bayesian optimization approach for obtaining promising configurations by using the predicted hypervolume improvement as acquisition function. We also present a novel intensification procedure to efficiently handle the selection of configurations in a multiobjective context. Our approach is empirically validated and compared across various configuration scenarios in four AI domains, demonstrating superiority over baseline methods, competitiveness with MO-ParamILS on individual scenarios, and an overall best performance."
+}

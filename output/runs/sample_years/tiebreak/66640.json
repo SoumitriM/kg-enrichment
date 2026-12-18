@@ -1,0 +1,79 @@
+{
+  "ris_id": "66640",
+  "title": "Quantum speedup from nonclassical polarization",
+  "year": "2026",
+  "authors": [
+    "Aßbrock, Tim",
+    "Sperling, Jan",
+    "Ares, Laura"
+  ],
+  "doi": "10.1103/mflc-2mzq",
+  "landing_url": "https://doi.org/10.1103/mflc-2mzq",
+  "allowed_publisher_hosts": [
+    "link.aps.org"
+  ],
+  "local_pdf": "output/runs/sample_years/review_pdfs/66640.pdf",
+  "local_pdf_source": "https://arxiv.org/pdf/2603.23124",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nQuantum speedup from nonclassical polarization\nTim Aßbrock,∗Jan Sperling, and Laura Ares\nTheoretical Quantum Science, Institute for Photonic Quantum Systems (PhoQS),\nPaderborn University, Warburger Straße 100, 33098 Paderborn, Germany\n(Dated: August 4, 2026)\nWe develop a framework for identifying nonclassical speedups in systems with polarization, like-\nwise spin degrees of freedom. By confining the dynamics to the manifold of angular momentum\ncoherent states, which act as the classical reference in this case, we compute the speed limit that\nbounds the rate of change of the state achievable without generating quantum coherence. A compar-\nison with the unrestricted quantum speed limit enables the quantitative identification of speedups\narising from polarization nonclassicality. We apply this framework to the cross-Kerr interaction,\ndemonstrating a persistent speedup scaling as O(\n√\nN) with the photon number N, with a parity ef-\nfect in favor of even photon numbers. The results establish polarization nonclassicality as a genuine\ndynamical resource, linking quantum coherence to quantum-enhanced evolution speeds in nonlinear\nphotonic systems.\nI.\nINTRODUCTION\nQuantum physics is the framework describing physi-\ncal phenomena at microscopic scales, where superposi-\ntion, interference, and entanglement are the governing\nelements determining the structure and evolution of mat-\nter and radiation [1–4]. Beyond the fundamental insight\ninto nature, quantum mechanics constitutes the founda-\ntion for a wide range of research areas, from quantum\noptics, over condensed-matter physics, to quantum ther-\nmodynamics [5–8]. In each of these different fields, con-\ntrolled access to quantum states and their dynamics has\nnot only enabled precision tests of physical laws but also\nfurthered the development of emerging quantum tech-\nnologies [9–12]. Within this larger landscape, quantum\ninformation science has established itself as a central dis-\ncipline, systematically exploring how quantum resources\nenable computation, secure communication, and metrol-\nogy [1, 9, 13, 14], and providing an operational framework\nin which the conversion from one quantum resource to\nanother plays a central role.\nA key question across the aforementioned domains con-\ncerns the impact of quantum resources on the system’s\ndynamical behavior. Quantum speed limits (QSLs) for-\nmalize this question by bounding the maximal rate at\nwhich a system can change between distinct states for\na given generator of the evolution, e.g., the Hamilto-\nnian [10, 15–17]. These bounds play a dual role: They\ncast light on structural dynamical constraints in quantum\ntheory and set performance limits for quantum informa-\ntion processing, including, for example, gate execution\ntimes, state-transfer protocols, and metrological sensitiv-\nity [17–19]. The landscape of QSLs stretches across sev-\neral major directions. First, open-system and perturbed\nscenarios use QSLs to quantify deviations from reference\ntrajectories and directly relate to quantum Fisher infor-\nmation and environmental timescales [20, 21]. Second,\n∗tim.assbrock@uni-paderborn.de\nthermodynamic and stochastic formulations now bring\nQSLs and thermodynamic uncertainty relations in a uni-\nfying picture [8].\nThird, bounds for observables con-\nstrain the rate of change of expectation values, being\nimportant for entanglement generation, modular Hamil-\ntonians, and quantum batteries [22, 23]. Non-Hermitian\nand measurement-induced dynamics introduce gain and\nloss channels and means for continuous monitoring into\nthe QSLs [24], and anomalous transport and memory ef-\nfects drive fractional-time generalizations for open sys-\ntems [25].\nAt the many-body level, operator-flow and\ncorrelation-spreading QSLs complement Lieb-Robinson-\ntype bounds by characterizing limits to scrambling and\ninformation propagation [26, 27].\nA recurring theme\nacross these developments is that genuinely quantum re-\nsources can accelerate thermodynamic processes, control\noperations, and information flow [28].\nThe promising field of photonic quantum technologies\nprovides a particularly suitable context to investigate\nthe quantum aspect of the dynamics because of low-\nloss transmission, resilience against decoherence, mature\nstate-preparation techniques, and compatibility with ex-\nisting optical infrastructure [5, 6, 11]. Polarization en-\ncoding, in particular, allows high-fidelity manipulation\nand interferometric stability [29, 30], naturally interfac-\ning with multiphoton interference and entanglement gen-\neration [12, 31].\nMoreover, recent theoretical and ex-\nperimental work has further established a strict equiva-\nlence between polarization nonclassicality and multipho-\nton entanglement, thereby unifying two key signatures\nof quantumness within a single operational framework\n[32]. Thus, polarization photonic systems offer a platform\nwhere dynamical advantages induced by nonclassical re-\nsources can be quantitatively assessed via experimentally\naccessible observables.\nYet, a theoretical analysis and\nmethodology applicable to experiments in nonlinear po-\nlarization optics is missing to date.\nIn this work, we investigate how quantum resources\nmanifest as dynamical advantages by comparing the tem-\nporal behavior of polarization (likewise, spin) systems to\nthe classical scenario in which nonclassical resources are\narXiv:2603.23124v3  [quant-ph]  3 Aug 2026\n\n--- page 2 ---\n2\nnot accessible. To this end, we derive equations of motion\nthat confine the dynamics to the manifold of classical po-\nlarization states, the so-called angular momentum coher-\nent states (AMCSs), preventing the buildup of quantum\ncoherence at all times [33]. AMCSs are a suitable clas-\nsical reference since, being SU(2)-coherent states, mini-\nmize angular momentum uncertainties and exhibit shot-\nnoise-limited Stokes fluctuations, and directly relate to\nthe coherent states of the harmonic oscillator [34–36].\nFurthermore, we compute the speed limits for the re-\nstricted dynamics, allowing for a direct comparison with\nthe actual QSLs of the process and thereby assessing the\nadvantages of nonclassical processes.\nAs an application, we apply our method to investi-\ngate the cross-Kerr effect, which arises from the third-\norder nonlinear susceptibility of the medium that leads\nto an intensity-dependent refractive index [37]. Cross-\nKerr nonlinearities play a central role in quantum optics\nand quantum information science [38–40], enabling quan-\ntum nondemolition measurements [41], the realization of\nphotonic controlled-phase gates [42, 43], and facilitating\nthe generation of nonclassical states [40]. More broadly,\ncross-Kerr interactions represent a fundamental mecha-\nnism for implementing all-optical quantum logic oper-\nations [44].\nSee Refs.\n[45–48] for experimental appli-\ncations. Our findings unambiguously link the quantum\ncoherence generated by this nonlinear interaction to the\nspeedup of the dynamics.\nII.\nPRELIMINARIES\nTo establish a clear foundation for the forthcoming\nderivation, we briefly review some required concepts in\nthis section. We begin by revisiting the notions of quan-\ntum coherence and AMCSs.\nThen, we summarize the\nprocedure that restricts the dynamics to classical states,\nand specify the definition of the specific QSL for dynam-\nical polarization nonclassicality.\nA.\nQuantum coherence\nWe here adopt the resource-theoretic notion of quan-\ntum coherence presented in Ref. [49]. Throughout, quan-\ntum coherence is defined relative to a fixed set of refer-\nence states |ψ(q)⟩, acting as the classical reference, where\nthe tuple q serves as the parametrization for such states\n[33]. A quantum state is then said to exhibit quantum\ncoherence if it cannot be written as a convex mixture\nof these basis states. Within this framework, quantum\ncoherence serves as the marker of nonclassicality, which\ncan, for example, translate into the quasiprobability dis-\ntribution representing the state showing negative values\n[50–55]. For instance, this notion of quantum coherence\nencompasses quantum effects like entanglement by choos-\ning product states as the basis states.\nB.\nAngular momentum coherent states\nNow,\nwe elaborate on the set of classical refer-\nence states for polarization.\nAMCSs are built on the\nSchwinger representation [56], introducing two indepen-\ndent bosonic modes with the creation operators â†\n± rep-\nresenting two orthogonal polarizations. These operators\nsatisfy the canonical commutation relations and yield the\nangular momentum operators\nĴ± = â†\n±â∓= Ĵx ± i Ĵy\nand\nĴz = 1\n2 (n̂+ −n̂−) , (1)\nwith n̂± = â†\n±â± [34, 56].\nThe above operators form\nthe ladder operators and spin-z operator for an angu-\nlar momentum algebra, represented by the correspond-\ning Stokes operators in quantum optics.\nIn two-mode\nFock basis {|n+, n−⟩: n± ∈N}, the AMCS |sN⟩for a\nN-photon state with n+ photons in the “+” mode and\nn−= N −n+ photons in the “−” mode is given by [32]\n|sN⟩=\nN\nX\nn+=0\n\u0012 N\nn+\n\u0013 1\n2\nαn+\n+ αn−\n−|n+, n−⟩,\n(2)\nwith |α+|2 + |α−|2 = 1. In contrast to Glauber coherent\nstates, AMCSs for N photons are not eigenstates of the\nannihilation operators â±, but one can show that said\noperators act as\nâ± |sN⟩=\n√\nNα± |sN−1⟩,\n(3)\neffectively mapping the N-photon AMCS onto the corre-\nsponding (N −1)-photon state.\nC.\nClassical evolution\nThe definition of classical evolution considered here\nforbids the presence of quantum coherence for all times t\n[33], in contrast with the common interpretation encom-\npassing processes that map classical states into classical\nstates via a Kraus operator after a certain time T. Based\non the notion for the continuum of times, one can derive\nrestricted equations of motion for a general process by\nimposing on the evolution the constraint to remain clas-\nsical, which yields\n⟨∇qψ(q)|\n\u0010\niℏ∂t |ψ(q)⟩−Ĥ |ψ(q)⟩\n\u0011\n= 0.\n(4)\nNote that the vector |∇qψ(q)⟩= ∇q |ψ(q)⟩is the deriva-\ntive of the classical reference state with respect to its\nparametrization q, i.e., tangent vectors to the manifold\nof classical states |ψ(q)⟩at point q. Thus, Eq. (4) de-\nscribes the common Schödinger evolution projected onto\nthe classical states. A comparison with the dynamics de-\nscribed by the actual – i.e., nonprojected – Schrödinger\nequation allows us to isolate the temporal effect of non-\nclassicality in the evolution of states.\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "gold",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:abstract",
+      "field": "abstract",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "<jats:p>\r\n                    We develop a framework for identifying nonclassical speedups in systems with polarization, likewise spin degrees of freedom. By confining the dynamics to the manifold of angular momentum coherent states, which act as the classical reference in this case, we compute the speed limit that bounds the rate of change of the state achievable without generating quantum coherence. A comparison with the unrestricted quantum speed limit enables the quantitative identification of speedups arising from polarization nonclassicality. We apply this framework to the cross-Kerr interaction, demonstrating a persistent speedup scaling as\r\n                    <a:math xmlns:a=\"http://www.w3.org/1998/Math/MathML\">\r\n                      <a:mrow>\r\n                        <a:mi mathvariant=\"script\">O</a:mi>\r\n                        <a:mo>(</a:mo>\r\n                        <a:msqrt>\r\n                          <a:mi>N</a:mi>\r\n                        </a:msqrt>\r\n                        <a:mo>)</a:mo>\r\n                      </a:mrow>\r\n                    </a:math>\r\n                    with the photon number\r\n                    <c:math xmlns:c=\"http://www.w3.org/1998/Math/MathML\">\r\n                      <c:mi>N</c:mi>\r\n                    </c:math>\r\n                    , with a parity effect in favor of even photon numbers. The results establish polarization nonclassicality as a genuine dynamical resource, linking quantum coherence to quantum-enhanced evolution speeds in nonlinear photonic systems.\r\n                  </jats:p>",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "We develop a framework for identifying nonclassical speedups in systems with polarization, likewise spin degrees of freedom. By confining the dynamics to the manifold of angular momentum coherent states, which act as the classical reference in this case, we compute the speed limit that bounds the rate of change of the state achievable without generating quantum coherence. A comparison with the unrestricted quantum speed limit enables the quantitative identification of speedups arising from polarization nonclassicality. We apply this framework to the cross-Kerr interaction, demonstrating a persistent speedup scaling as O ( N ) with the photon number N , with a parity effect in favor of even photon numbers. The results establish polarization nonclassicality as a genuine dynamical resource, linking quantum coherence to quantum-enhanced evolution speeds in nonlinear photonic systems.",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1103/mflc-2mzq"
+          ]
+        },
+        {
+          "value": "We develop a framework for identifying nonclassical speedups in systems with polarization, likewise spin degrees of freedom. By confining the dynamics to the manifold of angular momentum coherent states, which act as the classical reference in this case, we compute the speed limit that bounds the rate of change of the state achievable without generating quantum coherence. A comparison with the unrestricted quantum speed limit enables the quantitative identification of speedups arising from polarization nonclassicality. We apply this framework to the cross-Kerr interaction, demonstrating a persistent speedup scaling as O (N) with the photon number N, with a parity effect in favor of even photon numbers. The results establish polarization nonclassicality as a genuine dynamical resource, linking quantum coherence to quantum-enhanced evolution speeds in nonlinear photonic systems.",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W7140305312"
+          ]
+        }
+      ]
+    }
+  ]
+}

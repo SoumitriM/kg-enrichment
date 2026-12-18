@@ -153,7 +153,13 @@
             "Cinvestav, Mexico City, Mexico"
           ],
           "source_url": "https://api.openalex.org/works/W4413209154",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/009eqmr18",
+              "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -216,7 +222,13 @@
             "TU Dresden, Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4413209154",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -236,6 +248,13 @@
           "value": "0000-0003-4303-6866",
           "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
           "evidence": "crossref author ORCID 0000-0003-4303-6866"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4303-6866",
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "openalex author ORCID 0000-0003-4303-6866"
         },
         {
           "family": "orcid",
@@ -264,9 +283,24 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260",
           "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "IIMAS-UNAM, Mexico City, Mexico"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413209154",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01tmp8f25",
+              "name": "Universidad Nacional Autónoma de México"
+            }
+          ]
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "author4:affiliation at time of publication": {
       "gap": {
@@ -293,7 +327,13 @@
             "TU Dresden, Dresden, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4413209154",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/042aqky30",
+              "name": "Technische Universität Dresden"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -325,7 +365,17 @@
             "University of Twente, Paderborn, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W4413209154",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -388,7 +438,13 @@
             "Cinvestav, Mexico City, Mexico"
           ],
           "source_url": "https://api.openalex.org/works/W4413209154",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/009eqmr18",
+              "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+            }
+          ]
         }
       ],
       "after_code": "verified_agreement"
@@ -770,7 +826,7 @@
       "alternatives": []
     },
     "author3:name": {
-      "status": "verified_agreement",
+      "status": "review_disagreement",
       "value": "Castellanos, Carlos Hernandez",
       "families": [
         "crossref"
@@ -783,7 +839,17 @@
           "source_url": "https://api.crossref.org/works/10.1145/3712255.3734260"
         }
       ],
-      "alternatives": []
+      "alternatives": [
+        {
+          "value": "Carlos Hernández",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4413209154"
+          ]
+        }
+      ]
     },
     "author4:name": {
       "status": "verified_agreement",

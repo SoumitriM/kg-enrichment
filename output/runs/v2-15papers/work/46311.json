@@ -102,8 +102,10 @@
       "source": "crossref",
       "source_url": "https://api.crossref.org/works/10.1007/978-3-030-72062-9_25",
       "evidence": "ISBN = ['9783030720612', '9783030720629'], isbn-type = [{'value': '9783030720612', 'type': 'print'}, {'value': '9783030720629', 'type': 'electronic'}]",
-      "agreeing_sources": [],
-      "skip_verifier": false
+      "agreeing_sources": [
+        "springer"
+      ],
+      "skip_verifier": true
     },
     {
       "target": "paper",
@@ -142,7 +144,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3127651163",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -172,7 +174,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3127651163",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -187,7 +189,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3127651163",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -202,7 +204,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3127651163",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -232,7 +234,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W3127651163",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }

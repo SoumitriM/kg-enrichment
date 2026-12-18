@@ -1,9 +1,9 @@
 {
   "ris_id": "46334",
-  "pdf": null,
-  "pdf_source": null,
-  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
-  "pdf_kind": null,
+  "pdf": "output/runs/v2-15papers/review_pdfs/46334.pdf",
+  "pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
   "gaps": {
     "last page (or article number)": {
       "gap": {
@@ -46,9 +46,16 @@
           "value": "Elsevier BV",
           "source_url": "https://api.crossref.org/works/10.1016/j.asoc.2019.105901",
           "evidence": "publisher = \"Elsevier BV\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Elsevier BV",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "full-text / landing-page url": {
       "gap": {
@@ -118,10 +125,25 @@
             "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149 Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2984215034",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:orcid": {
       "gap": {
@@ -172,10 +194,25 @@
             "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149 Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2984215034",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:affiliation at time of publication": {
       "gap": {
@@ -193,10 +230,25 @@
             "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149 Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2984215034",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Information Systems and Statistics, University of Münster, Leonardo-Campus 3, 48149 Münster, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "issue": {
       "gap": {
@@ -212,11 +264,12 @@
   },
   "ris_checks": {
     "title": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "A multi-objective perspective on performance assessment and automated selection of single-objective optimization algorithms",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -230,15 +283,23 @@
           "source": "openalex",
           "value": "A multi-objective perspective on performance assessment and automated selection of single-objective optimization algorithms",
           "source_url": "https://api.openalex.org/works/W2984215034"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "A multi-objective perspective on performance assessment and automated selection of single-objective optimization algorithms",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "year": {
-      "status": "review_disagreement",
+      "status": "verified_paper_veto",
       "value": "2020",
       "families": [
-        "crossref"
+        "crossref",
+        "vor"
       ],
       "support": [
         {
@@ -246,6 +307,13 @@
           "source": "crossref",
           "value": 2020,
           "source_url": "https://api.crossref.org/works/10.1016/j.asoc.2019.105901"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2020",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": [
@@ -261,7 +329,7 @@
       ]
     },
     "authors": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": [
         "Bossek",
         "Kerschke",
@@ -269,7 +337,8 @@
       ],
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -291,16 +360,28 @@
             "Trautmann"
           ],
           "source_url": "https://api.openalex.org/works/W2984215034"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Bossek",
+            "Kerschke",
+            "Trautmann"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "doi": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "https://doi.org/10.1016/j.asoc.2019.105901",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -314,16 +395,24 @@
           "source": "openalex",
           "value": "10.1016/j.asoc.2019.105901",
           "source_url": "https://api.openalex.org/works/W2984215034"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "https://doi.org/10.1016/j.asoc.2019.105901",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Applied Soft Computing",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -339,18 +428,26 @@
           "source": "openalex",
           "value": "Applied Soft Computing",
           "source_url": "https://api.openalex.org/works/W2984215034"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Applied Soft Computing",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "issn": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": [
         "1568-4946"
       ],
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -369,6 +466,15 @@
             "1872-9681"
           ],
           "source_url": "https://api.openalex.org/works/W2984215034"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "1568-4946"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -445,10 +551,20 @@
       "alternatives": []
     },
     "abstract": {
-      "status": "verified_one_source",
+      "status": "verified_with_vor",
       "value": "We build upon a recently proposed multi-objective view onto performance measurement of single-objective stochastic solvers. The trade-off between the fraction of failed runs and the mean runtime of successful runs – both to be minimized – is directly analyzed based on a study on algorithm selection of inexact state-of-the-art solvers for the famous Traveling Salesperson Problem (TSP). Moreover, we adopt the hypervolume indicator (HV) commonly used in multi-objective optimization for simultaneously assessing both conflicting objectives and investigate relations to commonly used performance indicators, both theoretically and empirically. Next to Penalized Average Runtime (PAR) and Penalized Quantile Runtime (PQR), the HV measure is used as a core concept within the construction of per-instance algorithm selection models offering interesting insights into complementary behavior of inexact TSP solvers.",
-      "families": [],
-      "support": [],
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "We build upon a recently proposed multi-objective view onto performance measurement of single-objective stochastic solvers. The trade-off between the fraction of failed runs and the mean runtime of successful runs – both to be minimized – is directly analyzed based on a study on algorithm selection of inexact state-of-the-art solvers for the famous Traveling Salesperson Problem (TSP). Moreover, we adopt the hypervolume indicator (HV) commonly used in multi-objective optimization for simultaneously assessing both conflicting objectives and investigate relations to commonly used performance indicators, both theoretically and empirically. Next to Penalized Average Runtime (PAR) and Penalized Quantile Runtime (PQR), the HV measure is used as a core concept within the construction of per-instance algorithm selection models offering interesting insights into complementary behavior of inexact TSP solvers.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
       "alternatives": []
     },
     "publication type": {
@@ -475,11 +591,12 @@
       "alternatives": []
     },
     "author1:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Bossek, Jakob",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -493,6 +610,13 @@
           "source": "openalex",
           "value": "Jakob Bossek",
           "source_url": "https://api.openalex.org/works/W2984215034"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Bossek, Jakob",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
@@ -521,11 +645,12 @@
       "alternatives": []
     },
     "author2:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Kerschke, Pascal",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -539,16 +664,24 @@
           "source": "openalex",
           "value": "Pascal Kerschke",
           "source_url": "https://api.openalex.org/works/W2984215034"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kerschke, Pascal",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []
     },
     "author3:name": {
-      "status": "verified_agreement",
+      "status": "verified_with_vor",
       "value": "Trautmann, Heike",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "vor"
       ],
       "support": [
         {
@@ -562,6 +695,13 @@
           "source": "openalex",
           "value": "Heike Trautmann",
           "source_url": "https://api.openalex.org/works/W2984215034"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.asoc.2019.105901?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
       "alternatives": []

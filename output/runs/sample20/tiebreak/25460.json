@@ -1,0 +1,114 @@
+{
+  "ris_id": "25460",
+  "title": "User Interface for a Template Based Question Answering System",
+  "year": "2013",
+  "authors": [
+    "Höffner, Konrad",
+    "Unger, Christina",
+    "Bühmann, Lorenz",
+    "Lehmann, Jens",
+    "Ngonga Ngomo, Axel-Cyrille",
+    "Gerber, Daniel",
+    "Cimiano, Philipp"
+  ],
+  "doi": "10.1007/978-3-642-41360-5_21",
+  "landing_url": "https://doi.org/10.1007/978-3-642-41360-5_21",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/sample20/review_pdfs/25460.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nUser Interface for a Template\nBased Question Answering System\nKonrad Höﬀner, Christina Unger, Lorenz Bühmann, Jens Lehmann,\nAxel-Cyrille Ngonga Ngomo, Daniel Gerber, and Phillip Cimiano\nAgile Knowledge Engineering and Semantic Web\nInstitute of Computer Science\nUniversitty of Leipzig, Germany\nAbstract. As an increasing amount of RDF data is published as Linked\nData, intuitive ways of accessing this data become more and more im-\nportant. Natural language question answering approaches have been pro-\nposed as a good compromise between intuitiveness and expressiveness.\nWe present a user interface for the template based question answering\nsystem which covers the full question answering pipeline and answers fac-\ntual questions with a list of RDF resources. Users can ask full-sentence,\nEnglish factual questions and get a list of resources which are then vi-\nsualized using those properties which are expected to carry the most\nimportant information for the user. The available knowledge bases are\n(1) DBpedia for general domain question answering and (2) Oxford real\nestate for housing searches. However, the system is easily extensible to\nother knowledge bases.\nKeywords: Question Answering, Semantic Web, Natural Language Pat-\nterns, SPARQL.\n1\nIntroduction\nAs more and more RDF data is published as Linked Data, developing intuitive\nways of accessing this data becomes increasingly important. One of the main\nchallenges is the development of interfaces that exploit the expressiveness of the\nunderlying data model and query language, while hiding their complexity.\nAs a good compromise between intuitiveness and expressiveness, question an-\nswering (QA) approaches allow users to express arbitrarily1 complex information\nneeds in natural language without requiring them to be aware of the underlying\nschema, vocabulary or query language. Several question answering systems for\nRDF data have been proposed in the past, for example, Aqualog [1,2], Power-\nAqua [3], NLP-Reduce [4] and FREyA [5]. Many of these systems map a natural\nlanguage question to a triple-based representation. For example, consider the\nsimple question Who wrote The Neverending Story?. PowerAqua2 would map\nthis question to the triple representation\n1 At least as complex as can be represented in the query language.\n2 Accessed via the online demo at http://poweraqua.open.ac.uk:8080/\npoweraqualinked/jsp/index.jsp\nP. Klinov and D. Mouromtsev (Eds.): KESW 2013, CCIS 394, pp. 258–264, 2013.\nc\n⃝Springer-Verlag Berlin Heidelberg 2013\n\n--- page 2 ---\nUser Interface for a Template Based Question Answering System\n259\n⟨[person,organization], wrote, Neverending Story⟩.\nThen, by applying similarity metrics and search heuristics, it would retrieve\nmatching subgraphs from the RDF repository. For the above query, the following\ntriples would be retrieved from DBpedia, from which the answer “Michael Ende”\ncan be derived:\n⟨Writer, IS A, Person⟩\n⟨Writer, author, The Neverending Story⟩\nWhile this approach works very well in cases where the meaning of the query\ncan be captured easily, it has a number of drawbacks, as in many cases the\noriginal semantic structure of the question can not be faithfully captured using\ntriples. For instance, consider the questions 1a and 2a below. PowerAqua would\nproduce the triple representations in 1b and 2b, respectively. The goal, however,\nwould be SPARQL queries3 like 1c and 2c, respectively.\n1. (a) Which cities have more than three universities?\n(b) ⟨[cities], more than, universities three⟩\n(c) SELECT ?y WHERE {\n?x rdf:type onto:University .\n?x onto:city ?y .\n}\nHAVING (COUNT(?x) > 3)\n2. (a) Who produced the most ﬁlms?\n(b) ⟨[person,organization], produced, most ﬁlms⟩\n(c) SELECT ?y WHERE {\n?x rdf:type onto:Film .\n?x onto:producer ?y .\n}\nORDER BY DESC(COUNT(?x)) OFFSET 0 LIMIT 1\nSuch SPARQL queries are diﬃcult to construct on the basis of the above men-\ntioned triple representations, as aggregation and ﬁlter constructs arising from\nthe use of speciﬁc quantiﬁers are not faithfully captured. What would be needed\ninstead is a representation of the information need that is much closer to the\nsemantic structure of the original question. Thus, the TBSL approach to ques-\ntion answering over RDF data [6] relies on a parse of the question to produce\na SPARQL template that directly mirrors the internal structure of the question\nand that, in a second step, is instantiated by mapping the occurring natural lan-\nguage expressions to the domain vocabulary. For example, a template produced\nfor Question 2a would be:\n3. SELECT ?x WHERE {\n?x ?p ?y .\n?y rdf:type ?c .\n}\nORDER BY DESC(COUNT(?y)) LIMIT 1 OFFSET 0\n3 Assuming a DBpedia namespace with onto as the preﬁx for\n<http://dbpedia.org/ontology/>.\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Unger, Christina",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Bühmann, Lorenz",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author6:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Gerber, Daniel",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author7:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Cimiano, Philipp",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Knowledge Engineering and the Semantic Web - 4th International Conference, {KESW} 2013, St. Petersburg, Russia, October 7-9, 2013. Proceedings",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "Knowledge Engineering and the Semantic Web",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-642-41360-5_21"
+          ]
+        },
+        {
+          "value": [
+            "Communications in Computer and Information Science",
+            "Knowledge Engineering and the Semantic Web"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+          ]
+        }
+      ]
+    }
+  ]
+}

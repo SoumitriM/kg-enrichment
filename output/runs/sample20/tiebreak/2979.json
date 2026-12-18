@@ -1,0 +1,153 @@
+{
+  "ris_id": "2979",
+  "title": "Improved Side Channel Attacks on Pairing Based Cryptography",
+  "year": "2013",
+  "authors": [
+    "Blömer, Johannes",
+    "Günther, Peter",
+    "Liske, Gennadij"
+  ],
+  "doi": "10.1007/978-3-642-40026-1_10",
+  "landing_url": "https://doi.org/10.1007/978-3-642-40026-1_10",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/sample20/review_pdfs/2979.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-40026-1_10.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nImproved Side Channel Attacks\non Pairing Based Cryptography⋆\nJohannes Blömer, Peter Günther, and Gennadij Liske\nUniversity of Paderborn, Germany\n{johannes.bloemer,peter.guenther,gennadij.liske}@uni-paderborn.de\nAbstract. Several known invasive and non-invasive attacks against pair-\ning algorithms only work if the second but not if the ﬁrst argument of\nthe pairing is the secret. In this paper we extend some of these attacks\nto the case where the ﬁrst argument is the secret. Hence we conclude\nthat positioning the secret as the ﬁrst argument of the pairing does not\nnecessarily improve the security against side channel attacks (SCAs), as\nit sometimes has been suggested.\n1\nIntroduction\nSince the invention of the ﬁrst fully functional identity based encryption (IBE)\nscheme [4], that was based on bilinear pairings, pairings have become an im-\nportant tool in cryptography. Today numerous schemes such as hierarchical\nidentity-based encryption, attribute based encryption, and identity based signa-\ntures make use of pairings as their building blocks [6]. The adoption of pairings\nin cryptographic applications is followed by the request for eﬃcient implemen-\ntations. Over the past years research eﬀorts led to pairings that have eﬃcient\nimplementations and can be implemented on resource constrained devices such\nas smart cards [17]. It is well known that in this case, mathematical cryptanaly-\nsis is not suﬃcient. Instead the vulnerability to side channel attacks (SCAs) has\nto be evaluated as well.\nBilinear pairings are usually realized on groups of elliptic curves. Although\npairing based cryptography (PBC) uses methods from elliptic curve cryptogra-\nphy (ECC), the vulnerability of PBC against SCAs is not well understood. In\nECC based schemes, such as ECDSA, the secret is a scalar multiplier of a point\non the curve. In PBC, the secret is usually a point on the curve. Often this point\nis an argument of the pairing. Therefore, the pairing itself is an interesting tar-\nget for SCAs. But when it comes to PBC the eﬀort that has been spent on the\nanalysis of SCAs is much smaller than in the case of standard ECC. Neverthe-\nless, there are some results that analyze the vulnerability of pairings to passive\nattacks as well as to active attacks [12,8,21,11,22,13].\nThere is a variety of pairings that can be used for PBC, e.g., the Weil pairing, the\nTate pairing, the eta pairing, and their variations. Obviously, SCAs depend heav-\nily on the pairing and its speciﬁc implementation. Regarding non-invasive attacks,\n⋆This work was funded by the German Ministry of Education and Research, grant\n01IS10030C.\nE. Prouﬀ(Ed.): COSADE 2013, LNCS 7864, pp. 154–168, 2013.\nc\n⃝Springer-Verlag Berlin Heidelberg 2013\n\n--- page 2 ---\nImproved Side Channel Attacks on Pairing Based Cryptography\n155\ni.e., attacks that exploit timings, power consumption, or electro-magnetic radi-\nance, in [8] the authors have investigated attacks for implementations of the eta\npairing on supersingular curves in characteristic 2. In [21], diﬀerential power anal-\nysis (DPA) based attacks on the Tate pairing were analyzed. The authors showed\nhow to attack implementations of the Tate pairing if the second argument rep-\nresents the secret. The two arguments play diﬀerent roles in the algorithms that\ncompute the pairing. Hence, an attack on the second argument does not necessar-\nily imply an attack on the ﬁrst argument of the pairing. Furthermore, the authors\nof [21] conjectured that it may be more diﬃcult to attack some implementations\nof the Tate pairing if the ﬁrst argument of the pairing is the secret. In [11] this\nproblem has been addressed for the case where the ﬁrst argument is represented\nin Jacobian coordinates. Here, a DPA of a modular multiplication and a DPA of\na modular addition was required to succeed.\nIn this paper we show that the attack from [21] that is based on a DPA of the\nmodular multiplication can be extended to the case where the ﬁrst argument is\nthe secret. To achieve this, we assume that the ﬁrst argument of the pairing is\ndeﬁned over the base ﬁeld while the second argument is deﬁned over the extension\nﬁeld. This setting is relevant for many eﬃcient implementations [2]. Furthermore,\nfor the attack from [11] that needs a DPA of a modular multiplication and a DPA\nof an addition we show that the ﬁrst one is already suﬃcient. To do this we need\nto limit the attack to an early iteration of the Miller algorithm. We further\nshow that twists, often used for more eﬃcient implementations, entail further\npossibilities to attack bilinear pairings with a DPA.\nWith respect to invasive SCAs, the ﬁrst result in the context of PBC was\npresented in [13]. The authors attacked two algorithms for the Tate pairing.\nLater, the vulnerability of several algorithms for the Weil, Tate and eta pairings\nin presence of fault attacks was studied in [22]. The authors of [10] analyze the\nvulnerability of Miller’s algorithm against the same fault type as used in [13].\nTo apply these results to concrete pairing algorithms that are based on Miller’s\nalgorithm, stronger assumptions about the induced faults are necessary than in\n[13] and [22].\nIn this paper we are especially interested in the fault attacks from [22] on an\nalgorithm for the eta pairing. One of the most realistic attacks in [22] is only\npossible if the secret is used as the second argument of the pairing. We extend\nthis attack in two directions. First we show how a more general type of fault can\nbe handled. Furthermore we show that our approach can handle a secret ﬁrst\nargument just as well as a secret second argument.\nAltogether, we conclude that schemes where the ﬁrst argument is the secret\nare not less vulnerable to non-invasive and invasive SCAs than schemes where\nthe second argument is the secret.\nThe work is organized as follows. In Section 2, we introduce the necessary\nbackground on elliptic curve cryptography and pairing based cryptography. In\nSection 3, we present one of our main results, namely a non-invasive attacks\non an implementation of the Tate pairing when the ﬁrst argument is secret.\nWe do this by means of a DPA of the modular multiplication. A DPA for the\n",
+  "tasks": [
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Prouff, Emmanuel"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "language",
+      "field": "language",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "en",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Several known invasive and non-invasive attacks against pairing algorithms only work if the second but not if the first argument of the pairing is the secret. In this paper we extend some of these attacks to the case where the first argument is the secret. Hence we conclude that positioning the secret as the first argument of the pairing does not necessarily improve the security against (SCAs), as it sometimes has been suggested.",
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Elliptic Curve",
+            "Smart Card",
+            "Elliptic Curf",
+            "Elliptic Curve Cryptography",
+            "Modular Multiplication"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Blömer, Johannes",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-6065-3535",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Günther, Peter",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Liske, Gennadij",
+      "why": "review_missing",
+      "values_so_far": []
+    }
+  ]
+}

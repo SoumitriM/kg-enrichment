@@ -33,28 +33,19 @@
           ],
           "source_url": "https://api.openalex.org/works/W2011305251",
           "evidence": "primary_location.source.issn = ['0026-1335', '1435-926X']"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "0026-1335",
+            "1435-926X"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0",
+          "evidence": "issn = 0026-1335, eIssn = 1435-926X"
         }
       ],
       "after_code": "verified_agreement"
-    },
-    "publisher": {
-      "gap": {
-        "target": "paper",
-        "field": "publisher",
-        "author_position": null,
-        "author_name": null,
-        "level": "optional"
-      },
-      "candidates": [
-        {
-          "family": "crossref",
-          "source": "crossref",
-          "value": "Springer Science and Business Media LLC",
-          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0",
-          "evidence": "publisher = \"Springer Science and Business Media LLC\""
-        }
-      ],
-      "after_code": "verified_one_source"
     },
     "full-text / landing-page url": {
       "gap": {
@@ -121,14 +112,28 @@
           "family": "openalex",
           "source": "openalex",
           "value": [
-            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
-            "University of Dortmund"
+            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2011305251",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00184-005-0012-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -143,14 +148,28 @@
           "family": "openalex",
           "source": "openalex",
           "value": [
-            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
-            "University of Dortmund"
+            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2011305251",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00184-005-0012-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -160,8 +179,55 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Desirability index",
+            "Desirability Function",
+            "Multicriteria optimization",
+            "Double lognormal distribution",
+            "Geometric mean"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00184-005-0012-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0",
+          "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer-Verlag",
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0",
+          "evidence": "publisherName = \"Springer-Verlag\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer-Verlag",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s00184-005-0012-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_paper_veto"
     },
     "author2:orcid": {
       "gap": {
@@ -182,6 +248,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -198,6 +265,12 @@
           "source_url": "https://api.openalex.org/works/W2011305251"
         },
         {
+          "family": "springer",
+          "source": "springer",
+          "value": "On the distribution of the desirability index using Harrington’s desirability function",
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0"
+        },
+        {
           "family": "vor",
           "source": "paper_pdf",
           "value": "On the Distribution of the Desirability Index using Harrington’s Desirability Function",
@@ -212,6 +285,7 @@
       "value": "2006",
       "families": [
         "crossref",
+        "springer",
         "vor"
       ],
       "support": [
@@ -220,6 +294,12 @@
           "source": "crossref",
           "value": 2006,
           "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2006",
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0"
         },
         {
           "family": "vor",
@@ -311,6 +391,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -329,6 +410,12 @@
           "source_url": "https://api.openalex.org/works/W2011305251"
         },
         {
+          "family": "springer",
+          "source": "springer",
+          "value": "Metrika",
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0"
+        },
+        {
           "family": "vor",
           "source": "paper_pdf",
           "value": "Metrika",
@@ -343,7 +430,8 @@
       "value": 63,
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "springer"
       ],
       "support": [
         {
@@ -357,6 +445,12 @@
           "source": "openalex",
           "value": "63",
           "source_url": "https://api.openalex.org/works/W2011305251"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "63",
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0"
         }
       ],
       "alternatives": []
@@ -366,7 +460,8 @@
       "value": "2",
       "families": [
         "crossref",
-        "openalex"
+        "openalex",
+        "springer"
       ],
       "support": [
         {
@@ -380,6 +475,12 @@
           "source": "openalex",
           "value": "2",
           "source_url": "https://api.openalex.org/works/W2011305251"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2",
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0"
         }
       ],
       "alternatives": []
@@ -390,6 +491,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -404,6 +506,12 @@
           "source": "openalex",
           "value": "207",
           "source_url": "https://api.openalex.org/works/W2011305251"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "207",
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0"
         },
         {
           "family": "vor",
@@ -421,6 +529,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -435,6 +544,12 @@
           "source": "openalex",
           "value": "213",
           "source_url": "https://api.openalex.org/works/W2011305251"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "213",
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0"
         },
         {
           "family": "vor",
@@ -475,9 +590,16 @@
       "status": "verified_with_vor",
       "value": "The concept of desirability is a means for complexity reduction of multivariate quality optimization. This paper provides a theoretical breakthrough regarding desirability indices, which application fields were formerly limited primarily by the lack of its distribution. Focussed are the distributions of Harrington’s desirability functions and different types of the desirability index.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The concept of desirability is a means for complexity reduction of multivariate quality optimization. This paper provides a theoretical breakthrough regarding desirability indices, which application fields were formerly limited primarily by the lack of its distribution. Focussed are the distributions of Harrington’s desirability functions and different types of the desirability index.",
+          "source_url": "https://link.springer.com/10.1007/s00184-005-0012-0"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

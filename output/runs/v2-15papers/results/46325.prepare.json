@@ -20,9 +20,16 @@
           "value": "Springer International Publishing",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12",
           "evidence": "publisher = \"Springer International Publishing\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12",
+          "evidence": "publisherName = \"Springer International Publishing\""
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "issn": {
       "gap": {
@@ -124,10 +131,25 @@
             "University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2964050266",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -145,10 +167,25 @@
             "University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2964050266",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:orcid": {
       "gap": {
@@ -192,10 +229,25 @@
             "University of Waikato, Hamilton, New Zealand"
           ],
           "source_url": "https://api.openalex.org/works/W2964050266",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/013fsnh78",
+              "name": "University of Waikato"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Waikato, Hamilton, New Zealand"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author4:affiliation at time of publication": {
       "gap": {
@@ -213,10 +265,25 @@
             "University of Waikato, Hamilton, New Zealand"
           ],
           "source_url": "https://api.openalex.org/works/W2964050266",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/013fsnh78",
+              "name": "University of Waikato"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Waikato, Hamilton, New Zealand"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -226,8 +293,21 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Stream clustering",
+            "Automated algorithm configuration",
+            "Algorithm selection",
+            "Ensemble techniques"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-43823-4_12.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "editors": {
       "gap": {
@@ -237,8 +317,19 @@
         "author_name": null,
         "level": "optional"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Cellier, Peggy",
+            "Driessens, Kurt"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12",
+          "evidence": "bookEditors = ['Cellier, Peggy', 'Driessens, Kurt']"
+        }
+      ],
+      "after_code": "verified_one_source"
     },
     "volume": {
       "gap": {
@@ -297,6 +388,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -311,6 +403,12 @@
           "source": "openalex",
           "value": "Towards Automated Configuration of Stream Clustering Algorithms",
           "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Towards Automated Configuration of Stream Clustering Algorithms",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12"
         },
         {
           "family": "vor",
@@ -328,6 +426,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -342,6 +441,12 @@
           "source": "openalex",
           "value": 2020,
           "source_url": "https://api.openalex.org/works/W2964050266"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2020",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12"
         },
         {
           "family": "vor",
@@ -436,7 +541,7 @@
       "alternatives": []
     },
     "venue (journal / proceedings / book title)": {
-      "status": "verified_agreement",
+      "status": "review_disagreement",
       "value": "Proceedings of the European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECMLPKDD ’19)",
       "families": [
         "crossref"
@@ -452,7 +557,17 @@
           "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
         }
       ],
-      "alternatives": []
+      "alternatives": [
+        {
+          "value": "Machine Learning and Knowledge Discovery in Databases",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-030-43823-4_12"
+          ]
+        }
+      ]
     },
     "isbn": {
       "status": "verified_agreement",
@@ -460,7 +575,8 @@
         "978-3-030-43823-4"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -471,6 +587,15 @@
             "9783030438234"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-030-43823-4_12"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-030-43822-7",
+            "978-3-030-43823-4"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12"
         }
       ],
       "alternatives": []
@@ -566,9 +691,16 @@
       "status": "verified_with_vor",
       "value": "Clustering is an important technique in data analysis which can reveal hidden patterns and unknown relationships in the data. A common problem in clustering is the proper choice of parameter settings. To tackle this, automated algorithm configuration is available which can automatically find the best parameter settings. In practice, however, many of our today’s data sources are data streams due to the widespread deployment of sensors, the internet-of-things or (social) media. Stream clustering aims to tackle this challenge by identifying, tracking and updating clusters over time. Unfortunately, none of the existing approaches for automated algorithm configuration are directly applicable to the streaming scenario. In this paper, we explore the possibility of automated algorithm configuration for stream clustering algorithms using an ensemble of different configurations. In first experiments, we demonstrate that our approach is able to automatically find superior configurations and refine them over time.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Clustering is an important technique in data analysis which can reveal hidden patterns and unknown relationships in the data. A common problem in clustering is the proper choice of parameter settings. To tackle this, automated algorithm configuration is available which can automatically find the best parameter settings. In practice, however, many of our today’s data sources are data streams due to the widespread deployment of sensors, the internet-of-things or (social) media. Stream clustering aims to tackle this challenge by identifying, tracking and updating clusters over time. Unfortunately, none of the existing approaches for automated algorithm configuration are directly applicable to the streaming scenario. In this paper, we explore the possibility of automated algorithm configuration for stream clustering algorithms using an ensemble of different configurations. In first experiments, we demonstrate that our approach is able to automatically find superior configurations and refine them over time.",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-43823-4_12"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

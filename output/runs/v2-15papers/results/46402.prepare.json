@@ -105,10 +105,25 @@
             "Institute of Machining Technology (ISF), TU Dortmund, Baroper Straße 301, 44227, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1858519628",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institute of Machining Technology (ISF), TU Dortmund, Baroper Straße 301, 44227, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-19893-9_2.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -126,10 +141,25 @@
             "Department of Computational Statistics, TU Dortmund, Vogelpothsweg 87, 44227, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1858519628",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Computational Statistics, TU Dortmund, Vogelpothsweg 87, 44227, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-19893-9_2.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:orcid": {
       "gap": {
@@ -173,10 +203,25 @@
             "Group of Applied Artificial Intelligence, Universidad Carlos III de Madrid, Av. de la Universidad Carlos III 22, 28270, Colmenarejo, Madrid, Spain"
           ],
           "source_url": "https://api.openalex.org/works/W1858519628",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/03ths8210",
+              "name": "Universidad Carlos III de Madrid"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Group of Applied Artificial Intelligence, Universidad Carlos III de Madrid, Av. de la Universidad Carlos III 22, 28270, Colmenarejo, Madrid, Spain"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-19893-9_2.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -186,8 +231,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Convergence Detection",
+            "Multi-Objective Optimization",
+            "Performance Indicators",
+            "Performance Assessment",
+            "Termination Criterion"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-19893-9_2.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "volume": {
       "gap": {
@@ -227,6 +286,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -241,6 +301,12 @@
           "source": "openalex",
           "value": "A Taxonomy of Online Stopping Criteria for Multi-Objective Evolutionary Algorithms",
           "source_url": "https://api.openalex.org/works/W1858519628"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "A Taxonomy of Online Stopping Criteria for Multi-Objective Evolutionary Algorithms",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-19893-9_2"
         },
         {
           "family": "vor",
@@ -258,6 +324,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -272,6 +339,12 @@
           "source": "openalex",
           "value": 2011,
           "source_url": "https://api.openalex.org/works/W1858519628"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2011",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-19893-9_2"
         },
         {
           "family": "vor",
@@ -345,7 +418,8 @@
       "status": "verified_agreement",
       "value": "Evolutionary Multi-Criterion Optimization",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -356,6 +430,12 @@
             "Evolutionary Multi-Criterion Optimization"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-19893-9_2"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Evolutionary Multi-Criterion Optimization",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-19893-9_2"
         }
       ],
       "alternatives": []
@@ -366,7 +446,8 @@
         "978-3-642-19893-9"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -377,6 +458,15 @@
             "9783642198939"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-19893-9_2"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-642-19892-2",
+            "978-3-642-19893-9"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-19893-9_2"
         }
       ],
       "alternatives": []
@@ -447,7 +537,8 @@
       "status": "verified_agreement",
       "value": "Springer Berlin Heidelberg",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -455,6 +546,12 @@
           "source": "crossref",
           "value": "Springer Berlin Heidelberg",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-19893-9_2"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-19893-9_2"
         }
       ],
       "alternatives": []
@@ -481,9 +578,16 @@
       "status": "verified_with_vor",
       "value": "The use of multi-objective evolutionary algorithms for solving black-box problems with multiple conflicting objectives has become an important research area. However, when no gradient information is available, the examination of formal convergence or optimality criteria is often impossible. Thus, sophisticated heuristic online stopping criteria (OSC) have recently become subject of intensive research. In order to establish formal guidelines for a systematic research, we present a taxonomy of OSC in this paper. We integrate the known approaches within the taxonomy and discuss them by extracting their building blocks. The formal structure of the taxonomy is used as a basis for the implementation of a comprehensive MATLAB toolbox. Both contributions, the formal taxonomy and the MATLAB implementation, provide a framework for the analysis and evaluation of existing and new OSC approaches.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The use of multi-objective evolutionary algorithms for solving black-box problems with multiple conflicting objectives has become an important research area. However, when no gradient information is available, the examination of formal convergence or optimality criteria is often impossible. Thus, sophisticated heuristic online stopping criteria (OSC) have recently become subject of intensive research. In order to establish formal guidelines for a systematic research, we present a taxonomy of OSC in this paper. We integrate the known approaches within the taxonomy and discuss them by extracting their building blocks. The formal structure of the taxonomy is used as a basis for the implementation of a comprehensive MATLAB toolbox. Both contributions, the formal taxonomy and the MATLAB implementation, provide a framework for the analysis and evaluation of existing and new OSC approaches.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-19893-9_2"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

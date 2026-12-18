@@ -1,0 +1,726 @@
+{
+  "ris_id": "54419",
+  "pdf": "output/runs/sample_years/review_pdfs/54419.pdf",
+  "pdf_source": "https://www.frontiersin.org/articles/10.3389/fphy.2024.1393279/pdf?isPublishedV2=False",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1393279",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279",
+          "evidence": "article-number = \"1393279\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1393279",
+          "source_url": "https://api.openalex.org/works/W4398221977",
+          "evidence": "biblio.first_page = \"1393279\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1393279",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279",
+          "evidence": "article-number = \"1393279\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Frontiers Media SA",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279",
+          "evidence": "publisher = \"Frontiers Media SA\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.3389/fphy.2024.1393279",
+          "source_url": "https://doi.org/10.3389/fphy.2024.1393279",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.3389/fphy.2024.1393279",
+          "source_url": "https://api.openalex.org/works/W4398221977",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.3389/fphy.2024.1393279\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.3389/fphy.2024.1393279",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Schwind, Bertram",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Bionics and Materials Development, Department Lippstadt 1, Hamm-Lippstadt University of Applied Sciences, Hamm, Germany",
+            "Department of Chemistry, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4398221977",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/001rdde17",
+              "name": "Hamm-Lippstadt University of Applied Sciences"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Wu, Xia",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Bruker Optik GmbH, Ettlingen, Germany",
+            "Department of Chemistry, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4398221977",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/04excst21",
+              "name": "Bruker (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Tiemann, Michael",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Chemistry, Paderborn University, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4398221977",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Fabritius, Helge-Otto",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Bionics and Materials Development, Department Lippstadt 1, Hamm-Lippstadt University of Applied Sciences, Hamm, Germany",
+            "Department Microstructure Physics and Alloy Design, Max-Planck-Institut für Eisenforschung GmbH, Düsseldorf, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4398221977",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/001rdde17",
+              "name": "Hamm-Lippstadt University of Applied Sciences"
+            },
+            {
+              "ror": "https://ror.org/01ngpvg12",
+              "name": "Max-Planck-Institut für Nachhaltige Materialien"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Schwind, Bertram",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0771-9216",
+          "source_url": "https://api.openalex.org/works/W4398221977",
+          "evidence": "openalex author ORCID 0000-0002-0771-9216"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Wu, Xia",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6577-9305",
+          "source_url": "https://api.openalex.org/works/W4398221977",
+          "evidence": "openalex author ORCID 0000-0002-6577-9305"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Fabritius, Helge-Otto",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Natural near field coupled leaky-mode resonant anti-reflection structures: the setae of Cataglyphis bombycina",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Natural near field coupled leaky-mode resonant anti-reflection structures: the setae of Cataglyphis bombycina",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Natural near field coupled leaky-mode resonant anti-reflection structures: the setae of Cataglyphis bombycina",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Natural near field coupled leaky-mode resonant anti-reflection structures: the setae of Cataglyphis bombycina",
+          "source_url": "https://www.frontiersin.org/articles/10.3389/fphy.2024.1393279/pdf?isPublishedV2=False",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2024",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2024,
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2024,
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Schwind",
+        "Wu",
+        "Tiemann",
+        "Fabritius"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Schwind",
+            "Wu",
+            "Tiemann",
+            "Fabritius"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Schwind",
+            "Wu",
+            "Tiemann",
+            "Fabritius"
+          ],
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Schwind",
+            "Wu",
+            "Tiemann",
+            "Fabritius"
+          ],
+          "source_url": "https://www.frontiersin.org/articles/10.3389/fphy.2024.1393279/pdf?isPublishedV2=False",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.3389/fphy.2024.1393279",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.3389/fphy.2024.1393279",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.3389/fphy.2024.1393279",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Frontiers in Physics",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Frontiers in Physics"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Frontiers in Physics",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "2296-424X"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2296-424X"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2296-424X"
+          ],
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 12,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "12",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "12",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "Leaky mode resonances of the setae of Cataglyphis bombycina are found to enhance the thermal emission of the animals by near field coupling to the chitinous exoskeleton. This is remarkable, as the setae are also an adaption to enhance the reflectivity in the visible wavelength range. Both effects are dependent on morphology, dimensions and spatial arrangement. These parameters were experimentally characterized and simulated by finite difference time domain simulations to elucidate the optical impact of the setae in the mid infrared range and the contribution of leaky mode resonances. This mode of action and the setae’s optical properties in the visible range explain evolutionary strains that led to the actual morphology and size of the setae.",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Leaky mode resonances of the setae of Cataglyphis bombycina are found to enhance the thermal emission of the animals by near field coupling to the chitinous exoskeleton. This is remarkable, as the setae are also an adaption to enhance the reflectivity in the visible wavelength range. Both effects are dependent on morphology, dimensions and spatial arrangement. These parameters were experimentally characterized and simulated by finite difference time domain simulations to elucidate the optical impact of the setae in the mid infrared range and the contribution of leaky mode resonances. This mode of action and the setae’s optical properties in the visible range explain evolutionary strains that led to the actual morphology and size of the setae.",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Leaky mode resonances of the setae of Cataglyphis bombycina are found to enhance the thermal emission of the animals by near field coupling to the chitinous exoskeleton. This is remarkable, as the setae are also an adaption to enhance the reflectivity in the visible wavelength range. Both effects are dependent on morphology, dimensions and spatial arrangement. These parameters were experimentally characterized and simulated by finite difference time domain simulations to elucidate the optical impact of the setae in the mid infrared range and the contribution of leaky mode resonances. This mode of action and the setae’s optical properties in the visible range explain evolutionary strains that led to the actual morphology and size of the setae.",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Leaky mode resonances of the setae of Cataglyphis bombycina are found to enhance the thermal emission of the animals by near field coupling to the chitinous exoskeleton. This is remarkable, as the setae are also an adaption to enhance the reflectivity in the visible wavelength range. Both effects are dependent on morphology, dimensions and spatial arrangement. These parameters were experimentally characterized and simulated by finite difference time domain simulations to elucidate the optical impact of the setae in the mid infrared range and the contribution of leaky mode resonances. This mode of action and the setae’s optical properties in the visible range explain evolutionary strains that led to the actual morphology and size of the setae.",
+          "source_url": "https://www.frontiersin.org/articles/10.3389/fphy.2024.1393279/pdf?isPublishedV2=False",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Schwind, Bertram",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bertram Schwind",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bertram Schwind",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Schwind, Bertram",
+          "source_url": "https://www.frontiersin.org/articles/10.3389/fphy.2024.1393279/pdf?isPublishedV2=False",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Wu, Xia",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Xia Wu",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Xia Wu",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Wu, Xia",
+          "source_url": "https://www.frontiersin.org/articles/10.3389/fphy.2024.1393279/pdf?isPublishedV2=False",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Tiemann, Michael",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Michael Tiemann",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Michael Tiemann",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Tiemann, Michael",
+          "source_url": "https://www.frontiersin.org/articles/10.3389/fphy.2024.1393279/pdf?isPublishedV2=False",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0003-1711-2722",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1711-2722",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1711-2722",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1711-2722/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Fabritius, Helge-Otto",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Helge-Otto Fabritius",
+          "source_url": "https://api.crossref.org/works/10.3389/fphy.2024.1393279"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Helge‐Otto Fabritius",
+          "source_url": "https://api.openalex.org/works/W4398221977"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Fabritius, Helge-Otto",
+          "source_url": "https://www.frontiersin.org/articles/10.3389/fphy.2024.1393279/pdf?isPublishedV2=False",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

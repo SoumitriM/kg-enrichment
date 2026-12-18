@@ -1,0 +1,5444 @@
+{
+  "generated_at": "2026-12-10T11:43:31+00:00",
+  "tool": "ris-gaps 0.1.0",
+  "query": {
+    "limit": 200,
+    "sort": "id.asc",
+    "from_file": "output/ris/sample_years/raw_records.json"
+  },
+  "schema_source": "UPB knowledge graph, http://upbkg.data.dice-research.org/sparql",
+  "not_checked": {
+    "upbv:publicationType / upbv:documentType": "derived from RIS `type`, always present",
+    "schema:about": "OpenAlex topic IRIs added by the KG pipeline, no RIS equivalent",
+    "schema:alternateName": "alternative title, only applies to a few papers",
+    "schema:codeRepository": "rare (<1% of KG papers), no stable RIS field",
+    "dcterms:license": "rare (<1% of KG papers)"
+  },
+  "summary": {
+    "records": 30,
+    "records_by_type": {
+      "journal_article": 16,
+      "book_chapter": 8,
+      "conference": 5,
+      "book": 1
+    },
+    "records_complete": 1,
+    "average_completeness": 0.697,
+    "missing_required_counts": {
+      "keywords": 27,
+      "abstract": 21,
+      "first page (or article number)": 13,
+      "last page (or article number)": 13,
+      "doi": 9,
+      "issue": 6,
+      "isbn": 6,
+      "publisher": 6,
+      "issn": 5,
+      "volume": 3,
+      "editors": 1,
+      "language": 1,
+      "venue (journal / proceedings / book title)": 1
+    },
+    "missing_optional_counts": {
+      "open-access status": 27,
+      "full-text / landing-page url": 24,
+      "peer-reviewed flag": 16,
+      "volume": 11,
+      "publisher place": 7,
+      "publisher": 5,
+      "editors": 5,
+      "issn": 5,
+      "isbn": 5,
+      "edition": 1
+    },
+    "authors_checked": 108,
+    "author_missing_counts": {
+      "affiliation at time of publication": 108,
+      "orcid": 92
+    },
+    "authors_with_initials_only": 0,
+    "unknown_types": []
+  },
+  "records": [
+    {
+      "ris_id": "54419",
+      "ris_url": "https://ris.uni-paderborn.de/record/54419",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2024",
+      "title": "Natural near field coupled leaky-mode resonant anti-reflection structures: the setae of Cataglyphis bombycina",
+      "doi": "10.3389/fphy.2024.1393279",
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "ris_fields": [
+            "issue"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "level": "required"
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "level": "optional"
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Schwind, Bertram",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Wu, Xia",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Tiemann, Michael",
+          "ris_person_id": "23547",
+          "orcid": "0000-0003-1711-2722",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 4,
+          "full_name": "Fabritius, Helge-Otto",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "66972",
+      "ris_url": "https://ris.uni-paderborn.de/record/66972",
+      "type": "conference",
+      "type_known": true,
+      "year": "2024",
+      "title": "Scheduling for On-Board Federated Learning with Satellite Clusters",
+      "doi": "10.1109/gcwkshps58843.2023.10465164",
+      "completeness": 0.636,
+      "missing_required": [
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "ris_fields": [
+            "editor"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "ris_fields": [
+            "place"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Razmi, Nasrin",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Matthiesen, Bho",
+          "ris_person_id": "126292",
+          "orcid": "0000-0002-4582-3938",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 3,
+          "full_name": "Dekorsy, Armin",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "full_name": "Popovski, Petar",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "58064",
+      "ris_url": "https://ris.uni-paderborn.de/record/58064",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2024",
+      "title": "An additive approach toward determination of liquid-phase mass transfer coefficients in sandwich packings",
+      "doi": "10.1016/j.ces.2024.121142",
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "ris_fields": [
+            "issue"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Franke, Patrick",
+          "ris_person_id": "93922",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Schlattmann, Ulrich",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Devasthali, Oorv",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "full_name": "Lutters, Nicole",
+          "ris_person_id": "22006",
+          "orcid": "0009-0006-7828-8448",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 5,
+          "full_name": "Schubert, Markus",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "full_name": "Hampel, Uwe",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 7,
+          "full_name": "Iliuta, Ion",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 8,
+          "full_name": "Larachi, Faïçal",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 9,
+          "full_name": "Kenig, Eugeny",
+          "ris_person_id": "665",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "57846",
+      "ris_url": "https://ris.uni-paderborn.de/record/57846",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2024",
+      "title": "How to Improve Student Teachers’ Self-Regulated Competency Development",
+      "doi": "10.1026/0049-8637/a000301",
+      "completeness": 0.923,
+      "missing_required": [
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Kaemper, Mara",
+          "ris_person_id": "82259",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Buhl, Heike M.",
+          "ris_person_id": "27152",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 3,
+          "full_name": "Klingsieck, Katrin B.",
+          "ris_person_id": "36716",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "51010",
+      "ris_url": "https://ris.uni-paderborn.de/record/51010",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2024",
+      "title": "The Principle of Sufficient Reason in Early Modern Philosophy of Science: Leibniz, Du Châtelet, and Euler",
+      "doi": null,
+      "completeness": 0.615,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "ris_fields": [
+            "place"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Wells, Aaron",
+          "ris_person_id": "89005",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "56793",
+      "ris_url": "https://ris.uni-paderborn.de/record/56793",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2024",
+      "title": "Königliche Friedensstiftung und Konsens",
+      "doi": "10.1515/fmst-2024-0013",
+      "completeness": 0.769,
+      "missing_required": [
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Kamp, Hermann",
+          "ris_person_id": "125",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "59277",
+      "ris_url": "https://ris.uni-paderborn.de/record/59277",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2024",
+      "title": "Religionspädagogik angesichts des jüdisch-christlichen Dialogs",
+      "doi": null,
+      "completeness": 0.462,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Woppowa, Jan",
+          "ris_person_id": "20543",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "58414",
+      "ris_url": "https://ris.uni-paderborn.de/record/58414",
+      "type": "conference",
+      "type_known": true,
+      "year": "2024",
+      "title": "The Venture Client Model and Its Challenges for Established Companies",
+      "doi": "10.35199/norddesign2024.46",
+      "completeness": 0.636,
+      "missing_required": [
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "ris_fields": [
+            "editor"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "ris_fields": [
+            "place"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Haarmann, Lennard",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Machon, Fabian",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Rabe, Martin",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "full_name": "Asmar, Laban",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "full_name": "Kuhn, Arno",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "full_name": "Dumitrescu, Roman",
+          "ris_person_id": "16190",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "68021",
+      "ris_url": "https://ris.uni-paderborn.de/record/68021",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2024",
+      "title": "Einflussfaktoren auf die Nachsprechleistung von Pseudowörtern – Von der Relevanz einer einheitlichen Durchführung des Mottier-Tests",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Heeg, Kathrin",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Eikerling, Maren",
+          "ris_person_id": "103484",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 3,
+          "full_name": "Bloder, Theresa Sophie",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "full_name": "Frey, Nathalie",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "full_name": "Starke, Anja",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "full_name": "Lüke, Carina",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "56679",
+      "ris_url": "https://ris.uni-paderborn.de/record/56679",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2024",
+      "title": "On the Theoretical Quantification of Radii of Atoms in Molecules",
+      "doi": "10.1021/acs.jpca.4c04529",
+      "completeness": 0.846,
+      "missing_required": [
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Alibakhshi, Amin",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Schäfer, Lars V.",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "61138",
+      "ris_url": "https://ris.uni-paderborn.de/record/61138",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2025",
+      "title": "Damage-incorporated four-step mean-field method for simulating CFRP machining: a novel algorithmic approach",
+      "doi": "10.1007/s41939-025-01026-4",
+      "completeness": 0.846,
+      "missing_required": [
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Zhan, Yingjie",
+          "ris_person_id": "93591",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Caylak, Ismail",
+          "ris_person_id": "75",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 3,
+          "full_name": "Ostwald, Richard",
+          "ris_person_id": "106876",
+          "orcid": "0000-0003-2147-8444",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 4,
+          "full_name": "Barth, Enrico",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "full_name": "Uhlmann, Eckart",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "54450",
+      "ris_url": "https://ris.uni-paderborn.de/record/54450",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2025",
+      "title": "Beyond One-Shot Explanations: A Systematic Literature Review of Dialogue-Based XAI Approaches",
+      "doi": "10.1007/s10462-024-11007-7",
+      "completeness": 0.846,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "level": "optional"
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Mindlin, Dimitry",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Beer, Fabian",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Sieger, Leonie Nora",
+          "ris_person_id": "93402",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 4,
+          "full_name": "Heindorf, Stefan",
+          "ris_person_id": "11871",
+          "orcid": "0000-0002-4525-6865",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 5,
+          "full_name": "Cimiano, Philipp",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "full_name": "Esposito, Elena",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 7,
+          "full_name": "Ngonga Ngomo, Axel-Cyrille",
+          "ris_person_id": "65716",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "58587",
+      "ris_url": "https://ris.uni-paderborn.de/record/58587",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2025",
+      "title": "Quantum-Classical Correspondences for Locally Symmetric Spaces",
+      "doi": "https://doi.org/10.1007/978-981-97-7662-7",
+      "completeness": 0.462,
+      "missing_required": [
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "ris_fields": [
+            "editor"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "ris_fields": [
+            "place"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Hilgert, Joachim",
+          "ris_person_id": "220",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "67623",
+      "ris_url": "https://ris.uni-paderborn.de/record/67623",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2025",
+      "title": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot <i>G</i>0<i>W</i>0 calculation of chalcopyrite semiconductors",
+      "doi": "10.1063/5.0240012",
+      "completeness": 0.923,
+      "missing_required": [
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Jana, Subrata",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Ghosh, Arghya",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Bhattacharjee, Abhishek",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "full_name": "Rani, Dimple",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "full_name": "Hossain, Manoar",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "full_name": "Samal, Prasanjit",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "65167",
+      "ris_url": "https://ris.uni-paderborn.de/record/65167",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2025",
+      "title": "Children’s Bibles in the Reformation: Martin Luther‘s „Passional“ (1529) and Wendelin Rihel‘s „Leienbibel (1540)",
+      "doi": "10.1093/oxfordhb/9780198753186.013.13",
+      "completeness": 1.0,
+      "missing_required": [],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Keuchen, Marion",
+          "ris_person_id": "251",
+          "orcid": "https://orcid.org/0009-0000-9904-6479",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "61275",
+      "ris_url": "https://ris.uni-paderborn.de/record/61275",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2025",
+      "title": "Émilie Du Châtelet on Time",
+      "doi": "10.4324/9781003495611-9",
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Hagengruber, Ruth Edith",
+          "ris_person_id": "198",
+          "orcid": "https://orcid.org/0000-0003-3360-6335",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "59636",
+      "ris_url": "https://ris.uni-paderborn.de/record/59636",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2025",
+      "title": "Students’ personality impacts sense of belonging of students in different ways",
+      "doi": "10.1007/s11218-025-10058-0",
+      "completeness": 0.538,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "ris_fields": [
+            "issue"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Bohndick, Carla",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Breetzke, Jonas",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Klingsieck, Katrin B.",
+          "ris_person_id": "36716",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 4,
+          "full_name": "Buhl, Heike M.",
+          "ris_person_id": "27152",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "54106",
+      "ris_url": "https://ris.uni-paderborn.de/record/54106",
+      "type": "book",
+      "type_known": true,
+      "year": "2025",
+      "title": "Das ‚andere‘ Europa der Schriftsteller. Ideen, Netzwerke und Schreibweisen des antiliberalen Europa-Diskurses in Deutschland und Österreich (1918–1934) ",
+      "doi": "https://doi.org/10.1515/9783111525938",
+      "completeness": 0.75,
+      "missing_required": [
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "schema:bookEdition",
+          "field": "edition",
+          "ris_fields": [
+            "edition"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:numberOfPages",
+          "field": "number of pages",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Heise, Tillmann",
+          "ris_person_id": "103827",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "60126",
+      "ris_url": "https://ris.uni-paderborn.de/record/60126",
+      "type": "conference",
+      "type_known": true,
+      "year": "2025",
+      "title": "ARTIFICIAL INTELLIGENCE IN DIGITAL SERVICE ECOSYSTEMS – A TAXONOMY APPROACH",
+      "doi": null,
+      "completeness": 0.455,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "ris_fields": [
+            "editor"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "ris_fields": [
+            "place"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Hansmeier, Philipp",
+          "ris_person_id": "55603",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Schäfer, Jannika Marie",
+          "ris_person_id": "74374",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "59745",
+      "ris_url": "https://ris.uni-paderborn.de/record/59745",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2025",
+      "title": "„The folk songs of America“ und „complex female characters on stage“: Musikgeschichtliche Wendepunkte in den Komponistinnenbiografien von Florence Price and Mizzy Mazzoli",
+      "doi": null,
+      "completeness": 0.692,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Tumat, Antje",
+          "ris_person_id": "72268",
+          "orcid": "0009-0002-9132-0925",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "67237",
+      "ris_url": "https://ris.uni-paderborn.de/record/67237",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2026",
+      "title": "DNA Nanotechnology Meets Peptide and Protein Self‐Assembly",
+      "doi": "10.1002/chem.71726",
+      "completeness": 0.769,
+      "missing_required": [
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "ris_fields": [
+            "issue"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Hanke, Marcel",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Raghul, Nanjundan",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Keller, Adrian Clemens",
+          "ris_person_id": "48864",
+          "orcid": "0000-0001-7139-3110",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 4,
+          "full_name": "Linko, Veikko",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "full_name": "Dodero, Verónica I.",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "67342",
+      "ris_url": "https://ris.uni-paderborn.de/record/67342",
+      "type": "conference",
+      "type_known": true,
+      "year": "2026",
+      "title": "ASTRA: Adaptive Structure-Aware Post-Hoc Alignment of Knowledge Graph Embeddings",
+      "doi": null,
+      "completeness": 0.455,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "ris_fields": [
+            "language[].iso"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "ris_fields": [
+            "editor"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "ris_fields": [
+            "place"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ekinci Birol, Duygu",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Kouagou, N’Dah Jean",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Sharma, Shivam",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "full_name": "Khomich, Albert",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "full_name": "Sherif, Mohamed Ahmed",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 6,
+          "full_name": "Ngonga Ngomo, Axel-Cyrille",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "67898",
+      "ris_url": "https://ris.uni-paderborn.de/record/67898",
+      "type": "conference",
+      "type_known": true,
+      "year": "2026",
+      "title": "Feasibility Study on Via-Based Shielding for Reducing Fringing Losses in Planar Magnetics",
+      "doi": "10.5281/zenodo.19613050",
+      "completeness": 0.455,
+      "missing_required": [
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "ris_fields": [
+            "publication"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "ris_fields": [
+            "editor"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "ris_fields": [
+            "place"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Abujazar, Othman",
+          "ris_person_id": "88217",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Piepenbrock, Till",
+          "ris_person_id": "56889",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 3,
+          "full_name": "Kucka, Jakub",
+          "ris_person_id": "114705",
+          "orcid": "0000-0002-5335-7105",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "65374",
+      "ris_url": "https://ris.uni-paderborn.de/record/65374",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2026",
+      "title": "Does inflammation moderate the effect of vitamin D supplementation on depressive symptoms? Results of an interventional study in children and adolescents",
+      "doi": "10.1007/s00394-026-03920-0",
+      "completeness": 0.846,
+      "missing_required": [
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Schlarbaum, Laura",
+          "ris_person_id": "96697",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Jankovic, Nicole",
+          "ris_person_id": "105192",
+          "orcid": "https://orcid.org/0000-0002-9235-5356",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 3,
+          "full_name": "Bühlmeier, Judith",
+          "ris_person_id": "89838",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 4,
+          "full_name": "Hohoff, Eva",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "full_name": "Dankers, Rhea",
+          "ris_person_id": "64668",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 6,
+          "full_name": "Engler, Harald",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 7,
+          "full_name": "Hirtz, Raphael",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 8,
+          "full_name": "Zwanziger, Denise",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 9,
+          "full_name": "Grasemann, Corinna",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 10,
+          "full_name": "Peters, Triinu",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 11,
+          "full_name": "Hinney, Anke",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 12,
+          "full_name": "Antel, Jochen",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 13,
+          "full_name": "Föcker, Manuel",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 14,
+          "full_name": "Libuda, Lars",
+          "ris_person_id": "88682",
+          "orcid": "0000-0003-1603-3133",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "63401",
+      "ris_url": "https://ris.uni-paderborn.de/record/63401",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2026",
+      "title": "The persistence of default effects: Evidence from CO2 offsetting in cargo transportation",
+      "doi": "10.1016/j.tra.2025.104838",
+      "completeness": 0.769,
+      "missing_required": [
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "ris_fields": [
+            "issue"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Thommes, Kirsten",
+          "ris_person_id": "72497",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Mehic, Miro",
+          "ris_person_id": "56915",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "64266",
+      "ris_url": "https://ris.uni-paderborn.de/record/64266",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2026",
+      "title": "Mass Functions and Asymptotic Behavior of Caloric Functions on Affine Buildings",
+      "doi": null,
+      "completeness": 0.538,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Papageorgiou, Efthymia",
+          "ris_person_id": "100325",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Trojan, Bartosz",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "66640",
+      "ris_url": "https://ris.uni-paderborn.de/record/66640",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2026",
+      "title": "Quantum speedup from nonclassical polarization",
+      "doi": "10.1103/mflc-2mzq",
+      "completeness": 0.923,
+      "missing_required": [
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Aßbrock, Tim",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "full_name": "Sperling, Jan",
+          "ris_person_id": "75127",
+          "orcid": "0000-0002-5844-3205",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 3,
+          "full_name": "Ares, Laura",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ris_id": "64945",
+      "ris_url": "https://ris.uni-paderborn.de/record/64945",
+      "type": "book_chapter",
+      "type_known": true,
+      "year": "2026",
+      "title": "Religiöse Bewegungen, Häresien oder Konfessionen? Überlegungen zum analytischen Nutzen des Konfessionsbegriffs für das westliche Mittelalter",
+      "doi": null,
+      "completeness": 0.462,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:isbn / schema:identifier (ISBN:/EISBN:)",
+          "field": "isbn",
+          "ris_fields": [
+            "publication_identifier.isbn",
+            "publication_identifier.eisbn"
+          ]
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "ris_fields": [
+            "page",
+            "article_number"
+          ]
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:editor",
+          "field": "editors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:publisher -> schema:location",
+          "field": "publisher place",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Mersch, Katharina Ulrike",
+          "ris_person_id": "125834",
+          "orcid": "0009-0003-0843-1868",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "64907",
+      "ris_url": "https://ris.uni-paderborn.de/record/64907",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2026",
+      "title": "Warum wir ein Public-Service-Internet brauchen, nicht die Definanzierung öffentlicher Medien",
+      "doi": null,
+      "completeness": 0.615,
+      "missing_required": [
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "ris_fields": [
+            "doi"
+          ]
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "ris_fields": [
+            "publication_identifier.issn",
+            "publication_identifier.eissn"
+          ]
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "ris_fields": [
+            "volume",
+            "intvolume"
+          ]
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "ris_fields": [
+            "abstract[].text"
+          ]
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "ris_fields": [
+            "keyword"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "ris_fields": [
+            "publisher"
+          ]
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "ris_fields": [
+            "quality_controlled"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "level": "optional"
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Fuchs, Christian",
+          "ris_person_id": "21863",
+          "orcid": "0000-0003-0589-4579",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    },
+    {
+      "ris_id": "64985",
+      "ris_url": "https://ris.uni-paderborn.de/record/64985",
+      "type": "journal_article",
+      "type_known": true,
+      "year": "2026",
+      "title": "Numerical analysis of the robustness of self-pierce riveting with pre-formed joining partners",
+      "doi": "10.1016/j.jajp.2026.100391",
+      "completeness": 0.923,
+      "missing_required": [
+        {
+          "kg_property": "schema:issueNumber",
+          "field": "issue",
+          "ris_fields": [
+            "issue"
+          ]
+        }
+      ],
+      "missing_optional": [
+        {
+          "kg_property": "schema:url",
+          "field": "full-text / landing-page url",
+          "ris_fields": [
+            "main_file_link[].url",
+            "file[].file_name",
+            "link[].url"
+          ]
+        },
+        {
+          "kg_property": "dcterms:accessRights",
+          "field": "open-access status",
+          "ris_fields": [
+            "oa"
+          ]
+        }
+      ],
+      "present": [
+        {
+          "kg_property": "schema:name",
+          "field": "title",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:datePublished",
+          "field": "year",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:author",
+          "field": "authors",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (DOI:) / schema:sameAs",
+          "field": "doi",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:isPartOf -> schema:Periodical / venue",
+          "field": "venue (journal / proceedings / book title)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:identifier (ISSN:/EISSN:) / Periodical schema:issn",
+          "field": "issn",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:volumeNumber",
+          "field": "volume",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageStart",
+          "field": "first page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:pageEnd",
+          "field": "last page (or article number)",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:publisher",
+          "field": "publisher",
+          "level": "optional"
+        },
+        {
+          "kg_property": "schema:inLanguage",
+          "field": "language",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:abstract",
+          "field": "abstract",
+          "level": "required"
+        },
+        {
+          "kg_property": "schema:keywords",
+          "field": "keywords",
+          "level": "required"
+        },
+        {
+          "kg_property": "upbv:peerReviewed",
+          "field": "peer-reviewed flag",
+          "level": "optional"
+        }
+      ],
+      "authors": [
+        {
+          "position": 1,
+          "full_name": "Ludwig, Jean-Patrick",
+          "ris_person_id": "76631",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 2,
+          "full_name": "Tolke, Emil",
+          "ris_person_id": null,
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "full_name": "Schlichter, Malte Christian",
+          "ris_person_id": "61977",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 4,
+          "full_name": "Bobbert, Mathias",
+          "ris_person_id": "7850",
+          "orcid": null,
+          "missing": [
+            {
+              "kg_property": "schema:sameAs (https://orcid.org/...)",
+              "field": "orcid"
+            },
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        },
+        {
+          "position": 5,
+          "full_name": "Meschut, Gerson",
+          "ris_person_id": "32056",
+          "orcid": "0000-0002-2763-1246",
+          "missing": [
+            {
+              "kg_property": "schema:affiliation",
+              "field": "affiliation at time of publication"
+            }
+          ],
+          "hint": "has a UPB person id; affiliation at publication time still unverified"
+        }
+      ]
+    }
+  ]
+}

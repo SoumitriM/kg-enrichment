@@ -1,0 +1,2820 @@
+{
+ "papers": [
+  "39662",
+  "11930",
+  "24026",
+  "35039",
+  "501"
+ ],
+ "answers_by_rule": {
+  "no answer": 36,
+  "two sources agree": 64,
+  "ORCID record name": 15,
+  "one source, not OpenAlex": 6
+ },
+ "stats": {
+  "Workflow, no PDF, no agent": {
+   "abstract": {
+    "n": 5,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "unverified": 1,
+    "precision": "80.0% [38-96]",
+    "recall": "100.0% [51-100]",
+    "accuracy": "80.0% [38-96]",
+    "f1": "0.889"
+   },
+   "ALL": {
+    "n": 121,
+    "tp": 79,
+    "fp": 0,
+    "fn": 6,
+    "tn": 23,
+    "unverified": 13,
+    "precision": "85.9% [77-92]",
+    "recall": "92.9% [85-97]",
+    "accuracy": "84.3% [77-90]",
+    "f1": "0.893"
+   },
+   "open-access status": {
+    "n": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "unverified": 4,
+    "precision": "0.0% [0-49]",
+    "recall": "n/a",
+    "accuracy": "0.0% [0-49]",
+    "f1": "0.000"
+   },
+   "affiliation at time of publication": {
+    "n": 20,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "unverified": 5,
+    "precision": "73.7% [51-88]",
+    "recall": "100.0% [78-100]",
+    "accuracy": "75.0% [53-89]",
+    "f1": "0.848"
+   },
+   "orcid": {
+    "n": 20,
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "tn": 5,
+    "precision": "100.0% [80-100]",
+    "recall": "100.0% [80-100]",
+    "accuracy": "100.0% [84-100]",
+    "f1": "1.000"
+   },
+   "volume": {
+    "n": 3,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "100.0% [21-100]",
+    "recall": "100.0% [21-100]",
+    "accuracy": "100.0% [44-100]",
+    "f1": "1.000"
+   },
+   "issue": {
+    "n": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [21-100]",
+    "f1": "0.000"
+   },
+   "title": {
+    "n": 5,
+    "tp": 5,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": "100.0% [57-100]",
+    "recall": "100.0% [57-100]",
+    "accuracy": "100.0% [57-100]",
+    "f1": "1.000"
+   },
+   "year": {
+    "n": 5,
+    "tp": 4,
+    "fp": 0,
+    "fn": 1,
+    "tn": 0,
+    "precision": "100.0% [51-100]",
+    "recall": "80.0% [38-96]",
+    "accuracy": "80.0% [38-96]",
+    "f1": "0.889"
+   },
+   "authors": {
+    "n": 5,
+    "tp": 4,
+    "fp": 0,
+    "fn": 1,
+    "tn": 0,
+    "precision": "100.0% [51-100]",
+    "recall": "80.0% [38-96]",
+    "accuracy": "80.0% [38-96]",
+    "f1": "0.889"
+   },
+   "doi": {
+    "n": 5,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "100.0% [44-100]",
+    "recall": "100.0% [44-100]",
+    "accuracy": "100.0% [57-100]",
+    "f1": "1.000"
+   },
+   "venue (journal / proceedings / book title)": {
+    "n": 3,
+    "tp": 2,
+    "fp": 0,
+    "fn": 1,
+    "tn": 0,
+    "precision": "100.0% [34-100]",
+    "recall": "66.7% [21-94]",
+    "accuracy": "66.7% [21-94]",
+    "f1": "0.800"
+   },
+   "issn": {
+    "n": 3,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "unverified": 1,
+    "precision": "50.0% [9-91]",
+    "recall": "100.0% [21-100]",
+    "accuracy": "66.7% [21-94]",
+    "f1": "0.667"
+   },
+   "first page (or article number)": {
+    "n": 3,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "tn": 0,
+    "unverified": 1,
+    "precision": "50.0% [9-91]",
+    "recall": "50.0% [9-91]",
+    "accuracy": "33.3% [6-79]",
+    "f1": "0.500"
+   },
+   "last page (or article number)": {
+    "n": 3,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1,
+    "tn": 0,
+    "unverified": 1,
+    "precision": "50.0% [9-91]",
+    "recall": "50.0% [9-91]",
+    "accuracy": "33.3% [6-79]",
+    "f1": "0.500"
+   },
+   "publisher": {
+    "n": 5,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "100.0% [44-100]",
+    "recall": "100.0% [44-100]",
+    "accuracy": "100.0% [57-100]",
+    "f1": "1.000"
+   },
+   "name": {
+    "n": 20,
+    "tp": 19,
+    "fp": 0,
+    "fn": 1,
+    "tn": 0,
+    "precision": "100.0% [83-100]",
+    "recall": "95.0% [76-99]",
+    "accuracy": "95.0% [76-99]",
+    "f1": "0.974"
+   },
+   "editors": {
+    "n": 2,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [34-100]",
+    "f1": "0.000"
+   },
+   "isbn": {
+    "n": 4,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "100.0% [34-100]",
+    "recall": "100.0% [34-100]",
+    "accuracy": "100.0% [51-100]",
+    "f1": "1.000"
+   },
+   "publisher place": {
+    "n": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [21-100]",
+    "f1": "0.000"
+   },
+   "keywords": {
+    "n": 3,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [44-100]",
+    "f1": "0.000"
+   },
+   "edition": {
+    "n": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [21-100]",
+    "f1": "0.000"
+   }
+  },
+  "OpenAlex alone": {
+   "abstract": {
+    "n": 5,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "unverified": 1,
+    "precision": "80.0% [38-96]",
+    "recall": "100.0% [51-100]",
+    "accuracy": "80.0% [38-96]",
+    "f1": "0.889"
+   },
+   "ALL": {
+    "n": 121,
+    "tp": 77,
+    "fp": 2,
+    "fn": 8,
+    "tn": 23,
+    "unverified": 13,
+    "precision": "83.7% [75-90]",
+    "recall": "90.6% [83-95]",
+    "accuracy": "82.6% [75-88]",
+    "f1": "0.870"
+   },
+   "open-access status": {
+    "n": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "unverified": 4,
+    "precision": "0.0% [0-49]",
+    "recall": "n/a",
+    "accuracy": "0.0% [0-49]",
+    "f1": "0.000"
+   },
+   "affiliation at time of publication": {
+    "n": 20,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "unverified": 5,
+    "precision": "73.7% [51-88]",
+    "recall": "100.0% [78-100]",
+    "accuracy": "75.0% [53-89]",
+    "f1": "0.848"
+   },
+   "orcid": {
+    "n": 20,
+    "tp": 15,
+    "fp": 0,
+    "fn": 0,
+    "tn": 5,
+    "precision": "100.0% [80-100]",
+    "recall": "100.0% [80-100]",
+    "accuracy": "100.0% [84-100]",
+    "f1": "1.000"
+   },
+   "volume": {
+    "n": 3,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "100.0% [21-100]",
+    "recall": "100.0% [21-100]",
+    "accuracy": "100.0% [44-100]",
+    "f1": "1.000"
+   },
+   "issue": {
+    "n": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [21-100]",
+    "f1": "0.000"
+   },
+   "title": {
+    "n": 5,
+    "tp": 5,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": "100.0% [57-100]",
+    "recall": "100.0% [57-100]",
+    "accuracy": "100.0% [57-100]",
+    "f1": "1.000"
+   },
+   "year": {
+    "n": 5,
+    "tp": 4,
+    "fp": 1,
+    "fn": 1,
+    "tn": 0,
+    "precision": "80.0% [38-96]",
+    "recall": "80.0% [38-96]",
+    "accuracy": "80.0% [38-96]",
+    "f1": "0.800"
+   },
+   "authors": {
+    "n": 5,
+    "tp": 4,
+    "fp": 1,
+    "fn": 1,
+    "tn": 0,
+    "precision": "80.0% [38-96]",
+    "recall": "80.0% [38-96]",
+    "accuracy": "80.0% [38-96]",
+    "f1": "0.800"
+   },
+   "doi": {
+    "n": 5,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "100.0% [44-100]",
+    "recall": "100.0% [44-100]",
+    "accuracy": "100.0% [57-100]",
+    "f1": "1.000"
+   },
+   "venue (journal / proceedings / book title)": {
+    "n": 3,
+    "tp": 2,
+    "fp": 0,
+    "fn": 1,
+    "tn": 0,
+    "precision": "100.0% [34-100]",
+    "recall": "66.7% [21-94]",
+    "accuracy": "66.7% [21-94]",
+    "f1": "0.800"
+   },
+   "issn": {
+    "n": 3,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "unverified": 1,
+    "precision": "50.0% [9-91]",
+    "recall": "100.0% [21-100]",
+    "accuracy": "66.7% [21-94]",
+    "f1": "0.667"
+   },
+   "first page (or article number)": {
+    "n": 3,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "unverified": 1,
+    "precision": "66.7% [21-94]",
+    "recall": "100.0% [34-100]",
+    "accuracy": "66.7% [21-94]",
+    "f1": "0.800"
+   },
+   "last page (or article number)": {
+    "n": 3,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "unverified": 1,
+    "precision": "66.7% [21-94]",
+    "recall": "100.0% [34-100]",
+    "accuracy": "66.7% [21-94]",
+    "f1": "0.800"
+   },
+   "publisher": {
+    "n": 5,
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "tn": 2,
+    "precision": "n/a",
+    "recall": "0.0% [0-56]",
+    "accuracy": "40.0% [12-77]",
+    "f1": "0.000"
+   },
+   "name": {
+    "n": 20,
+    "tp": 20,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": "100.0% [84-100]",
+    "recall": "100.0% [84-100]",
+    "accuracy": "100.0% [84-100]",
+    "f1": "1.000"
+   },
+   "editors": {
+    "n": 2,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [34-100]",
+    "f1": "0.000"
+   },
+   "isbn": {
+    "n": 4,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "tn": 2,
+    "precision": "n/a",
+    "recall": "0.0% [0-66]",
+    "accuracy": "50.0% [15-85]",
+    "f1": "0.000"
+   },
+   "publisher place": {
+    "n": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [21-100]",
+    "f1": "0.000"
+   },
+   "keywords": {
+    "n": 3,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [44-100]",
+    "f1": "0.000"
+   },
+   "edition": {
+    "n": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [21-100]",
+    "f1": "0.000"
+   }
+  }
+ },
+ "openalex_wrong_cells": [
+  {
+   "ris_id": "11930",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2006,
+   "answer": "2005",
+   "rule": "one source, not OpenAlex",
+   "workflow": null,
+   "workflow_right": null
+  },
+  {
+   "ris_id": "24026",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Kruse",
+    "Kress",
+    "Kurz",
+    "Schneider",
+    "Scheytt"
+   ],
+   "answer": [
+    "Kruse",
+    "Kress",
+    "Scheytt",
+    "Kurz",
+    "Schneider"
+   ],
+   "rule": "one source, not OpenAlex",
+   "workflow": null,
+   "workflow_right": null
+  }
+ ],
+ "openalex_unverified_cells": [
+  {
+   "ris_id": "39662",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "Precious metals and liquid crystals (LC) are quite different yet share some common features, for example, their beauty, distinguished optical properties and a competition of high prices per gramme. Triggered by the vision of artificial materials with extremely unusual properties (metamaterials), facilitated by the methods of modern nanotechnology and motivated by John Goodby’s and other colleagues’ synthetic activities, combinations of LCs and gold nanoparticles or nanostructures have attracted much attention during the last decade. This noncomprehensive article describes some examples and insights in this field. Perspectives and opportunities of further research are discussed.",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "Precious metals and liquid crystals (LC) are quite different yet share some common features, for example, their beauty, distinguished optical properties and a competition of high prices per gramme. Triggered by the vision of artificial materials with extremely unusual properties (metamaterials), facilitated by the methods of modern nanotechnology and motivated by John Goodby’s and other colleagues’ synthetic activities, combinations of LCs and gold nanoparticles or nanostructures have attracted much attention during the last decade. This noncomprehensive article describes some examples and insights in this field. Perspectives and opportunities of further research are discussed."
+  },
+  {
+   "ris_id": "39662",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "closed"
+  },
+  {
+   "ris_id": "11930",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": [
+    "1520-6149",
+    "2379-190X"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "workflow": [
+    "1520-6149",
+    "2379-190X"
+   ]
+  },
+  {
+   "ris_id": "24026",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": "140",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "140"
+  },
+  {
+   "ris_id": "24026",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": "143",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "143"
+  },
+  {
+   "ris_id": "24026",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "closed"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kruse, Stephan",
+   "openalex": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University, Germany"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "workflow": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University,Germany"
+   ]
+  },
+  {
+   "ris_id": "24026",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kress, Christian",
+   "openalex": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University, Germany"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "workflow": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University,Germany"
+   ]
+  },
+  {
+   "ris_id": "24026",
+   "key": "author3:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Scheytt, Christoph",
+   "openalex": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University, Germany"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "workflow": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University,Germany"
+   ]
+  },
+  {
+   "ris_id": "24026",
+   "key": "author4:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kurz, Heiko G.",
+   "openalex": [
+    "Volkswagen Aktiengesellschaft, Germany"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "workflow": [
+    "Volkswagen Aktiengesellschaft,Germany"
+   ]
+  },
+  {
+   "ris_id": "24026",
+   "key": "author5:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Schneider, Thomas",
+   "openalex": [
+    "Technische Universität; Braunschweig Germany"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "workflow": [
+    "Technische Universität; Braunschweig Germany"
+   ]
+  },
+  {
+   "ris_id": "35039",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "green",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "green"
+  },
+  {
+   "ris_id": "501",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "closed"
+  }
+ ],
+ "workflow_wrong_cells": [],
+ "all_cells": [
+  {
+   "ris_id": "39662",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "Precious metals and liquid crystals (LC) are quite different yet share some common features, for example, their beauty, distinguished optical properties and a competition of high prices per gramme. Triggered by the vision of artificial materials with extremely unusual properties (metamaterials), facilitated by the methods of modern nanotechnology and motivated by John Goodby’s and other colleagues’ synthetic activities, combinations of LCs and gold nanoparticles or nanostructures have attracted much attention during the last decade. This noncomprehensive article describes some examples and insights in this field. Perspectives and opportunities of further research are discussed.",
+   "workflow": "Precious metals and liquid crystals (LC) are quite different yet share some common features, for example, their beauty, distinguished optical properties and a competition of high prices per gramme. Triggered by the vision of artificial materials with extremely unusual properties (metamaterials), facilitated by the methods of modern nanotechnology and motivated by John Goodby’s and other colleagues’ synthetic activities, combinations of LCs and gold nanoparticles or nanostructures have attracted much attention during the last decade. This noncomprehensive article describes some examples and insights in this field. Perspectives and opportunities of further research are discussed.",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "39662",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "workflow": "closed",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Atorf, Bernhard",
+   "openalex": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "workflow": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "right": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Funck, Timon",
+   "openalex": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "workflow": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "right": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author3:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Hegmann, Torsten",
+   "openalex": [
+    "Liquid Crystal Institute, Kent State University, Kent, OH, USA"
+   ],
+   "workflow": [
+    "Liquid Crystal Institute, Kent State University, Kent, OH, USA"
+   ],
+   "right": [
+    "Liquid Crystal Institute, Kent State University, Kent, OH, USA"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author4:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kempter, Susanne",
+   "openalex": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "workflow": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "right": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author5:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Liedl, Tim",
+   "openalex": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "workflow": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "right": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author6:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Martens, Kevin",
+   "openalex": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "workflow": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "right": [
+    "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author7:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Mühlenbernd, Holger",
+   "openalex": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "workflow": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "right": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author8:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Zentgraf, Thomas",
+   "openalex": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "workflow": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "right": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author9:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Zhang, Bingru",
+   "openalex": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "workflow": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "right": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author10:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kitzerow, Heinz-Siegfried",
+   "openalex": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "workflow": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "right": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author11:orcid",
+   "field": "orcid",
+   "author": "Urbanski, Martin",
+   "openalex": "0000-0002-7621-9629",
+   "workflow": "0000-0002-7621-9629",
+   "right": "0000-0002-7621-9629",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author11:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Urbanski, Martin",
+   "openalex": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "workflow": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "right": [
+    "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "39662",
+   "key": "issue",
+   "field": "issue",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Atorf, Bernhard",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author2:orcid",
+   "field": "orcid",
+   "author": "Funck, Timon",
+   "openalex": "0000-0003-2139-7636",
+   "workflow": "0000-0003-2139-7636",
+   "right": "0000-0003-2139-7636",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author3:orcid",
+   "field": "orcid",
+   "author": "Hegmann, Torsten",
+   "openalex": "0000-0002-6664-6598",
+   "workflow": "0000-0002-6664-6598",
+   "right": "0000-0002-6664-6598",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author4:orcid",
+   "field": "orcid",
+   "author": "Kempter, Susanne",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author5:orcid",
+   "field": "orcid",
+   "author": "Liedl, Tim",
+   "openalex": "0000-0002-0040-0173",
+   "workflow": "0000-0002-0040-0173",
+   "right": "0000-0002-0040-0173",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author6:orcid",
+   "field": "orcid",
+   "author": "Martens, Kevin",
+   "openalex": "0000-0002-5694-0857",
+   "workflow": "0000-0002-5694-0857",
+   "right": "0000-0002-5694-0857",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author7:orcid",
+   "field": "orcid",
+   "author": "Mühlenbernd, Holger",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author9:orcid",
+   "field": "orcid",
+   "author": "Zhang, Bingru",
+   "openalex": "0000-0001-9629-5883",
+   "workflow": "0000-0001-9629-5883",
+   "right": "0000-0001-9629-5883",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author10:orcid",
+   "field": "orcid",
+   "author": "Kitzerow, Heinz-Siegfried",
+   "openalex": "0000-0003-3808-7888",
+   "workflow": "0000-0003-3808-7888",
+   "right": "0000-0003-3808-7888",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "Liquid crystals and precious metal: from nanoparticle dispersions to functional plasmonic nanostructures",
+   "workflow": "Liquid crystals and precious metal: from nanoparticle dispersions to functional plasmonic nanostructures",
+   "right": "Liquid crystals and precious metal: from nanoparticle dispersions to functional plasmonic nanostructures",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2017,
+   "workflow": "2017",
+   "right": 2017,
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Atorf",
+    "Funck",
+    "Hegmann",
+    "Kempter",
+    "Liedl",
+    "Martens",
+    "Mühlenbernd",
+    "Zentgraf",
+    "Zhang",
+    "Kitzerow",
+    "Urbanski"
+   ],
+   "workflow": [
+    "Atorf",
+    "Funck",
+    "Hegmann",
+    "Kempter",
+    "Liedl",
+    "Martens",
+    "Mühlenbernd",
+    "Zentgraf",
+    "Zhang",
+    "Kitzerow",
+    "Urbanski"
+   ],
+   "right": [
+    "Atorf",
+    "Funck",
+    "Hegmann",
+    "Kempter",
+    "Liedl",
+    "Martens",
+    "Mühlenbernd",
+    "Zentgraf",
+    "Zhang",
+    "Kitzerow",
+    "Urbanski"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": "10.1080/02678292.2017.1359692",
+   "workflow": "10.1080/02678292.2017.1359692",
+   "right": "10.1080/02678292.2017.1359692",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": "Liquid Crystals",
+   "workflow": "Liquid Crystals",
+   "right": [
+    "Liquid Crystals"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": [
+    "0267-8292",
+    "1366-5855"
+   ],
+   "workflow": [
+    "0267-8292",
+    "1366-5855"
+   ],
+   "right": [
+    "0267-8292",
+    "1366-5855"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": "1",
+   "workflow": "1",
+   "right": "1",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": "19",
+   "workflow": "19",
+   "right": "19",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "Informa UK Limited",
+   "right": "Informa UK Limited",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Bernhard Atorf",
+   "workflow": "Atorf, Bernhard",
+   "right": "Bernhard Atorf",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author2:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Timon Funck",
+   "workflow": "Funck, Timon",
+   "right": "Timon Funck",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author3:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Torsten Hegmann",
+   "workflow": "Hegmann, Torsten",
+   "right": "Torsten Hegmann",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author4:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Susanne Kempter",
+   "workflow": "Kempter, Susanne",
+   "right": "Susanne Kempter",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author5:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Tim Liedl",
+   "workflow": "Liedl, Tim",
+   "right": "Tim Liedl",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author6:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Kevin Martens",
+   "workflow": "Martens, Kevin",
+   "right": "Kevin Martens",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author7:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Holger Mühlenbernd",
+   "workflow": "Mühlenbernd, Holger",
+   "right": "Holger Mühlenbernd",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author8:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Thomas Zentgraf",
+   "workflow": "Zentgraf, Thomas",
+   "right": "Thomas Zentgraf",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author8:orcid",
+   "field": "orcid",
+   "author": null,
+   "openalex": "0000-0002-8662-1101",
+   "workflow": "0000-0002-8662-1101",
+   "right": "0000-0002-8662-1101",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author9:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Bingru Zhang",
+   "workflow": "Zhang, Bingru",
+   "right": "Bingru Zhang",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author10:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Heinz‐S. Kitzerow",
+   "workflow": "Kitzerow, Heinz-Siegfried",
+   "right": "Heinz Kitzerow",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "39662",
+   "key": "author11:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Martin Urbanski",
+   "workflow": "Urbanski, Martin",
+   "right": "Martin Urbanski",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "IEEE",
+   "right": "IEEE",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "crossref"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": [
+    "1520-6149",
+    "2379-190X"
+   ],
+   "workflow": [
+    "1520-6149",
+    "2379-190X"
+   ],
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "11930",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Warsitz, Ernst",
+   "openalex": [
+    "Department of Communications Engineering, University of Paderborn, Paderborn, Germany"
+   ],
+   "workflow": [
+    "Department of Communications Engineering, University of Paderborn, Paderborn, Germany"
+   ],
+   "right": [
+    "Department of Communications Engineering, University of Paderborn, Paderborn, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "author2:orcid",
+   "field": "orcid",
+   "author": "Haeb-Umbach, Reinhold",
+   "openalex": "0000-0001-9468-7330",
+   "workflow": "0000-0001-9468-7330",
+   "right": "0000-0001-9468-7330",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Haeb-Umbach, Reinhold",
+   "openalex": [
+    "Department of Communications Engineering, University of Paderborn, Paderborn, Germany"
+   ],
+   "workflow": [
+    "Department of Communications Engineering, University of Paderborn, Paderborn, Germany"
+   ],
+   "right": [
+    "Department of Communications Engineering, University of Paderborn, Paderborn, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "editors",
+   "field": "editors",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "11930",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "11930",
+   "key": "publisher place",
+   "field": "publisher place",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "11930",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Warsitz, Ernst",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "11930",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "Acoustic Filter-and-Sum Beamforming by adaptive Principal Component Analysis",
+   "workflow": "Acoustic filter-and-sum beamforming by adaptive principal component analysis",
+   "right": "Acoustic Filter-and-Sum Beamforming by adaptive Principal Component Analysis",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2006,
+   "workflow": null,
+   "right": "2005",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "fp",
+   "wf": "fn"
+  },
+  {
+   "ris_id": "11930",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Warsitz",
+    "Haeb‐Umbach"
+   ],
+   "workflow": [
+    "Warsitz",
+    "Haeb-Umbach"
+   ],
+   "right": [
+    "Ernst Warsitz",
+    "Reinhold Haeb-Umbach"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": "10.1109/icassp.2005.1416129",
+   "workflow": "10.1109/ICASSP.2005.1416129",
+   "right": "10.1109/icassp.2005.1416129",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "workflow": null,
+   "right": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "fn"
+  },
+  {
+   "ris_id": "11930",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": "4",
+   "workflow": 4,
+   "right": "4",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": "797",
+   "workflow": null,
+   "right": "797",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "fn"
+  },
+  {
+   "ris_id": "11930",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": "800",
+   "workflow": null,
+   "right": "800",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "fn"
+  },
+  {
+   "ris_id": "11930",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "For human-machine interfaces in distant-talking environments multichannel signal processing is often employed to obtain an enhanced signal for subsequent processing. In this paper we propose a novel adaptation algorithm for a filter-and-sum beamformer to adjust the coefficients of FIR filters to changing acoustic room impulses, e.g. due to speaker movement. A deterministic and a stochastic gradient ascent algorithm are derived from a constrained optimization problem, which iteratively estimates the eigenvector corresponding to the largest eigenvalue of the cross power spectral density of the microphone signals. The method does not require an explicit estimation of the speaker location. The experimental results show fast adaptation and excellent robustness of the proposed algorithm.",
+   "workflow": "For human-machine interfaces in distant-talking environments multichannel signal processing is often employed to obtain an enhanced signal for subsequent processing. In this paper we propose a novel adaptation algorithm for a filter-and-sum beamformer to adjust the coefficients of FIR filters to changing acoustic room impulses, e.g. due to speaker movement. A deterministic and a stochastic gradient ascent algorithm are derived from a constrained optimization problem, which iteratively estimates the eigenvector corresponding to the largest eigenvalue of the cross power spectral density of the microphone signals. The method does not require an explicit estimation of the speaker location. The experimental results show fast adaptation and excellent robustness of the proposed algorithm.",
+   "right": "For human-machine interfaces in distant-talking environments multichannel signal processing is often employed to obtain an enhanced signal for subsequent processing. In this paper we propose a novel adaptation algorithm for a filter-and-sum beamformer to adjust the coefficients of FIR filters to changing acoustic room impulses, e.g. due to speaker movement. A deterministic and a stochastic gradient ascent algorithm are derived from a constrained optimization problem, which iteratively estimates the eigenvector corresponding to the largest eigenvalue of the cross power spectral density of the microphone signals. The method does not require an explicit estimation of the speaker location. The experimental results show fast adaptation and excellent robustness of the proposed algorithm.",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Ernst Warsitz",
+   "workflow": "Warsitz, Ernst",
+   "right": "Ernst Warsitz",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "11930",
+   "key": "author2:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Reinhold Haeb‐Umbach",
+   "workflow": "Haeb-Umbach, Reinhold",
+   "right": "Reinhold Haeb-Umbach",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": "140",
+   "workflow": "140",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "24026",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": "143",
+   "workflow": "143",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "24026",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "workflow": "closed",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Kruse, Stephan",
+   "openalex": "0000-0001-6525-4683",
+   "workflow": "0000-0001-6525-4683",
+   "right": "0000-0001-6525-4683",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kruse, Stephan",
+   "openalex": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University, Germany"
+   ],
+   "workflow": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University,Germany"
+   ],
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author2:orcid",
+   "field": "orcid",
+   "author": "Kress, Christian",
+   "openalex": "0000-0002-4403-2237",
+   "workflow": "0000-0002-4403-2237",
+   "right": "0000-0002-4403-2237",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kress, Christian",
+   "openalex": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University, Germany"
+   ],
+   "workflow": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University,Germany"
+   ],
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author3:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Scheytt, Christoph",
+   "openalex": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University, Germany"
+   ],
+   "workflow": [
+    "Heinz Nixdorf Institute and System and Circuit Technology, Paderborn University,Germany"
+   ],
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author4:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kurz, Heiko G.",
+   "openalex": [
+    "Volkswagen Aktiengesellschaft, Germany"
+   ],
+   "workflow": [
+    "Volkswagen Aktiengesellschaft,Germany"
+   ],
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author5:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Schneider, Thomas",
+   "openalex": [
+    "Technische Universität; Braunschweig Germany"
+   ],
+   "workflow": [
+    "Technische Universität; Braunschweig Germany"
+   ],
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "24026",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "editors",
+   "field": "editors",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author4:orcid",
+   "field": "orcid",
+   "author": "Kurz, Heiko G.",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author5:orcid",
+   "field": "orcid",
+   "author": "Schneider, Thomas",
+   "openalex": "0000-0001-6853-7128",
+   "workflow": "0000-0001-6853-7128",
+   "right": "0000-0001-6853-7128",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "Analysis and Simulation of a Wireless Phased Array System with Optical Carrier Distribution and an Optical IQ Return Path",
+   "workflow": "Analysis and Simulation of a Wireless Phased Array System with Optical Carrier Distribution and an Optical IQ Return Path",
+   "right": "Analysis and Simulation of a Wireless Phased Array System with Optical Carrier Distribution and an Optical IQ Return Path",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2020,
+   "workflow": "2020",
+   "right": 2020,
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Kruse",
+    "Kress",
+    "Kurz",
+    "Schneider",
+    "Scheytt"
+   ],
+   "workflow": null,
+   "right": [
+    "Kruse",
+    "Kress",
+    "Scheytt",
+    "Kurz",
+    "Schneider"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "fp",
+   "wf": "fn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": "GeMiC 2020 - German Microwave Conference",
+   "right": "GeMiC 2020 - German Microwave Conference",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "In this paper we present a new system concept for an optoelectronic wireless phased array system. Like in a conventional phased array system with optical carrier distribution, optical fibers are used to distribute the carrier from the basestation to the wireless frontends. However in contrast to prior concepts, we propose to use an optical IQ return path from the wireless frontends back to the basestation. Furthermore, we reuse the optical carrier signal for the IQ return path which allows to avoid local oscillator lasers in the wireless frontends and reduces the hardware effort significantly. The system concept allows to integrate all components of an optoelectronic wireless frontend in a single chip using silicon photonics technology.",
+   "workflow": "In this paper we present a new system concept for an optoelectronic wireless phased array system. Like in a conventional phased array system with optical carrier distribution, optical fibers are used to distribute the carrier from the basestation to the wireless frontends. However in contrast to prior concepts, we propose to use an optical IQ return path from the wireless frontends back to the basestation. Furthermore, we reuse the optical carrier signal for the IQ return path which allows to avoid local oscillator lasers in the wireless frontends and reduces the hardware effort significantly. The system concept allows to integrate all components of an optoelectronic wireless frontend in a single chip using silicon photonics technology.",
+   "right": "In this paper we present a new system concept for an optoelectronic wireless phased array system. Like in a conventional phased array system with optical carrier distribution, optical fibers are used to distribute the carrier from the basestation to the wireless frontends. However in contrast to prior concepts, we propose to use an optical IQ return path from the wireless frontends back to the basestation. Furthermore, we reuse the optical carrier signal for the IQ return path which allows to avoid local oscillator lasers in the wireless frontends and reduces the hardware effort significantly. The system concept allows to integrate all components of an optoelectronic wireless frontend in a single chip using silicon photonics technology.",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Stephan Kruse",
+   "workflow": "Kruse, Stephan",
+   "right": "Stephan Kruse",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author2:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Christian Kress",
+   "workflow": "Kress, Christian",
+   "right": "Christian Kress",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author3:name",
+   "field": "name",
+   "author": null,
+   "openalex": "J. Christoph Scheytt",
+   "workflow": null,
+   "right": "J. Christoph Scheytt",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "fn"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author3:orcid",
+   "field": "orcid",
+   "author": null,
+   "openalex": "0000-0002-5950-6618",
+   "workflow": "0000-0002-5950-6618",
+   "right": "0000-0002-5950-6618",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "orcid",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author4:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Heiko Gustav Kurz",
+   "workflow": "Kurz, Heiko G.",
+   "right": "Heiko Gustav Kurz",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "24026",
+   "key": "author5:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Thomas Schneider",
+   "workflow": "Schneider, Thomas",
+   "right": "Thomas Schneider",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "35039",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "Wie kamen Freiheit, Gleichheit, Brüderlichkeit nach Deutschland – durch französischen Export oder eigenständige Entwicklung? J. Süßmann zeichnet nach, wie die Deutschen sich in Auseinandersetzung mit der Französischen Revolution neu erfunden haben und veranschaulicht dies anhand von zentralen historischen Quellen. Eine Chronik wichtiger Ereignisse sorgt für Überblick. So erschließt dieses Seminarbuch eine zentrale Epoche der deutschen Geschichte.",
+   "workflow": "Wie kamen Freiheit, Gleichheit, Brüderlichkeit nach Deutschland – durch französischen Export oder eigenständige Entwicklung? J. Süßmann zeichnet nach, wie die Deutschen sich in Auseinandersetzung mit der Französischen Revolution neu erfunden haben und veranschaulicht dies anhand von zentralen historischen Quellen. Eine Chronik wichtiger Ereignisse sorgt für Überblick. So erschließt dieses Seminarbuch eine zentrale Epoche der deutschen Geschichte.",
+   "right": "Wie kamen Freiheit, Gleichheit, Brüderlichkeit nach Deutschland – durch französischen Export oder eigenständige Entwicklung? J. Süßmann zeichnet nach, wie die Deutschen sich in Auseinandersetzung mit der Französischen Revolution neu erfunden haben und veranschaulicht dies anhand von zentralen historischen Quellen. Eine Chronik wichtiger Ereignisse sorgt für Überblick. So erschließt dieses Seminarbuch eine zentrale Epoche der deutschen Geschichte.",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "35039",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "green",
+   "workflow": "green",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "35039",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Süßmann, Johannes",
+   "openalex": [
+    "Universität Paderborn"
+   ],
+   "workflow": [
+    "Universität Paderborn"
+   ],
+   "right": [
+    "Universität Paderborn"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "35039",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "35039",
+   "key": "edition",
+   "field": "edition",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "35039",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "Vom Alten Reich zum Deutschen Bund 1789 - 1815",
+   "workflow": "Vom Alten Reich zum Deutschen Bund 1789–1815",
+   "right": "Vom Alten Reich zum Deutschen Bund 1789 - 1815",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "35039",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2015,
+   "workflow": "2015",
+   "right": 2015,
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "35039",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Süßmann"
+   ],
+   "workflow": [
+    "Süßmann"
+   ],
+   "right": [
+    "Süßmann"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "35039",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": "10.36198/9783838541006",
+   "workflow": "https://doi.org/10.36198/9783838541006",
+   "right": "10.36198/9783838541006",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "35039",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "978-3-8252-4100-1",
+    "3-8252-4100-9",
+    "978-3-8385-4100-6"
+   ],
+   "right": [
+    "9783838541006"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "35039",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [
+    "crossref",
+    "ris"
+   ],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "35039",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Johannes Süßmann",
+   "workflow": "Süßmann, Johannes",
+   "right": "Johannes Süßmann",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "35039",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": null,
+   "openalex": "0000-0001-5716-0863",
+   "workflow": "0000-0001-5716-0863",
+   "right": "0000-0001-5716-0863",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "orcid",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "501",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "workflow": "closed",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "501",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "501",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "501",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Happe, Markus",
+   "openalex": "0000-0002-2455-0870",
+   "workflow": "0000-0002-2455-0870",
+   "right": "0000-0002-2455-0870",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "501",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Happe, Markus",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "501",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "Performance and Thermal Management on Self-adaptive Hybrid Multi-cores",
+   "workflow": "Performance and thermal management on self-adaptive hybrid multi-cores",
+   "right": "Performance and Thermal Management on Self-adaptive Hybrid Multi-cores",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "501",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2013,
+   "workflow": "2013",
+   "right": 2013,
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "501",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Happe"
+   ],
+   "workflow": [
+    "Happe"
+   ],
+   "right": [
+    "Happe"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "501",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "978-3-8325-3425-7"
+   ],
+   "right": [
+    "978-3-8325-3425-7"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "501",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "Logos Verlag Berlin GmbH",
+   "right": "Logos Verlag Berlin GmbH",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "501",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "Handling run-time dynamics on embedded system-on-chip architectures has become more challenging over the years. On the one hand, the impact of workload and physical dynamics on the system behavior has dramatically increased. On the other hand, embedded architectures have become more complex as they have evolved from single-processor systems over multi-processor systems to hybrid multi-core platforms. Static design-time techniques no longer provide suitable solutions to deal with the run-time dynamics of today's embedded systems. Therefore, system designers have to apply run-time solutions, which have hardly been investigated for hybrid multi-core platforms. In this thesis, we present fundamental work in the new area of run-time management on hybrid multi-core platforms. We propose a novel architecture, a self-adaptive hybrid multi-core system, that combines heterogeneous processors, reconfigurable hardware cores, and monitoring cores on a single chip. Using self-adaptation on thread-level, our hybrid multi-core systems can effectively perform performance and thermal management autonomously at run-time.",
+   "workflow": "Handling run-time dynamics on embedded system-on-chip architectures has become more challenging over the years. On the one hand, the impact of workload and physical dynamics on the system behavior has dramatically increased. On the other hand, embedded architectures have become more complex as they have evolved from single-processor systems over multi-processor systems to hybrid multi-core platforms.Static design-time techniques no longer provide suitable solutions to deal with the run-time dynamics of today's embedded systems. Therefore, system designers have to apply run-time solutions, which have hardly been investigated for hybrid multi-core platforms.In this thesis, we present fundamental work in the new area of run-time management on hybrid multi-core platforms. We propose a novel architecture, a self-adaptive hybrid multi-core system, that combines heterogeneous processors, reconfigurable hardware cores, and monitoring cores on a single chip. Using self-adaptation on thread-level, our hybrid multi-core systems can effectively perform performance and thermal management autonomously at run-time. ",
+   "right": "Handling run-time dynamics on embedded system-on-chip architectures has become more challenging over the years. On the one hand, the impact of workload and physical dynamics on the system behavior has dramatically increased. On the other hand, embedded architectures have become more complex as they have evolved from single-processor systems over multi-processor systems to hybrid multi-core platforms. Static design-time techniques no longer provide suitable solutions to deal with the run-time dynamics of today's embedded systems. Therefore, system designers have to apply run-time solutions, which have hardly been investigated for hybrid multi-core platforms. In this thesis, we present fundamental work in the new area of run-time management on hybrid multi-core platforms. We propose a novel architecture, a self-adaptive hybrid multi-core system, that combines heterogeneous processors, reconfigurable hardware cores, and monitoring cores on a single chip. Using self-adaptation on thread-level, our hybrid multi-core systems can effectively perform performance and thermal management autonomously at run-time.",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "501",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Markus Happe",
+   "workflow": "Happe, Markus",
+   "right": "Markus Happe",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  }
+ ]
+}

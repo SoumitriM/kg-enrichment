@@ -1,0 +1,59 @@
+{
+ "title": "ASTRA: Adaptive Structure-Aware Post-Hoc Alignment of Knowledge Graph Embeddings",
+ "year": "2027",
+ "authors": [
+  {
+   "name": "Duygu Ekinci",
+   "affiliations": [
+    "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+   ]
+  },
+  {
+   "name": "N'Dah Jean Kouagou",
+   "affiliations": [
+    "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+   ]
+  },
+  {
+   "name": "Shivam Sharma",
+   "affiliations": [
+    "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+   ]
+  },
+  {
+   "name": "Albert Khomich",
+   "affiliations": [
+    "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+   ]
+  },
+  {
+   "name": "Mohamed Ahmed Sherif",
+   "affiliations": [
+    "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+   ]
+  },
+  {
+   "name": "Axel-Cyrille Ngonga Ngomo",
+   "affiliations": [
+    "Data Science Group (DICE), Heinz Nixdorf Institute, Department of Computer Science, Paderborn University, Paderborn, Germany"
+   ]
+  }
+ ],
+ "doi": "10.1007/978-3-032-37657-2_26",
+ "venue": "ECML PKDD 2026",
+ "volume": "16942",
+ "issue": null,
+ "first_page": "465",
+ "last_page": "482",
+ "publisher": "Springer Nature Switzerland AG",
+ "publisher_place": null,
+ "issn": [],
+ "isbn": [],
+ "keywords": [
+  "Knowledge Graph Embeddings",
+  "Entity Alignment",
+  "Orthogonal Procrustes",
+  "Neural Representation Alignment"
+ ],
+ "abstract": "Many existing knowledge graph embedding (KGE) algorithms learn vector representations of entities on a single knowledge graph (KG), which can be leveraged for downstream tasks such as link prediction, entity typing, and multi-hop query answering. However, when embeddings are trained separately on different KGs, even using the same KGE model, they are located in separate vector spaces, which makes them unsuitable for cross-KG tasks such as entity disambiguation, nearest neighbor search, or cross-domain recommendation. One common strategy to address this challenge is to fuse multiple KGs into a unified KG prior to KGE training; however, this approach introduces substantial computational overhead and becomes infeasible for large-scale KGs due to hardware limitations. To overcome these limitations, we propose AstrA (Adaptive Structure-Aware Post-Hoc Alignment), a model-agnostic framework that aligns independently trained KGEs without requiring KGE retraining or KG fusion. By learning adaptive structure-aware non-linear transformations, AstrA preserves the original domain-specific semantics while enabling consistent cross-KG inference. Experiments on benchmark datasets for entity alignment and link prediction show that AstrA substantially improves post-hoc alignment quality while producing embeddings that remain usable for cross-KG inference."
+}

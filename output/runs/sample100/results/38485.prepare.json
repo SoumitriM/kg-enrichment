@@ -1,0 +1,1031 @@
+{
+  "ris_id": "38485",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1364/ofc.2009.otun4",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4",
+          "evidence": "DOI = \"10.1364/ofc.2009.otun4\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1364/ofc.2009.otun4",
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "doi = \"https://doi.org/10.1364/ofc.2009.otun4\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "OSA",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4",
+          "evidence": "publisher = \"OSA\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "We implement fast, precise and endless optical polarization tracking of high-speed polarization-multiplexed DQPSK signals. Stable polarization demultiplexing for polarization scrambling speeds up to 800rad/s combined with 112Gb/s direct detection PM-RZ-DQPSK transmission over 1035km is demonstrated.",
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Washington, D.C.",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4",
+          "evidence": "publisher-location = \"Washington, D.C.\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1364/ofc.2009.otun4",
+          "source_url": "https://doi.org/10.1364/ofc.2009.otun4",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1364/ofc.2009.otun4",
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1364/ofc.2009.otun4\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Wernz, H.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Ericsson, Gerberstr. 33, D-71522 Backnang, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03m3fa408",
+              "name": "Ericsson (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Bayer, S.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Ericsson, Gerberstr. 33, D-71522 Backnang, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03m3fa408",
+              "name": "Ericsson (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Olsson, B. E.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Ericsson AB, Flöjelbergsgatan 2A, S-431 84 Mölndal, Sweden"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/05a7rhx54",
+              "name": "Ericsson (Sweden)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Camera, M.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Marconi S.P.A. (Ericsson S.r.l.), Via Ludovico Calda 5, 16153 Genova, Italy"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Griesser, H.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Ericsson, Gerberstr. 33, D-71522 Backnang, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03m3fa408",
+              "name": "Ericsson (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Fuerst, C.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Ericsson, Gerberstr. 33, D-71522 Backnang, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03m3fa408",
+              "name": "Ericsson (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Koch, B.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn, EIM-E, Warburgerstr.100, D-33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Mirvoda, V.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn, EIM-E, Warburgerstr.100, D-33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Hidayat, A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn, EIM-E, Warburgerstr.100, D-33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author10:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 10,
+        "author_name": "Noé, Reinhold",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "University of Paderborn, EIM-E, Warburgerstr.100, D-33098 Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "OTuN4",
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "biblio.last_page = \"OTuN4\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Wernz, H.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Bayer, S.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Olsson, B. E.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Camera, M.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Griesser, H.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2220-0172",
+          "source_url": "https://api.openalex.org/works/W2147985753",
+          "evidence": "openalex author ORCID 0000-0002-2220-0172"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Fuerst, C.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Koch, B.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author8:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 8,
+        "author_name": "Mirvoda, V.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Hidayat, A.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "112Gb/s PolMux RZ-DQPSK with Fast Polarization Tracking Based on Interference Control",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "112Gb/s PolMux RZ-DQPSK with Fast Polarization Tracking Based on Interference Control",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "112Gb/s PolMux RZ-DQPSK with Fast Polarization Tracking Based on Interference Control",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2009",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2009,
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2009,
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "review_disagreement",
+      "value": [
+        "Wernz",
+        "Bayer",
+        "Olsson",
+        "Camera",
+        "Griesser",
+        "Fuerst",
+        "Koch",
+        "Mirvoda",
+        "Hidayat",
+        "Noé"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Wernz",
+            "Bayer",
+            "Olsson",
+            "Camera",
+            "Griesser",
+            "Fürst",
+            "Koch",
+            "Mirvoda",
+            "Hidayat",
+            "Noe"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+          ]
+        },
+        {
+          "value": [
+            "Wernz",
+            "Bayer",
+            "Olsson",
+            "Camera",
+            "Grießer",
+            "Fürst",
+            "Koch",
+            "Mirvoda",
+            "Hidayat",
+            "Noé"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2147985753"
+          ]
+        }
+      ]
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "OFC: 2009 CONFERENCE ON OPTICAL FIBER COMMUNICATION, VOLS 1-5",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Optical Fiber Communication Conference and National Fiber Optic Engineers Conference"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+          ]
+        },
+        {
+          "value": "Optical Fiber Communication Conference",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2147985753"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_one_source",
+      "value": [
+        "978-1-4244-2606-5"
+      ],
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": "2276+",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "OTuN4",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+          ]
+        },
+        {
+          "value": "OTuN4",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2147985753"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Wernz, H.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H. Wernz",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Horst Wernz",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Bayer, S.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "S. Bayer",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "S. Bayer",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Olsson, B. E.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "B. E. Olsson",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "B.-E. Olsson",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Camera, M.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M. Camera",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Marco Camera",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Griesser, H.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "H. Griesser",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Helmut Grießer",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "review_disagreement",
+      "value": "Fuerst, C.",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "C. Fürst",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+          ]
+        },
+        {
+          "value": "C. Fürst",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2147985753"
+          ]
+        }
+      ]
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Koch, B.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "B. Koch",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "B. Koch",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_agreement",
+      "value": "Mirvoda, V.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "V. Mirvoda",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Vitali Mirvoda",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_agreement",
+      "value": "Hidayat, A.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "A. Hidayat",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A. Hidayat",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author10:name": {
+      "status": "verified_agreement",
+      "value": "Noé, Reinhold",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "R. Noe",
+          "source_url": "https://api.crossref.org/works/10.1364/ofc.2009.otun4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "R. Noé",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    },
+    "author10:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-5839-7616",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5839-7616",
+          "source_url": "https://api.openalex.org/works/W2147985753"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

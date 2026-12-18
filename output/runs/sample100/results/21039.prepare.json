@@ -1,0 +1,992 @@
+{
+  "ris_id": "21039",
+  "pdf": "output/runs/sample100/review_pdfs/21039.pdf",
+  "pdf_source": "https://arxiv.org/pdf/1403.4397",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302",
+          "evidence": "issue = \"3\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3",
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "biblio.issue = \"3\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Time-frequency Schmidt (TFS) modes of ultrafast quantum states are naturally compatible with high-bit-rate integrated quantum communication networks. Thus they offer an attractive alternative for the realization of high-dimensional quantum optics. Here, we present a quantum pulse gate based on dispersion-engineered ultrafast frequency conversion in a nonlinear optical waveguide, which is a key element for harnessing the potential of TFS modes. We experimentally retrieve the modal spectral-temporal structure of our device and demonstrate a single-mode operation fidelity of 80%, which is limited by experimental shortcomings. In addition, we retrieve a conversion efficiency of 87.7% with a high signal-to-noise ratio of 8.8 when operating the quantum pulse gate at the single-photon level.",
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Time-frequency Schmidt (TFS) modes of ultrafast quantum states are naturally compatible with high-bit-rate integrated quantum communication networks. Thus they offer an attractive alternative for the realization of high-dimensional quantum optics. Here, we present a quantum pulse gate based on dispersion-engineered ultrafast frequency conversion in a nonlinear optical waveguide, which is a key element for harnessing the potential of TFS modes. We experimentally retrieve the modal spectral-temporal structure of our device and demonstrate a single-mode operation fidelity of 80%, which is limited by experimental shortcomings. In addition, we retrieve a conversion efficiency of 87.7% with a high signal-to-noise ratio of 8.8 when operating the quantum pulse gate at the single-photon level.",
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "American Physical Society (APS)",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302",
+          "evidence": "publisher = \"American Physical Society (APS)\""
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1103/physreva.90.030302",
+          "source_url": "https://doi.org/10.1103/physreva.90.030302",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1103/physreva.90.030302",
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1103/physreva.90.030302\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1103/physreva.90.030302",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/1403.4397"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Brecht, Benjamin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Eckstein, Andreas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Clarendon Laboratory, University of Oxford, Parks Road, Oxford OX1 3PU, United Kingdom",
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/052gg0110",
+              "name": "University of Oxford"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Ricken, Raimund",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Quiring, Viktor",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Suche, Hubertus",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Sansoni, Linda",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4445-1036",
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "openalex author ORCID 0000-0002-4445-1036"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-4445-1036",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-4445-1036/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Sansoni, Linda",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Silberhorn, Christine",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2349-5443",
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "openalex author ORCID 0000-0002-2349-5443"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-2349-5443",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-2349-5443/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Silberhorn, Christine",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Integrated Quantum Optics, Applied Physics, University of Paderborn, Warburger Strasse 100 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Eckstein, Andreas",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Ricken, Raimund",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0004-2738-8479",
+          "source_url": "https://api.openalex.org/works/W1993834363",
+          "evidence": "openalex author ORCID 0009-0004-2738-8479"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Quiring, Viktor",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Suche, Hubertus",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Demonstration of coherent time-frequency Schmidt mode selection using dispersion-engineered frequency conversion",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Demonstration of coherent time-frequency Schmidt mode selection using dispersion-engineered frequency conversion",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Demonstration of coherent time-frequency Schmidt mode selection using dispersion-engineered frequency conversion",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Demonstration of coherent time-frequency Schmidt mode selection using dispersion-engineered frequency conversion",
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2014",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2014,
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2014,
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Brecht",
+        "Eckstein",
+        "Ricken",
+        "Quiring",
+        "Suche",
+        "Sansoni",
+        "Silberhorn"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Brecht",
+            "Eckstein",
+            "Ricken",
+            "Quiring",
+            "Suche",
+            "Sansoni",
+            "Silberhorn"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Brecht",
+            "Eckstein",
+            "Ricken",
+            "Quiring",
+            "Suche",
+            "Sansoni",
+            "Silberhorn"
+          ],
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Brecht",
+            "Eckstein",
+            "Ricken",
+            "Quiring",
+            "Suche",
+            "Sansoni",
+            "Silberhorn"
+          ],
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1103/physreva.90.030302",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1103/physreva.90.030302",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1103/physreva.90.030302",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Physical Review A",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Physical Review A"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Physical Review A",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "1050-2947",
+        "1094-1622"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1050-2947",
+            "1094-1622"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0556-2791",
+            "1050-2947",
+            "1094-1622",
+            "1538-4446",
+            "2469-9926",
+            "2469-9934",
+            "2469-9942"
+          ],
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 90,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "90",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "90",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": "030302(R)",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "030302",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1103/physreva.90.030302"
+          ]
+        },
+        {
+          "value": "030302",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W1993834363"
+          ]
+        }
+      ]
+    },
+    "last page (or article number)": {
+      "status": "review_disagreement",
+      "value": "030302(R)",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "030302",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1103/physreva.90.030302"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Brecht, Benjamin",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Benjamin Brecht",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Benjamin Brecht",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Brecht, Benjamin",
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0003-4140-0556",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4140-0556",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Eckstein, Andreas",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Andreas Eckstein",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A. Eckstein",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Eckstein, Andreas",
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Ricken, Raimund",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Raimund Ricken",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Raimund Ricken",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Ricken, Raimund",
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Quiring, Viktor",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Viktor Quiring",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Viktor Quiring",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Quiring, Viktor",
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Suche, Hubertus",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Hubertus Suche",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "H. Suche",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Suche, Hubertus",
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Sansoni, Linda",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Linda Sansoni",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Linda Sansoni",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Sansoni, Linda",
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Silberhorn, Christine",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christine Silberhorn",
+          "source_url": "https://api.crossref.org/works/10.1103/physreva.90.030302"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christine Silberhorn",
+          "source_url": "https://api.openalex.org/works/W1993834363"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Silberhorn, Christine",
+          "source_url": "https://arxiv.org/pdf/1403.4397",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

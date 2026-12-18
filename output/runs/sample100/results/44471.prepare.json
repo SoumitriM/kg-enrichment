@@ -1,0 +1,393 @@
+{
+  "ris_id": "44471",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.30965/9783846764954_014",
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014",
+          "evidence": "DOI = \"10.30965/9783846764954_014\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.30965/9783846764954_014",
+          "source_url": "https://api.openalex.org/works/W4249830166",
+          "evidence": "doi = \"https://doi.org/10.30965/9783846764954_014\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783846764954",
+            "9783770564958"
+          ],
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014",
+          "evidence": "ISBN = ['9783846764954', '9783770564958'], isbn-type = [{'value': '9783846764954', 'type': 'electronic'}, {'value': '9783770564958', 'type': 'print'}]"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.30965/9783846764954_014",
+          "source_url": "https://doi.org/10.30965/9783846764954_014",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.30965/9783846764954_014",
+          "source_url": "https://api.openalex.org/works/W4249830166",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.30965/9783846764954_014\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4249830166",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Eckel, Julia",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Re/Dis-Solved Selves: (Re)Searching Selfies, (Inter)Facing the Face",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Re/Dis-Solved Selves: (Re)Searching Selfies, (Inter)Facing the Face",
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Re/Dis-Solved Selves: (Re)Searching Selfies, (Inter)Facing the Face",
+          "source_url": "https://api.openalex.org/works/W4249830166"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2020",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2020,
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2020,
+          "source_url": "https://api.openalex.org/works/W4249830166"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Eckel"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Eckel"
+          ],
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Eckel"
+          ],
+          "source_url": "https://api.openalex.org/works/W4249830166"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Re-/Dissolving Mimesis",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Re-/Dissolving Mimesis"
+          ],
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "Brill | Fink eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4249830166"
+          ]
+        }
+      ]
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "261",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "261",
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "261",
+          "source_url": "https://api.openalex.org/works/W4249830166"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "290",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "290",
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "290",
+          "source_url": "https://api.openalex.org/works/W4249830166"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Fink",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Brill | Fink",
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4249830166"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W4249830166"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Eckel, Julia",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Julia Eckel",
+          "source_url": "https://api.crossref.org/works/10.30965/9783846764954_014"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Julia Eckel",
+          "source_url": "https://api.openalex.org/works/W4249830166"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0001-5352-9715",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5352-9715",
+          "source_url": "https://api.openalex.org/works/W4249830166"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

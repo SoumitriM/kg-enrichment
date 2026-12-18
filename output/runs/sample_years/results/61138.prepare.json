@@ -1,0 +1,979 @@
+{
+  "ris_id": "61138",
+  "pdf": "output/runs/sample_years/review_pdfs/61138.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "This paper introduces a theoretical and numerical framework for simulating the machining of carbon fiber-reinforced plastics (CFRP). Initially, the limitations of conventional mean-field methods (MFM) are analytically demonstrated through theoretical considerations. Subsequently, constitutive models that account for both temperature and rate dependencies are developed for the individual components of CFRP, namely the fiber, interface, and matrix. The paper then systematically elaborates on the proposed four-step mean-field framework, which integrates micromechanical principles with failure criteria. To calibrate the material parameters, tensile and compression tests are conducted on the individual constituents, and the experimental data are utilized to fit the model. Finally, CFRP milling experiments and simulations are carried out to validate the proposed method, with the simulation results showing strong agreement with empirical observations.",
+          "source_url": "https://link.springer.com/10.1007/s41939-025-01026-4",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "This paper introduces a theoretical and numerical framework for simulating the machining of carbon fiber-reinforced plastics (CFRP). Initially, the limitations of conventional mean-field methods (MFM) are analytically demonstrated through theoretical considerations. Subsequently, constitutive models that account for both temperature and rate dependencies are developed for the individual components of CFRP, namely the fiber, interface, and matrix. The paper then systematically elaborates on the proposed four-step mean-field framework, which integrates micromechanical principles with failure criteria. To calibrate the material parameters, tensile and compression tests are conducted on the individual constituents, and the experimental data are utilized to fit the model. Finally, CFRP milling experiments and simulations are carried out to validate the proposed method, with the simulation results showing strong agreement with empirical observations.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s41939-025-01026-4",
+          "source_url": "https://doi.org/10.1007/s41939-025-01026-4",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s41939-025-01026-4",
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s41939-025-01026-4\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/s41939-025-01026-4",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Zhan, Yingjie",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Structural and Material Mechanics SWM, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Chair of Structural and Material Mechanics SWM, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Caylak, Ismail",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Structural and Material Mechanics SWM, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Chair of Structural and Material Mechanics SWM, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Ostwald, Richard",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Structural and Material Mechanics SWM, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Chair of Structural and Material Mechanics SWM, University of Paderborn, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Barth, Enrico",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute for Machine Tools and Factory Management (IWF), Technische Universität Berlin, Pascalstr. 8-9, 10587, Berlin, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03v4gjf40",
+              "name": "Technische Universität Berlin"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institute for Machine Tools and Factory Management (IWF), Technische Universität Berlin, Pascalstr. 8-9, 10587, Berlin, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Uhlmann, Eckart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fraunhofer Institute for Production Systems and Design Technology IPK, Pascalstr. 8-9, 10587, Berlin, Germany",
+            "Institute for Machine Tools and Factory Management (IWF), Technische Universität Berlin, Pascalstr. 8-9, 10587, Berlin, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/045eg9c12",
+              "name": "Fraunhofer Institute for Production Systems and Design Technology"
+            },
+            {
+              "ror": "https://ror.org/03v4gjf40",
+              "name": "Technische Universität Berlin"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Fraunhofer Institute for Production Systems and Design Technology IPK, Pascalstr. 8-9, 10587, Berlin, Germany",
+            "Institute for Machine Tools and Factory Management (IWF), Technische Universität Berlin, Pascalstr. 8-9, 10587, Berlin, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Carbon fiber-reinforced plastics",
+            "Mean-field methods",
+            "CFRP machining simulation",
+            "CFRP milling simulation"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Zhan, Yingjie",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0007-0414-7607",
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "openalex author ORCID 0009-0007-0414-7607"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Caylak, Ismail",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4206-3539",
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "openalex author ORCID 0000-0003-4206-3539"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Barth, Enrico",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Uhlmann, Eckart",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8557-5919",
+          "source_url": "https://api.openalex.org/works/W4413919714",
+          "evidence": "openalex author ORCID 0000-0001-8557-5919"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Damage-incorporated four-step mean-field method for simulating CFRP machining: a novel algorithmic approach",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Damage-incorporated four-step mean-field method for simulating CFRP machining: a novel algorithmic approach",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Damage-incorporated four-step mean-field method for simulating CFRP machining: a novel algorithmic approach",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Damage-incorporated four-step mean-field method for simulating CFRP machining: a novel algorithmic approach",
+          "source_url": "https://link.springer.com/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Damage-incorporated four-step mean-field method for simulating CFRP machining: a novel algorithmic approach",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2025",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2025,
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2025,
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2025",
+          "source_url": "https://link.springer.com/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2025",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Zhan",
+        "Caylak",
+        "Ostwald",
+        "Barth",
+        "Uhlmann"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Zhan",
+            "Caylak",
+            "Ostwald",
+            "Barth",
+            "Uhlmann"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Zhan",
+            "Caylak",
+            "Ostwald",
+            "Barth",
+            "Uhlmann"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Zhan",
+            "Caylak",
+            "Ostwald",
+            "Barth",
+            "Uhlmann"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/s41939-025-01026-4",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s41939-025-01026-4",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s41939-025-01026-4",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/s41939-025-01026-4",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Multiscale and Multidisciplinary Modeling, Experiments and Design",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Multiscale and Multidisciplinary Modeling, Experiments and Design"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Multiscale and Multidisciplinary Modeling Experiments and Design",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Multiscale and Multidisciplinary Modeling, Experiments and Design",
+          "source_url": "https://link.springer.com/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Multiscale and Multidisciplinary Modeling, Experiments and Design",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "2520-8160",
+        "2520-8179"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2520-8160",
+            "2520-8179"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2520-8160",
+            "2520-8179"
+          ],
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "2520-8160",
+            "2520-8179"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s41939-025-01026-4"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 8,
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "8",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "8",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "8",
+          "source_url": "https://link.springer.com/10.1007/s41939-025-01026-4"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "10",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "10",
+          "source_url": "https://link.springer.com/10.1007/s41939-025-01026-4"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": "434",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "434",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "434",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "1",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s41939-025-01026-4"
+          ]
+        }
+      ]
+    },
+    "last page (or article number)": {
+      "status": "review_disagreement",
+      "value": "434",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "434",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "23",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s41939-025-01026-4"
+          ]
+        }
+      ]
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Springer Science and Business Media LLC",
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/s41939-025-01026-4"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Zhan, Yingjie",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Yingjie Zhan",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Yingjie Zhan",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Zhan, Yingjie",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Caylak, Ismail",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ismail Caylak",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ismail Caylak",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Caylak, Ismail",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Ostwald, Richard",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Richard Ostwald",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Richard Ostwald",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Ostwald, Richard",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0003-2147-8444",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2147-8444",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2147-8444",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2147-8444/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Barth, Enrico",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Enrico Barth",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Enrico Barth",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Barth, Enrico",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Uhlmann, Eckart",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Eckart Uhlmann",
+          "source_url": "https://api.crossref.org/works/10.1007/s41939-025-01026-4"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Eckart Uhlmann",
+          "source_url": "https://api.openalex.org/works/W4413919714"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Uhlmann, Eckart",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s41939-025-01026-4.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

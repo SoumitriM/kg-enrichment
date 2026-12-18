@@ -1,0 +1,192 @@
+{
+  "ris_id": "40719",
+  "title": "Cross-validation techniques for determining the number of correlated components between two data sets when the number of samples is very small",
+  "year": "2016",
+  "authors": [
+    "Lameiro, Christian",
+    "Schreier, Peter J."
+  ],
+  "doi": "10.1109/acssc.2016.7869113",
+  "landing_url": "https://doi.org/10.1109/acssc.2016.7869113",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/40719.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=7869113",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nCross-validation techniques for determining the\nnumber of correlated components between two data\nsets when the number of samples is very small\nChristian Lameiro and Peter J. Schreier\nSignal and System Theory Group, Universität Paderborn, Germany, http://sst.upb.de\nAbstract—We consider the problem of estimating of the number\nof components that are correlated between two sets of high-\ndimensional data. In many applications the number of available\nsamples is very small, in which case conventional techniques do\nnot accurately determine the model order. Recent approaches\nfor the sample-poor scenario are based on a combined PCA-\nCCA (principal component analysis-canonical correlation analy-\nsis) setup, for which they jointly determine the required model\norders for the PCA and CCA steps using either information-\ntheoretic criteria or a sequence of hypothesis tests. In this\npaper, we propose various alternative approaches based on cross-\nvalidation.\nKeywords—Model-order selection, cross-validation, small sample\nsupport.\nI.\nINTRODUCTION\nEstimating the number of components that are correlated\nbetween two data sets is a general problem that arises in\nmany different applications. The typical way of performing\nthis model-order selection problem is by means of canonical\ncorrelation analysis (CCA) [1]. If the (true) population canon-\nical correlations were known, then the number of correlated\ncomponents could be obtained by simply counting the number\nof nonzero canonical correlations. However, the covariance and\ncross-covariance matrices are usually unknown and must be\nestimated using a limited number of observations. The use\nof these sample covariance and cross-covariance matrices in\nCCA yields sample canonical correlations, which are greater\nthan zero with probability one. Therefore, the number of non-\nzero population canonical correlations and thus the number\nof correlated components is usually estimated by means of\ninformation-theoretic criteria (ITC) [2], [3] or a sequence of\nhypothesis tests (HT) [3], [4].\nIn many cases, the two data sets are high-dimensional and\nonly relatively few observations are available. Let the columns\nof X ∈Rn×M and Y ∈Rm×M be the observations of the\nﬁrst and second data set, respectively. When M < m+n, i.e.,\nwhen the number of observations is smaller than the sum of\nthe dimensions, there are M −m −n canonical correlations\nequal to one independently of the underlying model [5]. Even\nin the case where M is greater, but not signiﬁcantly greater,\nThis work was supported by the German Research Foundation (DFG) under\ngrant SCHR 1384/3-1.\nMatlab code is available to download from: https://github.com/SSTGroup/\nCorrelation-Analysis-in-High-Dimensional-Data.git\nthan m + n, the sample canonical correlations signiﬁcantly\noverestimate the population canonical correlations [6] and\nhence cannot be directly used to estimate the number of\ncorrelated components. In order to overcome this issue, a\nprincipal component analysis (PCA) preprocessing step for\ndimension reduction is typically carried out before CCA [6],\n[7]. After the PCA preprocessing step, the number of correlated\ncomponents can again be estimated by a suitably modiﬁed ITC\nor HT [6].\nIn this work we consider an alternative approach to the PCA-\nCCA method, which falls under the umbrella of empirical or\ndata-driven methods. Speciﬁcally, we follow a cross-validation\n(CV) approach for the problem of model-order selection,\nwhich is usually suited for low-sample support scenarios. In-\ndeed, CV and ITC are actually related, and are asymptotically\nequivalent under certain conditions [8], [9]. Although CV was\noriginally proposed for estimating the accuracy of a statistical\nmodel, it has been shown to be also effective for model\nselection (see [10] for a survey on the topic). The performance\nof CV for model-order selection can be similar to ITC in some\nscenarios [8], [11], but CV has the advantage that it does\nnot require strong statistical assumptions about the underlying\nmodel. To the best of our knowledge, CV has not yet been\napplied to determine the number of signals that are correlated\nbetween two high-dimensional data sets.\nII.\nPROBLEM STATEMENT\nWe consider the two-channel model\nx = Axsx + nx ,\n(1)\ny = Aysy + ny ,\n(2)\nwhere x ∈Rn and y ∈Rm are the observations of the ﬁrst and\nsecond channel, respectively. The source vectors sx ∈Rd+fx\nand sy ∈Rd+fy are zero-mean and assumed to have d\ncorrelated components, i.e., their cross-covariance matrix is\ngiven by\nRsxsy =\n\u0014\ndiag(ρ1σx,1σy,1, . . . , ρdσx,dσy,d)\n0d×fy\n0fx×d\n0fx×fy\n\u0015\n,\n(3)\nwhere ρi, 0 < |ρi| ≤1, is the correlation coefﬁcient between\nthe ith components, and σ2\nx,i and σ2\ny,i the corresponding\nvariances. The remaining fx resp. fy components are un-\ncorrelated between sx and sy. The dimensions d, fx, and\n601\n978-1-5386-3954-2/16/$31.00 ©2016 IEEE\nAsilomar 2016\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:50:08 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\nI1\nI2\n· · ·\n· · ·\nIk\nIK\nI\nFig. 1.\nK-fold CV. The data set I is divided into K mutually-exclusive\nsubsets of approximately equal length.\nfy are all ﬁxed but unknown. The noise vectors nx and\nny are assumed to be independent and zero mean, but with\narbitrary covariance matrices and arbitrary distributions. The\nmixing matrices Ax ∈Rn×(d+fx) and Ay ∈Rm×(d+fy) are\ndeterministic but unknown.\nIn this work, we are interested in the following problem:\ngiven M independent observations from this model, estimate\nthe number d of correlated components between x and y.\nMore speciﬁcally, we are interested in the low-sample support\nregime, where M is of the order of or even smaller than the\nsum of the data dimensions m + n.\nIII.\nCROSS-VALIDATION APPROACH\nCross-validation is suitable for low-sample support scenar-\nios, since it is able to reduce overﬁtting by splitting the data\ninto two mutually exclusive subsets: the training or estimation\nset, and the validation set. That is, the model is trained on\nthe training set and assessed on the validation set. Performing\nthis procedure for different data splits and averaging the\nperformance on the different validation sets, we may estimate\nthe generalization performance.\nGiven the length of the validation and training sets, checking\nall possible data splits is usually computationally prohibitive.\nHence, the so-called K-fold CV is typically applied instead.\nAs illustrated in Fig. 1, this approach divides the data into\nK mutually-exclusive sets of approximately equal size. Then,\neach of these subsets is used once for validation, while the\nremaining subsets are used for training. That is, if I =\nI1 ∪. . . ∪IK is the set of all samples, for k = 1, . . . , K\nwe use I \\Ik for training and Ik for validation. Thereby, only\nK repetitions of training and validation are required, which\nsigniﬁcantly reduces the computational burden. As a special\ncase, taking K = M yields leave one out (LOO) CV, in\nwhich only one subsample is reserved for validation. Notice\nthat LOOCV is actually a complete CV procedure, since all\npossible data splits are considered.\nIn our model-order selection problem, we have different\ncandidate models to explain the observed correlation by assum-\ning a different number d of correlated components. Following\nthe above CV approach, the parameters of each model are\nestimated on the training set, and the goodness of the model\nis measured on the validation set. As a performance metric for\nour CV approach, we consider the mean-squared error (MSE)\nof a linear minimum MSE (LMMSE) estimator for estimating\none data set from the other. Because this error is not symmetric,\nwe use the sum of the MSE for estimating x from y and the\nMSE for estimating y from x.\nAlthough the CV procedure reduces overﬁtting to some\nextent, simulation results presented in Section IV show that\nit is still necessary to apply a rank-reduction preprocessing\nstep. Let Fx ∈Rn×r and Fy ∈Rm×r, with FT\nx Fx = I and\nFT\ny Fy = I, be the rank-reduction matrices applied to channel\nx and y, respectively. Now we evaluate how well an LMMSE\nestimator estimates x from FT\ny y, the rank-reduced version of\ny, and how well it estimates y from FT\nx x. The corresponding\nerror vectors are\nexy = x −FxST\nxyFT\ny y ,\n(4)\neyx = y −FyST\nyxFT\nx x ,\n(5)\nwhere Sxy and Syx are\nSxy =\n\u0000FT\ny RyyFy\n\u0001−1 FT\ny RT\nxyFx ,\n(6)\nSyx =\n\u0000FT\nx RxxFx\n\u0001−1 FT\nx RxyFy .\n(7)\nBefore proceeding, let us deﬁne Xest and Yest as the\nobservations in the kth estimation set, i.e., I \\ Ik, and Xval\nand Yval as the observations in the kth validation set, i.e., Ik.\nThe sample covariance matrices are estimated as1\nR̂xx =\n1\n|I \\ Ik|XestXT\nest ,\n(8)\nR̂yy =\n1\n|I \\ Ik|YestYT\nest ,\n(9)\nR̂xy =\n1\n|I \\ Ik|XestYT\nest .\n(10)\nThe proposed CV approach is summarized in Algorithm 1.\nThe critical point of this algorithm is how to choose the rank-\nreduction matrices Fx and Fy. In the following we present\nthree different approaches to compute these matrices.\nA. PCA-CV\nFollowing the lines of the traditional PCA-CCA method,\nin the proposed PCA-CV setup we choose the rank-reduction\nmatrices as the principal eigenvectors of the sample covariance\nmatrices. That is, let R̂xx = UxDxUT\nx and R̂yy = UyDyUT\ny\nbe the eigenvalue decompositions. The rank-reduction matrices\nare then selected as\nFx = Ux,r ,\n(16)\nFy = Uy,r ,\n(17)\nwhere (·)r denotes the matrix consisting of the ﬁrst r columns.\nThe optimal rank r must be such that the rank-reduced version\nof x and y provide the best possible description of the\ncorrelation structure as measured by the MSE. Therefore,\nAlgorithm 1 is repeated for r = 1, . . . , min(m, n), and the\nnumber d of correlated components is estimated as\nd̂PCA-CV =\narg min\ns=0,...,min(m,n)\n\u0014\nmin\nr=1,...,min(m,n) e(s, r)\n\u0015\n.\n(18)\n1We have dropped the dependence on k to simplify notation.\n602\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 10,2026 at 11:50:08 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "language",
+      "field": "language",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "en",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "1058-6393",
+            "2576-2303"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "2016",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Lameiro, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Signal and System Theory Group, Universität Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Schreier, Peter J.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Signal and System Theory Group, Universität Paderborn, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Lameiro, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-4455-5940",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Proc.\\ Asilomar Conf.\\ Signals Syst.\\ Computers",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "2016 50th Asilomar Conference on Signals, Systems and Computers"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/acssc.2016.7869113"
+          ]
+        },
+        {
+          "value": "Asilomar Conference on Signals, Systems and Computers (ACSSC)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2591658398"
+          ]
+        }
+      ]
+    }
+  ]
+}

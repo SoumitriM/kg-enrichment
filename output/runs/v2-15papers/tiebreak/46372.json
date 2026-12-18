@@ -1,0 +1,90 @@
+{
+  "ris_id": "46372",
+  "title": "The Hypervolume based Directed Search Method for Multi-Objective Optimization Problems",
+  "year": "2016",
+  "authors": [
+    "Schütze, O",
+    "Sosa, Hernandez VA",
+    "Trautmann, Heike",
+    "Rudolph, G"
+  ],
+  "doi": "10.1007/s10732-016-9310-0",
+  "landing_url": "https://doi.org/10.1007/s10732-016-9310-0",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46372.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nJ Heuristics (2016) 22:273–300\nDOI 10.1007/s10732-016-9310-0\nThe hypervolume based directed search method for\nmulti-objective optimization problems\nOliver Schütze1 · Víctor Adrián Sosa Hernández1 ·\nHeike Trautmann2 · Günter Rudolph3\nReceived: 28 September 2015 / Revised: 29 January 2016 / Accepted: 18 April 2016 /\nPublished online: 30 April 2016\n© Springer Science+Business Media New York 2016\nAbstract We present a new hybrid evolutionary algorithm for the effective hyper-\nvolume approximation of the Pareto front of a given differentiable multi-objective\noptimization problem. Starting point for the local search (LS) mechanism is a new\ndivision of the decision space as we will argue that in each of these regions a different\nLS strategy seems to be most promising. For the LS in two out of the three regions\nwe will utilize and adapt the Directed Search method which is capable of steering\nthe search into any direction given in objective space and which is thus well suited\nfor the problem at hand. We further on integrate the resulting LS mechanism into\nSMS-EMOA, a state-of-the-art evolutionary algorithm for hypervolume approxima-\ntions. Finally, we will present some numerical results on several benchmark problems\nwith two and three objectives indicating the strength and competitiveness of the novel\nhybrid.\nKeywords Multi-objective optimization · Evolutionary computation ·\nMemetic algorithm · Directed search method · Hypervolume\nB Oliver Schütze\nschuetze@cs.cinvestav.mx\n1\nComputer Science Department, CINVESTAV-IPN, Av. IPN 2508, Col. San Pedro Zacatenco,\nMexico C. P. 07360, Mexico\n2\nDepartment of Information Systems, University of Münster, Leonardo-Campus 3,\n48149 Münster, Germany\n3\nFakultät für Informatik, Technische Universität Dortmund, 44221 Dortmund, Germany\n123\n\n--- page 2 ---\n274\nO. Schütze et al.\n1 Introduction\nIn many applications one is faced with the problem that several objectives have to be\noptimized concurrently resulting in a multi-objective optimization problem (MOP).\nOne important characteristic of MOPs is that their solution sets, the so-called Pareto\nsets, respectively their images, the Pareto fronts, do not consist of a single point as\nfor ’classical’ scalar optimization problems. Instead, these sets typically form (k −1)-\ndimensional objects, where k is the number of objectives involved in the given MOP\n(Hillermeier 2001).\nFor the treatment of MOPs specialized evolutionary algorithms, multi-objective\nevolutionary algorithms (EMOAs), have caught the interest of many researchers (see,\ne.g., Coello et al. 2007; Deb 2001; Rozenberg et al. 2012; Zhang and Li 2007 and\nreferences therein). Reasons for this include that EMOAs are applicable to a wide\nrange of problems, are of global nature and hence in principle not depending on the\ninitial candidate set (i.e., the initial population). Further, due to their set based approach\nthey allow to compute a ﬁnite size representation of the entire Pareto set in a single\nrun of the algorithm.\nOn the other hand, it is widely accepted that EMOAs tend to converge slowly\nresulting in a relatively high number of function evaluations needed to obtain a suitable\nrepresentation of the set of interest. As a possible remedy, researchers have proposed\nmemetic or hybrid strategies (e.g., Bosman 2012; Ishibuchi et al. 2003; Jaszkiewicz\net al. 2012; Knowles and Corne 2005; Lara et al. 2010; Moscato 1989; Shukla 2007;\nVasile and Zuiani 2011). Algorithms of that type hybridize local search strategies\ncoming e.g. from mathematical programming techniques with EMOAs in order to\nobtain fast and reliable global search procedures.\nThe quality of the approximation of the Pareto front may be measured by the\nscalar-valued hypervolume indicator (HV) Zitzler (1999). The idea to integrate this\nindicator in the selection process of EMOAs was proposed in Knowles (2002) and\nKnowles and Corne (2003) and later generalized for arbitrary indicators (Zitzler and\nKünzli 2004). In general, indicator-based EMOAs (also known as IBEAs) aim at\ngenerating a set of solutions maximizing a speciﬁc performance indicator. The SMS-\nEMOA (Beume et al. 2006) is known as a powerful state-of-the-art EMOA internally\nmaximizing the hypervolume indicator with particular merits in case of more than 2\nobjectives (Wagner et al. 2007). This performance measure has a number of appealing\nproperties (see e.g. Bringmann and Friedrich 2010a,b; Knowles and Corne 2002;\nZitzler et al. 2003) like strict monotonicity and Pareto compliance. The distributions\nobtained using the HV are biased toward the knee regions of the Pareto front (Auger\net al. 2009). However, computational complexity increases exponentially with the\nproblemdimension.Sincethehypervolumeindicator(aswellasanyotherperformance\nindicator) induces an auxiliary scalar optimization problem which is deﬁned on the\nset of archives its gradient can be computed (Emmerich and Deutz 2014) which gives\nrise to set based mathematical programming techniques as done in Hernández et al.\n(2014).\nIn this work, we present a hybrid of a particular LS mechanism tailored for hyper-\nvolume approximations with the SMS-EMOA. The basis for the LS mechanism, the\nHypervolume Directed Search (HVDS), is a certain region division which is possible\n123\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author2:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 2,
+      "values_so_far": [
+        {
+          "value": "Sosa, Hernandez VA",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "Víctor Adrián Sosa Hernández",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+          ]
+        },
+        {
+          "value": "Víctor Adrián Sosa Hernández",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2343982975"
+          ]
+        }
+      ]
+    }
+  ]
+}

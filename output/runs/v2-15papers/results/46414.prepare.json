@@ -105,10 +105,25 @@
             "Institute of Machining Technology (ISF), TU Dortmund University, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1824975671",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Institute of Machining Technology (ISF), TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -126,10 +141,25 @@
             "Faculty of Statistics, TU Dortmund University, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1824975671",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Faculty of Statistics, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:orcid": {
       "gap": {
@@ -173,10 +203,25 @@
             "Chair of Algorithm Engineering, TU Dortmund University, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W1824975671",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Chair of Algorithm Engineering, TU Dortmund University, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-01020-0_19.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -186,8 +231,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Pareto Front",
+            "Multiobjective Optimization",
+            "Multiobjective Evolutionary Algorithm",
+            "Regression Criterion",
+            "True Pareto Front"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-01020-0_19",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
     },
     "volume": {
       "gap": {
@@ -227,6 +286,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -241,6 +301,12 @@
           "source": "openalex",
           "value": "OCD: Online Convergence Detection for Evolutionary Multi-Objective Algorithms Based on Statistical Testing",
           "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "OCD: Online Convergence Detection for Evolutionary Multi-Objective Algorithms Based on Statistical Testing",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-01020-0_19"
         },
         {
           "family": "vor",
@@ -258,6 +324,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -272,6 +339,12 @@
           "source": "openalex",
           "value": 2009,
           "source_url": "https://api.openalex.org/works/W1824975671"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2009",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-01020-0_19"
         },
         {
           "family": "vor",
@@ -357,7 +430,8 @@
       "status": "verified_agreement",
       "value": "Evolutionary Multi-Criterion Optimization",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -368,6 +442,12 @@
             "Evolutionary Multi-Criterion Optimization"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Evolutionary Multi-Criterion Optimization",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-01020-0_19"
         }
       ],
       "alternatives": []
@@ -378,7 +458,8 @@
         "978-3-642-01020-0"
       ],
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -389,6 +470,15 @@
             "9783642010200"
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-642-01019-4",
+            "978-3-642-01020-0"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-01020-0_19"
         }
       ],
       "alternatives": []
@@ -459,7 +549,8 @@
       "status": "verified_agreement",
       "value": "Springer Berlin Heidelberg",
       "families": [
-        "crossref"
+        "crossref",
+        "springer"
       ],
       "support": [
         {
@@ -467,6 +558,12 @@
           "source": "crossref",
           "value": "Springer Berlin Heidelberg",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-642-01020-0_19"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-01020-0_19"
         }
       ],
       "alternatives": []
@@ -500,9 +597,16 @@
       "status": "verified_with_vor",
       "value": "Over the last decades, evolutionary algorithms (EA) have proven their applicability to hard and complex industrial optimization problems in many cases. However, especially in cases with high computational demands for fitness evaluations (FE), the number of required FE is often seen as a drawback of these techniques. This is partly due to lacking robust and reliable methods to determine convergence, which would stop the algorithm before useless evaluations are carried out. To overcome this drawback, we define a method for online convergence detection (OCD) based on statistical tests, which invokes a number of performance indicators and which can be applied on a stand-alone basis (no predefined Pareto fronts, ideal and reference points). Our experiments show the general applicability of OCD by analyzing its performance for different algorithmic setups and on different classes of test functions. Furthermore, we show that the number of FE can be reduced considerably – compared to common suggestions from literature – without significantly deteriorating approximation accuracy.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Over the last decades, evolutionary algorithms (EA) have proven their applicability to hard and complex industrial optimization problems in many cases. However, especially in cases with high computational demands for fitness evaluations (FE), the number of required FE is often seen as a drawback of these techniques. This is partly due to lacking robust and reliable methods to determine convergence, which would stop the algorithm before useless evaluations are carried out. To overcome this drawback, we define a method for online convergence detection (OCD) based on statistical tests, which invokes a number of performance indicators and which can be applied on a stand-alone basis (no predefined Pareto fronts, ideal and reference points). Our experiments show the general applicability of OCD by analyzing its performance for different algorithmic setups and on different classes of test functions. Furthermore, we show that the number of FE can be reduced considerably – compared to common suggestions from literature – without significantly deteriorating approximation accuracy.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-01020-0_19"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

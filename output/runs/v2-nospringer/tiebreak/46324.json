@@ -1,0 +1,100 @@
+{
+  "ris_id": "46324",
+  "title": "Anytime Behavior of Inexact TSP Solvers and Perspectives for Automated Algorithm Selection",
+  "year": "2020",
+  "authors": [
+    "Bossek, Jakob",
+    "Kerschke, Pascal",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1109/cec48606.2020.9185613",
+  "landing_url": "https://doi.org/10.1109/cec48606.2020.9185613",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/v2-nospringer/review_pdfs/46324.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9185613",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nAnytime Behavior of Inexact TSP Solvers and\nPerspectives for Automated Algorithm Selection\nJakob Bossek\nOptimisation and Logistics\nThe University of Adelaide\nAdelaide, Australia\njakob.bossek@adelaide.edu.au\nPascal Kerschke\nInformation Systems and Statistics\nUniversity of Münster\nMünster, Germany\nkerschke@uni-muenster.de\nHeike Trautmann\nInformation Systems and Statistics\nUniversity of Münster\nMünster, Germany\ntrautmann@wi.uni-muenster.de\nAbstract—The Traveling-Salesperson-Problem (TSP) is ar-\nguably one of the best-known NP-hard combinatorial optimiza-\ntion problems. The two sophisticated heuristic solvers LKH and\nEAX and respective (restart) variants manage to calculate close-\nto optimal or even optimal solutions, also for large instances\nwith several thousand nodes in reasonable time. In this work\nwe extend existing benchmarking studies by addressing anytime\nbehaviour of inexact TSP solvers based on empirical runtime\ndistributions leading to an increased understanding of solver\nbehaviour and the respective relation to problem hardness.\nIt turns out that performance ranking of solvers is highly\ndependent on the focused approximation quality. Insights on\nintersection points of performances offer huge potential for the\nconstruction of hybridized solvers depending on instance features.\nMoreover, instance features tailored to anytime performance and\ncorresponding performance indicators will highly improve auto-\nmated algorithm selection models by including comprehensive\ninformation on solver quality.\nIndex Terms—anytime behavior, traveling salesperson prob-\nlem, automated algorithm selection, performance assessment,\nhybridization\nI. INTRODUCTION\nThe Traveling-Salesperson-Problem (TSP) is an intriguing\nfundamental and well-studied NP-hard optimization problem.\nGiven a complete graph the TSP asks for a Hamiltonian cycle\nof minimum length, i.e., a round-trip salesperson tour that\nvisits each node exactly once before ending at the start node.\nIn the Euclidean TSP (E-TSP) nodes are associated with point\ncoordinates in the Euclidean space and pairwise (symmetric)\ninter-node distances are given by the Euclidean distance; the\nE-TSP remains NP-hard.\nSince its introduction in 1930 a body of knowledge has\nbeen built around the TSP. As a consequence, a plethora\nof methods has been developed ranging from sophisticated\nexact solvers (guarantee to ﬁnd an optimum) to fast heuristic\nalgorithmic approaches with no performance guarantees at all.\nIn the domain of exact TSP solving, the branch-and-cut based\nConcorde solver by [1] is the state of the art. However, even\nthough instances with hundreds of nodes can be solved within\nseconds [2], no guarantees for reasonable runtime can be given\nfor large instances.\nFor the E-TSP, distances adhere to the triangle inequal-\nity induced by the Euclidean metric. This property can be\nleveraged to come up with approximation algorithms. For a\nminimization problem, an (1+α)-approximation algorithm A\nguarantees that the tour length of A on a problem instance\nis at most (1 + α) · OPT, where OPT is the optimal tour\nlength. Christoﬁdes [3] introduced an algorithm that achieves\nan approximation factor of 3/2, which is the best constant\napproximation factor known for the E-TSP. Celebrated work\nby Arora [4] and – independently – by Mitchell [5] introduced\na Polynomial Time Approximation Schema (PTAS) algorithm\nfor the metric TSP which guarantees to produce solutions of\nquality at most (1 + 1/α) · OPT for each constant α > 0\nin polynomial time. However, the algorithms are highly so-\nphisticated and to the best of our knowledge no practical\nimplementation of this PTAS is available. Moreover, PTAS\nnaturally suffers from impractical runtimes if α is increased\n– in other words: a reduction of α goes hand in hand with a\ndramatic increase of the polynomial degree.\nIn recent years tremendous advances in heuristic TSP solv-\ning have been made where no formal performance guarantee\ncan be given. Nevertheless the two best performing heuristics,\nLKH by [6] (based on sophisticated k-opt moves and the Lin-\nKernighan heuristic) and the genetic algorithm EAX by [7] (a\n(μ+λ) genetic algorithm adopting the eponymous edge assem-\nbly crossover operator and sophisticated diversity preservation)\nsolve instances with thousands of nodes to optimality within\nreasonable time limits [8]. The respective restart versions\nLKH+r and EAX+r, which trigger a restart once the internal\nstopping conditions of the respective vanilla versions have\nbeen satisﬁed, pose the state of the art in inexact TSP solving\n[9], [10]. Recent endeavours by [11] extend both solvers by\na sophisticated crossover operator – the generalized partition\ncrossover (GPX2) – which has shown superior performance\nover the vanilla version of EAX on large instances with node\nnumbers in the ﬁve-digit range.\nIn the ﬁeld of per-instance algorithm selection (AS) – see,\ne.g., the survey of [12] for further details – the goal is to\nbuild a model which automatically selects the best-performing\nalgorithm from a portfolio of algorithms with complementary\nperformances. In case of the E-TSP, the complementary behav-\nior of EAX(+r) and LKH(+r) across a wide range of problem\ninstances has been leveraged in several studies in recent years\n[9], [10]. Both of these works focused on optimality of the\nfound solutions, i.e., the runtime until a solver found a tour of\n978-1-7281-6929-3/20/$31.00 ©2020 IEEE\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 11:10:54 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\noptimal (i.e., minimal) length was measured, and runs which\ndid not succeed (within the given time of one hour) were\npenalized.\nDespite their success in solving E-TSP instances up to\noptimality, little is known about the empirical approximation\nqualities, i.e., the anytime behaviour, of LKH+r and EAX+r\nbuilding on the concept of empirical runtime distributions [13].\nOur work will thus shed light on the relationship between\nruntimes and respective approximation qualities. This is con-\nceptually similar to the commonly accepted benchmarking\npractice in single-objective continuous optimization on the\nBlack-Box Optimization Benchmark (BBOB, [14]). It should\nbe noted, however, that despite simultaneous consideration of\nruntime and solution quality, the herein considered analysis\nof the anytime behavior of a solver (w.r.t. its solution quality)\ndiffers substantially from the multi-objective approach that was\ntaken in [15]. Our analysis is supported by an extensive study\non a wide range of TSP instances from the literature with 500,\n1 000 and 2 000 nodes, respectively. More precisely, we pursue\nthree research questions in this work:\nR1 Given different α-values and time limits T, what is the\nprobability to calculate an (1 + α)-approximate solution\nfor different variants of LKH+r and EAX+r on a large\nand diverse set of E-TSP instances in time T?\nR2 Which approximation quality (1+α) can we expect given\na time limit T?\nR3 How can automated algorithm selection approaches make\nuse of information on anytime behaviour of TSP solvers?\nThese questions are addressed in the remainder of the\npaper which is organized as follows. Section II introduces\nthe methodology underlying the experimental study, including\nproblem instances and algorithms. Results are presented and\nanalyzed in Section III, and the paper concludes with a dis-\ncussion of promising future research directions in Section IV.\nII. METHODOLOGY\nIn this section we detail the setup of our experimental study.\nA. Problem instances\nSeveral AS-studies revealed – which is in line with intuition\n– that characteristics of TSP problems, such as clustering\nproperties or the depth of a minimum spanning tree, may have\na strong impact on the running time until an optimal solution\nis found [10]. It is legitimate to assume that this will also\nbe true for the (1 + α)-approximation case. However, feature\nimpacts and relations may change. Thus, to investigate – and\nideally support – our assumptions empirically, we conducted\nan experimental study across a wide range of different E-TSP\ninstances. For better comparability of our results, our setup is\naligned with previous studies [9], [10], [16] and hence covers\nthe following TSP sets:\nrue Classical Random Uniform Euclidean instances where\npoint coordinates are spread uniformly at random in the\nbounded Euclidean space [0, 106] × [0, 106].\nnetgen In [17] this type of strongly clustered instances of size\nn was proposed. For a given number of clusters nc ∈\n{2, 3, 4, 5, 10}, respective cluster centers are placed well-\nspread in the Euclidean plane (in [0, 106] × [0, 106]) by\nLatin-Hypercube-Sampling (LHS). Subsequently, n/nc\ncities are sampled around each cluster center assuring\ncluster segregation.\nmorphed A morphed instance originates from combining a\nrue with a netgen instance of equal size. First, an optimal\nweighted point matching is calculated between the point\ncoordinates of both instances. Next, the matched points\nare used to calculate new points by convex combination\nof the coordinates of the matched points. This approach\nwas introduced in [18] and later improved in [17].\ntspgen Instances were generated by sequential application\nof mutation to an initial rue instance as proposed by\n[19]. For each mutation, a random subset of points is\nselected and rearranged by means of “creative” mutation\noperators, e.g., a grid-mutation, which aligns a random\nsubset of points in a grid structure. These operators are\ninspired by observations on real-world instances (e.g.,\nfrom Very Large Scale Integration, VLSI) and meant to\nproduce instances that are structurally heterogeneous.\nevolved TSP instances evolved by means of an evolution-\nary algorithm which minimizes the ratio of Penalized-\nAverage-Runtime (PAR, [20]) scores1 of solvers EAX+r\nand LKH+r producing instances that are easy for one and\nhard(er) for the competitor. The set of evolved instances\nconsidered within this work is taken from [19].\nFor instance sets rue, netgen, morphed and tspgen we each\nconsider 150 instances of size n ∈{500, 1 500, 2000}. Subsets\nof 30 instances thus contain nc ∈{2, 3, 4, 5, 10} clusters for\ninstances of type netgen. The evolved instances – taken from\n[19] – are restricted to n = 500 nodes2. There are each 100\ninstances which are easy for EAX+r and LKH+r respectively.\nSumming up, in total, our benchmark set constitutes 2 000\nE-TSP instances. Note that we intentionally do not include\ninstances from the well-known TSPLIB [21] benchmark set.\nTo make well-founded statements about the research questions\naddressed in this work we require a large and systematic set\nof instances from different classes of equal size. However,\nTSPLIB instances are very heterogeneous in both size and\nstructure which does not allow for proper evaluation.\nB. Considered Algorithms\nIn total our study considers six different solvers for the E-\nTSP. The ﬁrst four are restart variants of LKH [6] while the\nlatter two are restart variants of EAX [7]3. In particular these\nvariants incorporate generalized partition crossover (GPX2)\ninto the algorithms [11].\n1The PAR score is the average running time of m independent solver runs\nuntil an optimal solution was found. Runs which are not successful within\ntime T are penalized with f · T where f is a penalty factor usually set to 10.\n2Those instances were generated by an evolutionary algorithm where a\nsingle ﬁtness function evaluation requires (1) a call of the exact Concorde\nsolver and (2) multiple runs of LKH+r and EAX+r respectively. This becomes\ncomputationally very expensive for n ∈{1 000, 2 000}.\n3Restart variants trigger a cold restart once the internal stopping conditions\nare hit. This modiﬁcation to LKH and EAX was introduced in [9].\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 01,2026 at 11:10:54 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Proceedings of the IEEE Congress on Evolutionary Computation (CEC)",
+          "families": [
+            "ris",
+            "openalex"
+          ]
+        },
+        {
+          "value": [
+            "2020 IEEE Congress on Evolutionary Computation (CEC)"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/cec48606.2020.9185613"
+          ]
+        }
+      ]
+    }
+  ]
+}

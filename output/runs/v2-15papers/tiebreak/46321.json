@@ -1,0 +1,181 @@
+{
+  "ris_id": "46321",
+  "title": "Inside the tool set of automation: Free social bot code revisited",
+  "year": "2020",
+  "authors": [
+    "Assenmacher, Dennis",
+    "Frischlich , Lena",
+    "Trautmann, Heike",
+    "Grimme, Christian",
+    "Adam, Lena"
+  ],
+  "doi": "10.1007/978-3-030-39627-5_9",
+  "landing_url": "https://doi.org/10.1007/978-3-030-39627-5_9",
+  "allowed_publisher_hosts": [
+    "link.springer.com",
+    "springer.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46321.pdf",
+  "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-030-39627-5_9.pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nInside the Tool Set of Automation: Free\nSocial Bot Code Revisited\nDennis Assenmacher1\n, Lena Adam1\n, Lena Frischlich2\n,\nHeike Trautmann1\n, and Christian Grimme1(B)\n1 Department of Information Systems, University of Münster, Leonardo-Campus 3,\n48149 Münster, Germany\n{dennis.assenmacher,lena.adam,heike.trautmann,\nchristian.grimme}@uni-muenster.de\n2 Department of Communication, University of Münster, Bispinghof 9-14,\n48149 Münster, Germany\nlena.frischlich@uni-muenster.de\nAbstract. Social bots have recently gained attention in the context\nof public opinion manipulation on social media platforms. While a lot\nof research eﬀort has been put into the classiﬁcation and detection of\nsuch automated programs, it is still unclear how technically sophisticated\nthose bots are, which platforms they target, and where they originate\nfrom. To answer these questions, we gathered repository data from open\nsource collaboration platforms to identify the status-quo of social bot\ndevelopment as well as ﬁrst insights into the overall skills of publicly\navailable bot code.\nKeywords: Social bots · Implementation · Code sharing · Data\nanalysis\n1\nIntroduction\nThese days, the usage, rise, and inﬂuence of so-called social bots – automated\naccounts in social media that can spread disinformation, manipulate societies,\nor even inﬂuence elections – is a major topic in societal discussion as well as in\nresearch [7]. Clearly, as these automatons seem to be omnipresent in political\ncampaigns, in online discussions, and comment sections, many people fear the\npower of social bots in terms of opinion forming [16]. Although many researchers\ndeal with detection of social bots in open online media, there seems to be no\ndeeper understanding of their technical characteristics and abilities [4]. Interest-\ningly, there is still little evidence on the capabilities and usage of social bots,\nThe authors acknowledge support by the German Federal Ministry of Education and\nResearch (FKZ 16KIS0495K) and the European Research Center for Information Sys-\ntems (ERCIS) as well as the Digital Society research program funded by the Ministry\nof Culture and Science of the German State of North Rhine-Westphalia.\nc\n⃝Springer Nature Switzerland AG 2020\nC. Grimme et al. (Eds.): MISDOOM 2019, LNCS 12021, pp. 101–114, 2020.\nhttps://doi.org/10.1007/978-3-030-39627-5_9\n\n--- page 2 ---\n102\nD. Assenmacher et al.\nespecially, because almost no research on the social bot software ecosystem is\navailable.\nThis work opens the ‘black box of social bots’ and provides new technical\ninsights based on knowledge discovery from shared bot code in open software\nrepositories. Inspired by Kollanyi’s research “Where do bots come from? An\nanalysis of bot codes shared on GitHub.” from 2016 [18], we rigorously investigate\nthe current situation of freely available social bot code by extending Kollanyi’s\npioneering research in multiple aspects regarding the analyzed data as well as\nthe used methodology. Speciﬁcally, we consider\n1. multiple code repository platforms for data acquisition,\n2. broaden the search for bot code towards current social media platforms, and\n3. investigate the type of social bots in an automated way.\nThe paper is structured as follows: Sect. 2 brieﬂy addresses the background of\nsocial bot research and Kollanyi’s work, while Sect. 3 details our data acquisition\nprocess. In Sect. 4 we detail the descriptive data analysis, which is complemented\nby a topic analysis in Sect. 5 for identifying social bot capabilities from repository\ndescriptions. Section 6 concludes the work and provides perspectives for next\nsteps in research.\n2\nRelated Work\nThe term ‘social bot’ has received more and more attention over the last years.\nTen years ago, social bots were still considered a curiosity of new social net-\nworking infrastructures like ‘Second Life’ [29] or as a new form of spam [19].\nToday, the massive spamming and broadcasting activity of automated programs\nin social networks during election campaigns is considered a real danger for open\ndiscourse and attributed to propaganda activities [1,2,7,8,16,20]. In the wider\ncontext, social bots are also potent vehicles for the distribution of cyberhate and\nfake news [9,24,27]. As a consequence, a lot of eﬀort has been put into the auto-\nmatic (sometimes learning- and thus data-based) detection of social bots [3,5–\n7,10,22,28], and with these detection mechanisms, several social bot taxonomies\nhave been proposed. As an early and rough classiﬁcation Wooley [32] proposed to\ndiﬀerentiate between classical bots for pure automation purposes and those that\ninﬂuence “public opinion or disrupt organizational communication”. He deﬁnes\nsuch bots as “political bots”. Hegelich [14] distinguishes between “assistants”\n(these also include chat bots) and “social bots”, where the latter are hidden\nactors in the political context. Stieglitz’s classiﬁcation is more ﬁne grained [26]:\nthe authors suggest “imitation of human behaviour” and “intent” as two nom-\ninal scales, where the ﬁrst discriminates low/none and high degree of imitation\nwhile the latter distinguishes malicious, neutral and benign intent. Under these\nscales, social bots are represented as automated actors, which imitate human\nbehavior with malicious intent. To integrate the variety of perspectives, Grimme\net al. [13] propose a taxonomy that distinguishes social and non-social bots (the\nlatter corresponds to assistants mentioned by [14] or [10]) while splitting the class\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Assenmacher, Dennis",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Frischlich , Lena",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Communication, University of Münster, Bispinghof 9-14, 48149, Münster, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Grimme, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Adam, Lena",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:authors",
+      "field": "authors",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "Assenmacher",
+            "Frischlich ",
+            "Trautmann",
+            "Grimme",
+            "Adam"
+          ],
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "Assenmacher",
+            "Adam",
+            "Frischlich",
+            "Trautmann",
+            "Grimme"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-030-39627-5_9"
+          ]
+        },
+        {
+          "value": [
+            "Assenmacher",
+            "Adam",
+            "Frischlich",
+            "Trautmann",
+            "Grimme"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3003616742"
+          ]
+        }
+      ]
+    }
+  ]
+}

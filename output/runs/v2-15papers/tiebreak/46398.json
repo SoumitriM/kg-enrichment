@@ -19,6 +19,7 @@
   "local_pdf": "output/runs/v2-15papers/review_pdfs/46398.pdf",
   "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-34413-8_9.pdf",
   "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nLocal Search and the Traveling Salesman\nProblem: A Feature-Based Characterization\nof Problem Hardness\nOlaf Mersmann1, Bernd Bischl1, Jakob Bossek1, Heike Trautmann1,\nMarkus Wagner2, and Frank Neumann2\n1 Statistics Faculty, TU Dortmund University, Germany\n{olafm,bischl,bossek,trautmann}@statistik.tu-dortmund.de\n2 School of Computer Science, The University of Adelaide, Australia\n{markus.wagner,frank.neumann}@adelaide.edu.au\nAbstract. With this paper we contribute to the understanding of the\nsuccess of 2-opt based local search algorithms for solving the traveling\nsalesman problem (TSP). Although 2-opt is widely used in practice, it\nis hard to understand its success from a theoretical perspective. We take\na statistical approach and examine the features of TSP instances that\nmake the problem either hard or easy to solve. As a measure of problem\ndiﬃculty for 2-opt we use the approximation ratio that it achieves on\na given instance. Our investigations point out important features that\nmake TSP instances hard or easy to be approximated by 2-opt.\nKeywords: TSP, 2-opt, Classiﬁcation, Feature Selection, MARS.\n1\nIntroduction\nMetaheuristic algorithms such as local search, simulated annealing, evolutionary\nalgorithms, and ant colony optimization have produced good results for a wide\nrange of NP-hard combinatorial optimization problems. One of the most famous\nNP-hard combinatorial optimization problems is the traveling salesman problem\n(TSP). Given a set of N cities and positive distances dij to travel from city i to\ncity j, 1 ≤i, j ≤N and i̸ = j, the task is to compute a tour of minimal traveled\ndistance that visits each city exactly once and returns to the origin.\nThe perhaps simplest NP-hard subclass of TSP is the Euclidean TSP where\nthe cities are points in the Euclidean plane and the distances are the Euclidean\ndistances between them. We will focus on the Euclidean TSP. It is well known\nthat there is a polynomial time approximation scheme (PTAS) for this prob-\nlem [2]. However, this algorithm is very complicated and hard to implement.\nMany heuristic approaches have been proposed for the TSP. Often local search\nmethods are the preferred methods used in practice. The most successful algo-\nrithms rely on the well-known 2-opt operator, which removes two edges from a\ncurrent tour and connects the resulting two parts by two other edges such that a\ndiﬀerent tour is obtained [9]. Despite the success of these algorithms for a wide\nY. Hamadi and M. Schoenauer (Eds.): LION 6, LNCS 7219, pp. 115–129, 2012.\nc\n⃝Springer-Verlag Berlin Heidelberg 2012\n\n--- page 2 ---\n116\nO. Mersmann et al.\nrange of TSP instances, it is still hard to understand 2-opt from a theoretical\npoint of view.\nTheoretical studies regarding 2-opt have investigated the approximation be-\nhavior as well as the time to reach a local optimum. Chandra et al [4] have stud-\nied the worst-case approximation ratio that 2-opt achieves for diﬀerent classes\nof TSP instances. Furthermore, they investigated the time that a local search\nalgorithm based on 2-opt needs to reach a locally optimal solution. Englert et\nal. [6] have shown that there are even instances for the Euclidean TSP where\na deterministic local search algorithm based on 2-opt would take exponential\ntime to ﬁnd a local optimal solution. Furthermore, they have shown polynomial\nbounds on the expected number of steps until 2-opt reaches a local optimum\nfor random Euclidean instances and proved that such a local optimum gives a\ngood approximation for the Euclidean TSP. These results also transfer to simple\nant colony optimization algorithms as shown in [12]. Most previously mentioned\ninvestigations have in common that they either investigate the worst local opti-\nmum and compare it to a global optimal solution or investigate the worst case\ntime that such an algorithm needs to reach a local optimal solution. Although\nthese studies provide interesting insights into the structure of TSP instances\nthey do not provide much insights into what is actually going on in the applica-\ntion of 2-opt based algorithms. In almost all cases the results obtained by 2-opt\nare much better than the actual worst-case guarantees given in these papers.\nThese motivates the studies carried out in this paper, which aim to get further\ninsights into the search behavior of 2-opt and to characterize hard and easy TSP\ninstances for 2-opt.\nWe take a statistical meta-learning approach to gain new insights into which\nproperties of a TSP instance make it diﬃcult or easy to solve for 2-opt. Analyz-\ning diﬀerent features of TSP instances and their correlation we point out how\nthey inﬂuence the search behavior of local search algorithms based on 2-opt. To\ngenerate hard or easy instances for the TSP we use an evolutionary algorithm\napproach similar to the one of [21]. However, instead of deﬁning hardness by\nthe number of 2-opt steps to reach a local optimum, we deﬁne hardness by the\napproximation ratio that such an algorithm achieves for a given TSP instance\ncompared to the optimum solution. This is motivated by classical algorithmic\nstudies for the TSP problem in the ﬁeld of approximation algorithms. Having\ngenerated instances that lead to a bad or good approximation ratio, the features\nof these instances are analyzed and classiﬁcation rules are derived, which predict\nthe type of an instance (easy, hard) based on its feature levels. In addition, in-\nstances of moderate diﬃculty in between the two extreme classes are generated\nby transferring hard into easy instances based on convex combinations of both\ninstances, denoted as morphing. Systematic changes of the feature levels along\nthis “path” are identiﬁed and used for a feature based prediction of the diﬃculty\nof a TSP instance for 2-opt-based local search algorithms.\nThe structure of the rest of this paper is as follows. In Section 2, we give an\noverview about diﬀerent TSP solvers, features to characterize TSP instances and\nindicators that reﬂect the diﬃculty of an instance for a given solver. Section 3\n",
   "tasks": [
     {
       "key": "open-access status",
@@ -35,123 +36,6 @@
           ]
         }
       ]
-    },
-    {
-      "key": "author1:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 1,
-      "author_name": "Mersmann, Olaf",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Statistics Faculty, TU Dortmund University, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author2:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 2,
-      "author_name": "Bischl, Bernd",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Statistics Faculty, TU Dortmund University, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author3:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 3,
-      "author_name": "Bossek, Jakob",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Statistics Faculty, TU Dortmund University, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author4:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 4,
-      "author_name": "Trautmann, Heike",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "Statistics Faculty, TU Dortmund University, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author5:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 5,
-      "author_name": "Wagner, Markus",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "School of Computer Science, The University of Adelaide, Australia"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author6:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 6,
-      "author_name": "Neumann, Frank",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "School of Computer Science, The University of Adelaide, Australia"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "keywords",
-      "field": "keywords",
-      "target": "paper",
-      "author_position": null,
-      "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
     },
     {
       "key": "volume",

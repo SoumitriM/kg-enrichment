@@ -1,0 +1,864 @@
+{
+  "ris_id": "11772",
+  "pdf": "output/runs/sample100/review_pdfs/11772.pdf",
+  "pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1109/comcas.2017.8244774",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774",
+          "evidence": "DOI = \"10.1109/comcas.2017.8244774\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1109/comcas.2017.8244774",
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "doi = \"https://doi.org/10.1109/comcas.2017.8244774\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774",
+          "evidence": "page = \"1-6\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "biblio.first_page = \"1\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "6",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774",
+          "evidence": "page = \"1-6\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "6",
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "biblio.last_page = \"6\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "IEEE",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774",
+          "evidence": "publisher = \"IEEE\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "IEEE",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Grimm, Christopher",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Hella KGaA Hueck & Co, Lippstadt, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02c5z9p32",
+              "name": "Hella (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Breddermann, Tobias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Hella KGaA Hueck & Co, Lippstadt, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02c5z9p32",
+              "name": "Hella (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Farhoud, Ridha",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Hella KGaA Hueck & Co, Lippstadt, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02c5z9p32",
+              "name": "Hella (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Fei, Tai",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-4789-4190",
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "openalex author ORCID 0000-0002-4789-4190"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-4789-4190",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-4789-4190/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Fei, Tai",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Hella KGaA Hueck & Co, Lippstadt, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02c5z9p32",
+              "name": "Hella (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Warsitz, Ernst",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Hella KGaA Hueck & Co, Lippstadt, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02c5z9p32",
+              "name": "Hella (Germany)"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Haeb-Umbach, Reinhold",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9468-7330",
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "openalex author ORCID 0000-0001-9468-7330"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-9468-7330",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-9468-7330/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Haeb-Umbach, Reinhold",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Communication Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Communication Engineering, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "editors": {
+      "gap": {
+        "target": "paper",
+        "field": "editors",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Grimm, Christopher",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5924-9797",
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "openalex author ORCID 0000-0002-5924-9797"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Breddermann, Tobias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9791-6239",
+          "source_url": "https://api.openalex.org/works/W2783041149",
+          "evidence": "openalex author ORCID 0000-0002-9791-6239"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Farhoud, Ridha",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Warsitz, Ernst",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Hypothesis Test for the Detection of Moving Targets in Automotive Radar",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Hypothesis test for the detection of moving targets in automotive radar",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Hypothesis test for the detection of moving targets in automotive radar",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Hypothesis Test for the Detection of Moving Targets in Automotive Radar",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2017",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2017,
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2017,
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2017",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Grimm",
+        "Breddermann",
+        "Farhoud",
+        "Fei",
+        "Warsitz",
+        "Haeb-Umbach"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Grimm",
+            "Breddermann",
+            "Farhoud",
+            "Fei",
+            "Warsitz",
+            "Haeb-Umbach"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Grimm",
+            "Breddermann",
+            "Farhoud",
+            "Fei",
+            "Warsitz",
+            "Haeb‐Umbach"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Grimm",
+            "Breddermann",
+            "Farhoud",
+            "Fei",
+            "Warsitz",
+            "Haeb-Umbach"
+          ],
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "IEEE International conference on microwave, communications, anthenas and electronic systems (COMCAS)",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "IEEE International Conference on Microwaves, Communications, Antennas and Electronic Systems (COMCAS)",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "2017 IEEE International Conference on Microwaves, Antennas, Communications and Electronic Systems (COMCAS)"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+          ]
+        }
+      ]
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "In this paper, we present a hypothesis test for the classification of moving targets in the sight of an automotive radar sensor. For this purpose, a statistical model of the relative velocity between a stationary target and the radar sensor has been developed. With respect to the statistical properties a confidence interval is calculated and targets with relative velocity lying outside this interval are classified as moving targets. Compared to existing algorithms our approach is able to give robust classification independent of the number of observed moving targets and is characterized by an instantaneous classification, a simple parameterization of the model and an automatic calculation of the discriminating threshold.",
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "In this paper, we present a hypothesis test for the classification of moving targets in the sight of an automotive radar sensor. For this purpose, a statistical model of the relative velocity between a stationary target and the radar sensor has been developed. With respect to the statistical properties a confidence interval is calculated and targets with relative velocity lying outside this interval are classified as moving targets. Compared to existing algorithms our approach is able to give robust classification independent of the number of observed moving targets and is characterized by an instantaneous classification, a simple parameterization of the model and an automatic calculation of the discriminating threshold.",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "In this paper, we present a hypothesis test for the classification of moving targets in the sight of an automotive radar sensor. For this purpose, a statistical model of the relative velocity between a stationary target and the radar sensor has been developed. With respect to the statistical properties a confidence interval is calculated and targets with relative velocity lying outside this interval are classified as moving targets. Compared to existing algorithms our approach is able to give robust classification independent of the number of observed moving targets and is characterized by an instantaneous classification, a simple parameterization of the model and an automatic calculation of the discriminating threshold.",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "proceedings-article",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Grimm, Christopher",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christopher Grimm",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christopher Grimm",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Grimm, Christopher",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Breddermann, Tobias",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Tobias Breddermann",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Tobias Breddermann",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Breddermann, Tobias",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Farhoud, Ridha",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ridha Farhoud",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ridha Farhoud",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Farhoud, Ridha",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Fei, Tai",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Tai Fei",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Tai Fei",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Fei, Tai",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Warsitz, Ernst",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Ernst Warsitz",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ernst Warsitz",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Warsitz, Ernst",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Haeb-Umbach, Reinhold",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Reinhold Haeb-Umbach",
+          "source_url": "https://api.crossref.org/works/10.1109/comcas.2017.8244774"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Reinhold Haeb‐Umbach",
+          "source_url": "https://api.openalex.org/works/W2783041149"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Haeb-Umbach, Reinhold",
+          "source_url": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8244774",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

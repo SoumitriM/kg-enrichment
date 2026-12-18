@@ -19,6 +19,7 @@
   "local_pdf": "output/runs/v2-15papers/review_pdfs/46329.pdf",
   "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-030-49576-3_6.pdf",
   "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nBuilding an Integrated Comment\nModeration System – Towards\na Semi-automatic Moderation Tool\nDennis M. Riehle(B)\n, Marco Niemann\n, Jens Brunk\n,\nDennis Assenmacher\n, Heike Trautmann\n, and Jörg Becker\nERCIS, University of Münster, 48149 Münster, Germany\ndennis.riehle@ercis.uni-muenster.de\nAbstract. The past decade has been characterized by a strong increase\nin the use of social media and a continuous growth of public online discus-\nsion. With the failure of purely manual moderation, platform operators\nstarted searching for semi-automated solutions, where the application of\nNatural Language Processing (NLP) and Machine Learning (ML) tech-\nniques is promising. However, this requires huge ﬁnancial investments\nfor algorithmic implementations, data collection, and model training,\nwhich only big players can aﬀord. To support smaller or medium-sized\nmedia enterprises (SME), we developed an integrated comment moder-\nation system as an IT platform. This platform acts as a service provider\nand oﬀers Analytics as a Service (AaaS) to SMEs. Operating such a\nplatform, however, requires a robust technology stack, integrated work-\nﬂows and well-deﬁned interfaces between all parties. In this paper, we\ndevelop and discuss a suitable IT architecture and present a prototypical\nimplementation.\nKeywords: Comment moderation · Machine learning · Business\nmodel · IT platform · Analytics as a service\n1\nIntroduction\nThe internet and especially the web 2.0 disrupted the way how people commu-\nnicate and exchange information. Where sporadic letters to the editor have been\nthe most prominent form of reader feedback for decades, newspapers nowadays\noﬀer discussion fora and comment sections, allowing their audience to directly\ninteract and engage with each other and the journalists [23,32,34]. In times of\ndecreasing sales of physical newspaper copies, reader engagement in the digital\nrealm (and hence dwelling time) is perceived as central for economic sustainabil-\nity [34]. However, the promising concept turned out to be less shiny in reality:\ninstead of being spaces for lively exchange that create value for the reader, many\ncomment sections turned out to be collections of appalling and vile content [23].\nWith estimates ranging from 2% to 80% of abusive user-generated comment\nc\n⃝Springer Nature Switzerland AG 2020\nG. Meiselwitz (Ed.): HCII 2020, LNCS 12195, pp. 71–86, 2020.\nhttps://doi.org/10.1007/978-3-030-49576-3_6\n\n--- page 2 ---\n72\nD. M. Riehle et al.\ncontent [4,11,23,28,36,44], many journalists and newspapers turn their back\non comment sections and even urge their readers to refrain from reading com-\nments at all [3,23]. Despite being an unpleasant experience that might scare oﬀ\npeople (and hence subscription and advertisement money), especially hateful or\ninsulting comments can even cause substantial legal issues [48]. Considering the\nmassive amounts of incoming comments that newspapers face (e.g., The New\nYork Times reports 9,000 comments per day [17]), manual ﬁltering and modera-\ntion turn out to be a “great deal of extra work” [48]. The necessary workforce to\nhandle these comments is a substantial investment without any direct returns (as\ncomments are typically a free feature). Consequently, many newspapers either\ndecided to lock the comment sections for the most debated topics or even closed\nthem completely [4,31,48,57]. While economically reasonable, many journalists\nprefer to refrain from these radical approaches because of ethical considera-\ntions [4,14,23,47]. However, if newspapers decide to keep the functionalities for\ndirect user feedback, enforcing the typically more rigid guidelines often worsens\nthe already problematic expenses. For example, moving from post-moderation\n(checking when reported) to strict pre-moderation (checking before publishing)\ncan be a prohibitive investment for many newspapers, especially if comments\nshould be released timely. While some – especially large – newspapers might be\nable to aﬀord this type of debate, many other opportunities for exchange with\nreaders will disappear eventually. To keep these virtual spaces of discourse avail-\nable, both practitioners and academics began to investigate, whether comment\nmoderation could be (semi-)automated [3,41]. Recent advances in the areas of\nmachine learning (ML) and natural language processing (NLP) show promising\nresults and provide reason to believe that such a solution is indeed feasible. How-\never, there are still several substantial challenges left that range from a precise\ndeﬁnition of the problem at hand to the actual training of the ML models and\nensuring their acceptance. Furthermore, competent analysts and developers that\ncould create and maintain such a tool are sparse and expensive. This situation\nmakes it hard for small- and medium-sized enterprise (SME) media companies\nto beneﬁt from these developments that could make comment sections more\neconomically promising again. To address the mentioned challenges, we propose\nthe creation of a novel Analytics as a Service (AaaS) platform, which would\nhelp to bundle extant resources to both speed up the problem-solving process\nas well as to reduce the cost and competencies required from SME newspapers.\nAfter introducing the business model in [6], we shed some light on the proposed\ntechnical architecture and its implementation.\n2\nCurrent Challenges\nDespite the fact that abusive language received increasing interest from academia\nover the last decade, there are still some open research challenges left.\nOne of the open challenges is the fundamental question of what constitutes\nabusive language. While being widely discussed, no consistent and commonly\nused deﬁnition emerged [41,60] so far, which is partly due to the complexity\n",
   "tasks": [
     {
       "key": "open-access status",
@@ -35,123 +36,6 @@
           ]
         }
       ]
-    },
-    {
-      "key": "author1:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 1,
-      "author_name": "Riehle, Dennis M.",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "ERCIS, University of Münster, 48149, Münster, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author2:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 2,
-      "author_name": "Niemann, Marco",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "ERCIS, University of Münster, 48149, Münster, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author3:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 3,
-      "author_name": "Brunk, Jens",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "ERCIS, University of Münster, 48149, Münster, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author4:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 4,
-      "author_name": "Assenmacher, Dennis",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "ERCIS, University of Münster, 48149, Münster, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author5:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 5,
-      "author_name": "Trautmann, Heike",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "ERCIS, University of Münster, 48149, Münster, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author6:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 6,
-      "author_name": "Becker, Jörg",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "ERCIS, University of Münster, 48149, Münster, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "keywords",
-      "field": "keywords",
-      "target": "paper",
-      "author_position": null,
-      "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
     },
     {
       "key": "volume",

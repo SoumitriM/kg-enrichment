@@ -1,18 +1,21 @@
 {
   "ris_id": "61918",
-  "pdf_url": null,
-  "values": {},
-  "not_found": {
-    "author1:affiliation at time of publication": "no PDF; dl.acm.org returned HTTP 403",
-    "author2:affiliation at time of publication": "no PDF; dl.acm.org returned HTTP 403",
-    "author3:affiliation at time of publication": "no PDF; dl.acm.org returned HTTP 403",
-    "author4:affiliation at time of publication": "no PDF; dl.acm.org returned HTTP 403",
-    "keywords": "no PDF; dl.acm.org returned HTTP 403",
-    "editors": "no PDF; dl.acm.org returned HTTP 403",
-    "issn": "no PDF; dl.acm.org returned HTTP 403",
-    "isbn": "no PDF; dl.acm.org returned HTTP 403",
-    "volume": "no PDF; dl.acm.org returned HTTP 403",
-    "ris:venue (journal / proceedings / book title)": "no PDF; dl.acm.org returned HTTP 403"
+  "pdf_url": "https://content.openalex.org/works/W4413311621.pdf",
+  "values": {
+    "abstract": {"value": "In many real-world problems, instances arrive in a stream which is likely to experience drift in the instance space over time. If a classical algorithm selector is trained offline, i.e., on an initial part of the instance stream, downstream performance is often negatively impacted due to drift in the instance data. To overcome this limitation of classical algorithm selectors, we propose a novel online automated algorithm selection framework that first uses instance features to detect drift, and then periodically retrains a selector if drift occurs, ensuring continuity of performance in face of data-drift. To further improve both the effectiveness and efficiency of retraining, we also propose a process to continuously gather new training samples on the fly. Empirical comparison using a bin-packing scenario under three different drift scenarios shows that our framework is efficient in terms of the computational effort required to train a selector while maintaining good performance with respect to accuracy compared to several baselines.", "source_url": "https://content.openalex.org/works/W4413311621.pdf", "source_type": "paper_pdf", "evidence": "Abstract In many real-world problems, instances arrive in a stream which is likely to experience drift in the instance space over time. ... compared to several baselines."},
+    "author1:affiliation at time of publication": {"value": ["Paderborn University, Paderborn, Germany, University of Twente, Enschede, The Netherlands"], "source_url": "https://content.openalex.org/works/W4413311621.pdf", "source_type": "paper_pdf", "evidence": "Jeroen Rook ∗ Paderborn University Paderborn, Germany University of Twente Enschede, The Netherlands", "same_as": [true]},
+    "author3:affiliation at time of publication": {"value": ["Paderborn University, Paderborn, Germany, University of Twente, Enschede, The Netherlands"], "source_url": "https://content.openalex.org/works/W4413311621.pdf", "source_type": "paper_pdf", "evidence": "Heike Trautmann Paderborn University Paderborn, Germany University of Twente Enschede, The Netherlands", "same_as": [true]},
+    "keywords": {"value": ["Online Automated Algorithm Selection", "Drift detection", "Parallel Algorithm Portfolios"], "source_url": "https://content.openalex.org/works/W4413311621.pdf", "source_type": "paper_pdf", "evidence": "Keywords Online Automated Algorithm Selection, Drift detection, Parallel Algorithm Portfolios"}
   },
-  "fetches_used": 2
+  "not_found": {
+    "publisher place": "publisher page (dl.acm.org) returned 403; open-access copy not usable for this",
+    "open-access status": "publisher page returned 403",
+    "editors": "publisher page returned 403; not shown in the PDF pages read",
+    "issn": "publisher page returned 403",
+    "isbn": "publisher page returned 403; open-access copy not usable for ISBN",
+    "volume": "publisher page returned 403",
+    "ris:venue (journal / proceedings / book title)": "publisher page returned 403; open-access copy not usable for venue"
+  },
+  "fetches_used": 2,
+  "opened_pdf": false
 }

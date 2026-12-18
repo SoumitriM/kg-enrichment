@@ -1,0 +1,193 @@
+{
+  "ris_id": "46323",
+  "title": "Dynamic Bi-Objective Routing of Multiple Vehicles",
+  "year": "2020",
+  "authors": [
+    "Bossek, Jakob",
+    "Grimme, Christian",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1145/3377930.3390146",
+  "landing_url": "https://doi.org/10.1145/3377930.3390146",
+  "allowed_publisher_hosts": [
+    "dl.acm.org"
+  ],
+  "local_pdf": "output/runs/v2-springer/review_pdfs/46323.pdf",
+  "local_pdf_source": "https://arxiv.org/pdf/2005.13872",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nDYNAMIC BI-OBJECTIVE ROUTING OF MULTIPLE VEHICLES\nJakob Bossek\nOptimisation and Logistics\nThe University of Adelaide\nAdelaide, Australia\njakob.bossek@adelaide.edu.au\nChristian Grimme\nInformation Systems and Statistics\nUniversity of Münster\nMünster, Germany\ngrimme@wi.uni-muenster.de\nHeike Trautmann\nInformation Systems and Statistics\nUniversity of Münster\nMünster, Germany\ntrautmann@wi.uni-muenster.de\nABSTRACT\nIn practice, e.g. in delivery and service scenarios, Vehicle-Routing-Problems (VRPs) often imply\nrepeated decision making on dynamic customer requests. As in classical VRPs, tours have to be\nplanned short while the number of serviced customers has to be maximized at the same time resulting\nin a multi-objective problem. Beyond that, however, dynamic requests lead to the need for re-\nplanning of not yet realized tour parts, while already realized tour parts are irreversible. In this\npaper we study this type of bi-objective dynamic VRP including sequential decision making and\nconcurrent realization of decisions. We adopt a recently proposed Dynamic Evolutionary Multi-\nObjective Algorithm (DEMOA) for a related VRP problem and extend it to the more realistic (here\nconsidered) scenario of multiple vehicles. We empirically show that our DEMOA is competitive\nwith a multi-vehicle ofﬂine and clairvoyant variant of the proposed DEMOA as well as with the\ndynamic single-vehicle approach proposed earlier.\nKeywords Vehicle routing, decision making · multi-objective optimization · dynamic optimization · evolutionary\nalgorithms\n1\nIntroduction\nRouting of multiple vehicles is an important and difﬁcult problem with applications in the logistic domain [1], espe-\ncially in the area of customer servicing [2]. In postal services, after-sales services, and in business to business delivery\nor pick up services one or more vehicles have to be efﬁciently routed towards customers. If customers can request\nservices over time, the problem becomes dynamic: besides a set of ﬁxed customers, new requests can appear at any\npoint in time. Of course, it is desirable that as many customers as possible are serviced while the tour of any vehicle is\nkept short. However, it is usually infeasible (due to human resources, labor regulations, or other constraints) to service\nall customer requests. And clearly, the less customers are left unserviced, the longer the tours become. Thus, the prob-\nlem is inherently multi-objective. Any efﬁcient solution (smallest maximum tour across all vehicles) is a compromise\nbetween the desire to service as many customers as possible (e.g. maximize revenue) and the necessity to keep vehicle\nroutes short (minimize costs). At the same time, the dynamic appearance of new customer requests may signiﬁcantly\nchange the scenario over and over again: new but ignored requests negatively contribute to the objective of visiting\nas many customers as possible, while the inclusion of new customers (usually) increases tour length and thus changes\nthe compromises on which a selection of a route was originally made by a decision maker (DM).\nThis dynamic problem has been studied by Bossek et al. [3] for the special case of a single vehicle which answers\nall requests and travels (in an open tour) from a start to an end depot. The authors devised a dynamic evolutionary\napproach based on an interactive algorithmic framework that incorporated an evolutionary multi-objective optimization\nalgorithm (EMOA) applied in eras and repeated decision making. However, the applied EMOA is rather unrealistically\nbased on the assumption, that only one vehicle is available.\nIn this work, we will reuse the framework proposed by Bossek et al. [3] but replace the internal EMOA [4] by an\nadapted algorithm that is capable of considering multiple vehicles. The inclusion of multiple vehicles changes the\nproblem (and thus the algorithm) considerably: Instead of a single tour (single open TSP), as many tours as considered\nvehicles have to be optimized simultaneously. This implies changes in problem encoding, in information transfer\nbetween generations, and in variation operators.\narXiv:2005.13872v1  [cs.NE]  28 May 2020\n\n--- page 2 ---\nAt the same time, the number of vehicles is explicitly not considered as additional objective. To keep the scenario\nrealistic, the number of vehicles can neither be changed during the optimization process nor in each era. A dynamic\nchange in the number of used vehicles during the process would require most ﬂexible (and thus costly) human re-\nsources and is therefore usually infeasible for a company.1 Additionally, a third objective would turn the originally\nbi-objective problem in a more complex-to-handle decision scenario for the DM.\nThe goal and contribution of this work is twofold:\n1. The dynamic multi-objective vehicle routing problem (MO-VRP) and the dynamic solution approach are\nextended towards a more realistic scenario by including multiple vehicles. We introduce a signiﬁcantly\nchanged algorithm within the interactive framework proposed in [3].\n2. We analyze the beneﬁt of multiple vehicles in dynamic vehicle routing and compare our approach to an (ex-\ntended) version of an a-posteriori evolutionary solution approach for this problem [5]. This approach unreal-\nistically knows of all service requests in advance (clairvoyant) and thus needs no dynamic decision making\nduring optimization. Further, we compare the multi-vehicle approach to the dynamic approach by Bossek\net al. [3] and investigate the activities of vehicles. The individual activities of vehicles provide information\non whether each vehicle contributes to the solution or whether some vehicles stay idle. This evaluation can\neventually justify our decision to not include the number of vehicles as third objective.\nThe work is structured as follows: the next section brieﬂy reﬂects the related work, while Section 3 formally introduces\nthe dynamic multi-objective problem as described by Bossek et al. [3]. Section 4 then details the algorithmic exten-\nsions. The experimental setup as well as empirical results are described and discussed in Sections 5 and 6. Section 7\nﬁnally concludes the work and highlights perspectives for future research.\n2\nRelated work\nAs the traveling salesperson problem (TSP) is a major sub-problem of the here considered dynamic and multi-objective\nvehicle routing problem, this paper is naturally related to work on special TSPs, where not all customer locations (or\ncities) have to be visited. In research, these problems are sometimes referred to as orienteering problems [6], selective\nTSP [7, 8], or as TSP with proﬁts [9]. However, most of these problems are discussed as single-objective prob-\nlems [10], although some early work already recognized the (at least) bi-objective character of these problems [11].\nOnly later work started to solve the orienteering problem in a bi-objective way using an ϵ-constraint approach [12] or\napproximation schemes [13] that produce Pareto-ε-approximations of the efﬁcient solution set. While the both before\nmentioned approaches are based on repeated single-objective optimization, some authors [14, 15, 16, 17, 18] explicitly\nsolve the bi-objective variants of the orienteering problem using an evolutionary algorithm, however, excluding service\nrequests over time or considering the problem as a-posteriori (non-dynamic). Many of these approaches [14, 16, 17]\nintroduce the number of vehicles as an objective to be minimized while simultaneously minimizing the tour length.\nA related a-posteriori variant of the here considered dynamic problem is described by Grimme et al. [5], who propose\nan NSGA-II-based EMOA. This work has been extended later on by the integration of local search mechanisms [19]\nand the analysis of local search effects [4]. These works only allow one vehicle (like also described in [6, 20]) but\ninclude the number of visited customers (revenue) as second objective besides tour length (costs).\nWhile considering only one vehicle seems to be unrealistic, the inclusion of the number of vehicles as objective is\nonly feasible in the a-posteriori and non-dynamic case. When problem instances change constantly due to customer\nrequests (related examples from logistics and other domains can be found here: [21, 22, 23]) decision making is also\na repetitive process over time. However, over time, decisions are constantly renewed building on past decisions which\nof course cannot be changed. In vehicle routing, one or more vehicles start at a depot and travel initially decided\ntours. Later on, new decisions have to take into account the current location as well as newly received or not yet\nserviced customer requests [3]. Rewinding of previous decisions (i.e. visits of customers) is impossible. As such, the\ninitial decision for a ﬁxed number of vehicles could only be changed by sending vehicles home or activating additional\nones. This however, causes additional traveling costs and contradicts (in the real world) human resources’ availability\nor labor regulations. Thus, it is most realistic not to consider the number of vehicles as additional objective in the\ndynamic case.\nIn general, dynamic vehicle routing is usually addressed by designing online decision rules, see e.g. [24, 25]. Ac-\ncording to Braekers et al. [26] only little work is available on dynamic multi-objective problems.\nIn their sur-\n1Visits at single or few customers (including direct travel from and return to a depot) would immediately contribute high costs\nto the total tour costs.\n2\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "green",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Bossek, Jakob",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "The University of Adelaide, Australia"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Grimme, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "University of Münster, Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_single_source",
+      "values_so_far": [
+        {
+          "value": [
+            "Vehicle routing",
+            "decision making",
+            "multi-objective optimization",
+            "dynamic optimization",
+            "evolutionary algorithms"
+          ],
+          "families": [
+            "copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Grimme, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-8608-8773",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Proceedings of the Genetic and Evolutionary Computation Conference (GECCO ’20)",
+          "families": [
+            "ris",
+            "crossref"
+          ]
+        },
+        {
+          "value": "Genetic and Evolutionary Computation Conference (GECCO)",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3031670811"
+          ]
+        }
+      ]
+    }
+  ]
+}

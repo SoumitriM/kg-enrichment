@@ -1,0 +1,71 @@
+{
+  "ris_id": "46351",
+  "title": "evoStream — Evolutionary Stream Clustering Utilizing Idle Times",
+  "year": "2018",
+  "authors": [
+    "Carnein, Matthias",
+    "Trautmann, Heike"
+  ],
+  "doi": "10.1016/j.bdr.2018.05.005",
+  "landing_url": "https://doi.org/10.1016/j.bdr.2018.05.005",
+  "allowed_publisher_hosts": [
+    "linkinghub.elsevier.com",
+    "sciencedirect.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46351.pdf",
+  "local_pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.bdr.2018.05.005?httpAccept=application/pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nBig Data Research 14 (2018) 101–111\nContents lists available at ScienceDirect\nBig Data Research\nwww.elsevier.com/locate/bdr\nevoStream – Evolutionary Stream Clustering Utilizing Idle Times ✩\nMatthias Carnein ∗, Heike Trautmann\nLeonardo-Campus 3, 48149 Münster, Germany\na r t i c l e \ni n f o\na b s t r a c t\nArticle history:\nReceived 24 February 2018\nReceived in revised form 20 April 2018\nAccepted 21 May 2018\nAvailable online 30 May 2018\nKeywords:\nStream clustering\nData streams\nEvolutionary optimization\nMachine learning\nClustering is an important ﬁeld in data mining that aims to reveal hidden patterns in data sets. It is \nwidely popular in marketing or medical applications and used to identify groups of similar objects. \nClustering possibly unbounded and evolving data streams is of particular interest due to the widespread \ndeployment of large and fast data sources such as sensors. The vast majority of stream clustering \nalgorithms employ a two-phase approach where the stream is ﬁrst summarized in an online phase. \nUpon request, an oﬄine phase reclusters the aggregations into the ﬁnal clusters. In this setup, the \nonline component will idle and wait for the next observation in times where the stream is slow. This \npaper proposes a new stream clustering algorithm called evoStream which performs evolutionary \noptimization in the idle times of the online phase to incrementally build and reﬁne the ﬁnal clusters. \nSince the online phase would idle otherwise, our approach does not reduce the processing speed while \neffectively removing the computational overhead of the oﬄine phase. In extensive experiments on real \ndata streams we show that the proposed algorithm allows to output clusters of high quality at any time \nwithin the stream without the need for additional computational resources.\n© 2018 Elsevier Inc. All rights reserved.\n1. Introduction\nClustering – ‘the identiﬁcation of homogeneous groups of ob-\njects’ [1] – is widely popular and often applied in market seg-\nmentation, recommender systems or anomaly detection. It can for \nexample be used to reveal groups of customers that behave sim-\nilarly or to identify system faults. Many traditional clustering al-\ngorithms assume a ﬁxed set of data to analyze. However, a more \ncommon use case is the analysis of potentially unbounded streams \nof observations [2]. This is due to the increasing speed and volume \nof data sources in today’s applications. In particular, this involves \nlearning new patterns while forgetting outdated ones over time. \nStream clustering approaches are often implemented in a two-\nphase process. First, an online component summarizes the stream \nin real time. The result are many small preliminary clusters in the \nstream called ‘micro-clusters’ which represent dense areas in the \ndata space. Upon request, an oﬄine component reclusters these \nmicro-clusters into the ﬁnal ‘macro-clusters’ which represent the \nidentiﬁed groups [3]. The two-phase process is helpful since it al-\nlows to cluster a summary of the stream without the need to store \nindividual observations.\n✩This article belongs to Special Issue: HEST4BDAA.\n* Corresponding author.\nE-mail addresses: matthias.carnein@uni-muenster.de (M. Carnein), \ntrautmann@uni-muenster.de (H. Trautmann).\nThe online component waits for new observations and pro-\ncesses them as soon as available. In times where no new obser-\nvation is available, the process idles. In this paper we propose a \nnew approach to utilize the idle time to incrementally build and \nreﬁne macro-clusters. This allows eﬃcient time utilization and can \nsupport the oﬄine component or replace it entirely, depending on \nthe stream’s speed. To do so, our algorithm evoStream employs \nan evolutionary algorithm, i.e. a heuristic optimization, in order \nto ﬁnd better macro-cluster solutions. Evolutionary algorithms are \ninspired by natural evolution where promising solutions are com-\nbined to create offsprings which can combine the best attributes of \nboth parents. The number of evolutionary steps adapts to the avail-\nable idle time. For slower streams, this already produces solutions \nof high quality. For very fast streams, an oﬄine component can \nperform additional evolutionary steps to reﬁne the result. Since we \nbuild macro-clusters incrementally, we can improve previous solu-\ntions and it is always possible to extract the current best solution.\nWe perform extensive evaluation of our algorithm by using real \nworld data streams. In addition, we compare our approach to a \nlarge number of state-of-the-art algorithms in the ﬁeld. Our ex-\nperiments show that evoStream produces competitive results, in \nparticular for clusters of spherical shape, while making much more \neﬃcient use of the available computational resources.\nThe remainder of this paper is structured as follows: Section 2\nintroduces relevant concepts from evolutionary optimization as \nwell as stream clustering. We utilize concepts from both ﬁelds in \nSection 3 to propose a new evolutionary stream clustering algo-\nhttps://doi.org/10.1016/j.bdr.2018.05.005\n2214-5796/© 2018 Elsevier Inc. All rights reserved.\n",
+  "tasks": [
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "Elsevier BV",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issue",
+      "field": "issue",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    }
+  ]
+}

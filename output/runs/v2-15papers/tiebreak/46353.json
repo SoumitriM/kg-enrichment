@@ -1,0 +1,197 @@
+{
+  "ris_id": "46353",
+  "title": "Multiobjective evolutionary algorithms based on target region preferences",
+  "year": "2018",
+  "authors": [
+    "Li, L",
+    "Wang, Y",
+    "Trautmann, Heike",
+    "Jing, N",
+    "Emmerich, M"
+  ],
+  "doi": "10.1016/j.swevo.2018.02.006",
+  "landing_url": "https://doi.org/10.1016/j.swevo.2018.02.006",
+  "allowed_publisher_hosts": [
+    "linkinghub.elsevier.com",
+    "sciencedirect.com"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46353.pdf",
+  "local_pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.swevo.2018.02.006?httpAccept=application/pdf",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nSwarm and Evolutionary Computation 40 (2018) 196–215\nContents lists available at ScienceDirect\nSwarm and Evolutionary Computation\njournal homepage: www.elsevier.com/locate/swevo\nMultiobjective evolutionary algorithms based on target region preferences\nLongmei Li a,b,*, Yali Wang b, Heike Trautmann c, Ning Jing a, Michael Emmerich b\na College of Electronic Science and Engineering, National University of Defense Technology, Changsha, Hunan, 410073, China\nb Leiden Institute of Advanced Computer Science, Leiden University, 2333CA, Leiden, The Netherlands\nc Department of Information Systems, University of Münster, 48149, Münster, Germany\nA R T I C L E\nI N F O\nKeywords:\nTarget region\nPreferences\nMultiobjective evolutionary algorithms\n(MOEA)\nSatellite mission planning\nA B S T R A C T\nIncorporating decision makers’ preferences is of great signiﬁcance in multiobjective optimization. Target region-\nbased multiobjective evolutionary algorithms (TMOEAs), aiming at a well-distributed subset of Pareto optimal\nsolutions within the user-provided region(s), are extensively investigated in this paper. An empirical comparison\nis performed among three TMOEA instantiations: T-NSGA-II, T-SMS-EMOA and T-R2-EMOA. Experimental results\nshow that T-SMS-EMOA has the best overall performance regarding the hypervolume indicator within the target\nregion, while T-NSGA-II is the fastest algorithm. We also compare TMOEAs with other state-of-the-art preference-\nbased approaches, i.e., DF-SMS-EMOA, RVEA, AS-EMOA and R-NSGA-II to show the advantages of TMOEAs. A\ncase study in the mission planning of earth observation satellite is carried out to verify the capabilities of TMOEAs\nin the real-world application. Experimental results indicate that preferences can improve the searching ability of\nMOEAs, and TMOEAs can successfully ﬁnd nondominated solutions preferred by the decision maker.\n1. Introduction\nMany real-world applications deal with multiobjective optimization\nproblems (MOPs), in which several objectives are to be optimized simul-\ntaneously. Because of the conﬂicting nature of the objectives, a single\nsolution that reaches the optimum for every objective does not exist.\nInstead, a set of trade-oﬀsolutions termed Pareto optimal solutions con-\nstitute the solution set, which is called Pareto set (PS). The correspond-\ning image in the objective space is referred to as Pareto front (PF).\nMetaheuristics are a broad family of non-deterministic optimization\nmethods that may provide a suﬃciently good solution to complex opti-\nmization problems [1]. Multiobjective Metaheuristics (MOMHs) have\ndemonstrated a great success in solving MOPs, among which multiob-\njective evolutionary algorithms (MOEAs) are by far very popular and\nwidely used. Other alternatives include particle swarm optimization\n(PSO), artiﬁcial immune system (AIS), ant colony optimization (ACO),\netc.\nSince the ultimate goal of multi-objective optimization is to assist\nthe decision maker (DM) in ﬁnding the most preferred solution, the\nintegration of preferences becomes indispensable. Preference-based\nMOMHs (PMOMHs) have attracted widespread attention in both aca-\ndemic researches [2–4] and engineering applications [5–7]. With pref-\n* Corresponding author. College of Electronic Science and Engineering, National University of Defense Technology, Changsha, Hunan, 410073, China.\nE-mail addresses: longmeili@nudt.edu.cn (L. Li), y.wang@liacs.leidenuniv.nl (Y. Wang), trautmann@wi.uni-muenster.de (H. Trautmann), ningjing@nudt.edu.cn (N. Jing), m.t.m.\nemmerich@liacs.leidenuniv.nl (M. Emmerich).\nerence information before (a-priori) or during (interactive) the optimiza-\ntion process, PMOMHs obtain a subset of Pareto optimal solutions that\nare of interest to the DM without obtaining the whole PS, thus alleviat-\ning the selection burden of the DM.\nThe preferences can be articulated through reference point [8,9],\nDesirability functions [10,11], aspiration set [12], weight functions\n[13,14], trade-oﬀconstraints [15,16], weight vectors [17,18], pairwise\ncomparison [19,20], outranking relations [21,22] and so on. A user-\ndeﬁned region in the objective space in the shape of a rectangle or a\ncircle (which is termed target region) is an intuitive and ﬂexible way\nto express preferences. It is more direct and intuitive than the trade-\noﬀconstraints or weight vectors, by which the DM has no idea which\npart of the PF will be gained. It is more ﬂexible than a single reference\npoint, since it oﬀers a controllable range for every objective. In fact, a\nreference point can be interpreted as a special region with a zero range.\nRecently, a target region-based multiobjective evolutionary algo-\nrithm (TMOEA) framework has been proposed [23]. It aims at ﬁnding\na more ﬁne-grained resolution of a target region explicitly speciﬁed by\na DM. Following this framework, three new algorithms, i.e., T-NSGA-\nII, T-SMS-EMOA, T-R2-EMOA (where T stands for target region) were\ndevised based on NSGA-II [24], SMS-EMOA [25] and R2-EMOA [26],\nrespectively. In this paper, we continue this work [23] with a further\nhttps://doi.org/10.1016/j.swevo.2018.02.006\nReceived 15 June 2017; Received in revised form 6 January 2018; Accepted 7 February 2018\nAvailable online 14 February 2018\n2210-6502/© 2018 Elsevier B.V. All rights reserved.\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Li, L",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "College of Electronic Science and Engineering, National University of Defense Technology, Changsha, Hunan, 410073, China",
+            "Leiden Institute of Advanced Computer Science, Leiden University, 2333CA, Leiden, The Netherlands"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Wang, Y",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, 2333CA, Leiden, The Netherlands"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Trautmann, Heike",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Information Systems, University of Münster, 48149, Münster, Germany"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Jing, N",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "College of Electronic Science and Engineering, National University of Defense Technology, Changsha, Hunan, 410073, China"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Emmerich, M",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Leiden Institute of Advanced Computer Science, Leiden University, 2333CA, Leiden, The Netherlands"
+          ],
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issue",
+      "field": "issue",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Li, L",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-6347-6108",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Wang, Y",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-2999-7428",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Jing, N",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-3445-6658",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

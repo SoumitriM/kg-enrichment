@@ -1,0 +1,860 @@
+{
+  "ris_id": "64985",
+  "pdf": "output/runs/sample_years/review_pdfs/64985.pdf",
+  "pdf_source": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1016/j.jajp.2026.100391",
+          "source_url": "https://doi.org/10.1016/j.jajp.2026.100391",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1016/j.jajp.2026.100391",
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1016/j.jajp.2026.100391\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1016/j.jajp.2026.100391",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "gold",
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "open_access.oa_status = \"gold\", oa_url = https://doi.org/10.1016/j.jajp.2026.100391"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Ludwig, Jean-Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0009-0008-8319-4395",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391",
+          "evidence": "crossref author ORCID 0009-0008-8319-4395"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0008-8319-4395",
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "openalex author ORCID 0009-0008-8319-4395"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0009-0008-8319-4395",
+          "source_url": "https://pub.orcid.org/v3.0/0009-0008-8319-4395/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Ludwig, Jean-Patrick",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Tolke, Emil",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Schlichter, Malte Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Bobbert, Mathias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Meschut, Gerson",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Laboratory for Material and Joining Technology (LWF), Paderborn University, Paderborn, Pohlweg 47-49, 33098, Germany"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Tolke, Emil",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Schlichter, Malte Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0008-5131-5535",
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "openalex author ORCID 0009-0008-5131-5535"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Bobbert, Mathias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8089-5059",
+          "source_url": "https://api.openalex.org/works/W7134977836",
+          "evidence": "openalex author ORCID 0000-0001-8089-5059"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Numerical analysis of the robustness of self-pierce riveting with pre-formed joining partners",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Numerical analysis of the robustness of self-pierce riveting with pre-formed joining partners",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Numerical analysis of the robustness of self-pierce riveting with pre-formed joining partners",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Numerical analysis of the robustness of self-pierce riveting with pre-formed joining partners",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2026",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2026,
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2026,
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2026",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Ludwig",
+        "Tolke",
+        "Schlichter",
+        "Bobbert",
+        "Meschut"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Ludwig",
+            "Tolke",
+            "Schlichter",
+            "Bobbert",
+            "Meschut"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Ludwig",
+            "Tolke",
+            "Schlichter",
+            "Bobbert",
+            "Meschut"
+          ],
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Ludwig",
+            "Tolke",
+            "Schlichter",
+            "Bobbert",
+            "Meschut"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1016/j.jajp.2026.100391",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1016/j.jajp.2026.100391",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1016/j.jajp.2026.100391",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1016/j.jajp.2026.100391",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Journal of Advanced Joining Processes",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Journal of Advanced Joining Processes"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Journal of Advanced Joining Processes",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Journal of Advanced Joining Processes",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_with_vor",
+      "value": [
+        "2666-3309"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2666-3309"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2666-3309"
+          ],
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "2666-3309"
+          ],
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 13,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "13",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "13",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "100391",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "100391",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "100391",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "100391",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "100391",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "100391",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Elsevier BV",
+      "families": [
+        "crossref",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elsevier BV",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Elsevier BV",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "Modern industrial development has necessitated a wide range of joining technologies. Self-pierce riveting has become a prevalent technique for sheet metal assembly, especially in automotive applications. Achieving proper joint geometry and adequate load-bearing capacity depends on appropriate tool selection and precise process control. Material properties and condition also play a significant role in process performance. To accommodate the inevitable variations in component characteristics during production, a robust and stable joining process is essential. The study focuses on investigating the influence of preformed joining partners on the joining process and the joint's load capacity. An EN AW-6014 in T4 condition, as well as an HCT590X, are used as materials for this study. For this purpose, an exemplary process chain consisting of the steps of performing, joining, and shear load testing is studied. Each process step is implemented using an FE model to predict the outcome of subsequent steps. For analysis of the influence of pre-strain, an optimisation software is used to plan and execute variations of the process. These variations are used to create a meta-model that can describe the relationships between pre-forming and characteristic parameters of subsequent process steps. The resulting model is validated by comparing simulation and experimental data. Finally, in a novel approach, the robustness of the presented process chain is analyzed in terms of a tolerable performance level for the joining partners.",
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Modern industrial development has necessitated a wide range of joining technologies. Self-pierce riveting has become a prevalent technique for sheet metal assembly, especially in automotive applications. Achieving proper joint geometry and adequate load-bearing capacity depends on appropriate tool selection and precise process control. Material properties and condition also play a significant role in process performance. To accommodate the inevitable variations in component characteristics during production, a robust and stable joining process is essential. The study focuses on investigating the influence of preformed joining partners on the joining process and the joint's load capacity. An EN AW-6014 in T4 condition, as well as an HCT590X, are used as materials for this study. For this purpose, an exemplary process chain consisting of the steps of performing, joining, and shear load testing is studied. Each process step is implemented using an FE model to predict the outcome of subsequent steps. For analysis of the influence of pre-strain, an optimisation software is used to plan and execute variations of the process. These variations are used to create a meta-model that can describe the relationships between pre-forming and characteristic parameters of subsequent process steps. The resulting model is validated by comparing simulation and experimental data. Finally, in a novel approach, the robustness of the presented process chain is analyzed in terms of a tolerable performance level for the joining partners.",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Modern industrial development has necessitated a wide range of joining technologies. Self-pierce riveting has become a prevalent technique for sheet metal assembly, especially in automotive applications. Achieving proper joint geometry and adequate load-bearing capacity depends on appropriate tool selection and precise process control. Material properties and condition also play a significant role in process performance. To accommodate the inevitable variations in component characteristics during production, a robust and stable joining process is essential. The study focuses on investigating the influence of preformed joining partners on the joining process and the joint's load capacity. An EN AW-6014 in T4 condition, as well as an HCT590X, are used as materials for this study. For this purpose, an exemplary process chain consisting of the steps of performing, joining, and shear load testing is studied. Each process step is implemented using an FE model to predict the outcome of subsequent steps. For analysis of the influence of pre-strain, an optimisation software is used to plan and execute variations of the process. These variations are used to create a meta-model that can describe the relationships between pre-forming and characteristic parameters of subsequent process steps. The resulting model is validated by comparing simulation and experimental data. Finally, in a novel approach, the robustness of the presented process chain is analyzed in terms of a tolerable performance level for the joining partners.",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Ludwig, Jean-Patrick",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "J.-P. Ludwig",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "J.-P. Ludwig",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Ludwig, Jean-Patrick",
+          "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.jajp.2026.100391?httpAccept=application/pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Tolke, Emil",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "E. Tolke",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "E. Tolke",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Schlichter, Malte Christian",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M.C. Schlichter",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Malte Christian Schlichter",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Bobbert, Mathias",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "M. Bobbert",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mathias Bobbert",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Meschut, Gerson",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "G. Meschut",
+          "source_url": "https://api.crossref.org/works/10.1016/j.jajp.2026.100391"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Gerson Meschut",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-2763-1246",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-2763-1246",
+          "source_url": "https://api.openalex.org/works/W7134977836"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

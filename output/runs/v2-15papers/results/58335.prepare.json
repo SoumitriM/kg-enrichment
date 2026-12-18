@@ -55,9 +55,19 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-75623-8_29",
           "evidence": "ISBN = ['9783031756221', '9783031756238'], isbn-type = [{'value': '9783031756221', 'type': 'print'}, {'value': '9783031756238', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-031-75622-1",
+            "978-3-031-75623-8"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-031-75623-8_29",
+          "evidence": "printIsbn = 978-3-031-75622-1, electronicIsbn = 978-3-031-75623-8"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "publisher place": {
       "gap": {
@@ -147,7 +157,13 @@
             "University of Paderborn (Warburger Straße 100 33098 Paderborn - Allemagne)"
           ],
           "source_url": "https://api.openalex.org/works/W4399757791",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -202,7 +218,13 @@
             "University of Paderborn (Warburger Straße 100 33098 Paderborn - Allemagne)"
           ],
           "source_url": "https://api.openalex.org/works/W4399757791",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -257,7 +279,21 @@
             "RO - Recherche Opérationnelle (France)"
           ],
           "source_url": "https://api.openalex.org/works/W4399757791",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/02feahw73",
+              "name": "Centre National de la Recherche Scientifique"
+            },
+            {
+              "ror": "https://ror.org/02en5vm52",
+              "name": "Sorbonne Université"
+            },
+            {
+              "ror": "https://ror.org/05krcen59",
+              "name": "LIP6"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -281,7 +317,17 @@
             "University of Twente (Drienerlolaan 5, 7522 NB Enschede - Pays-Bas)"
           ],
           "source_url": "https://api.openalex.org/works/W4399757791",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/006hf6230",
+              "name": "University of Twente"
+            }
+          ]
         }
       ],
       "after_code": "verified_one_source"
@@ -294,8 +340,23 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Per-instance automated algorithm selection (AAS) aims at leveraging the complementarity of optimization algorithms with respect to different problem types. State-of-the-art AAS methods for numerical black-box optimization rely on supervised learning techniques that are supported by exploratory landscape analysis (ELA) feature sets. Recent works question the generalization ability of popular AAS approaches, which motivated the design of alternative feature sets. In this work, we take a closer look at the recently proposed set of Deep ELA features and investigate the ways in which Deep ELA complements the classical ELA feature sets. To this end, we first study the correlation between the two feature collections, both through pairwise classification and through regression models. The complementarity observed in these analyses is confirmed by an AAS study, where models combining deep and classical features outperform those that are restricted to selecting from only of the two collections.",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-75623-8_29",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Per-instance automated algorithm selection (AAS) aims at leveraging the complementarity of optimization algorithms with respect to different problem types. State-of-the-art AAS methods for numerical black-box optimization rely on supervised learning techniques that are supported by exploratory landscape analysis (ELA) feature sets. Recent works question the generalization ability of popular AAS approaches, which motivated the design of alternative feature sets. In this work, we take a closer look at the recently proposed set of Deep ELA features and investigate the ways in which Deep ELA complements the classical ELA feature sets. To this end, we first study the correlation between the two feature collections, both through pairwise classification and through regression models. The complementarity observed in these analyses is confirmed by an AAS study, where models combining deep and classical features outperform those that are restricted to selecting from only of the two collections.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-75623-8_29.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -305,8 +366,23 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Black-box Optimization",
+            "Exploratory Landscape Analysis",
+            "Automated Algorithm Selection",
+            "Deep Learning",
+            "Self-Supervised Learning",
+            "Feature Selection"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-031-75623-8_29.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "author1:orcid": {
       "gap": {
@@ -342,6 +418,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -356,6 +433,12 @@
           "source": "openalex",
           "value": "Synergies of Deep and Classical Exploratory Landscape Features for Automated Algorithm Selection",
           "source_url": "https://api.openalex.org/works/W4399757791"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Synergies of Deep and Classical Exploratory Landscape Features for Automated Algorithm Selection",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-75623-8_29"
         },
         {
           "family": "vor",
@@ -389,6 +472,15 @@
           ],
           "sources": [
             "https://api.openalex.org/works/W4399757791"
+          ]
+        },
+        {
+          "value": "2025",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-031-75623-8_29"
           ]
         }
       ]
@@ -481,6 +573,15 @@
       "families": [],
       "support": [],
       "alternatives": [
+        {
+          "value": "Learning and Intelligent Optimization",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-031-75623-8_29"
+          ]
+        },
         {
           "value": [
             "Lecture Notes in Computer Science",
@@ -586,6 +687,7 @@
       "value": "Springer",
       "families": [
         "crossref",
+        "springer",
         "vor"
       ],
       "support": [
@@ -594,6 +696,12 @@
           "source": "crossref",
           "value": "Springer Nature Switzerland",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-031-75623-8_29"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Nature Switzerland",
+          "source_url": "https://link.springer.com/10.1007/978-3-031-75623-8_29"
         },
         {
           "family": "vor",

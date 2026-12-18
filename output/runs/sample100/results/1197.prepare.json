@@ -1,0 +1,1113 @@
+{
+  "ris_id": "1197",
+  "pdf": "output/runs/sample100/review_pdfs/1197.pdf",
+  "pdf_source": "https://arxiv.org/pdf/1903.09664",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "The abrupt phase change of light at metasurfaces provides high flexibility in wave manipulation without the need for accumulation of propagating phase through dispersive materials. In the linear optical regime, one important application field of metasurfaces is imaging by planar metalenses, which enables device miniaturization and aberration correction compared to conventional optical microlens systems. With the incorporation of nonlinear responses into passive metasurfaces, optical functionalities of metalenses are anticipated to be further enriched, leading to completely new application areas. Here, imaging with nonlinear metalenses that combine the function of an ultrathin planar lens with simultaneous frequency conversion is demonstrated. With such nonlinear metalenses, imaging of objects with near infrared light while the image appears in the second harmonic signal of visible frequency range is experimentally demonstrated. Furthermore, the functionality of these nonlinear metalenses can be modified by switching the handedness of the circularly polarized fundamental wave, leading to either real or virtual nonlinear image formation. Nonlinear metalenses not only enable infrared light imaging through a visible detector but also have the ability to modulate nonlinear optical responses through an ultrathin metasurface device while the fundamental wave remains unaffected, which offers the capability of nonlinear information processing with novel optoelectronic devices.",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843",
+          "evidence": "abstract (JATS)"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The abrupt phase change of light at metasurfaces provides high flexibility in wave manipulation without the need for accumulation of propagating phase through dispersive materials. In the linear optical regime, one important application field of metasurfaces is imaging by planar metalenses, which enables device miniaturization and aberration correction compared to conventional optical microlens systems. With the incorporation of nonlinear responses into passive metasurfaces, optical functionalities of metalenses are anticipated to be further enriched, leading to completely new application areas. Here, imaging with nonlinear metalenses that combine the function of an ultrathin planar lens with simultaneous frequency conversion is demonstrated. With such nonlinear metalenses, imaging of objects with near infrared light while the image appears in the second harmonic signal of visible frequency range is experimentally demonstrated. Furthermore, the functionality of these nonlinear metalenses can be modified by switching the handedness of the circularly polarized fundamental wave, leading to either real or virtual nonlinear image formation. Nonlinear metalenses not only enable infrared light imaging through a visible detector but also have the ability to modulate nonlinear optical responses through an ultrathin metasurface device while the fundamental wave remains unaffected, which offers the capability of nonlinear information processing with novel optoelectronic devices.",
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1002/adma.201703843",
+          "source_url": "https://doi.org/10.1002/adma.201703843",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1002/adma.201703843",
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1002/adma.201703843\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1002/adma.201703843",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/1903.09664"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Schlickriede, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Waterman, Naomi",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "School of Physics and Astronomy University of Birmingham Birmingham B15 2TT UK"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Physics and Astronomy, University of Birmingham, Birmingham, B15 2TT UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03angcq70",
+              "name": "University of Birmingham"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Reineke, Bernhard",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Georgi, Philip",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Li, Guixin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Materials Science and Engineering Southern University of Science and Engineering Shenzhen 518055 China"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Materials Science and Engineering, Southern University of Science and Engineering, Shenzhen, 518055 China"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/049tv2d57",
+              "name": "Southern University of Science and Technology"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Department of Materials Science and Engineering Southern University of Science and Engineering Shenzhen 518055 China"
+          ],
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Department of Materials Science and Engineering, Southern University of Science and Engineering, Shenzhen, 518055 China"
+          ],
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Zhang, Shuang",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4556-2333",
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "openalex author ORCID 0000-0003-4556-2333"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4556-2333",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4556-2333/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Zhang, Shuang",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "School of Physics and Astronomy University of Birmingham Birmingham B15 2TT UK"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "School of Physics and Astronomy, University of Birmingham, Birmingham, B15 2TT UK"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03angcq70",
+              "name": "University of Birmingham"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Zentgraf, Thomas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Department of Physics University of Paderborn Warburger Straße 100 D‐33098 Paderborn Germany"
+          ],
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Schlickriede, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0003-3824-6965",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843",
+          "evidence": "crossref author ORCID 0000-0003-3824-6965"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3824-6965",
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "openalex author ORCID 0000-0003-3824-6965"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Waterman, Naomi",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Reineke, Bernhard",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Georgi, Philip",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8613-3602",
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "openalex author ORCID 0000-0001-8613-3602"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Li, Guixin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9689-8705",
+          "source_url": "https://api.openalex.org/works/W2783329397",
+          "evidence": "openalex author ORCID 0000-0001-9689-8705"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Imaging through Nonlinear Metalens Using Second Harmonic Generation",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Imaging through Nonlinear Metalens Using Second Harmonic Generation",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Imaging through Nonlinear Metalens Using Second Harmonic Generation",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Imaging through Nonlinear Metalens Using Second Harmonic Generation",
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2018",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2018,
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2018,
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Schlickriede",
+        "Waterman",
+        "Reineke",
+        "Georgi",
+        "Li",
+        "Zhang",
+        "Zentgraf"
+      ],
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Schlickriede",
+            "Waterman",
+            "Reineke",
+            "Georgi",
+            "Li",
+            "Zhang",
+            "Zentgraf"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Schlickriede",
+            "Waterman",
+            "Reineke",
+            "Georgi",
+            "Li",
+            "Zhang",
+            "Zentgraf"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": [
+            "Schlickriede",
+            "Waterman",
+            "Reineke",
+            "Georgi",
+            "Li",
+            "Zhang",
+            "Zentgraf"
+          ],
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1002/adma.201703843",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1002/adma.201703843",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1002/adma.201703843",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Advanced Materials",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Advanced Materials"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Advanced Materials",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0935-9648"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0935-9648",
+            "1521-4095"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0935-9648",
+            "1521-4095"
+          ],
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 30,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "30",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "30",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "8",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "8",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "8",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "review_disagreement",
+      "value": "1703843",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1703843",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "201703843",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2783329397"
+          ]
+        }
+      ]
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1703843",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1703843",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Wiley-Blackwell",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Wiley",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Schlickriede, Christian",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Schlickriede",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Schlickriede",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Schlickriede, Christian",
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Waterman, Naomi",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Naomi Waterman",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Naomi Waterman",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Waterman, Naomi",
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Reineke, Bernhard",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bernhard Reineke",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernhard Reineke",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Reineke, Bernhard",
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Georgi, Philip",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Philip Georgi",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Philip Georgi",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Georgi, Philip",
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Li, Guixin",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Guixin Li",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Guixin Li",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Li, Guixin",
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Zhang, Shuang",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Shuang Zhang",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Shuang Zhang",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Zhang, Shuang",
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Zentgraf, Thomas",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Thomas Zentgraf",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Thomas Zentgraf",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "Zentgraf, Thomas",
+          "source_url": "https://arxiv.org/pdf/1903.09664",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-8662-1101",
+      "families": [
+        "crossref",
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "0000-0002-8662-1101",
+          "source_url": "https://api.crossref.org/works/10.1002/adma.201703843"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8662-1101",
+          "source_url": "https://api.openalex.org/works/W2783329397"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-8662-1101",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-8662-1101/works"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

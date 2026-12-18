@@ -1,0 +1,649 @@
+{
+  "ris_id": "43299",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0370-1972",
+            "1521-3951"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j",
+          "evidence": "ISSN = ['0370-1972', '1521-3951'], issn-type = [{'value': '0370-1972', 'type': 'print'}, {'value': '1521-3951', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0370-1972",
+            "1521-3951"
+          ],
+          "source_url": "https://api.openalex.org/works/W2074269114",
+          "evidence": "primary_location.source.issn = ['0370-1972', '1521-3951']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2074269114",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Meier, Torsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Physics and Material Sciences Center, Philipps University, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2074269114",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Thomas, P.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Physics and Material Sciences Center, Philipps University, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2074269114",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Koch, S.W.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Physics and Material Sciences Center, Philipps University, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2074269114",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Maschke, K.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Institute of Theoretical Physics, Swiss Federal Institute of Technology, 1015 Lausanne, Switzerland"
+          ],
+          "source_url": "https://api.openalex.org/works/W2074269114",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02s376052",
+              "name": "École Polytechnique Fédérale de Lausanne"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Thomas, P.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-6888-6483",
+          "source_url": "https://api.openalex.org/works/W2074269114",
+          "evidence": "openalex author ORCID 0000-0001-6888-6483"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Koch, S.W.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-5473-0170",
+          "source_url": "https://api.openalex.org/works/W2074269114",
+          "evidence": "openalex author ORCID 0000-0001-5473-0170"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Maschke, K.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Signatures of trions in the optical spectra of doped semiconductor nanorings in a magnetic field",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Signatures of Trions in the Optical Spectra of Doped Semiconductor Nanorings in a Magnetic Field",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Signatures of Trions in the Optical Spectra of Doped Semiconductor Nanorings in a Magnetic Field",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2002",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2002,
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2002,
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Meier",
+        "Thomas",
+        "Koch",
+        "Maschke"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Meier",
+            "Thomas",
+            "Koch",
+            "Maschke"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Meier",
+            "Thomas",
+            "Koch",
+            "Maschke"
+          ],
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1002/1521-3951(200211)234:1<283::AID-PSSB283>3.0.CO;2-J",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "physica status solidi (b)",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "physica status solidi (b)"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "physica status solidi (b)",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 234,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "234",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "234",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "1",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "283",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "283",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "283",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "293",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "293",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "293",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "WILEY‐VCH Verlag",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Wiley",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_agreement",
+      "value": "A density-matrix theory for absorption changes in semiconductors induced by electron or hole occupations is outlined. Bound and unbound trions are included via four-point correlation functions representing electron–hole pair transitions in the presence of carrier populations. The spectra calculated for semiconductor nanorings show bleaching of the exciton resonance and induced absorption at energies corresponding to transitions to bound and unbound trion states. Without a magnetic field, induced absorption below the exciton line due to bound negatively (positively) charged trions appears when the two electrons (holes) of the trion are in different bands. A magnetic field introduces characteristic modifications of the spectra that can be attributed to the Aharonov–Bohm effect. It may lead to the formation of additional bound magneto-trion states.",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A density-matrix theory for absorption changes in semiconductors induced by electron or hole occupations is outlined. Bound and unbound trions are included via four-point correlation functions representing electron–hole pair transitions in the presence of carrier populations. The spectra calculated for semiconductor nanorings show bleaching of the exciton resonance and induced absorption at energies corresponding to transitions to bound and unbound trion states. Without a magnetic field, induced absorption below the exciton line due to bound negatively (positively) charged trions appears when the two electrons (holes) of the trion are in different bands. A magnetic field introduces characteristic modifications of the spectra that can be attributed to the Aharonov–Bohm effect. It may lead to the formation of additional bound magneto-trion states.",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Meier, Torsten",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "T. Meier",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "T. Meier",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0001-8864-2072",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8864-2072",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-8864-2072",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-8864-2072/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Thomas, P.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "P. Thomas",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "P. Thomas",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Koch, S.W.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "S.W. Koch",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "S. W. Koch",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Maschke, K.",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "K. Maschke",
+          "source_url": "https://api.crossref.org/works/10.1002/1521-3951(200211)234:1<283::aid-pssb283>3.0.co;2-j"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "K. Maschke",
+          "source_url": "https://api.openalex.org/works/W2074269114"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

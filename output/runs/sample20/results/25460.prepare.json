@@ -1,0 +1,1096 @@
+{
+  "ris_id": "25460",
+  "pdf": "output/runs/sample20/review_pdfs/25460.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "As an increasing amount of RDF data is published as Linked Data, intuitive ways of accessing this data become more and more important. Natural language question answering approaches have been proposed as a good compromise between intuitiveness and expressiveness. We present a user interface for the template based question answering system which covers the full question answering pipeline and answers factual questions with a list of RDF resources. Users can ask full-sentence, English factual questions and get a list of resources which are then visualized using those properties which are expected to carry the most important information for the user. The available knowledge bases are (1) DBpedia for general domain question answering and (2) Oxford real estate for housing searches. However, the system is easily extensible to other knowledge bases.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-41360-5_21",
+          "evidence": "abstract"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "As an increasing amount of RDF data is published as Linked Data, intuitive ways of accessing this data become more and more important. Natural language question answering approaches have been proposed as a good compromise between intuitiveness and expressiveness. We present a user interface for the template based question answering system which covers the full question answering pipeline and answers factual questions with a list of RDF resources. Users can ask full-sentence, English factual questions and get a list of resources which are then visualized using those properties which are expected to carry the most important information for the user. The available knowledge bases are (1) DBpedia for general domain question answering and (2) Oxford real estate for housing searches. However, the system is easily extensible to other knowledge bases.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1865-0929",
+            "1865-0937"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21",
+          "evidence": "ISSN = ['1865-0929', '1865-0937'], issn-type = [{'value': '1865-0929', 'type': 'print'}, {'value': '1865-0937', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1865-0929",
+            "1865-0937"
+          ],
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "primary_location.source.issn = ['1865-0929', '1865-0937']"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783642413599",
+            "9783642413605"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21",
+          "evidence": "ISBN = ['9783642413599', '9783642413605'], isbn-type = [{'value': '9783642413599', 'type': 'print'}, {'value': '9783642413605', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-642-41359-9",
+            "978-3-642-41360-5"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-41360-5_21",
+          "evidence": "printIsbn = 978-3-642-41359-9, electronicIsbn = 978-3-642-41360-5"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "publisher place": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher place",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Berlin, Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21",
+          "evidence": "publisher-location = \"Berlin, Heidelberg\""
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Berlin, Heidelberg",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/978-3-642-41360-5_21",
+          "source_url": "https://doi.org/10.1007/978-3-642-41360-5_21",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/978-3-642-41360-5_21",
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/978-3-642-41360-5_21\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/978-3-642-41360-5_21",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Höffner, Konrad",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-7358-3217",
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "openalex author ORCID 0000-0001-7358-3217"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-7358-3217",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-7358-3217/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Höffner, Konrad",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/03s7gtk40",
+              "name": "Leipzig University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Unger, Christina",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/03s7gtk40",
+              "name": "Leipzig University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Bühmann, Lorenz",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/03s7gtk40",
+              "name": "Leipzig University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Lehmann, Jens",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9108-4278",
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "openalex author ORCID 0000-0001-9108-4278"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-9108-4278",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-9108-4278/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Lehmann, Jens",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/03s7gtk40",
+              "name": "Leipzig University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Ngonga Ngomo, Axel-Cyrille",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-7112-3516",
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "openalex author ORCID 0000-0001-7112-3516"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0001-7112-3516",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0001-7112-3516/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Ngonga Ngomo, Axel-Cyrille",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/03s7gtk40",
+              "name": "Leipzig University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Gerber, Daniel",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/03s7gtk40",
+              "name": "Leipzig University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Cimiano, Philipp",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W79649339",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/03s7gtk40",
+              "name": "Leipzig University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Agile Knowledge Engineering and Semantic Web Institute of Computer Science, Universitty of Leipzig, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Question Answering",
+            "Semantic Web",
+            "Natural Language Patterns",
+            "SPARQL"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Unger, Christina",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Bühmann, Lorenz",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Gerber, Daniel",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Cimiano, Philipp",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "User Interface for a Template Based Question Answering System",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "User Interface for a Template Based Question Answering System",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "User Interface for a Template Based Question Answering System",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "User Interface for a Template Based Question Answering System",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "User Interface for a Template Based Question Answering System",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2013",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2013,
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2013,
+          "source_url": "https://api.openalex.org/works/W79649339"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2013",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2013",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Höffner",
+        "Unger",
+        "Bühmann",
+        "Lehmann",
+        "Ngonga Ngomo",
+        "Gerber",
+        "Cimiano"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Höffner",
+            "Unger",
+            "Bühmann",
+            "Lehmann",
+            "Ngonga Ngomo",
+            "Gerber",
+            "Cimiano"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Höffner",
+            "Unger",
+            "Bühmann",
+            "Lehmann",
+            "Ngomo",
+            "Gerber",
+            "Cimiano"
+          ],
+          "source_url": "https://api.openalex.org/works/W79649339"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1007/978-3-642-41360-5\\_21",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/978-3-642-41360-5_21",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/978-3-642-41360-5_21",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Knowledge Engineering and the Semantic Web - 4th International Conference, {KESW} 2013, St. Petersburg, Russia, October 7-9, 2013. Proceedings",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Knowledge Engineering and the Semantic Web",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-642-41360-5_21"
+          ]
+        },
+        {
+          "value": [
+            "Communications in Computer and Information Science",
+            "Knowledge Engineering and the Semantic Web"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+          ]
+        }
+      ]
+    },
+    "volume": {
+      "status": "verified_with_vor",
+      "value": 394,
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": 394,
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "258",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "258",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "258",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "258",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "264",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "264",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "264",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "264",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_with_vor",
+      "value": "Springer",
+      "families": [
+        "crossref",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Springer",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "conference-paper",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Höffner, Konrad",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Konrad Höffner",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Konrad Höffner",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Unger, Christina",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christina Unger",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christina Unger",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Unger, Christina",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Bühmann, Lorenz",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Lorenz Bühmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Lorenz Bühmann",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Lehmann, Jens",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jens Lehmann",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jens Lehmann",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Lehmann, Jens",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Ngonga Ngomo, Axel-Cyrille",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Axel-Cyrille Ngonga Ngomo",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Axel-Cyrille Ngonga Ngomo",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Ngonga Ngomo, Axel-Cyrille",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Gerber, Daniel",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Daniel Gerber",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Daniel Gerber",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Gerber, Daniel",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-41360-5_21.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Cimiano, Philipp",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Phillip Cimiano",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-41360-5_21"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Phillip Cimiano",
+          "source_url": "https://api.openalex.org/works/W79649339"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

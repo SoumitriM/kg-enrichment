@@ -1,0 +1,36 @@
+{
+ "ris_id": "46355",
+ "title": "The Directed Search Method for Unconstrained Parameter Dependent Multi-objective Optimization Problems",
+ "doi": "10.1007/978-3-319-44003-3_12",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46355.pdf",
+ "rows": [
+  {
+   "row_id": "46355|Volume|",
+   "field": "Volume",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "663",
+   "sources": "paper (PDF)"
+  },
+  {
+   "row_id": "46355|Keywords|",
+   "field": "Keywords",
+   "author_position": null,
+   "author_name": null,
+   "kg_before": "",
+   "after": "Parameter dependent multi-objective optimization; Local search; Descent method; Continuation method; Stochastic local search; Evolutionary algorithms",
+   "sources": "paper (PDF), springer"
+  },
+  {
+   "row_id": "46355|Affiliation at publication|2",
+   "field": "Affiliation at publication",
+   "author_position": 2,
+   "author_name": "Lara, A",
+   "kg_before": "",
+   "after": "Escuela Superior de Física y Matemáticas del IPN, Mexico City, Mexico",
+   "sources": "paper (PDF)"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nThe Directed Search Method\nfor Unconstrained Parameter Dependent\nMulti-objective Optimization Problems\nVíctor Adrián Sosa Hernández, Adriana Lara, Heike Trautmann,\nGünter Rudolph and Oliver Schütze\nAbstract In this chapter we present the adaptions of the recently proposed Directed\nSearch method to the context of unconstrained parameter dependent multi-objective\noptimization problems (PMOPs). The new method, called λ-DS, is capable of per-\nforming a movement both toward and along the solution set of a given differentiable\nPMOP. We ﬁrst discuss the basic variants of the method that use gradient information\nand describe subsequently modiﬁcations that allow for a gradient free realization.\nFinally, we show that λ-DS can be used to understand the behavior of stochastic local\nsearch within PMOPs to a certain extent which might be interesting for the devel-\nopment of future local search engines, or evolutionary strategies, for the treatment\nof such problems. We underline all our statements with several numerical results\nindicating the strength of the novel approach.\nKeywords Parameter dependent multi-objective optimization · Local search ·\nDescent method · Continuation method · Stochastic local search · Evolutionary\nalgorithms\nV.A. Sosa Hernández (B) · O. Schütze\nComputer Science Department, CINVESTAV-IPN, Av. IPN 2508,\nCol. San Pedro Zacatenco, 07360 Mexico City, Mexico\ne-mail: msosa@computacion.cs.cinvestav.mx\nO. Schütze\ne-mail: schuetze@cs.cinvestav.mx\nA. Lara\nEscuela Superior de Física y Matemáticas del IPN, Mexico City, Mexico\ne-mail: adriana@esfm.ipn.mx\nH. Trautmann\nDepartment of Information Systems, University of Münster, Leonardo-Campus 3,\n48149 Munster, Germany\ne-mail: trautmann@uni-muenster.de\nG. Rudolph\nFakultät Für Informatik, Technische Universität Dortmund, 44221 Dortmund, Germany\ne-mail: Guenter.Rudolph@tu-dortmund.de\n© Springer International Publishing Switzerland 2017\nO. Schütze et al. (eds.), NEO 2015, Studies in Computational\nIntelligence 663, DOI 10.1007/978-3-319-44003-3_12\n281\n\n--- page 2 ---\n282\nV. Adrián Sosa Hernández et al.\n1\nIntroduction\nIn many real-world applications one is faced with the problem that several objectives\nhave to be optimized concurrently. Such problems are termed multi-objective opti-\nmization problems (MOPs) in literature. One important characteristic of a MOP is\nthat its solution set, the Pareto set, respectively its image, the Pareto front, typically\nform (k −1)-dimensional objects, where k is the number of objectives involved in the\nproblem. Furthermore, it can happen that the MOP contains one or several external\nparameters λ ∈Λ ⊂Rl such as the temperature of a given mechanical system or the\nside-wind that impacts a vehicle to be optimized. Such parameters can certainly not\nbe ‘optimized’ (i.e., they can not be treated as ‘normal’ decision variables), but can\n—on the other hand— also not be neglected by the decision maker of the problem.\nSince for every ﬁxed value of λ ∈Λ such a problem can be viewed as a ‘classical’\nMOP, the solution set of such a parameter dependent multi-objective optimization\nproblem (PMOP) is given by an entire family PQ,Λ of Pareto sets. Hence, we can\nexpect that the solution set of a given PMOP is of dimension k −1 + l. Questions\nthat arise in the numerical treatment of PMOPs are for instance to compute a ﬁnite\nsize representation of the entire set PQ,Λ which has been particularly addressed using\nspecialized evolutionary algorithms (e.g., [4, 5, 7, 13, 37, 42]). Another interesting\nquestion is to compute a path of solutions along PQ,Λ which is for instance done in\nthe context of robust optimization [11, 40, 41].\nIn this work, we adapt and extend the Directed Search (DS) method that has\nrecently been proposed in [34] for the treatment of MOPs to the context of PMOPs.\nThe new method, λ-DS, is as DS a point-wise iterative local search method capable of\nsteering the search into any direction d given in objective space. Based on this insight,\nwe will in this chapter analyze the possibility of λ-DS to steer the search toward and\nalong the solution set leading to a new hill climber and a new continuation method.\nThe straightforward implementations of the algorithms require gradient information,\nhowever, they can also be realized gradient free if existing neighborhood information\nis exploited. This makes the λ-DS an ideal candidate for a local search engine within\nset based search algorithms such as specialized evolutionary algorithms as in these\ncases the information given by the populations can be exploited. Thus, the methods\ncan ideally be applied ‘for free’, i.e., without spending additional function evalua-\ntions. Finally, we show that the approach of the λ-DS can also be used to explain to\na certain extent the behavior of stochastic local search (SLS) within PMOPs. SLS\nis an important aspect of every stochastic search algorithm such as e.g. evolution-\nary algorithms. It can be shown that SLS is well-conditioned, i.e., that a pressure\nboth toward and along the solution set are already inherent in SLS. We conjecture\nthat these insights will have a positive inﬂuence on the design of future local search\nmechanisms such as mutation operators or entire stochastic search methods such as\nspecialized evolutionary algorithms.\nThe remainder of this chapter is organized as follows: in Sect.2, we brieﬂy state\nthe required background for MOPs and PMOPs and present the related work for the\nlatter.InSect.3,wepresentλ-DS,theDirectedSearchmethodforPMOPsanddiscuss\n"
+}

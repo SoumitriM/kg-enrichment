@@ -1,0 +1,859 @@
+{
+  "ris_id": "24107",
+  "pdf": "output/runs/sample100/review_pdfs/24107.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "2",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0",
+          "evidence": "volume = \"2\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "2",
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "biblio.volume = \"2\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2",
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0",
+          "evidence": "volume = \"2\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0",
+          "evidence": "issue = \"1\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "biblio.issue = \"1\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "1",
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0",
+          "evidence": "number = \"1\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s42114-018-0071-0",
+          "source_url": "https://doi.org/10.1007/s42114-018-0071-0",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s42114-018-0071-0",
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s42114-018-0071-0\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/s42114-018-0071-0",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Engelkemeier, Katja",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Material Science, Paderborn University, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Mücke, Christian",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Material Science, Paderborn University, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Hoyer, Kay-Peter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Material Science, Paderborn University, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Schaper, Mirko",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1371-5796",
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "openalex author ORCID 0000-0003-1371-5796"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-1371-5796",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-1371-5796/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Schaper, Mirko",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Chair of Material Science, Paderborn University, Warburger Str. 100, 33098, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The adhesive properties in metal fiber laminates (FML) are essential regarding the bond strength of hybrid materials. The surface design of the metallic component has an important influence on the adhesive bonding. This work shows how the surface of electrolytically galvanized steel surfaces can be structured in a nanometer range by anodizing and how the adhesion properties in the FML can be significantly improved. To achieve this, homogeneous, reproducible nanoporous thin layers, in a range of 70 nm to 500 nm in thickness, were prepared in an anodization process of up to 10 min in a 0.2 M potassium hydroxide solution. In order to investigate the thin layer forming process as well as the wetting behavior, the current density was varied from 1 A/dm^2 to 5 A/dm^2 and the anodization time from 30 s to 600 s. For the wetting study, a drop shape analysis was carried out to provide information concerning the wetting behavior of the thin layers depending on the anodization parameters. Finally, shear tensile tests showed that the anodizing layer strengthens the interface in the FML, which results in an increased bond strength. Graphical abstract",
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0",
+          "evidence": "abstract"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Zinc anodization",
+            "Electrolytically galvanized steel",
+            "Wettability",
+            "Adhesion",
+            "Interface properties",
+            "Fiber metal laminates"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0",
+          "evidence": "keyword; the paper prints no keywords, so these may be machine-made (D52)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0",
+          "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0",
+          "evidence": "publisherName = \"Springer International Publishing\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Engelkemeier, Katja",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1164-5029",
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "openalex author ORCID 0000-0002-1164-5029"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Mücke, Christian",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Hoyer, Kay-Peter",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9582-1503",
+          "source_url": "https://api.openalex.org/works/W2906419674",
+          "evidence": "openalex author ORCID 0000-0001-9582-1503"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Anodizing of electrolytically galvanized steel surfaces for improved interface properties in fiber metal laminates",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Anodizing of electrolytically galvanized steel surfaces for improved interface properties in fiber metal laminates",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Anodizing of electrolytically galvanized steel surfaces for improved interface properties in fiber metal laminates",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Anodizing of electrolytically galvanized steel surfaces for improved interface properties in fiber metal laminates",
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Anodizing of electrolytically galvanized steel surfaces for improved interface properties in fiber metal laminates",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "review_disagreement",
+      "value": "2018",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": 2019,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+          ]
+        },
+        {
+          "value": "2019",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/s42114-018-0071-0"
+          ]
+        }
+      ]
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Engelkemeier",
+        "Mücke",
+        "Hoyer",
+        "Schaper"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Engelkemeier",
+            "Mücke",
+            "Hoyer",
+            "Schaper"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Engelkemeier",
+            "Mücke",
+            "Hoyer",
+            "Schaper"
+          ],
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Engelkemeier",
+            "Mücke",
+            "Hoyer",
+            "Schaper"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/s42114-018-0071-0",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s42114-018-0071-0",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s42114-018-0071-0",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/s42114-018-0071-0",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_with_vor",
+      "value": "Advanced Composites and Hybrid Materials",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Advanced Composites and Hybrid Materials"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Advanced Composites and Hybrid Materials",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Advanced Composites and Hybrid Materials",
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Advanced Composites and Hybrid Materials",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "2522-0128",
+        "2522-0136"
+      ],
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "2522-0128",
+            "2522-0136"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "2522-0128",
+            "2522-0136"
+          ],
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "2522-0128",
+            "2522-0136"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "189",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "189",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "189",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "189",
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "189",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "199",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "199",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "199",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "199",
+          "source_url": "https://link.springer.com/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "199",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Engelkemeier, Katja",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Katja Engelkemeier",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Katja Engelkemeier",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Engelkemeier, Katja",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_with_vor",
+      "value": "Mücke, Christian",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Mücke",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Mücke",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Mücke, Christian",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Hoyer, Kay-Peter",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Kay Peter Hoyer",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Kay‐Peter Hoyer",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Hoyer, Kay-Peter",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Schaper, Mirko",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mirko Schaper",
+          "source_url": "https://api.crossref.org/works/10.1007/s42114-018-0071-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mirko Schaper",
+          "source_url": "https://api.openalex.org/works/W2906419674"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Schaper, Mirko",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s42114-018-0071-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

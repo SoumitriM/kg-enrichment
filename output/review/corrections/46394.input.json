@@ -1,0 +1,54 @@
+{
+ "ris_id": "46394",
+ "title": "A Novel Feature-Based Approach to Characterize Algorithm Performance for the Traveling Salesman Problem",
+ "doi": "10.1007/s10472-013-9341-2",
+ "local_pdf": "/Users/soumitri/Desktop/ris-metadata-gaps/output/runs/v2-15papers/review_pdfs/46394.pdf",
+ "rows": [
+  {
+   "row_id": "46394|Affiliation at publication|1",
+   "field": "Affiliation at publication",
+   "author_position": 1,
+   "author_name": "Mersmann, O",
+   "kg_before": "TH Köln - University of Applied Sciences",
+   "after": "Statistics Faculty, TU Dortmund University, 44221 Dortmund, Germany",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46394|Affiliation at publication|2",
+   "field": "Affiliation at publication",
+   "author_position": 2,
+   "author_name": "Bischl, B",
+   "kg_before": "Munich School of Philosophy",
+   "after": "Statistics Faculty, TU Dortmund University, 44221 Dortmund, Germany",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46394|Affiliation at publication|3",
+   "field": "Affiliation at publication",
+   "author_position": 3,
+   "author_name": "Trautmann, Heike",
+   "kg_before": "Paderborn University; University of Münster",
+   "after": "Statistics Faculty, TU Dortmund University, 44221 Dortmund, Germany",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46394|Affiliation at publication|5",
+   "field": "Affiliation at publication",
+   "author_position": 5,
+   "author_name": "Bossek, Jakob",
+   "kg_before": "Paderborn University",
+   "after": "Statistics Faculty, TU Dortmund University, 44221 Dortmund, Germany",
+   "sources": "openalex, paper (PDF)"
+  },
+  {
+   "row_id": "46394|Affiliation at publication|6",
+   "field": "Affiliation at publication",
+   "author_position": 6,
+   "author_name": "Neumann, F",
+   "kg_before": "Siemens (Germany)",
+   "after": "School of Computer Science, The University of Adelaide, Adelaide, SA 5005, Australia",
+   "sources": "openalex, paper (PDF)"
+  }
+ ],
+ "pdf_text": "\n--- page 1 ---\nAnn Math Artif Intell (2013) 69:151–182\nDOI 10.1007/s10472-013-9341-2\nA novel feature-based approach to characterize\nalgorithm performance for the traveling\nsalesperson problem\nOlaf Mersmann· Bernd Bischl · Heike Trautmann·\nMarkus Wagner · Jakob Bossek · Frank Neumann\nPublished online: 28 March 2013\n© Springer Science+Business Media Dordrecht 2013\nAbstract Meta-heuristics are frequently used to tackle NP-hard combinatorial op-\ntimization problems. With this paper we contribute to the understanding of the\nsuccess of 2-opt based local search algorithms for solving the traveling salesperson\nproblem (TSP). Although 2-opt is widely used in practice, it is hard to understand its\nsuccess from a theoretical perspective. We take a statistical approach and examine\nthe features of TSP instances that make the problem either hard or easy to solve.\nAs a measure of problem difficulty for 2-opt we use the approximation ratio that it\nachieves on a given instance. Our investigations point out important features that\nmake TSP instances hard or easy to be approximated by 2-opt.\nKeywords TSP· 2-opt· Classification · Feature selection · MARS\nMathematics Subject Classifications (2010) 90B06\nThe conference version of this article appeared in the proceedings of the Learning and\nIntelligent Optimization Conference (LION) 2012 [25].\nO. Mersmann · B. Bischl · H. Trautmann (B) · J. Bossek\nStatistics Faculty, TU Dortmund University, 44221 Dortmund, Germany\ne-mail: trautmann@statistik.tu-dortmund.de\nO. Mersmann\ne-mail: olafm@statistik.tu-dortmund.de\nB. Bischl\ne-mail: bischl@statistik.tu-dortmund.de\nJ. Bossek\ne-mail: jakob.bossek@tu-dortmund.de\nM. Wagner · F. Neumann\nSchool of Computer Science, The University of Adelaide, Adelaide, SA 5005, Australia\ne-mail: markus.wagner@adelaide.edu.au\nF. Neumann\ne-mail: frank.neumann@adelaide.edu.au\n\n--- page 2 ---\n152\nO. Mersmann et al.\n1 Introduction\nFor many NP-hard combinatorial optimization problems, meta-heuristic algorithms\nsuch as local search [15], simulated annealing [22], evolutionary algorithms [11],\nand ant colony optimization [9] have produced good results. Despite the numerous\napplications of meta-heuristics to hard combinatorial optimization problems, it is\nhard to understand the success of these algorithms from a theoretical point of view.\nStrict mathematical investigations, as in the field of the runtime analysis of meta-\nheuristics, allow one to prove when and why such algorithms are able to solve certain\ntypes of problems. This field of research has gained increasing interest during the\nlast decade and there are results for a wide range of meta-heuristic approaches\nsuch as simulated annealing [39], evolutionary algorithms [10], and ant colony\noptimization [28]. We refer the reader to the textbook of Neumann and Witt [29]\nfor a comprehensive presentation of this research area.\nThe rigorous treatment of these algorithms in a strict mathematical sense is with\nno doubt desirable, but comes at the expense that one is usually only able to analyze\nsimplified algorithms on only restricted classes of problems. With this paper, we\nfollow a different approach. Our aim is to gain new theoretical insights into the\nbehavior of meta-heuristics by investigating statistical properties of hard and easy\ninstances of a given problem for a given algorithm. This relates to previous work\nin continuous domains for which the extraction of problem properties that might\ninfluence algorithm performance is an important and current focus of research,\ndenoted as exploratory landscape analysis [3, 26]. For our investigations on combi-\nnatorial meta-heuristics, we choose one of the most famous NP-hard combinatorial\noptimization problems, namely the traveling salesperson problem (TSP). Given a set\nof N cities and positive distances dij to travel from city i to city j, 1 ≤i, j ≤N and\ni̸ = j, the task is to compute a tour of minimal traveled distance that visits each city\nexactly once and returns to the origin.\nIn the general case (also known as the asymmetric TSP), the distances between\ntwo cities might even be different, depending on the direction taken. Many subclasses\nof the TSP can be defined depending on the constraints that the distances between\ncities have to satisfy. For example, the distances only have to satisfy the triangle\ninequality in the Metric TSP. The perhaps simplest NP-hard subclass of TSP is the\nEuclidean TSP where the cities are points in the Euclidean plane and the distances\nare the Euclidean distances between them. We will focus on the Euclidean TSP. It is\nwell known that there is a polynomial time approximation scheme (PTAS) for this\nproblem [2]. However, this algorithm is very slow, even for modest instance sizes.\nA great number of heuristic approaches has been proposed for the TSP. Often\nlocal search methods are preferred in practice. The most successful algorithms rely\non the well-known 2-opt swap operator, which removes two edges from a current\ntour and connects the resulting two parts by two other edges such that a different\ntour is obtained [16]. Despite the success of these algorithms for a wide range of TSP\ninstances, it is still hard to understand 2-opt from a theoretical point of view. In the\nfollowing we will denote the complete 2-opt heuristic by “2-opt algorithm” or simply\n“2-opt” whereas a related swap of two edges is denoted as “2-opt swap”.\nIn the past, theoretical studies regarding 2-opt have investigated the approxima-\ntion behavior as well as the time to reach a local optimum. Chandra et al. [7] have\nstudied the worst-case approximation ratio that 2-opt achieves for different classes of\nTSP instances. Furthermore, they investigated the time that a local search algorithm\n"
+}

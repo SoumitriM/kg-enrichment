@@ -1,0 +1,538 @@
+{
+  "ris_id": "22908",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.3139/9783446443761.003",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003",
+          "evidence": "DOI = \"10.3139/9783446443761.003\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.3139/9783446443761.003",
+          "source_url": "https://api.openalex.org/works/W2500600506",
+          "evidence": "doi = \"https://doi.org/10.3139/9783446443761.003\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "first page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "first page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "21",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003",
+          "evidence": "page = \"21-30\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "21",
+          "source_url": "https://api.openalex.org/works/W2500600506",
+          "evidence": "biblio.first_page = \"21\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "last page (or article number)": {
+      "gap": {
+        "target": "paper",
+        "field": "last page (or article number)",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "30",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003",
+          "evidence": "page = \"21-30\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "30",
+          "source_url": "https://api.openalex.org/works/W2500600506",
+          "evidence": "biblio.last_page = \"30\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "isbn": {
+      "gap": {
+        "target": "paper",
+        "field": "isbn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9783446443570",
+            "9783446443761"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003",
+          "evidence": "ISBN = ['9783446443570', '9783446443761'], isbn-type = [{'value': '9783446443570', 'type': 'print'}, {'value': '9783446443761', 'type': 'electronic'}]"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.3139/9783446443761.003",
+          "source_url": "https://doi.org/10.3139/9783446443761.003",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.3139/9783446443761.003",
+          "source_url": "https://api.openalex.org/works/W2500600506",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.3139/9783446443761.003\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2500600506",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Kühn, Arno",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fraunhofer Projektgruppe Entwurfstechnik Mechatronik, Produktentstehung, Zukunftsmeile 1, 33102 Paderborn, {roman.dumitrescu; christian.fechtelpeter",
+            "Fraunhofer Projektgruppe Entwurfstechnik Mechatronik, Produktentstehung, Zukunftsmeile 1, 33102 Paderborn, {roman.dumitrescu",
+            "christian.fechtelpeter"
+          ],
+          "source_url": "https://api.openalex.org/works/W2500600506",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/004nttc42",
+              "name": "Fraunhofer Institute for Mechatronic Systems Design"
+            },
+            {
+              "ror": "https://ror.org/00t0rcy29",
+              "name": "Fraunhofer Institute for Production Technology IPT"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Dumitrescu, Roman",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0009-0009-6877-740X",
+          "source_url": "https://api.openalex.org/works/W2500600506",
+          "evidence": "openalex author ORCID 0009-0009-6877-740X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Dumitrescu, Roman",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Fechtelpeter, Christian",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Fechtelpeter, Christian",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Kühn, Arno",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Systematische Berücksichtigung von Fertigungsanforderungen im Model-Based Systems Engineering",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Systematische Berücksichtigung von Fertigungsanforderungen im Model-Based Systems Engineering",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Systematische Berücksichtigung von Fertigungsanforderungen im Model-Based Systems Engineering",
+          "source_url": "https://api.openalex.org/works/W2500600506"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2014",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2014,
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2014,
+          "source_url": "https://api.openalex.org/works/W2500600506"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Dumitrescu",
+        "Fechtelpeter",
+        "Kühn"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Dumitrescu",
+            "Fechtelpeter",
+            "Kühn"
+          ],
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Dumitrescu",
+            "Fechtelpeter",
+            "Kühn"
+          ],
+          "source_url": "https://api.openalex.org/works/W2500600506"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Tag des Systems Engineering, Bremen",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": [
+            "Tag des Systems Engineering"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.3139/9783446443761.003"
+          ]
+        },
+        {
+          "value": "Carl Hanser Verlag GmbH & Co. KG eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2500600506"
+          ]
+        }
+      ]
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Carl Hanser Verlag",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Carl Hanser Verlag GmbH &amp; Co. KG",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "ger"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "de",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "de",
+          "source_url": "https://api.openalex.org/works/W2500600506"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "conference",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W2500600506"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Dumitrescu, Roman",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Roman Dumitrescu",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Roman Dumitrescu",
+          "source_url": "https://api.openalex.org/works/W2500600506"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Fechtelpeter, Christian",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christian Fechtelpeter",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christian Fechtelpeter",
+          "source_url": "https://api.openalex.org/works/W2500600506"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Kühn, Arno",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Arno Kühn",
+          "source_url": "https://api.crossref.org/works/10.3139/9783446443761.003"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Arno Kühn",
+          "source_url": "https://api.openalex.org/works/W2500600506"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

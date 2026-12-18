@@ -1,0 +1,504 @@
+{
+  "ris_id": "45005",
+  "title": "Unraveling Local Structure of Molten Salts via X-Ray Scattering, Raman Spectroscopy, and ab initio Molecular Dynamics",
+  "year": "2021",
+  "authors": [
+    "Roy, S.",
+    "Brehm, Martin",
+    "Sharma, S.",
+    "Wu, F.",
+    "Maltsev, D.",
+    "Halstenberg, P.",
+    "Gallington, L.",
+    "Mahurin, S.",
+    "Dai, S.",
+    "Ivanov, A.",
+    "Margulis, C.",
+    "Bryantsev, V."
+  ],
+  "doi": "10.1021/acs.jpcb.1c03786",
+  "landing_url": "https://doi.org/10.1021/acs.jpcb.1c03786",
+  "allowed_publisher_hosts": [
+    "pubs.acs.org"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/45005.pdf",
+  "local_pdf_source": "https://content.openalex.org/works/W3164695199.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nUnraveling Local Structure of Molten Salts via X‑ray Scattering,\nRaman Spectroscopy, and Ab Initio Molecular Dynamics\nSantanu Roy, Martin Brehm, Shobha Sharma, Fei Wu, Dmitry S. Maltsev, Phillip Halstenberg,\nLeighanne C. Gallington, Shannon M. Mahurin, Sheng Dai, Alexander S. Ivanov,* Claudio J. Margulis,*\nand Vyacheslav S. Bryantsev*\nCite This: J. Phys. Chem. B 2021, 125, 5971−5982\nRead Online\nACCESS\nMetrics & More\nArticle Recommendations\n*\nsı\nSupporting Information\nABSTRACT: In this work, we resolve a long-standing issue\nconcerning the local structure of molten MgCl2 by employing a\nmultimodal approach, including X-ray scattering and Raman\nspectroscopy, along with the theoretical modeling of the\nexperimental spectra based on ab initio molecular dynamics\n(AIMD) simulations utilizing several density functional theory\n(DFT) methods. We demonstrate the reliability of AIMD\nsimulations in achieving excellent agreement between the\nexperimental and simulated spectra for MgCl2 and 50 mol %\nMgCl2 + 50 mol % KCl, and ZnCl2, thus allowing structural\ninsights not directly available from experiment alone. A thorough\ncomputational analysis using ﬁve DFT methods provides a\nconvergent view that octahedrally coordinated magnesium in\npure MgCl2 upon melting preferentially coordinates with ﬁve chloride anions to form distorted square pyramidal polyhedra that are\nconnected via corners and to a lesser degree via edges. This is contrasted with the results for ZnCl2, which does not change its\ntetrahedral coordination on melting. Although the ﬁve-coordinate MgCl5\n3−complex was not considered in the early literature,\ntogether with an increasing tendency to form a tetrahedrally coordinated complex with decreasing the MgCl2 content in the mixture\nwith alkali metal chloride systems, current work reconciles the results of most previous seemingly contradictory experimental studies.\n■INTRODUCTION\nA major limitation in advancing emerging energy technologies\ninvolving molten salts1−4 lies in the lack of fundamental\nunderstanding of solvation and ion pairing phenomena that\ngovern their ensuing chemistry and macroscopic properties.\nMolten salts can exhibit a large variety of diﬀerent coordination\nstructures with strong dependence of the chemical speciation\non melt composition and temperature.5−7 More often than\nnot, the local metal ion coordination structure in melts is\ndiﬀerent (lower) than that in single crystals, which is\ncommonly attributed to the eﬀects of increasing volume and\nentropy.8−11 However, the exact possible coordination\nstructures for many molten salt compositions remain\nambiguous in part due to the limited number of experiments\nprobing this. Even when spectroscopic measurements are\navailable, the complex and broad spectroscopic features have\nnot always been interpreted in the context of a physical\nframework derived from theory. Consequently, the principles\nthat control ion solvation and coordination in molten salts are\nnot well understood and reliable predictive models to obtain\nstructural and thermodynamic insights are in many instances\nstill lacking. For many multicomponent mixtures, precise\nknowledge about ﬁrst- and second-nearest neighbor ordering is\nnot fully known, yet this information is very important for the\naccurate calculation of thermodynamic properties and phase\ndiagrams of these systems using the CALPHAD method-\nology.12,13\nThere are a number of methods to investigate the structure\nof molten salts with neutrons and X-rays.8,9,14−17 Among these,\nneutron diﬀraction techniques with isotope substitution are\nvery powerful because they are capable of directly providing\nthe partial subcomponents of the structure functions, S(q).\nHowever, many such pioneering experiments14−17 carried out\nyears ago had suﬀered from large statistical errors and a\nlimitation in the q-range that could be experimentally probed\nat the time. The consequence of this is that Fourier transform\nfrom q- to r-space have considerable truncation errors resulting\nin unreliable real space pair-distribution functions as we\nrecently demonstrated for molten KCl.18 The extended X-ray\nReceived:\nApril 27, 2021\nRevised:\nMay 11, 2021\nPublished: May 26, 2021\nArticle\npubs.acs.org/JPCB\n© 2021 The Authors. Published by\nAmerican Chemical Society\n5971\nhttps://doi.org/10.1021/acs.jpcb.1c03786\nJ. Phys. Chem. B 2021, 125, 5971−5982\nDownloaded from pubs.​acs.​org/​jpcbfk/​article-pdf/​125/​22/​5971/​9088325/​jp1c03786.​pdf by guest on 06 December 2026\n\n--- page 2 ---\nadsorption ﬁne structure (EXAFS) method can also provide\ninformation on the local structure of molten salts.19 However,\nit has recently become apparent20 that employing conventional\nshell-based curve-ﬁtting analysis on such systems with strong\nbonding disorder and conﬁgurational variability can lead to\nseverely underestimated coordination numbers (CN < 2).\nOnly by employing ab initio molecular dynamics simulations\n(AIMD) and averaging the EXAFS spectra of NiCl2 in molten\nZnCl2 over many snapshots, we were able to accurately\ndescribe an ensemble of interconverting conﬁgurations with\nmore realistic coordination numbers (CN = 4−5) that resulted\nin a close match between the simulated and experimental\nEXAFS spectra.20 Likewise, optical5−7 and Raman21−30\nspectroscopies are excellent probes of local structure but\nwithout a theory counterpart, it is often diﬃcult to correctly\nassign the characteristic broad features in the spectra to speciﬁc\nstructural motifs. With a signiﬁcant increase in the number of\nthe published AIMD studies, it is important to establish their\nvalidity against the experimental data. Several recent\nreports31,32 have demonstrated the success of AIMD\nsimulations in reproducing the experimental total structure\nand pair distribution functions of several molten salt mixtures.\nFurthermore, encouraging consistency with the experimental\nresults based on AIMD simulations is obtained33,34 for\nthermodynamic, transport, and thermophysical properties.\nThe renewed interest in molten MgCl2 stems from\nintriguing fundamental aspects of intermediate-range\norder35,36 and because it is a component of the NaCl−KCl−\nMgCl2 salt mixtures selected as primary ﬂuids for heat transfer\nin concentrating solar power systems.37 Unlike transition metal\nions, the experimental diﬃculty to characterize molten MgCl2\ncomes from its optical transparency and the severe challenge of\nusing EXAFS to probe the molten state because the X-ray\nabsorption edge of Mg is at very low energy. Despite these\nlimitations, it is still surprising that after more than 60 years of\nresearch, the structure of this simple melt is still the subject of\nsigniﬁcant controversy.21−26,28,29 Because both MgCl2 and\nCoCl2 crystallize into the rhombohedral layered CdCl2-type\nstructure (Figure 1)38 and both salts exhibit striking similarities\nin their physical properties,6 it was hypothesized that since the\nCN for CoCl2 changes from six to four upon melting, the same\nholds true for MgCl2. Furthermore, the similarity between\nMgCl2 and CoCl2 was extended by analyzing the crystal\nstructures of binary compounds, where CsMCl3 (M = Mg and\nCo) retained octahedral orientation, while Cs2MCl4 and\nCs3MCl5 with lower MCl2 content had the divalent metal\nions tetrahedrally coordinated.6 Biggin et al.17 employed\nneutron scattering with isotope substitution and determined\nthat the CN for MgCl2 is 4.3 ± 0.3. However, due to Fourier\ntransform truncation errors resulting from the limited q-range\n(≤10 Å−1) of these measurements combined with the\nsomewhat arbitrary deﬁnition of an r-space integration cutoﬀ\ndeﬁning what is considered as the ﬁrst solvation shell, the true\nCN uncertainty is likely to be signiﬁcantly higher. While a\nnumber of Raman studies strongly supported the tetrahedral\nMgCl4\n2−coordination in MgCl2−KCl melts with relatively low\nMgCl2 content (≤33%),22,23,29,39 the spectral features in the\nhigher MgCl2 concentration region were suggestive of the\npresence of at least another species of unknown struc-\nture.23,26,28,29 On the basis of the analysis of the Raman\nspectra for KCl−AlCl3 melts,25,30 the latter species was\nspeculated to be a dimeric Mg2Cl7\n3−ion. However, the\nanalogy with the KCl−AlCl3 melts could be misleading,\nbecause Al2Cl7\n−was not present in pure AlCl3, rather forming\nonly on adding AlCl3 to KAlCl4.25 Likewise, the existence of\nseparate Mg2Cl7\n3−ions at high MgCl2 concentrations is highly\nunlikely, as most magnesium complexes form interconnected\nnetworks to compensate for charge imbalance imposed by each\nMg complex.10,35,36 Another important piece to the puzzle\ncomes from modeling the structure of molten MgCl2 based on\nBiggin’s neutron diﬀraction data17 using the Reverse Monte\nCarlo (RMC) method.8,9,40 These studies did not support the\ntetrahedral arrangement of four Cl−, but rather Mg2+ in a\ndistorted square-planar geometry under the assumption that\nMg2+ is 4-fold coordinate. Recent collaborative experimental\nX-ray scattering and molecular dynamics studies35,36 from our\ngroups using a polarizable ion model (PIM) hint at the fact\nthat the coordination structure of Mg2+ is closer to ﬁve in the\nneat molten state at T = 1073 K, but several other coordination\nstructures also exist. Furthermore, this result depends strongly\non the mole fraction of MgCl2. Another structural aspect of\nthis system is the formation of longer networks, the separation\nbetween which gives rise to the ﬁrst sharp diﬀraction peak\nassociated with intermediate range order.35,36 These networks\nare easily disrupted by introducing a second component such\nas KCl.\nThere has been a burst of recent interest41−46 from diﬀerent\ngroups in studying molten MgCl2 and various molten salts\nmixtures with alkali chlorides using ab initio and machine\nlearning potentials trained based on the AIMD data. Reported\nin their work43 the CN = 4.6 along with the Mg−Cl bond\ndistance of 2.35 Å are much smaller than the values suggested\nin our work. The main source of inconsistency is likely due to a\npoor description of a standard Mg pseudopotential in these\nstudies,41−46 which included 1s2, 2s2 2p6 electrons in the core\nand only 3s2 electrons in valence. With no valence electrons\nleft for divalent Mg2+, this ion is essentially treated as a\nnonpolarizable ion, leading to the Mg−Cl distance being too\nshort and the CN being too low. Therefore, it is important to\nre-evaluate the local structure of MgCl2 with AIMD by\nproperly treating the semicore s and p electrons as valence\nstates.\nHere we report a study on the structural characterization of\nmolten MgCl2 using ab initio molecular dynamics (AIMD)\nFigure 1. Crystal structures of (a) trigonal MgCl2\n38 and (b)\northorhombic ZnCl2,47 shown using a 2 × 2 × 1 and 1 × 1 × 2\nsupercells, respectively. Distorted magnesium octahedra are con-\nnected by edges to form inﬁnite layers, while zinc tetrahedra are\nlinked by sharing corners forming hexagonally stacked chloride ion\nlayers.\nThe Journal of Physical Chemistry B\npubs.acs.org/JPCB\nArticle\nhttps://doi.org/10.1021/acs.jpcb.1c03786\nJ. Phys. Chem. B 2021, 125, 5971−5982\n5972\nDownloaded from pubs.​acs.​org/​jpcbfk/​article-pdf/​125/​22/​5971/​9088325/​jp1c03786.​pdf by guest on 06 December 2026\n",
+  "tasks": [
+    {
+      "key": "abstract",
+      "field": "abstract",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "In this work, we resolve a long-standing issue concerning the local structure of molten MgCl2 by employing a multimodal approach, including X-ray scattering and Raman spectroscopy, along with the theoretical modeling of the experimental spectra based on ab initio molecular dynamics (AIMD) simulations utilizing several density functional theory (DFT) methods. We demonstrate the reliability of AIMD simulations in achieving excellent agreement between the experimental and simulated spectra for MgCl2 and 50 mol % MgCl2 + 50 mol % KCl, and ZnCl2, thus allowing structural insights not directly available from experiment alone. A thorough computational analysis using five DFT methods provides a convergent view that octahedrally coordinated magnesium in pure MgCl2 upon melting preferentially coordinates with five chloride anions to form distorted square pyramidal polyhedra that are connected via corners and to a lesser degree via edges. This is contrasted with the results for ZnCl2, which does not change its tetrahedral coordination on melting. Although the five-coordinate MgCl53- complex was not considered in the early literature, together with an increasing tendency to form a tetrahedrally coordinated complex with decreasing the MgCl2 content in the mixture with alkali metal chloride systems, current work reconciles the results of most previous seemingly contradictory experimental studies.",
+          "families": [
+            "copy",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "American Chemical Society (ACS)",
+          "families": [
+            "crossref"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "hybrid",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Roy, S.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Brehm, Martin",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institut für Chemie, Martin-Luther-Universität Halle-Wittenberg, Von-Danckelmann-Platz 4, 06120 Halle (Saale), Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Sharma, S.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Chemistry, University of Iowa, Iowa City, Iowa 52242, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Wu, F.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Chemistry, University of Iowa, Iowa City, Iowa 52242, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Maltsev, D.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Chemistry, University of Tennessee, Knoxville, Tennessee 37996, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Halstenberg, P.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States",
+            "Department of Chemistry, University of Tennessee, Knoxville, Tennessee 37996, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author7:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 7,
+      "author_name": "Gallington, L.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "X-ray Science Division, Advanced Photon Source, Argonne National Laboratory, Argonne, Illinois 60439, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author8:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 8,
+      "author_name": "Mahurin, S.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author9:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 9,
+      "author_name": "Dai, S.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States",
+            "Department of Chemistry, University of Tennessee, Knoxville, Tennessee 37996, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author10:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 10,
+      "author_name": "Ivanov, A.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author11:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 11,
+      "author_name": "Margulis, C.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Chemistry, University of Iowa, Iowa City, Iowa 52242, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author12:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 12,
+      "author_name": "Bryantsev, V.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, United States"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author5:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Maltsev, D.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-5678-1465",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "J. Phys. Chem. B",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": [
+            "The Journal of Physical Chemistry B"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+          ]
+        },
+        {
+          "value": "The Journal of Physical Chemistry B",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3164695199"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:volume",
+      "field": "volume",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "125 (22)",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "125",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1021/acs.jpcb.1c03786"
+          ]
+        },
+        {
+          "value": "125",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3164695199"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author5:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 5,
+      "values_so_far": [
+        {
+          "value": "Maltsev, D.",
+          "families": [
+            "ris",
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author7:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 7,
+      "values_so_far": [
+        {
+          "value": "Gallington, L.",
+          "families": [
+            "ris",
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author8:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 8,
+      "values_so_far": [
+        {
+          "value": "Mahurin, S.",
+          "families": [
+            "ris",
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author10:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 10,
+      "values_so_far": [
+        {
+          "value": "Ivanov, A.",
+          "families": [
+            "ris",
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author11:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 11,
+      "values_so_far": [
+        {
+          "value": "Margulis, C.",
+          "families": [
+            "ris",
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author12:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 12,
+      "values_so_far": [
+        {
+          "value": "Bryantsev, V.",
+          "families": [
+            "ris",
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    }
+  ]
+}

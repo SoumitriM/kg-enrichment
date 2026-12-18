@@ -36,7 +36,7 @@ def trusted(note: str) -> bool:
     return any(t in note for t in TRUSTED)
 
 
-def fetch_pdf(url: str | None, title: str, doi_link: bool = False) -> tuple[bytes | None, str]:
+def fetch_pdf(url: str | None, title: str, doi_link: bool = False, headers: dict | None = None) -> tuple[bytes | None, str]:
     """Download a PDF and check it is this paper. Returns (bytes or None, note).
 
     doi_link: the URL was built from the paper's DOI on the publisher's own site. Old scanned PDFs
@@ -47,7 +47,7 @@ def fetch_pdf(url: str | None, title: str, doi_link: bool = False) -> tuple[byte
     if blocked_source(url):
         return None, f"blocked source: {url}"
     try:
-        r = httpx.get(url, headers=UA, timeout=60, follow_redirects=True)
+        r = httpx.get(url, headers=UA | (headers or {}), timeout=60, follow_redirects=True)
     except httpx.HTTPError as e:
         return None, f"download failed: {type(e).__name__}"
     if r.status_code != 200 or not r.content.startswith(b"%PDF"):

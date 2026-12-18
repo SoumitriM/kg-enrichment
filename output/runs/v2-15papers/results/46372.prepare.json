@@ -1,0 +1,906 @@
+{
+  "ris_id": "46372",
+  "pdf": "output/runs/v2-15papers/review_pdfs/46372.pdf",
+  "pdf_source": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "issn": {
+      "gap": {
+        "target": "paper",
+        "field": "issn",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "1381-1231",
+            "1572-9397"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0",
+          "evidence": "ISSN = ['1381-1231', '1572-9397'], issn-type = [{'value': '1381-1231', 'type': 'print'}, {'value': '1572-9397', 'type': 'electronic'}]"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "1381-1231",
+            "1572-9397"
+          ],
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "primary_location.source.issn = ['1381-1231', '1572-9397']"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "1381-1231",
+            "1572-9397"
+          ],
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0",
+          "evidence": "issn = 1381-1231, eIssn = 1572-9397"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1007/s10732-016-9310-0",
+          "source_url": "https://doi.org/10.1007/s10732-016-9310-0",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1007/s10732-016-9310-0",
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1007/s10732-016-9310-0\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1007/s10732-016-9310-0",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "openalex author ORCID 0000-0003-4970-9574"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4970-9574",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4970-9574/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Schütze, O",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Computer Science Department, CINVESTAV-IPN, Av. IPN 2508, Col. San Pedro Zacatenco, Mexico, C. P. 07360, Mexico"
+          ],
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/009eqmr18",
+              "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Computer Science Department, CINVESTAV-IPN, Av. IPN 2508, Col. San Pedro Zacatenco, Mexico, C. P. 07360, Mexico"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Trautmann, Heike",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Information Systems, University of Münster, Leonardo-Campus 3, 48149, Münster, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4223-5257",
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "openalex author ORCID 0000-0003-4223-5257"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-4223-5257",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-4223-5257/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Rudolph, G",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fakultät für Informatik, Technische Universität Dortmund, 44221, Dortmund, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Fakultät für Informatik, Technische Universität Dortmund, 44221, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Multi-objective optimization",
+            "Evolutionary computation",
+            "Memetic algorithm",
+            "Directed search method",
+            "Hypervolume B Oliver Schütze schuetze@cs.cinvestav.mx"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
+    },
+    "publisher": {
+      "gap": {
+        "target": "paper",
+        "field": "publisher",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Science and Business Media LLC",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0",
+          "evidence": "publisher = \"Springer Science and Business Media LLC\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer US",
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0",
+          "evidence": "publisherName = \"Springer US\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Sosa, Hernandez VA",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1099-8148",
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "openalex author ORCID 0000-0002-1099-8148"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-1099-8148",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-1099-8148/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Sosa, Hernandez VA",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Computer Science Department, CINVESTAV-IPN, Av. IPN 2508, Col. San Pedro Zacatenco, Mexico, C. P. 07360, Mexico"
+          ],
+          "source_url": "https://api.openalex.org/works/W2343982975",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/009eqmr18",
+              "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Computer Science Department, CINVESTAV-IPN, Av. IPN 2508, Col. San Pedro Zacatenco, Mexico, C. P. 07360, Mexico"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "The Hypervolume based Directed Search Method for Multi-Objective Optimization Problems",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "The hypervolume based directed search method for multi-objective optimization problems",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "The hypervolume based directed search method for multi-objective optimization problems",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "The hypervolume based directed search method for multi-objective optimization problems",
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "The Hypervolume based Directed Search Method for Multi-Objective Optimization Problems",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_with_vor",
+      "value": "2016",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2016,
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2016,
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2016",
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "2016",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_paper_veto",
+      "value": [
+        "Schütze",
+        "Sosa",
+        "Trautmann",
+        "Rudolph"
+      ],
+      "families": [
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Schütze",
+            "Sosa",
+            "Trautmann",
+            "Rudolph"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": [
+            "Schütze",
+            "Hernández",
+            "Trautmann",
+            "Rudolph"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+          ]
+        },
+        {
+          "value": [
+            "Schütze",
+            "Hernández",
+            "Trautmann",
+            "Rudolph"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2343982975"
+          ]
+        }
+      ]
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1007/s10732-016-9310-0",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1007/s10732-016-9310-0",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1007/s10732-016-9310-0",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1007/s10732-016-9310-0",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Journal of Heuristics",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Journal of Heuristics"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Journal of Heuristics",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Journal of Heuristics",
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 22,
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "22",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "22",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "22",
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "3",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "3",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "3",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "3",
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "273",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "273",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "273",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "273",
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "273",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_with_vor",
+      "value": "300",
+      "families": [
+        "crossref",
+        "openalex",
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "300",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "300",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "300",
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "300",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        }
+      ],
+      "alternatives": []
+    },
+    "abstract": {
+      "status": "verified_with_vor",
+      "value": "We present a new hybrid evolutionary algorithm for the effective hypervolume approximation of the Pareto front of a given differentiable multi-objective optimization problem. Starting point for the local search (LS) mechanism is a new division of the decision space as we will argue that in each of these regions a different LS strategy seems to be most promising. For the LS in two out of the three regions we will utilize and adapt the Directed Search method which is capable of steering the search into any direction given in objective space and which is thus well suited for the problem at hand. We further on integrate the resulting LS mechanism into SMS-EMOA, a state-of-the-art evolutionary algorithm for hypervolume approximations. Finally, we will present some numerical results on several benchmark problems with two and three objectives indicating the strength and competitiveness of the novel hybrid.",
+      "families": [
+        "springer",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "We present a new hybrid evolutionary algorithm for the effective hypervolume approximation of the Pareto front of a given differentiable multi-objective optimization problem. Starting point for the local search (LS) mechanism is a new division of the decision space as we will argue that in each of these regions a different LS strategy seems to be most promising. For the LS in two out of the three regions we will utilize and adapt the Directed Search method which is capable of steering the search into any direction given in objective space and which is thus well suited for the problem at hand. We further on integrate the resulting LS mechanism into SMS-EMOA, a state-of-the-art evolutionary algorithm for hypervolume approximations. Finally, we will present some numerical results on several benchmark problems with two and three objectives indicating the strength and competitiveness of the novel hybrid.",
+          "source_url": "https://link.springer.com/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "We present a new hybrid evolutionary algorithm for the effective hypervolume approximation of the Pareto front of a given differentiable multi-objective optimization problem. Starting point for the local search (LS) mechanism is a new division of the decision space as we will argue that in each of these regions a different LS strategy seems to be most promising. For the LS in two out of the three regions we will utilize and adapt the Directed Search method which is capable of steering the search into any direction given in objective space and which is thus well suited for the problem at hand. We further on integrate the resulting LS mechanism into SMS-EMOA, a state-of-the-art evolutionary algorithm for hypervolume approximations. Finally, we will present some numerical results on several benchmark problems with two and three objectives indicating the strength and competitiveness of the novel hybrid.",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_with_vor",
+      "value": "Schütze, O",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Oliver Schütze",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Schütze, O",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "review_disagreement",
+      "value": "Sosa, Hernandez VA",
+      "families": [],
+      "support": [],
+      "alternatives": [
+        {
+          "value": "Víctor Adrián Sosa Hernández",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+          ]
+        },
+        {
+          "value": "Víctor Adrián Sosa Hernández",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2343982975"
+          ]
+        }
+      ]
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Trautmann, Heike",
+      "families": [
+        "crossref",
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heike Trautmann",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Trautmann, Heike",
+          "source_url": "https://link.springer.com/content/pdf/10.1007/s10732-016-9310-0.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9788-8282",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9788-8282",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9788-8282/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Rudolph, G",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.crossref.org/works/10.1007/s10732-016-9310-0"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Günter Rudolph",
+          "source_url": "https://api.openalex.org/works/W2343982975"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

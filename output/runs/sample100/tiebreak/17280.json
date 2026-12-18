@@ -1,0 +1,345 @@
+{
+  "ris_id": "17280",
+  "title": "Towards tutoring an interactive robot",
+  "year": "2007",
+  "authors": [
+    "Wrede, Britta",
+    "Rohlfing, Katharina",
+    "Spexard, Thorsten P.",
+    "Fritsch, Jannik"
+  ],
+  "doi": "10.5772/4825",
+  "landing_url": "https://doi.org/10.5772/4825",
+  "allowed_publisher_hosts": [
+    "intechopen.com"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/17280.pdf",
+  "local_pdf_source": "https://www.intechopen.com/citation-pdf-url/189",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\n31\nTowards Tutoring an Interactive Robot\nBritta Wrede, Katharina J. Rohlfing, Thorsten P. Spexard and Jannik Fritsch \nBielefeld University, Applied Computer Science Group \nGermany \n1. Introduction  \n \n \n \nMany classical approaches developed so far for learning in a human-robot interaction \nsetting have focussed on rather low level motor learning by imitation. Some doubts, \nhowever, have been casted on whether with this approach higher level functioning will be \nachieved (Gergeley, 2003). Higher level processes include, for example, the cognitive \ncapability to assign meaning to actions in order to learn from the tutor. Such capabilities \ninvolve that an agent not only needs to be able to mimic the motoric movement of the action \nperformed by the tutor. Rather, it understands the constraints, the means, and the goal(s) of \nan action in the course of its learning process. Further support for this hypothesis comes \nfrom parent-infant instructions where it has been observed that parents are very sensitive \nand adaptive tutors who modify their behaviour to the cognitive needs of their infant \n(Brand et al., 2002).  \nFigure 1. Imitation of deictic gestures for referencing on the same object \nBased on these insights, we have started our research agenda on analysing and modelling \nlearning in a communicative situation by analysing parent-infant instruction scenarios with \nautomatic methods (Rohlfing et al., 2006). Results confirm the well known observation that \nparents modify their behaviour when interacting with their infant. We assume that these \nmodifications do not only serve to keep the infant’s attention but do indeed help the infant \nto understand the actual goal of an action including relevant information such as constraints \nand means by enabling it to structure the action into smaller, meaningful chunks. We were \nSource: Humanoid Robots: Human-like Machines, Book edited by: Matthias Hackel\nISBN 978-3-902613-07-3, pp. 642, Itech, Vienna, Austria, June 2007\nOpen Access Database www.i-techonline.com\n\n--- page 2 ---\nHumanoid Robots, Human-like Machines \n602\nable to determine first objective measurements from video as well as audio streams that can \nserve as cues for this information in order to facilitate learning of actions. \nOur research goal is to implement such a mechanism on a robot. Our robot platform Barthoc\n(Bielefeld Anthropomorphic RoboT for Human-Oriented Communication) (Hackel et al., \n2006) has a human-like appearance and can engage in human-like interactions. It \nencompasses a basic attention system that allows it to focus the attention on a human \ninteraction partner, thus maintaining the system’s attention on the tutor. Subsequently, it \ncan engage in a grounding-based dialog to facilitate human robot interaction.  \nBased on our findings on learning in parent-infant interaction and Barthoc’s functionality as \ndescribed in this Chapter, our next step will be to integrate algorithms for detecting infant-\ndirected actions that help the system to decide when to learn and when to stop learning (see \nFig. 1). Furthermore, we will use prosodic measures and correlate them with the observed \nhand movements in order to help structuring the demonstrated action. By implementing \nour model of communication-based action acquisition on the robot-platform Barthoc we will \nbe able to study the effects of tutoring in detail and to enhance our understanding of the \ninterplay between representation and communication.  \n2. Related Work \nThe work plan of social robotics for the next future is to create a robot that can observe a \ntask performed by a human (Kuniyoshi et al., 1994) and interpret the observed motor \npattern as a meaningful behaviour in such a manner that the meanings or goals of actions \ncan activate a motor program within the robot.  \nWithin the teaching by showing paradigm (Kuniyoshi et al., 1994), the first step according to \nthis work plan has been accomplished by focussing on mapping motor actions. Research has \nbeen done on perception and formation of internal representation of the actions that the \nrobot perceives (Kuniyoshi et al., 1994), (Wermter et al., 2005). However, from the ongoing \nresearch we know that one of the greatest challenges for robotics is how to design the \ncompetence not only of imitating but of action understanding. From a developmental \npsychology perspective Gergely (2003) has pointed out that the so far pursued notion of \nlearning lacks higher-level processes that include “understanding” of the semantics in terms \nof goal, means and constraints. What is meant by this critique is the point that robots \nlearning from human partners not only should know how to imitate (Breazeal et al., 2002) \n(Demiris et al., 1996) and when to imitate (Fritsch et al., 2005) but should be able to come up \nwith their own way of reproducing the achieved change of state in the environment. This \nchallenge, however, is tightly linked to another challenge, occurring exactly because of the \nhigh degree of freedom of how to achieve a goal. This forms the complexity of human \nactions, and the robot has to cope with action variations, which means that when comparing \nacross subjects, most actions typically appear variable at a level of task instruction. In other \nwords, we believe that the invariants of action, which are the holy grail of action learning, \nwill not be discovered by analyzing the “appearance” of a demonstrated action but only by \nlooking at the higher level of semantics. One modality that is pre-destined for analyzing \nsemantics is speech. We therefore advocate the use of multiple modalities, including speech, \nin order to derive the semantics of actions. \nSo far these points have barely been addressed in robotics: Learning of robots usually \nconsists of uni-modal abstract learning scenarios involving generally the use of vision \nsystems to track movements and transform observed movements to ones own morphology \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "gold",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Wrede, Britta",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Bielefeld University, Applied Computer Science Group Germany"
+          ],
+          "families": [
+            "copy",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Rohlfing, Katharina",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Bielefeld University, Applied Computer Science Group Germany"
+          ],
+          "families": [
+            "copy",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Spexard, Thorsten P.",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Bielefeld University, Applied Computer Science Group Germany"
+          ],
+          "families": [
+            "copy",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Fritsch, Jannik",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Bielefeld University, Applied Computer Science Group Germany"
+          ],
+          "families": [
+            "copy",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "publisher place",
+      "field": "publisher place",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Rohlfing, Katharina",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-9943-5279",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Spexard, Thorsten P.",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Fritsch, Jannik",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:authors",
+      "field": "authors",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": [
+            "Wrede",
+            "Rohlfing",
+            "Spexard",
+            "Fritsch"
+          ],
+          "families": [
+            "ris",
+            "copy"
+          ]
+        },
+        {
+          "value": [
+            "Wrede",
+            "J.",
+            "P.",
+            "Fritsch"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.5772/4825"
+          ]
+        },
+        {
+          "value": [
+            "Wrede",
+            "Jahn",
+            "Thorsten",
+            "Fritsch"
+          ],
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2147687683"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "601",
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "verified_one_source",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "612",
+          "families": [
+            "ris"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:publisher",
+      "field": "publisher",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "ARS",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "I-Tech Education and Publishing",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.5772/4825"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author2:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 2,
+      "values_so_far": [
+        {
+          "value": "Rohlfing, Katharina",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "Katharina J.",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.5772/4825"
+          ]
+        },
+        {
+          "value": "Katharina Jahn",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2147687683"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:author3:name",
+      "field": "name",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": 3,
+      "values_so_far": [
+        {
+          "value": "Spexard, Thorsten P.",
+          "families": [
+            "ris",
+            "copy"
+          ]
+        },
+        {
+          "value": "Thorsten P.",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.5772/4825"
+          ]
+        },
+        {
+          "value": "P. Thorsten",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2147687683"
+          ]
+        }
+      ]
+    }
+  ]
+}

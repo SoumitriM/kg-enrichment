@@ -1,0 +1,1237 @@
+{
+  "ris_id": "39662",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Precious metals and liquid crystals (LC) are quite different yet share some common features, for example, their beauty, distinguished optical properties and a competition of high prices per gramme. Triggered by the vision of artificial materials with extremely unusual properties (metamaterials), facilitated by the methods of modern nanotechnology and motivated by John Goodby’s and other colleagues’ synthetic activities, combinations of LCs and gold nanoparticles or nanostructures have attracted much attention during the last decade. This noncomprehensive article describes some examples and insights in this field. Perspectives and opportunities of further research are discussed.",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1080/02678292.2017.1359692",
+          "source_url": "https://doi.org/10.1080/02678292.2017.1359692",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1080/02678292.2017.1359692",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1080/02678292.2017.1359692\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1080/02678292.2017.1359692",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Atorf, Bernhard",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Funck, Timon",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/05591te55",
+              "name": "Ludwig-Maximilians-Universität München"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Hegmann, Torsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Liquid Crystal Institute, Kent State University, Kent, OH, USA"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Liquid Crystal Institute, Kent State University, Kent, OH, USA"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/049pfb863",
+              "name": "Kent State University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Kempter, Susanne",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/05591te55",
+              "name": "Ludwig-Maximilians-Universität München"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Liedl, Tim",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/05591te55",
+              "name": "Ludwig-Maximilians-Universität München"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Martens, Kevin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Faculty of Physics, Ludwig-Maximilians-Universität, München, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/05591te55",
+              "name": "Ludwig-Maximilians-Universität München"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author7:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 7,
+        "author_name": "Mühlenbernd, Holger",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author8:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 8,
+        "author_name": "Zentgraf, Thomas",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author9:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 9,
+        "author_name": "Zhang, Bingru",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author10:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 10,
+        "author_name": "Kitzerow, Heinz-Siegfried",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author11:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 11,
+        "author_name": "Urbanski, Martin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-7621-9629",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "openalex author ORCID 0000-0002-7621-9629"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-7621-9629",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-7621-9629/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author11:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 11,
+        "author_name": "Urbanski, Martin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692",
+          "evidence": "author[].affiliation[].name"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Center for Optoelectronics and Photonics Paderborn, University of Paderborn, Paderborn, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "volume": {
+      "gap": {
+        "target": "paper",
+        "field": "volume",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Atorf, Bernhard",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Funck, Timon",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2139-7636",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "openalex author ORCID 0000-0003-2139-7636"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Hegmann, Torsten",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-6664-6598",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "openalex author ORCID 0000-0002-6664-6598"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Kempter, Susanne",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Liedl, Tim",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-0040-0173",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "openalex author ORCID 0000-0002-0040-0173"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Martens, Kevin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-5694-0857",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "openalex author ORCID 0000-0002-5694-0857"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author7:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 7,
+        "author_name": "Mühlenbernd, Holger",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author9:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 9,
+        "author_name": "Zhang, Bingru",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-9629-5883",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "openalex author ORCID 0000-0001-9629-5883"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author10:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 10,
+        "author_name": "Kitzerow, Heinz-Siegfried",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3808-7888",
+          "source_url": "https://api.openalex.org/works/W2741724498",
+          "evidence": "openalex author ORCID 0000-0003-3808-7888"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Liquid crystals and precious metal: from nanoparticle dispersions to functional plasmonic nanostructures",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Liquid crystals and precious metal: from nanoparticle dispersions to functional plasmonic nanostructures",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Liquid crystals and precious metal: from nanoparticle dispersions to functional plasmonic nanostructures",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2017",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2017,
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2017,
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Atorf",
+        "Funck",
+        "Hegmann",
+        "Kempter",
+        "Liedl",
+        "Martens",
+        "Mühlenbernd",
+        "Zentgraf",
+        "Zhang",
+        "Kitzerow",
+        "Urbanski"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Atorf",
+            "Funck",
+            "Hegmann",
+            "Kempter",
+            "Liedl",
+            "Martens",
+            "Mühlenbernd",
+            "Zentgraf",
+            "Zhang",
+            "Kitzerow",
+            "Urbanski"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Atorf",
+            "Funck",
+            "Hegmann",
+            "Kempter",
+            "Liedl",
+            "Martens",
+            "Mühlenbernd",
+            "Zentgraf",
+            "Zhang",
+            "Kitzerow",
+            "Urbanski"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1080/02678292.2017.1359692",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1080/02678292.2017.1359692",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1080/02678292.2017.1359692",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Liquid Crystals",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Liquid Crystals"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Liquid Crystals",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0267-8292",
+        "1366-5855"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0267-8292",
+            "1366-5855"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0267-8292",
+            "1366-5855"
+          ],
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "19",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "19",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "19",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Informa UK Limited",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Informa UK Limited",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Atorf, Bernhard",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bernhard Atorf",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bernhard Atorf",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Funck, Timon",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Timon Funck",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Timon Funck",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_agreement",
+      "value": "Hegmann, Torsten",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Torsten Hegmann",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Torsten Hegmann",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Kempter, Susanne",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Susanne Kempter",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Susanne Kempter",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_agreement",
+      "value": "Liedl, Tim",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Tim Liedl",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Tim Liedl",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_agreement",
+      "value": "Martens, Kevin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Kevin Martens",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Kevin Martens",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author7:name": {
+      "status": "verified_agreement",
+      "value": "Mühlenbernd, Holger",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Holger Mühlenbernd",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Holger Mühlenbernd",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:name": {
+      "status": "verified_agreement",
+      "value": "Zentgraf, Thomas",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Thomas Zentgraf",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Thomas Zentgraf",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author8:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-8662-1101",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-8662-1101",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author9:name": {
+      "status": "verified_agreement",
+      "value": "Zhang, Bingru",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Bingru Zhang",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Bingru Zhang",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author10:name": {
+      "status": "verified_agreement",
+      "value": "Kitzerow, Heinz-Siegfried",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Heinz Kitzerow",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Heinz‐S. Kitzerow",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    },
+    "author11:name": {
+      "status": "verified_agreement",
+      "value": "Urbanski, Martin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Martin Urbanski",
+          "source_url": "https://api.crossref.org/works/10.1080/02678292.2017.1359692"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Martin Urbanski",
+          "source_url": "https://api.openalex.org/works/W2741724498"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

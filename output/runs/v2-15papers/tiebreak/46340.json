@@ -1,0 +1,150 @@
+{
+  "ris_id": "46340",
+  "title": "A Recommender System Based on Omni-Channel Customer Data",
+  "year": "2019",
+  "authors": [
+    "Carnein, Matthias",
+    "Homann, Leschek",
+    "Trautmann, Heike",
+    "Vossen, Gottfried"
+  ],
+  "doi": "10.1109/cbi.2019.00015",
+  "landing_url": "https://doi.org/10.1109/cbi.2019.00015",
+  "allowed_publisher_hosts": [
+    "ieeexplore.ieee.org"
+  ],
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46340.pdf",
+  "local_pdf_source": "https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=8808058",
+  "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nA Recommender System Based on\nOmni-Channel Customer Data\nMatthias Carnein, Leschek Homann, Heike Trautmann and Gottfried Vossen\nDepartment of Information Systems, University of Münster\nMünster, Germany\nEmail: {Matthias.Carnein, Leschek.Homann, Heike.Trautmann, Gottfried.Vossen}@wi.uni-muenster.de\nAbstract—Recommender systems aim to provide person-\nalized suggestions to customers which products to buy or\nservices to consume. They can help to increase sales by helping\ncustomers discover new and relevant products. Traditionally,\nrecommender systems use the purchase history of a customer,\ne.g., the purchased quantity or properties of the items. While\nthis allows to build personalized recommendations, it is a\nvery limited view of the problem. Nowadays, extensive in-\nformation about customers and their personal preferences is\navailable which goes far beyond their purchase behaviour. For\nexample, customers reveal their preferences in social media,\nby their browsing habits and online search behaviour or their\ninterest in speciﬁc newsletters. In this paper, we investigate\nhow information from different sources and channels can be\ncollected and incorporated into the recommendation process.\nWe demonstrate this, based on a real-life case study of a retailer\nwith several million transactions. We discuss how to employ\na recommender system in this scenario, evaluate various\nrecommendation strategies and describe how to incorporate\ninformation from different sources and channels, both internal\nand external. Our results show that the recommendations can\nbe better tailored to the personal preferences of customers.\nKeywords-Recommender Systems; Omni-Channel; Machine\nLearning;\nI. INTRODUCTION\nIn the past, retailers were mostly passive actors which\noffered numerous products to customers. Based on the in-\ncreasing catalogue size, growing competition and digitization,\na new approach to actively recommend products became\nmore popular. Its goal is to help customers sift through\nthe catalogue of products by recommending items that a\ncustomer might like. Nowadays, the success of a retailer is\nclosely related to a well implemented recommender system\n[1]. Modern recommender systems essentially recommend\nproducts that users with similar preference liked.\nIn this paper, we show how to implement a recommender\nsystem based on transactional data from a real-life case\nstudy of an on- and ofﬂine retailer with several million\ntransactions. In particular, we show that there is much more\ninformation available beyond the purchase history which can\nimprove the recommendation process. For example, we infer\npreference of a customer by analysing its search and browsing\nbehaviour on the company’s website. The underlying idea\nis that searching for products and browsing product pages\nalready indicates preference. Similarly, we utilize newsletter\nsubscriptions and click-rates as well as data from social\nmedia sources. Speciﬁcally, the customer’s like, share and\npost behaviour helps to understand what products he or\nshe might be interested in. Beyond this, we also propose\nhow to improve the timing of recommendations by detecting\nwhen users might be interested. We demonstrate that our\napproach allows to extract better preference indicators and\nmakes accurate recommendations. We term our approach\nan omni-channel recommender system since it integrates\nand uses information from all available channels and data\nsources.\nThe structure of this paper is as follows: Section II\nintroduces the relevant literature for recommender systems.\nThen, Section III outlines our case study and shows how\ninformation from various sources can be collected and used\nto build an improved recommender system. In Section IV,\nwe perform extensive experiments and evaluate our approach\non a large real-life dataset. Additionally, Section V proposes\nhow to improve the timing of recommendations. Finally,\nSection VI concludes the paper and gives an outlook on\npossible improvements.\nII. BACKGROUND ON RECOMMENDER SYSTEMS\nRecommender systems are typically based on user feed-\nback where a user expresses to what degree he or she likes a\nproduct. A typical example of this are movie ratings where the\nuser gives a rating between one and ﬁve stars. Recommender\nsystems then try to estimate the number of stars for unwatched\nmovies and generate a list from most suitable to least suitable\nrecommendations.\nAmong the most popular approaches for recommender\nsystems are Content-based and Collaborative Filtering (CF)\napproaches [2], [3]. Content-based approaches recommend\nitems that have similar properties as items that a user\npreviously liked. As an example, for movie recommendations,\na content-based recommender system could recommend other\nmovies of the same genre or similar actors. Collaborat-\nive Filtering approaches, however, recommend items that\nusers with similar preference liked. Therefore, this uses\nthe collective purchase patterns of users rather than item\nproperties. We focus on this approach, since it has generally\n65\n2019 IEEE 21st Conference on Business Informatics (CBI)\n978-1-7281-0650-2/19/$31.00 ©2019 IEEE\nDOI 10.1109/CBI.2019.00015\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 09,2026 at 14:54:29 UTC from IEEE Xplore.  Restrictions apply. \n\n--- page 2 ---\ni1 i2 i3 i4 i5\nu1 3\n4\n4\nu2 1\n? 2 3\nu3\n5\nu4 1\n3 2 3\nr̂2,3 = 3\n(a) User-based CF\ni1 i2 i3 i4 i5\nu1 3\n4\n4\nu2 1\n? 2 3\nu3\n5\nu4 1\n3 2 3\nr̂2,3 = 3\n(b) Item-based CF\nFigure 1.\nK-Nearest Neighbour example using k = 1.\nshown to produce more accurate results [4]. Famous retailers\nand content providers such as Amazon and Netﬂix have\nimplemented such systems with great success [5], [6]. For\nmore information on recommender systems we refer to [2],\n[7], [8]. An overview of the evaluation of recommender\nsystems can be found in [9].\nIn the following, the indices u and v are reserved for users\nand i and j for items. When a user u rates an item i the\nrating is denoted as ru,i and all ratings are stored in a large\nbut sparse user-item matrix. A rating prediction is denoted\nas r̂.\nA. k-Nearest Neighbour\nAn example of Collaborative Filtering is the k-Nearest\nNeighbour (k-NN) approach [2]. The basic idea is to search\nfor “like-minded” users and use their rating of an item for\nthe prediction. This approach is usually referred to as user-\nbased Collaborative Filtering. More speciﬁcally, the algorithm\ncomputes a similarity score s between users to identify the k\nusers with the most similar rating behaviour. The prediction\nis then calculated as the weighted average of the rating from\nthese neighbours:\nr̂u,i =\n\u0002\nv∈V su,v · rv,i\n\u0002\nv∈V su,v\n,\n(1)\nwhere V is the set of k-nearest neighbours of u. Figure 1(a)\nshows a simple example for k = 1. As an extension it is\nalso possible to include biases which factor in the average\nrating behaviour of u and v:\nr̂u,i = ru +\n\u0002\nv∈K su,v · (rv,i −rv)\n\u0002\nv∈K su,v\n.\n(2)\nA problem with the user-based approach is that it requires\na similarity comparison between all pairs of users. This\nis not scalable to a scenario of reasonable size due to the\nlarge number of users and the complexity of computing all\npairwise similarities. However, a simpler formulation of the\nsame idea is possible by computing a similarity score between\nitems based on whether they have been rated similarly by\nusers (Figure 1(b)). This is called item-based Collaborative\nFiltering and since the number of items is usually much\nsmaller than the number of users, it is computationally less\ni1 i2 i3 i4 i5\nu1\nu2\nu3\nu4\nu1\nu2\nu3\nu4\ni1 i2 i3 i4 i5\nfi1\nfi2\nfu1fu2\n≈\n×\nUser-item Matrix\nUser Factors xT\nItem Factors y\nFigure 2.\nApproximation of the user-item matrix using two user and item\nfactors.\ndemanding [10]. Again, the prediction is computed as the\nweighted average of the rating from neighbouring items:\nr̂u,i =\n\u0002\nj∈J si,j · ru,j\n\u0002\nj∈J si,j\n,\n(3)\nwhere J is the set of k-nearest items of i. A popular approach\nto compute the similarities between items or users is the\nadjusted cosine similarity [3], [2], e.g., for item-based CF:\nsi,j =\n\u0002\nu∈U(ru,i −ru)(ru,j −ru)\n\u0003\u0002\nu∈U(ru,i −ru)2\u0003\u0002\nu∈U(ru,j −ru)2 .\n(4)\nwhere U is the set of users that rated both items i and j\nand ru is the average rating of user u. Possible alternatives\nare the closely related Pearson’s correlation coefﬁcient or\nSpearman’s rank correlation coefﬁcient.\nB. Singular Value Decomposition\nOne of the most popular algorithms for recommender\nsystems is Singular Value Decomposition (SVD). SVD is a\nmatrix factorization approach which can decompose the large\nmatrix of user-item ratings in two much smaller matrices\n(Figure 2) [11]. Speciﬁcally, the idea is that there exist\nsome unknown factors that explain how a user rates an\nitem. These factors could be the colour of a product, genre\nof a movie or aspects much more abstract and harder to\ninterpret. Subsequently, the user preference captures how\nmuch interest a user has in that aspect. The user preference\nxu and degree to which the item exhibits this property yi\ncan then estimate the rating using the inner product:\nr̂u,i = xT\nu yi.\n(5)\nAs a result, the prediction does not require the full user-item\nmatrix but only a user chosen number of latent factors for\nprediction.\nIn order to obtain the latent factors, an optimization task\nis used which minimizes the regularized squared prediction\nerror:\nmin\nx∗,y∗\n\u0004\nru,i∈R\n(ru,i −r̂u,i)2 + λ(∥xu∥2 + ∥yi∥2),\n(6)\nwhere R is the set of all available ratings and λ a regular-\nization factor. While the ﬁrst term minimizes the squared\nprediction error, the second term prevents overﬁtting.\n66\nAuthorized licensed use limited to: UNIVERSITÄTSBIBLIOTHEK PADERBORN. Downloaded on December 09,2026 at 14:54:29 UTC from IEEE Xplore.  Restrictions apply. \n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "closed",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "editors",
+      "field": "editors",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "issn",
+      "field": "issn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "isbn",
+      "field": "isbn",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "volume",
+      "field": "volume",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author1:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Carnein, Matthias",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-6117-626X",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Homann, Leschek",
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "author4:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Vossen, Gottfried",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-1478-2838",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:venue (journal / proceedings / book title)",
+      "field": "venue (journal / proceedings / book title)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "Proceedings of the 21$^st$ IEEE Conference on Business Informatics (CBI’ 19)",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "IEEE Conference on Business Informatics",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W2945539327"
+          ]
+        },
+        {
+          "value": [
+            "2019 IEEE 21st Conference on Business Informatics (CBI)"
+          ],
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1109/cbi.2019.00015"
+          ]
+        }
+      ]
+    }
+  ]
+}

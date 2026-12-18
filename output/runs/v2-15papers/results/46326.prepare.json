@@ -20,9 +20,16 @@
           "value": "Springer International Publishing",
           "source_url": "https://api.crossref.org/works/10.1007/978-3-030-53552-0_10",
           "evidence": "publisher = \"Springer International Publishing\""
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer International Publishing",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-53552-0_10",
+          "evidence": "publisherName = \"Springer International Publishing\""
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "issn": {
       "gap": {
@@ -74,9 +81,19 @@
           ],
           "source_url": "https://api.crossref.org/works/10.1007/978-3-030-53552-0_10",
           "evidence": "ISBN = ['9783030535513', '9783030535520'], isbn-type = [{'value': '9783030535513', 'type': 'print'}, {'value': '9783030535520', 'type': 'electronic'}]"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "978-3-030-53551-3",
+            "978-3-030-53552-0"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-53552-0_10",
+          "evidence": "printIsbn = 978-3-030-53551-3, electronicIsbn = 978-3-030-53552-0"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_agreement"
     },
     "volume": {
       "gap": {
@@ -172,10 +189,25 @@
             "University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3015626561",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-53552-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -193,10 +225,25 @@
             "University of Münster, Münster, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W3015626561",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/00pd74e08",
+              "name": "University of Münster"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Münster, Münster, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-53552-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:orcid": {
       "gap": {
@@ -240,10 +287,25 @@
             "University of Waikato, Hamilton, New Zealand"
           ],
           "source_url": "https://api.openalex.org/works/W3015626561",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/013fsnh78",
+              "name": "University of Waikato"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Waikato, Hamilton, New Zealand"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-53552-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author4:affiliation at time of publication": {
       "gap": {
@@ -261,10 +323,25 @@
             "University of Waikato, Hamilton, New Zealand"
           ],
           "source_url": "https://api.openalex.org/works/W3015626561",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/013fsnh78",
+              "name": "University of Waikato"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "University of Waikato, Hamilton, New Zealand"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-53552-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "keywords": {
       "gap": {
@@ -274,8 +351,22 @@
         "author_name": null,
         "level": "required"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Stream clustering",
+            "Data streams",
+            "Automated Machine Learning",
+            "Algorithm configuration",
+            "Algorithm selection"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-030-53552-0_10.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_by_vor"
     },
     "editors": {
       "gap": {
@@ -285,8 +376,19 @@
         "author_name": null,
         "level": "optional"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Kotsireas, Ilias S.",
+            "Pardalos, Panos M."
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-030-53552-0_10",
+          "evidence": "bookEditors = ['Kotsireas, Ilias S.', 'Pardalos, Panos M.']"
+        }
+      ],
+      "after_code": "verified_one_source"
     },
     "author1:orcid": {
       "gap": {
@@ -334,6 +436,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -348,6 +451,12 @@
           "source": "openalex",
           "value": "confStream: Automated Algorithm Selection and Configuration of Stream Clustering Algorithms",
           "source_url": "https://api.openalex.org/works/W3015626561"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "confStream: Automated Algorithm Selection and Configuration of Stream Clustering Algorithms",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-53552-0_10"
         },
         {
           "family": "vor",
@@ -365,6 +474,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -379,6 +489,12 @@
           "source": "openalex",
           "value": 2020,
           "source_url": "https://api.openalex.org/works/W3015626561"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2020",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-53552-0_10"
         },
         {
           "family": "vor",
@@ -478,6 +594,15 @@
       "families": [],
       "support": [],
       "alternatives": [
+        {
+          "value": "Learning and Intelligent Optimization",
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-030-53552-0_10"
+          ]
+        },
         {
           "value": [
             "Lecture Notes in Computer Science",
@@ -583,9 +708,16 @@
       "status": "verified_with_vor",
       "value": "Machine learning has become one of the most important tools in data analysis. However, selecting the most appropriate machine learning algorithm and tuning its hyperparameters to their optimal values remains a difficult task. This is even more difficult for streaming applications where automated approaches are often not available to help during algorithm selection and configuration. This paper proposes the first approach for automated algorithm selection and configuration of stream clustering algorithms. We train an ensemble of different stream clustering algorithms and configurations in parallel and use the best performing configuration to obtain a clustering solution. By drawing new configurations from better performing ones, we are able to improve the ensemble performance over time. In large experiments on real and artificial data we show how our ensemble approach can improve upon default configurations and can also compete with a-posteriori algorithm configuration. Our approach is considerably faster than a-posteriori approaches and applicable in real-time. In addition, it is not limited to stream clustering and can be generalised to all streaming applications, including stream classification and regression.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Machine learning has become one of the most important tools in data analysis. However, selecting the most appropriate machine learning algorithm and tuning its hyperparameters to their optimal values remains a difficult task. This is even more difficult for streaming applications where automated approaches are often not available to help during algorithm selection and configuration. This paper proposes the first approach for automated algorithm selection and configuration of stream clustering algorithms. We train an ensemble of different stream clustering algorithms and configurations in parallel and use the best performing configuration to obtain a clustering solution. By drawing new configurations from better performing ones, we are able to improve the ensemble performance over time. In large experiments on real and artificial data we show how our ensemble approach can improve upon default configurations and can also compete with a-posteriori algorithm configuration. Our approach is considerably faster than a-posteriori approaches and applicable in real-time. In addition, it is not limited to stream clustering and can be generalised to all streaming applications, including stream classification and regression.",
+          "source_url": "https://link.springer.com/10.1007/978-3-030-53552-0_10"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

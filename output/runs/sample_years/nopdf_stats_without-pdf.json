@@ -1,0 +1,4698 @@
+{
+ "papers": [
+  "51010",
+  "59277",
+  "68021",
+  "56679",
+  "67623",
+  "65167",
+  "61275",
+  "54106",
+  "60126",
+  "59745",
+  "67898",
+  "64945",
+  "64907"
+ ],
+ "answers_by_rule": {
+  "no answer": 109,
+  "one source, not OpenAlex": 71,
+  "ORCID record name": 15,
+  "two sources agree": 59,
+  "publisher": 2
+ },
+ "stats": {
+  "Workflow, no PDF, no agent": {
+   "doi": {
+    "n": 13,
+    "tp": 5,
+    "fp": 0,
+    "fn": 1,
+    "tn": 7,
+    "precision": "100.0% [57-100]",
+    "recall": "83.3% [44-97]",
+    "accuracy": "92.3% [67-99]",
+    "f1": "0.909"
+   },
+   "ALL": {
+    "n": 256,
+    "tp": 144,
+    "fp": 0,
+    "fn": 3,
+    "tn": 97,
+    "unverified": 12,
+    "precision": "92.3% [87-96]",
+    "recall": "98.0% [94-99]",
+    "accuracy": "94.1% [91-96]",
+    "f1": "0.950"
+   },
+   "isbn": {
+    "n": 9,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "tn": 6,
+    "precision": "100.0% [44-100]",
+    "recall": "100.0% [44-100]",
+    "accuracy": "100.0% [70-100]",
+    "f1": "1.000"
+   },
+   "first page (or article number)": {
+    "n": 12,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "tn": 5,
+    "precision": "100.0% [65-100]",
+    "recall": "100.0% [65-100]",
+    "accuracy": "100.0% [76-100]",
+    "f1": "1.000"
+   },
+   "last page (or article number)": {
+    "n": 12,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "tn": 5,
+    "precision": "100.0% [65-100]",
+    "recall": "100.0% [65-100]",
+    "accuracy": "100.0% [76-100]",
+    "f1": "1.000"
+   },
+   "keywords": {
+    "n": 12,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [76-100]",
+    "f1": "0.000"
+   },
+   "volume": {
+    "n": 12,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 8,
+    "precision": "100.0% [51-100]",
+    "recall": "100.0% [51-100]",
+    "accuracy": "100.0% [76-100]",
+    "f1": "1.000"
+   },
+   "publisher place": {
+    "n": 3,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [44-100]",
+    "f1": "0.000"
+   },
+   "open-access status": {
+    "n": 12,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "tn": 6,
+    "unverified": 5,
+    "precision": "16.7% [3-56]",
+    "recall": "100.0% [21-100]",
+    "accuracy": "58.3% [32-81]",
+    "f1": "0.286"
+   },
+   "orcid": {
+    "n": 27,
+    "tp": 16,
+    "fp": 0,
+    "fn": 0,
+    "tn": 11,
+    "precision": "100.0% [81-100]",
+    "recall": "100.0% [81-100]",
+    "accuracy": "100.0% [88-100]",
+    "f1": "1.000"
+   },
+   "affiliation at time of publication": {
+    "n": 27,
+    "tp": 10,
+    "fp": 0,
+    "fn": 0,
+    "tn": 14,
+    "unverified": 3,
+    "precision": "76.9% [50-92]",
+    "recall": "100.0% [72-100]",
+    "accuracy": "88.9% [72-96]",
+    "f1": "0.870"
+   },
+   "title": {
+    "n": 13,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": "100.0% [77-100]",
+    "recall": "100.0% [77-100]",
+    "accuracy": "100.0% [77-100]",
+    "f1": "1.000"
+   },
+   "year": {
+    "n": 13,
+    "tp": 12,
+    "fp": 0,
+    "fn": 1,
+    "tn": 0,
+    "precision": "100.0% [76-100]",
+    "recall": "92.3% [67-99]",
+    "accuracy": "92.3% [67-99]",
+    "f1": "0.960"
+   },
+   "authors": {
+    "n": 13,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": "100.0% [77-100]",
+    "recall": "100.0% [77-100]",
+    "accuracy": "100.0% [77-100]",
+    "f1": "1.000"
+   },
+   "venue (journal / proceedings / book title)": {
+    "n": 12,
+    "tp": 10,
+    "fp": 0,
+    "fn": 1,
+    "tn": 1,
+    "precision": "100.0% [72-100]",
+    "recall": "90.9% [62-98]",
+    "accuracy": "91.7% [65-99]",
+    "f1": "0.952"
+   },
+   "publisher": {
+    "n": 13,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "tn": 6,
+    "precision": "100.0% [65-100]",
+    "recall": "100.0% [65-100]",
+    "accuracy": "100.0% [77-100]",
+    "f1": "1.000"
+   },
+   "abstract": {
+    "n": 13,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "tn": 6,
+    "unverified": 4,
+    "precision": "42.9% [16-75]",
+    "recall": "100.0% [44-100]",
+    "accuracy": "69.2% [42-87]",
+    "f1": "0.600"
+   },
+   "name": {
+    "n": 27,
+    "tp": 27,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": "100.0% [88-100]",
+    "recall": "100.0% [88-100]",
+    "accuracy": "100.0% [88-100]",
+    "f1": "1.000"
+   },
+   "issn": {
+    "n": 6,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 4,
+    "precision": "100.0% [34-100]",
+    "recall": "100.0% [34-100]",
+    "accuracy": "100.0% [61-100]",
+    "f1": "1.000"
+   },
+   "issue": {
+    "n": 4,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0,
+    "precision": "100.0% [51-100]",
+    "recall": "100.0% [51-100]",
+    "accuracy": "100.0% [51-100]",
+    "f1": "1.000"
+   },
+   "edition": {
+    "n": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [21-100]",
+    "f1": "0.000"
+   },
+   "editors": {
+    "n": 2,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [34-100]",
+    "f1": "0.000"
+   }
+  },
+  "OpenAlex alone": {
+   "doi": {
+    "n": 13,
+    "tp": 4,
+    "fp": 1,
+    "fn": 2,
+    "tn": 7,
+    "precision": "80.0% [38-96]",
+    "recall": "66.7% [30-90]",
+    "accuracy": "84.6% [58-96]",
+    "f1": "0.727"
+   },
+   "ALL": {
+    "n": 256,
+    "tp": 65,
+    "fp": 3,
+    "fn": 82,
+    "tn": 97,
+    "unverified": 12,
+    "precision": "81.2% [71-88]",
+    "recall": "44.2% [36-52]",
+    "accuracy": "63.3% [57-69]",
+    "f1": "0.573"
+   },
+   "isbn": {
+    "n": 9,
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "tn": 6,
+    "precision": "n/a",
+    "recall": "0.0% [0-56]",
+    "accuracy": "66.7% [35-88]",
+    "f1": "0.000"
+   },
+   "first page (or article number)": {
+    "n": 12,
+    "tp": 3,
+    "fp": 0,
+    "fn": 4,
+    "tn": 5,
+    "precision": "100.0% [44-100]",
+    "recall": "42.9% [16-75]",
+    "accuracy": "66.7% [39-86]",
+    "f1": "0.600"
+   },
+   "last page (or article number)": {
+    "n": 12,
+    "tp": 2,
+    "fp": 0,
+    "fn": 5,
+    "tn": 5,
+    "precision": "100.0% [34-100]",
+    "recall": "28.6% [8-64]",
+    "accuracy": "58.3% [32-81]",
+    "f1": "0.444"
+   },
+   "keywords": {
+    "n": 12,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 12,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [76-100]",
+    "f1": "0.000"
+   },
+   "volume": {
+    "n": 12,
+    "tp": 2,
+    "fp": 0,
+    "fn": 2,
+    "tn": 8,
+    "precision": "100.0% [34-100]",
+    "recall": "50.0% [15-85]",
+    "accuracy": "83.3% [55-95]",
+    "f1": "0.667"
+   },
+   "publisher place": {
+    "n": 3,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [44-100]",
+    "f1": "0.000"
+   },
+   "open-access status": {
+    "n": 12,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "tn": 6,
+    "unverified": 5,
+    "precision": "0.0% [-0-43]",
+    "recall": "0.0% [0-79]",
+    "accuracy": "50.0% [25-75]",
+    "f1": "0.000"
+   },
+   "orcid": {
+    "n": 27,
+    "tp": 12,
+    "fp": 0,
+    "fn": 4,
+    "tn": 11,
+    "precision": "100.0% [76-100]",
+    "recall": "75.0% [51-90]",
+    "accuracy": "85.2% [68-94]",
+    "f1": "0.857"
+   },
+   "affiliation at time of publication": {
+    "n": 27,
+    "tp": 8,
+    "fp": 0,
+    "fn": 2,
+    "tn": 14,
+    "unverified": 3,
+    "precision": "72.7% [43-90]",
+    "recall": "80.0% [49-94]",
+    "accuracy": "81.5% [63-92]",
+    "f1": "0.762"
+   },
+   "title": {
+    "n": 13,
+    "tp": 5,
+    "fp": 0,
+    "fn": 8,
+    "tn": 0,
+    "precision": "100.0% [57-100]",
+    "recall": "38.5% [18-64]",
+    "accuracy": "38.5% [18-64]",
+    "f1": "0.556"
+   },
+   "year": {
+    "n": 13,
+    "tp": 4,
+    "fp": 1,
+    "fn": 9,
+    "tn": 0,
+    "precision": "80.0% [38-96]",
+    "recall": "30.8% [13-58]",
+    "accuracy": "30.8% [13-58]",
+    "f1": "0.444"
+   },
+   "authors": {
+    "n": 13,
+    "tp": 5,
+    "fp": 0,
+    "fn": 8,
+    "tn": 0,
+    "precision": "100.0% [57-100]",
+    "recall": "38.5% [18-64]",
+    "accuracy": "38.5% [18-64]",
+    "f1": "0.556"
+   },
+   "venue (journal / proceedings / book title)": {
+    "n": 12,
+    "tp": 2,
+    "fp": 1,
+    "fn": 9,
+    "tn": 1,
+    "precision": "66.7% [21-94]",
+    "recall": "18.2% [5-48]",
+    "accuracy": "25.0% [9-53]",
+    "f1": "0.286"
+   },
+   "publisher": {
+    "n": 13,
+    "tp": 0,
+    "fp": 0,
+    "fn": 7,
+    "tn": 6,
+    "precision": "n/a",
+    "recall": "0.0% [0-35]",
+    "accuracy": "46.2% [23-71]",
+    "f1": "0.000"
+   },
+   "abstract": {
+    "n": 13,
+    "tp": 1,
+    "fp": 0,
+    "fn": 2,
+    "tn": 6,
+    "unverified": 4,
+    "precision": "20.0% [4-62]",
+    "recall": "33.3% [6-79]",
+    "accuracy": "53.8% [29-77]",
+    "f1": "0.250"
+   },
+   "name": {
+    "n": 27,
+    "tp": 13,
+    "fp": 0,
+    "fn": 14,
+    "tn": 0,
+    "precision": "100.0% [77-100]",
+    "recall": "48.1% [31-66]",
+    "accuracy": "48.1% [31-66]",
+    "f1": "0.650"
+   },
+   "issn": {
+    "n": 6,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 4,
+    "precision": "100.0% [34-100]",
+    "recall": "100.0% [34-100]",
+    "accuracy": "100.0% [61-100]",
+    "f1": "1.000"
+   },
+   "issue": {
+    "n": 4,
+    "tp": 2,
+    "fp": 0,
+    "fn": 2,
+    "tn": 0,
+    "precision": "100.0% [34-100]",
+    "recall": "50.0% [15-85]",
+    "accuracy": "50.0% [15-85]",
+    "f1": "0.667"
+   },
+   "edition": {
+    "n": 1,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [21-100]",
+    "f1": "0.000"
+   },
+   "editors": {
+    "n": 2,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2,
+    "precision": "n/a",
+    "recall": "n/a",
+    "accuracy": "100.0% [34-100]",
+    "f1": "0.000"
+   }
+  }
+ },
+ "openalex_wrong_cells": [
+  {
+   "ris_id": "67623",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot G0W0 calculation of chalcopyrite semiconductors",
+   "answer": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot <i>G</i>0<i>W</i>0 calculation of chalcopyrite semiconductors",
+   "rule": "two sources agree",
+   "workflow": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot <i>G</i>0<i>W</i>0 calculation of chalcopyrite semiconductors",
+   "workflow_right": true
+  },
+  {
+   "ris_id": "61275",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": "Routledge eBooks",
+   "answer": [
+    "The Routledge Companion to Philosophy of Time"
+   ],
+   "rule": "two sources agree",
+   "workflow": null,
+   "workflow_right": null
+  },
+  {
+   "ris_id": "54106",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2024,
+   "answer": "2025",
+   "rule": "one source, not OpenAlex",
+   "workflow": null,
+   "workflow_right": null
+  },
+  {
+   "ris_id": "67898",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": "10.5281/zenodo.19613049",
+   "answer": "10.5281/zenodo.19613050",
+   "rule": "one source, not OpenAlex",
+   "workflow": null,
+   "workflow_right": null
+  }
+ ],
+ "openalex_unverified_cells": [
+  {
+   "ris_id": "56679",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "Despite the fundamental importance of radii of atoms in molecules for numerous applications in physics and chemistry, comprehensive methods for their theoretical evaluation are still scarce. Here, we present quantum chemistry-based approaches for evaluation of radii of atoms in molecules and assess their robustness by studying the agreement of van der Waals and solvent-excluded surfaces constructed by them with reference molecular surfaces. By studying a large data set of 1235 molecules, it is shown that estimation of radii via effective and free atomic volumes can accurately take the dependence of atomic radii on the chemical environment into account.",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "Despite the fundamental importance of radii of atoms in molecules for numerous applications in physics and chemistry, comprehensive methods for their theoretical evaluation are still scarce. Here, we present quantum chemistry-based approaches for evaluation of radii of atoms in molecules and assess their robustness by studying the agreement of van der Waals and solvent-excluded surfaces constructed by them with reference molecular surfaces. By studying a large data set of 1235 molecules, it is shown that estimation of radii via effective and free atomic volumes can accurately take the dependence of atomic radii on the chemical environment into account."
+  },
+  {
+   "ris_id": "56679",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "green",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "green"
+  },
+  {
+   "ris_id": "67623",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "closed"
+  },
+  {
+   "ris_id": "61275",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "Du Châtelet's philosophical analysis of time as presented in her Institutions physiques (1742) challenges prevailing Newtonian and Wolffian theories, asserting that time is not an external, absolute entity nor solely based on a relativistic and mathematical perspective. It is presented to be a construct of the human mind, emerging through the interplay of unity and difference. Du Châtelet also introduces the concept of “ideal time,” a uniform abstraction that enables the measurement of succession. Her analysis critiques and integrates competing philosophical views, resolving their conflicts within her innovative framework. Du Châtelet is presented as a transformative thinker, whose insights bridge philosophical divides and offer a methodological foundation for science in metaphysics.",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "Du Châtelet's philosophical analysis of time as presented in her Institutions physiques (1742) challenges prevailing Newtonian and Wolffian theories, asserting that time is not an external, absolute entity nor solely based on a relativistic and mathematical perspective. It is presented to be a construct of the human mind, emerging through the interplay of unity and difference. Du Châtelet also introduces the concept of “ideal time,” a uniform abstraction that enables the measurement of succession. Her analysis critiques and integrates competing philosophical views, resolving their conflicts within her innovative framework. Du Châtelet is presented as a transformative thinker, whose insights bridge philosophical divides and offer a methodological foundation for science in metaphysics."
+  },
+  {
+   "ris_id": "61275",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "closed"
+  },
+  {
+   "ris_id": "54106",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "This study is the first to systematically shed light on the role played by German-speaking authors in the right-wing, anti-liberal Europe discourse of the Weimar and First Republics. It focuses on transnational networks, media of discourse, and attempts to find orientation and fight for a position in a complex ideological web, as well as the multidimensional literary aesthetics of reflective modes of writing between fictionality and factuality.",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "This study is the first to systematically shed light on the role played by German-speaking authors in the right-wing, anti-liberal Europe discourse of the Weimar and First Republics. It focuses on transnational networks, media of discourse, and attempts to find orientation and fight for a position in a complex ideological web, as well as the multidimensional literary aesthetics of reflective modes of writing between fictionality and factuality."
+  },
+  {
+   "ris_id": "54106",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "closed"
+  },
+  {
+   "ris_id": "67898",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "These files are related to the paper Feasibility Study on Via-Based Shielding for Reducing Fringing Losses in Planar Magnetics. Some Excel files contain measurement data, while others contain simulation results. In addition, example COMSOL simulation files are also provided here. The same naming used in the paper is also used here for consistency.",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "These files are related to the paper Feasibility Study on Via-Based Shielding for Reducing Fringing Losses in Planar Magnetics. Some Excel files contain measurement data, while others contain simulation results. In addition, example COMSOL simulation files are also provided here. The same naming used in the paper is also used here for consistency."
+  },
+  {
+   "ris_id": "67898",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "green",
+   "sources": [
+    "openalex"
+   ],
+   "workflow": "green"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Abujazar, Othman",
+   "openalex": [
+    "Paderborn University"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "workflow": [
+    "Paderborn University"
+   ]
+  },
+  {
+   "ris_id": "67898",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Piepenbrock, Till",
+   "openalex": [
+    "Paderborn University"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "workflow": [
+    "Paderborn University"
+   ]
+  },
+  {
+   "ris_id": "67898",
+   "key": "author3:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kucka, Jakub",
+   "openalex": [
+    "Paderborn University"
+   ],
+   "sources": [
+    "openalex"
+   ],
+   "workflow": [
+    "Paderborn University"
+   ]
+  }
+ ],
+ "workflow_wrong_cells": [],
+ "all_cells": [
+  {
+   "ris_id": "51010",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "publisher place",
+   "field": "publisher place",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Wells, Aaron",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Wells, Aaron",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "51010",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": null,
+   "workflow": "The Principle of Sufficient Reason in Early Modern Philosophy of Science: Leibniz, Du Châtelet, and Euler",
+   "right": "The Principle of Sufficient Reason in Early Modern Philosophy of Science: Leibniz, Du Châtelet, and Euler",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "51010",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": null,
+   "workflow": "2024",
+   "right": "2024",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "51010",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "Wells"
+   ],
+   "right": [
+    "Wells"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "51010",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": "The Principle of Sufficient Reason: A History",
+   "right": "The Principle of Sufficient Reason: A History",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "51010",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "Oxford University Press",
+   "right": "Oxford University Press",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "51010",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": null,
+   "workflow": "I distinsuish three ways in which early modern rationalists seek to apply the principle to empirical science. Previous readings have neglected how these thinkers assume substantive theories of explanation and intelligibility in many of their deployments of this rationalist principle. I argue that Leibniz, Du Châtelet, and Euler are all vulnerable to the objection that they deploy their standards of intelligibility inconsistently: their own favored explanations do not always live up to the standard. This chapter also defends more particular interpretive claims about these thinkers, for example arguing against Jeff McDonough’s anti-realist reading of Leibniz on laws of nature. ",
+   "right": "I distinsuish three ways in which early modern rationalists seek to apply the principle to empirical science. Previous readings have neglected how these thinkers assume substantive theories of explanation and intelligibility in many of their deployments of this rationalist principle. I argue that Leibniz, Du Châtelet, and Euler are all vulnerable to the objection that they deploy their standards of intelligibility inconsistently: their own favored explanations do not always live up to the standard. This chapter also defends more particular interpretive claims about these thinkers, for example arguing against Jeff McDonough’s anti-realist reading of Leibniz on laws of nature. ",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "51010",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Wells, Aaron",
+   "right": "Wells, Aaron",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59277",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Woppowa, Jan",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Woppowa, Jan",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59277",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": null,
+   "workflow": "Religionspädagogik angesichts des jüdisch-christlichen Dialogs",
+   "right": "Religionspädagogik angesichts des jüdisch-christlichen Dialogs",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59277",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": null,
+   "workflow": "2024",
+   "right": "2024",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59277",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "Woppowa"
+   ],
+   "right": [
+    "Woppowa"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59277",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": "Im Gespräch.Studienhandbuch zum jüdisch-christlichen Dialog",
+   "right": "Im Gespräch.Studienhandbuch zum jüdisch-christlichen Dialog",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59277",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Woppowa, Jan",
+   "right": "Woppowa, Jan",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Heeg, Kathrin",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Heeg, Kathrin",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author2:orcid",
+   "field": "orcid",
+   "author": "Eikerling, Maren",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Eikerling, Maren",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author3:orcid",
+   "field": "orcid",
+   "author": "Bloder, Theresa Sophie",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author3:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Bloder, Theresa Sophie",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author4:orcid",
+   "field": "orcid",
+   "author": "Frey, Nathalie",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author4:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Frey, Nathalie",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author5:orcid",
+   "field": "orcid",
+   "author": "Starke, Anja",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author5:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Starke, Anja",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author6:orcid",
+   "field": "orcid",
+   "author": "Lüke, Carina",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author6:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Lüke, Carina",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "68021",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": null,
+   "workflow": "Einflussfaktoren auf die Nachsprechleistung von Pseudowörtern – Von der Relevanz einer einheitlichen Durchführung des Mottier-Tests",
+   "right": "Einflussfaktoren auf die Nachsprechleistung von Pseudowörtern – Von der Relevanz einer einheitlichen Durchführung des Mottier-Tests",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": null,
+   "workflow": "2024",
+   "right": "2024",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "Heeg",
+    "Eikerling",
+    "Bloder",
+    "Frey",
+    "Starke",
+    "Lüke"
+   ],
+   "right": [
+    "Heeg",
+    "Eikerling",
+    "Bloder",
+    "Frey",
+    "Starke",
+    "Lüke"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": "LOGOS. Die Fachzeitschrift für Logopädie und Sprachtherapie",
+   "right": "LOGOS. Die Fachzeitschrift für Logopädie und Sprachtherapie",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": 32,
+   "right": 32,
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "issue",
+   "field": "issue",
+   "author": null,
+   "openalex": null,
+   "workflow": "2",
+   "right": "2",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": "94",
+   "right": "94",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": "102",
+   "right": "102",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Heeg, Kathrin",
+   "right": "Heeg, Kathrin",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author2:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Eikerling, Maren",
+   "right": "Eikerling, Maren",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author3:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Bloder, Theresa Sophie",
+   "right": "Bloder, Theresa Sophie",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author4:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Frey, Nathalie",
+   "right": "Frey, Nathalie",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author5:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Starke, Anja",
+   "right": "Starke, Anja",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "68021",
+   "key": "author6:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Lüke, Carina",
+   "right": "Lüke, Carina",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "Despite the fundamental importance of radii of atoms in molecules for numerous applications in physics and chemistry, comprehensive methods for their theoretical evaluation are still scarce. Here, we present quantum chemistry-based approaches for evaluation of radii of atoms in molecules and assess their robustness by studying the agreement of van der Waals and solvent-excluded surfaces constructed by them with reference molecular surfaces. By studying a large data set of 1235 molecules, it is shown that estimation of radii via effective and free atomic volumes can accurately take the dependence of atomic radii on the chemical environment into account.",
+   "workflow": "Despite the fundamental importance of radii of atoms in molecules for numerous applications in physics and chemistry, comprehensive methods for their theoretical evaluation are still scarce. Here, we present quantum chemistry-based approaches for evaluation of radii of atoms in molecules and assess their robustness by studying the agreement of van der Waals and solvent-excluded surfaces constructed by them with reference molecular surfaces. By studying a large data set of 1235 molecules, it is shown that estimation of radii via effective and free atomic volumes can accurately take the dependence of atomic radii on the chemical environment into account.",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "56679",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "green",
+   "workflow": "green",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "56679",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Alibakhshi, Amin",
+   "openalex": "0000-0003-3880-5974",
+   "workflow": "0000-0003-3880-5974",
+   "right": "0000-0003-3880-5974",
+   "rule": "ORCID record name",
+   "sources": [
+    "crossref",
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Alibakhshi, Amin",
+   "openalex": [
+    "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany",
+    "Research Center Chemical Sciences and Sustainability, Research Alliance Ruhr, Bochum 44780, Germany",
+    "Research Center Trustworthy Data Science and Security, Technical University Dortmund, Dortmund 44227, Germany"
+   ],
+   "workflow": [
+    "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany",
+    "Lehrstuhl für Theoretische Chemie II, Ruhr University Bochum, Bochum 44780, Germany",
+    "Research Center Chemical Sciences and Sustainability, Research Alliance Ruhr, Bochum 44780, Germany",
+    "Research Center Trustworthy Data Science and Security, Technical University Dortmund, Dortmund 44227, Germany"
+   ],
+   "right": [
+    "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany",
+    "Lehrstuhl für Theoretische Chemie II, Ruhr University Bochum, Bochum 44780, Germany",
+    "Research Center Chemical Sciences and Sustainability, Research Alliance Ruhr, Bochum 44780, Germany",
+    "Research Center Trustworthy Data Science and Security, Technical University Dortmund, Dortmund 44227, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "author2:orcid",
+   "field": "orcid",
+   "author": "Schäfer, Lars V.",
+   "openalex": "0000-0002-8498-3061",
+   "workflow": "0000-0002-8498-3061",
+   "right": "0000-0002-8498-3061",
+   "rule": "ORCID record name",
+   "sources": [
+    "crossref",
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Schäfer, Lars V.",
+   "openalex": [
+    "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany"
+   ],
+   "workflow": [
+    "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany"
+   ],
+   "right": [
+    "Center for Theoretical Chemistry, Ruhr University Bochum, Bochum 44780, Germany"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "56679",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "On the Theoretical Quantification of Radii of Atoms in Molecules",
+   "workflow": "On the Theoretical Quantification of Radii of Atoms in Molecules",
+   "right": "On the Theoretical Quantification of Radii of Atoms in Molecules",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2024,
+   "workflow": "2024",
+   "right": 2024,
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Alibakhshi",
+    "Schäfer"
+   ],
+   "workflow": [
+    "Alibakhshi",
+    "Schäfer"
+   ],
+   "right": [
+    "Alibakhshi",
+    "Schäfer"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": "10.1021/acs.jpca.4c04529",
+   "workflow": "10.1021/acs.jpca.4c04529",
+   "right": "10.1021/acs.jpca.4c04529",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": "The Journal of Physical Chemistry A",
+   "workflow": "The Journal of Physical Chemistry A",
+   "right": [
+    "The Journal of Physical Chemistry A"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": [
+    "1089-5639",
+    "1520-5215"
+   ],
+   "workflow": [
+    "1089-5639",
+    "1520-5215"
+   ],
+   "right": [
+    "1089-5639",
+    "1520-5215"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": "128",
+   "workflow": 128,
+   "right": "128",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "issue",
+   "field": "issue",
+   "author": null,
+   "openalex": "32",
+   "workflow": "32",
+   "right": "32",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": "6819",
+   "workflow": "6819",
+   "right": "6819",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": "6823",
+   "workflow": "6823",
+   "right": "6823",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "American Chemical Society (ACS)",
+   "right": "American Chemical Society (ACS)",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Amin Alibakhshi",
+   "workflow": "Alibakhshi, Amin",
+   "right": "Amin Alibakhshi",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "56679",
+   "key": "author2:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Lars V. Schäfer",
+   "workflow": "Schäfer, Lars V.",
+   "right": "Lars V. Schäfer",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "workflow": "closed",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Jana, Subrata",
+   "openalex": "0000-0002-3736-1948",
+   "workflow": "0000-0002-3736-1948",
+   "right": "0000-0002-3736-1948",
+   "rule": "ORCID record name",
+   "sources": [
+    "crossref",
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Jana, Subrata",
+   "openalex": [
+    "Institute of Physics, Faculty of Physics, Astronomy and Informatics, Nicolaus Copernicus University in Toruń 1 , ul. Grudziądzka 5, 87-100 Toruń, Poland"
+   ],
+   "workflow": [
+    "Institute of Physics, Faculty of Physics, Astronomy and Informatics, Nicolaus Copernicus University in Toruń 1 , ul. Grudziądzka 5, 87-100 Toruń"
+   ],
+   "right": [
+    "Institute of Physics, Faculty of Physics, Astronomy and Informatics, Nicolaus Copernicus University in Toruń 1 , ul. Grudziądzka 5, 87-100 Toruń"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Ghosh, Arghya",
+   "openalex": [
+    "Department of Physics, Indian Institute of Technology 2 , Hyderabad"
+   ],
+   "workflow": [
+    "Department of Physics, Indian Institute of Technology 2 , Hyderabad"
+   ],
+   "right": [
+    "Department of Physics, Indian Institute of Technology 2 , Hyderabad"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author3:orcid",
+   "field": "orcid",
+   "author": "Bhattacharjee, Abhishek",
+   "openalex": "0009-0001-8903-2871",
+   "workflow": "0009-0001-8903-2871",
+   "right": "0009-0001-8903-2871",
+   "rule": "ORCID record name",
+   "sources": [
+    "crossref",
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author3:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Bhattacharjee, Abhishek",
+   "openalex": [
+    "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar, India"
+   ],
+   "workflow": [
+    "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar"
+   ],
+   "right": [
+    "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author4:orcid",
+   "field": "orcid",
+   "author": "Rani, Dimple",
+   "openalex": "0009-0004-7953-5549",
+   "workflow": "0009-0004-7953-5549",
+   "right": "0009-0004-7953-5549",
+   "rule": "ORCID record name",
+   "sources": [
+    "crossref",
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author4:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Rani, Dimple",
+   "openalex": [
+    "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar, India"
+   ],
+   "workflow": [
+    "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar"
+   ],
+   "right": [
+    "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author5:orcid",
+   "field": "orcid",
+   "author": "Hossain, Manoar",
+   "openalex": "0000-0002-0737-7981",
+   "workflow": "0000-0002-0737-7981",
+   "right": "0000-0002-0737-7981",
+   "rule": "ORCID record name",
+   "sources": [
+    "crossref",
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author5:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Hossain, Manoar",
+   "openalex": [
+    "Institut für Physik and IRIS Adlershof, Humboldt-Universität zu Berlin 4 , Zum Groen Windkanal 2, 12489 Berlin, Germany"
+   ],
+   "workflow": [
+    "Institut für Physik and IRIS Adlershof, Humboldt-Universität zu Berlin 4 , Zum Groen Windkanal 2, 12489 Berlin"
+   ],
+   "right": [
+    "Institut für Physik and IRIS Adlershof, Humboldt-Universität zu Berlin 4 , Zum Groen Windkanal 2, 12489 Berlin"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author6:orcid",
+   "field": "orcid",
+   "author": "Samal, Prasanjit",
+   "openalex": "0000-0002-0234-8831",
+   "workflow": "0000-0002-0234-8831",
+   "right": "0000-0002-0234-8831",
+   "rule": "ORCID record name",
+   "sources": [
+    "crossref",
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author6:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Samal, Prasanjit",
+   "openalex": [
+    "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar, India"
+   ],
+   "workflow": [
+    "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar"
+   ],
+   "right": [
+    "School of Physical Sciences, National Institute of Science Education and Research, An OCC of Homi Bhabha National Institute 3 , Bhubaneswar"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "scopus"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author2:orcid",
+   "field": "orcid",
+   "author": "Ghosh, Arghya",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67623",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot G0W0 calculation of chalcopyrite semiconductors",
+   "workflow": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot <i>G</i>0<i>W</i>0 calculation of chalcopyrite semiconductors",
+   "right": "Nonempirical dielectric dependent hybrid as an accurate starting point for the single shot <i>G</i>0<i>W</i>0 calculation of chalcopyrite semiconductors",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2025,
+   "workflow": "2025",
+   "right": 2025,
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Jana",
+    "Ghosh",
+    "Bhattacharjee",
+    "Rani",
+    "Hossain",
+    "Samal"
+   ],
+   "workflow": [
+    "Jana",
+    "Ghosh",
+    "Bhattacharjee",
+    "Rani",
+    "Hossain",
+    "Samal"
+   ],
+   "right": [
+    "Jana",
+    "Ghosh",
+    "Bhattacharjee",
+    "Rani",
+    "Hossain",
+    "Samal"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": "10.1063/5.0240012",
+   "workflow": "10.1063/5.0240012",
+   "right": "10.1063/5.0240012",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": "The Journal of Chemical Physics",
+   "workflow": "The Journal of Chemical Physics",
+   "right": [
+    "The Journal of Chemical Physics"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": [
+    "0021-9606",
+    "1089-7690",
+    "1520-9032"
+   ],
+   "workflow": [
+    "0021-9606",
+    "1089-7690"
+   ],
+   "right": [
+    "0021-9606",
+    "1089-7690"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": "162",
+   "workflow": 162,
+   "right": "162",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "issue",
+   "field": "issue",
+   "author": null,
+   "openalex": "6",
+   "workflow": "6",
+   "right": "6",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": "064104",
+   "workflow": "064104",
+   "right": "064104",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": "064104",
+   "right": "064104",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "AIP Publishing",
+   "right": "AIP Publishing",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "The accuracy of quasiparticle corrections in a single-shot G0W0 calculation relies heavily on the preceding eigensystem of density functional theory (DFT). An incorrect energy spectrum obtained from the DFT calculation can result in an inaccurate quasiparticle G0W0 bandgap. This study explicitly investigates the bandgaps of chalcopyrite semiconductors within G0W0, considering various DFT approximations, including semilocal, hybrid, and nonempirical screened dielectric-dependent hybrid (DDH) as the starting point for G0W0 calculation. The superiority of G0W0 on top of screened DDH is evident in achieving highly accurate bandgaps for chalcopyrite semiconductors. In addition, when the Bethe-Salpeter equation is solved, the optical absorption spectra derived from these calculations are remarkably precise. This study demonstrates that nonempirical G0W0@DDH serves as a cost-effective and precise tool for various applications related to chalcopyrite semiconductors, particularly in cases where a self-consistent GW (scGW) calculation is challenging.",
+   "workflow": "<jats:p>The accuracy of quasiparticle corrections in a single-shot G0W0 calculation relies heavily on the preceding eigensystem of density functional theory (DFT). An incorrect energy spectrum obtained from the DFT calculation can result in an inaccurate quasiparticle G0W0 bandgap. This study explicitly investigates the bandgaps of chalcopyrite semiconductors within G0W0, considering various DFT approximations, including semilocal, hybrid, and nonempirical screened dielectric-dependent hybrid (DDH) as the starting point for G0W0 calculation. The superiority of G0W0 on top of screened DDH is evident in achieving highly accurate bandgaps for chalcopyrite semiconductors. In addition, when the Bethe–Salpeter equation is solved, the optical absorption spectra derived from these calculations are remarkably precise. This study demonstrates that nonempirical G0W0@DDH serves as a cost-effective and precise tool for various applications related to chalcopyrite semiconductors, particularly in cases where a self-consistent GW (scGW) calculation is challenging.</jats:p>",
+   "right": "The accuracy of quasiparticle corrections in a single-shot G0W0 calculation relies heavily on the preceding eigensystem of density functional theory (DFT). An incorrect energy spectrum obtained from the DFT calculation can result in an inaccurate quasiparticle G0W0 bandgap. This study explicitly investigates the bandgaps of chalcopyrite semiconductors within G0W0, considering various DFT approximations, including semilocal, hybrid, and nonempirical screened dielectric-dependent hybrid (DDH) as the starting point for G0W0 calculation. The superiority of G0W0 on top of screened DDH is evident in achieving highly accurate bandgaps for chalcopyrite semiconductors. In addition, when the Bethe–Salpeter equation is solved, the optical absorption spectra derived from these calculations are remarkably precise. This study demonstrates that nonempirical G0W0@DDH serves as a cost-effective and precise tool for various applications related to chalcopyrite semiconductors, particularly in cases where a self-consistent GW (scGW) calculation is challenging.",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Subrata Jana",
+   "workflow": "Jana, Subrata",
+   "right": "Subrata Jana",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author2:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Arghya Ghosh",
+   "workflow": "Ghosh, Arghya",
+   "right": "Arghya Ghosh",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author3:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Abhishek Bhattacharjee",
+   "workflow": "Bhattacharjee, Abhishek",
+   "right": "Abhishek Bhattacharjee",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author4:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Dimple Rani",
+   "workflow": "Rani, Dimple",
+   "right": "Dimple Rani",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author5:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Manoar Hossain",
+   "workflow": "Hossain, Manoar",
+   "right": "Manoar Hossain",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67623",
+   "key": "author6:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Prasanjit Samal",
+   "workflow": "Samal, Prasanjit",
+   "right": "Prasanjit Samal",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "65167",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": null,
+   "workflow": "closed",
+   "right": "closed",
+   "rule": "publisher",
+   "sources": [
+    "vor"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Keuchen, Marion",
+   "openalex": null,
+   "workflow": [
+    "Protestant Religious Education, University of Paderborn"
+   ],
+   "right": [
+    "Protestant Religious Education, University of Paderborn"
+   ],
+   "rule": "publisher",
+   "sources": [
+    "scopus",
+    "vor"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": null,
+   "workflow": "Children’s Bibles in the Reformation: Martin Luther‘s „Passional“ (1529) and Wendelin Rihel‘s „Leienbibel (1540)",
+   "right": "Children’s Bibles in the Reformation: Martin Luther‘s „Passional“ (1529) and Wendelin Rihel‘s „Leienbibel (1540)",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": null,
+   "workflow": "2025",
+   "right": "2025",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "Keuchen"
+   ],
+   "right": [
+    "Keuchen"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": "10.1093/oxfordhb/9780198753186.013.13",
+   "right": "10.1093/oxfordhb/9780198753186.013.13",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": "The Oxford Handbook of the Bible and the Reformation",
+   "right": "The Oxford Handbook of the Bible and the Reformation",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    " 9780198753186"
+   ],
+   "right": [
+    " 9780198753186"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": "171",
+   "right": "171",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": "185",
+   "right": "185",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "Oxford University Press",
+   "right": "Oxford University Press",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": null,
+   "workflow": "Through the Reformation, the Bible and education gained central importance. The Reformation principle that the Bible as Holy Scripture should be the only basis and norm for faith (sola Scriptura) emphasized the importance of reading and writing. The Reformers wanted children and laypeople to become independent church members. Teaching material was needed for school lessons, and study Bibles with pictures were produced; Martin Luther’s Little Prayer Book (1529) served as a prototype. The Lay Bible (1540) by Wendelin Rihel was a continuation of Luther’s Little Prayer Book. This innovative period laid the foundation for later children’s Bible traditions.\r\n",
+   "right": "Through the Reformation, the Bible and education gained central importance. The Reformation principle that the Bible as Holy Scripture should be the only basis and norm for faith (sola Scriptura) emphasized the importance of reading and writing. The Reformers wanted children and laypeople to become independent church members. Teaching material was needed for school lessons, and study Bibles with pictures were produced; Martin Luther’s Little Prayer Book (1529) served as a prototype. The Lay Bible (1540) by Wendelin Rihel was a continuation of Luther’s Little Prayer Book. This innovative period laid the foundation for later children’s Bible traditions.\r\n",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Keuchen, Marion",
+   "right": "Keuchen, Marion",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "65167",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": null,
+   "openalex": null,
+   "workflow": "0009-0000-9904-6479",
+   "right": "0009-0000-9904-6479",
+   "rule": "ORCID record name",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": "67",
+   "workflow": "67",
+   "right": "67",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": "75",
+   "workflow": "75",
+   "right": "75",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "Du Châtelet's philosophical analysis of time as presented in her Institutions physiques (1742) challenges prevailing Newtonian and Wolffian theories, asserting that time is not an external, absolute entity nor solely based on a relativistic and mathematical perspective. It is presented to be a construct of the human mind, emerging through the interplay of unity and difference. Du Châtelet also introduces the concept of “ideal time,” a uniform abstraction that enables the measurement of succession. Her analysis critiques and integrates competing philosophical views, resolving their conflicts within her innovative framework. Du Châtelet is presented as a transformative thinker, whose insights bridge philosophical divides and offer a methodological foundation for science in metaphysics.",
+   "workflow": "Du Châtelet's philosophical analysis of time as presented in her Institutions physiques (1742) challenges prevailing Newtonian and Wolffian theories, asserting that time is not an external, absolute entity nor solely based on a relativistic and mathematical perspective. It is presented to be a construct of the human mind, emerging through the interplay of unity and difference. Du Châtelet also introduces the concept of “ideal time,” a uniform abstraction that enables the measurement of succession. Her analysis critiques and integrates competing philosophical views, resolving their conflicts within her innovative framework. Du Châtelet is presented as a transformative thinker, whose insights bridge philosophical divides and offer a methodological foundation for science in metaphysics.",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "61275",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "workflow": "closed",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "61275",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "61275",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "61275",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Hagengruber, Ruth Edith",
+   "openalex": null,
+   "workflow": [
+    "Paderborn University, Paderborn, Germany"
+   ],
+   "right": [
+    "Paderborn University, Paderborn, Germany"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "scopus"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "éMilie Du Châtelet on Time",
+   "workflow": "Émilie Du Châtelet on Time",
+   "right": "éMilie Du Châtelet on Time",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2025,
+   "workflow": "2025",
+   "right": 2025,
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Hagengruber"
+   ],
+   "workflow": [
+    "Hagengruber"
+   ],
+   "right": [
+    "Hagengruber"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": "10.4324/9781003495611-9",
+   "workflow": "10.4324/9781003495611-9",
+   "right": "10.4324/9781003495611-9",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": "Routledge eBooks",
+   "workflow": null,
+   "right": [
+    "The Routledge Companion to Philosophy of Time"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "fp",
+   "wf": "fn"
+  },
+  {
+   "ris_id": "61275",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "9781003495611"
+   ],
+   "right": [
+    "9781003495611"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "Routledge",
+   "right": "Routledge",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Ruth Edith Hagengruber",
+   "workflow": "Hagengruber, Ruth Edith",
+   "right": "Ruth Edith Hagengruber",
+   "rule": "two sources agree",
+   "sources": [
+    "crossref",
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "61275",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": null,
+   "openalex": "0000-0003-3360-6335",
+   "workflow": "0000-0003-3360-6335",
+   "right": "0000-0003-3360-6335",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "orcid",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "54106",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "This study is the first to systematically shed light on the role played by German-speaking authors in the right-wing, anti-liberal Europe discourse of the Weimar and First Republics. It focuses on transnational networks, media of discourse, and attempts to find orientation and fight for a position in a complex ideological web, as well as the multidimensional literary aesthetics of reflective modes of writing between fictionality and factuality.",
+   "workflow": "This study is the first to systematically shed light on the role played by German-speaking authors in the right-wing, anti-liberal Europe discourse of the Weimar and First Republics. It focuses on transnational networks, media of discourse, and attempts to find orientation and fight for a position in a complex ideological web, as well as the multidimensional literary aesthetics of reflective modes of writing between fictionality and factuality.",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "54106",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "closed",
+   "workflow": "closed",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "54106",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Heise, Tillmann",
+   "openalex": "0009-0006-0087-1019",
+   "workflow": "0009-0006-0087-1019",
+   "right": "0009-0006-0087-1019",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "orcid"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "54106",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "54106",
+   "key": "edition",
+   "field": "edition",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "54106",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Heise, Tillmann",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "54106",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "Das ‚andere‘ Europa der Schriftsteller: Ideen, Netzwerke und Schreibweisen des antiliberalen Europa-Diskurses in Deutschland und Österreich (1918–1934)",
+   "workflow": "Das ‚andere‘ Europa der Schriftsteller. Ideen, Netzwerke und Schreibweisen des antiliberalen Europa-Diskurses in Deutschland und Österreich (1918–1934) ",
+   "right": "Das ‚andere‘ Europa der Schriftsteller: Ideen, Netzwerke und Schreibweisen des antiliberalen Europa-Diskurses in Deutschland und Österreich (1918–1934)",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "54106",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2024,
+   "workflow": null,
+   "right": "2025",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "fp",
+   "wf": "fn"
+  },
+  {
+   "ris_id": "54106",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Heise"
+   ],
+   "workflow": [
+    "Heise"
+   ],
+   "right": [
+    "Heise"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "54106",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": "10.1515/9783111525938",
+   "workflow": "https://doi.org/10.1515/9783111525938",
+   "right": "10.1515/9783111525938",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "54106",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "978-3-11-152346-0"
+   ],
+   "right": [
+    "978-3-11-152346-0"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "54106",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "DeGruyter",
+   "right": "DeGruyter",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "54106",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Tillmann Heise",
+   "workflow": "Heise, Tillmann",
+   "right": "Tillmann Heise",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "60126",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "editors",
+   "field": "editors",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "publisher place",
+   "field": "publisher place",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Hansmeier, Philipp",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Hansmeier, Philipp",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "author2:orcid",
+   "field": "orcid",
+   "author": "Schäfer, Jannika Marie",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Schäfer, Jannika Marie",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "60126",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": null,
+   "workflow": "ARTIFICIAL INTELLIGENCE IN DIGITAL SERVICE ECOSYSTEMS – A TAXONOMY APPROACH",
+   "right": "ARTIFICIAL INTELLIGENCE IN DIGITAL SERVICE ECOSYSTEMS – A TAXONOMY APPROACH",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "60126",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": null,
+   "workflow": "2025",
+   "right": "2025",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "60126",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "Hansmeier",
+    "Schäfer"
+   ],
+   "right": [
+    "Hansmeier",
+    "Schäfer"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "60126",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": "Thirty-Third European Conference on Information Systems",
+   "right": "Thirty-Third European Conference on Information Systems",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "60126",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Hansmeier, Philipp",
+   "right": "Hansmeier, Philipp",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "60126",
+   "key": "author2:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Schäfer, Jannika Marie",
+   "right": "Schäfer, Jannika Marie",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59745",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59745",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59745",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59745",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59745",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59745",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59745",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Tumat, Antje",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "59745",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": null,
+   "workflow": "„The folk songs of America“ und „complex female characters on stage“: Musikgeschichtliche Wendepunkte in den Komponistinnenbiografien von Florence Price and Mizzy Mazzoli",
+   "right": "„The folk songs of America“ und „complex female characters on stage“: Musikgeschichtliche Wendepunkte in den Komponistinnenbiografien von Florence Price and Mizzy Mazzoli",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59745",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": null,
+   "workflow": "2025",
+   "right": "2025",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59745",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "Tumat"
+   ],
+   "right": [
+    "Tumat"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59745",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": "her:voice. Komponistinnenfestival 2024",
+   "right": "her:voice. Komponistinnenfestival 2024",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59745",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": "103",
+   "right": "103",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59745",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": "109",
+   "right": "109",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59745",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": "Hollitzer",
+   "right": "Hollitzer",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59745",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Tumat, Antje",
+   "right": "Tumat, Antje",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "59745",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": null,
+   "openalex": null,
+   "workflow": "0009-0002-9132-0925",
+   "right": "0009-0002-9132-0925",
+   "rule": "ORCID record name",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67898",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": "These files are related to the paper Feasibility Study on Via-Based Shielding for Reducing Fringing Losses in Planar Magnetics. Some Excel files contain measurement data, while others contain simulation results. In addition, example COMSOL simulation files are also provided here. The same naming used in the paper is also used here for consistency.",
+   "workflow": "These files are related to the paper Feasibility Study on Via-Based Shielding for Reducing Fringing Losses in Planar Magnetics. Some Excel files contain measurement data, while others contain simulation results. In addition, example COMSOL simulation files are also provided here. The same naming used in the paper is also used here for consistency.",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "67898",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": "green",
+   "workflow": "green",
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Abujazar, Othman",
+   "openalex": [
+    "Paderborn University"
+   ],
+   "workflow": [
+    "Paderborn University"
+   ],
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author2:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Piepenbrock, Till",
+   "openalex": [
+    "Paderborn University"
+   ],
+   "workflow": [
+    "Paderborn University"
+   ],
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author3:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Kucka, Jakub",
+   "openalex": [
+    "Paderborn University"
+   ],
+   "workflow": [
+    "Paderborn University"
+   ],
+   "right": null,
+   "rule": null,
+   "sources": [
+    "openalex"
+   ],
+   "oa": "unverified",
+   "wf": "unverified"
+  },
+  {
+   "ris_id": "67898",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "editors",
+   "field": "editors",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "publisher place",
+   "field": "publisher place",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": "Abujazar, Othman",
+   "openalex": "0009-0001-0014-9310",
+   "workflow": "0009-0001-0014-9310",
+   "right": "0009-0001-0014-9310",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author2:orcid",
+   "field": "orcid",
+   "author": "Piepenbrock, Till",
+   "openalex": "0009-0008-9483-4052",
+   "workflow": "0009-0008-9483-4052",
+   "right": "0009-0008-9483-4052",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67898",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": "Feasibility Study on Via-Based Shielding for Reducing Fringing Losses in Planar Magnetics",
+   "workflow": "Feasibility Study on Via-Based Shielding for Reducing Fringing Losses in Planar Magnetics",
+   "right": "Feasibility Study on Via-Based Shielding for Reducing Fringing Losses in Planar Magnetics",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67898",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": 2026,
+   "workflow": "2026",
+   "right": 2026,
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67898",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": [
+    "Abujazar",
+    "Piepenbrock",
+    "Kucka"
+   ],
+   "workflow": [
+    "Abujazar",
+    "Piepenbrock",
+    "Kucka"
+   ],
+   "right": [
+    "Abujazar",
+    "Piepenbrock",
+    "Kucka"
+   ],
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67898",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": "10.5281/zenodo.19613049",
+   "workflow": null,
+   "right": "10.5281/zenodo.19613050",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "fp",
+   "wf": "fn"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Othman I.O. Abujazar",
+   "workflow": "Abujazar, Othman",
+   "right": "Othman I.O. Abujazar",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author2:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Till Piepenbrock",
+   "workflow": "Piepenbrock, Till",
+   "right": "Till Piepenbrock",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author3:name",
+   "field": "name",
+   "author": null,
+   "openalex": "Jakub Kucka",
+   "workflow": "Kucka, Jakub",
+   "right": "Jakub Kucka",
+   "rule": "two sources agree",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "67898",
+   "key": "author3:orcid",
+   "field": "orcid",
+   "author": null,
+   "openalex": "0000-0002-5335-7105",
+   "workflow": "0000-0002-5335-7105",
+   "right": "0000-0002-5335-7105",
+   "rule": "ORCID record name",
+   "sources": [
+    "openalex",
+    "ris"
+   ],
+   "oa": "tp",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64945",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64945",
+   "key": "isbn",
+   "field": "isbn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64945",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64945",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64945",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64945",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64945",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64945",
+   "key": "open-access status",
+   "field": "open-access status",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64945",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Mersch, Katharina Ulrike",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64945",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": null,
+   "workflow": "Religiöse Bewegungen, Häresien oder Konfessionen? Überlegungen zum analytischen Nutzen des Konfessionsbegriffs für das westliche Mittelalter",
+   "right": "Religiöse Bewegungen, Häresien oder Konfessionen? Überlegungen zum analytischen Nutzen des Konfessionsbegriffs für das westliche Mittelalter",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64945",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": null,
+   "workflow": "2026",
+   "right": "2026",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64945",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "Mersch"
+   ],
+   "right": [
+    "Mersch"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64945",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": "Konfessionen auf dem Prüfstand. Vom Nutzen und Nachteil eines Konzepts für die Vormoderne",
+   "right": "Konfessionen auf dem Prüfstand. Vom Nutzen und Nachteil eines Konzepts für die Vormoderne",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64945",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": 8,
+   "right": 8,
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64945",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Mersch, Katharina Ulrike",
+   "right": "Mersch, Katharina Ulrike",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64945",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": null,
+   "openalex": null,
+   "workflow": "0009-0003-0843-1868",
+   "right": "0009-0003-0843-1868",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64907",
+   "key": "doi",
+   "field": "doi",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64907",
+   "key": "issn",
+   "field": "issn",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64907",
+   "key": "volume",
+   "field": "volume",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64907",
+   "key": "abstract",
+   "field": "abstract",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64907",
+   "key": "keywords",
+   "field": "keywords",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64907",
+   "key": "publisher",
+   "field": "publisher",
+   "author": null,
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64907",
+   "key": "author1:affiliation at time of publication",
+   "field": "affiliation at time of publication",
+   "author": "Fuchs, Christian",
+   "openalex": null,
+   "workflow": null,
+   "right": null,
+   "rule": null,
+   "sources": [],
+   "oa": "tn",
+   "wf": "tn"
+  },
+  {
+   "ris_id": "64907",
+   "key": "title",
+   "field": "title",
+   "author": null,
+   "openalex": null,
+   "workflow": "Warum wir ein Public-Service-Internet brauchen, nicht die Definanzierung öffentlicher Medien",
+   "right": "Warum wir ein Public-Service-Internet brauchen, nicht die Definanzierung öffentlicher Medien",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64907",
+   "key": "year",
+   "field": "year",
+   "author": null,
+   "openalex": null,
+   "workflow": "2026",
+   "right": "2026",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64907",
+   "key": "authors",
+   "field": "authors",
+   "author": null,
+   "openalex": null,
+   "workflow": [
+    "Fuchs"
+   ],
+   "right": [
+    "Fuchs"
+   ],
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64907",
+   "key": "venue (journal / proceedings / book title)",
+   "field": "venue (journal / proceedings / book title)",
+   "author": null,
+   "openalex": null,
+   "workflow": "ORF Public Value Texte",
+   "right": "ORF Public Value Texte",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64907",
+   "key": "issue",
+   "field": "issue",
+   "author": null,
+   "openalex": null,
+   "workflow": "30",
+   "right": "30",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64907",
+   "key": "first page (or article number)",
+   "field": "first page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": "66",
+   "right": "66",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64907",
+   "key": "last page (or article number)",
+   "field": "last page (or article number)",
+   "author": null,
+   "openalex": null,
+   "workflow": "71",
+   "right": "71",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64907",
+   "key": "author1:name",
+   "field": "name",
+   "author": null,
+   "openalex": null,
+   "workflow": "Fuchs, Christian",
+   "right": "Fuchs, Christian",
+   "rule": "one source, not OpenAlex",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  },
+  {
+   "ris_id": "64907",
+   "key": "author1:orcid",
+   "field": "orcid",
+   "author": null,
+   "openalex": null,
+   "workflow": "0000-0003-0589-4579",
+   "right": "0000-0003-0589-4579",
+   "rule": "ORCID record name",
+   "sources": [
+    "ris"
+   ],
+   "oa": "fn",
+   "wf": "tp"
+  }
+ ]
+}

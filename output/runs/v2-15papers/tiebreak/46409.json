@@ -16,6 +16,7 @@
   "local_pdf": "output/runs/v2-15papers/review_pdfs/46409.pdf",
   "local_pdf_source": "https://link.springer.com/content/pdf/10.1007/978-3-642-15871-1_27.pdf",
   "local_pdf_kind": "publisher",
+  "pdf_text": "\n--- page 1 ---\nNew Uncertainty Handling Strategies in\nMulti-objective Evolutionary Optimization\nThomas Voß1, Heike Trautmann2, and Christian Igel1\n1 Institut für Neuroinformatik, Ruhr-Universität Bochum, Germany\n2 TU Dortmund University, Dortmund, Germany\n{thomas.voss,christian.igel}@ini.rub.de,\ntrautmann@statistik.tu-dortmund.de\nAbstract. Since many real-world optimization problems are noisy, vector\noptimization algorithms that can cope with noise and uncertainty are re-\nquired. We propose new, robust selection strategies for evolutionary multi-\nobjective optimization in the presence of noise. We apply new measures of\nuncertainty for estimating the recently introduced Pareto-dominance for\nuncertain and noisy environments (PDU). The ﬁrst measure is the inter-\nquartile range of the outcomes of repeated function evaluations. The sec-\nond is based on axis-aligned bounding boxes around the upper and lower\nquantiles of the sampled ﬁtness values in objective space. Experiments on\nreal and artiﬁcial problems show promising results.\n1\nIntroduction\nMost real-world multi-objective optimization problems (MOPs) are inherently\nnoisy because they rely on noisy measurements or require complex simulations\nthat suﬀer from noisy conditions as well. Multi-objective evolutionary algorithms\nrelying on indicator-based selection strategies have been successfully applied to\nvarious real-world as well as artiﬁcial MOPs. However, in their canonical form\nthey do not work well when applied to MOPs with strong noise. By changing\nthe selection scheme and sampling the objective functions for each candidate\nsolution several times, the algorithms’ robustness w.r.t. noise and uncertainty\ncan be improved. Recently, an extension of the Pareto-dominance relation that\naddresses the problem of noisy objective function values has been presented in [1].\nThis extension originally relies on the convex hull of multiple objective function\nsamples. We propose to consider axis-aligned bounding boxes and per-objective\nempirical quartiles instead.\nIn the following, we brieﬂy introduce Pareto-dominance for uncertain and noisy\nenvironments (PDU) including our adaptation based on axis-aligned bounding\nboxes. Thereafter, we describe our empirical evaluation on real-world and artiﬁcial\nﬁtness functions before we ﬁnish with the conclusions and open questions.\nR. Schaefer et al. (Eds.): PPSN XI, Part II, LNCS 6239, pp. 260–269, 2010.\nc\n⃝Springer-Verlag Berlin Heidelberg 2010\n\n--- page 2 ---\nNew Uncertainty Handling Strategies\n261\n2\nA Robust Variant of Pareto Dominance\nLet the noisy MOP (MNOP) be deﬁned in a very general way without assump-\ntions on the distribution of the objective function values nor on the error struc-\nture considered (e.g., the deﬁnition is not restricted to multiplicative or additive\nnoise):\nDeﬁnition 1 (MNOP)\nMin. y = (f|x, ε) = (f1, . . . , fk|x, ε)\n(MNOP)\nwith\ny = (y1, . . . , yk) ∈Y,\nobjectives\n(fi|x, εi) ∼Fi,\ni = 1, . . . , k,\nobjective functions\nFi,\ni = 1, . . . , k,\ndistribution functions\nx = (x1, . . . , xn) ∈X,\ndecision variables\nε = (ε1, . . . , εk),\nerror terms.\nWe introduce an approach that handles the inherent uncertainty of the opti-\nmization problem by a speciﬁc variant of Pareto dominance relying on repeated\nevaluations of the decision vectors considered. By combining both expectation\nE(fi|x, εi) as well as uncertainty U(fi|x, εi) of the resulting objective realiza-\ntions an alternative concept of Pareto-dominance (PDU) is set up [2,3]:\nDeﬁnition 2 (Pareto-Dominance in Uncertain Environments (PDU)).\nA solution x of MNOP dominates a solution x∗iﬀ\n∃i ∈{1, . . . , k} :E(fi|x, εi) + U(fi|x, εi) < E(fi|x∗, εi) −U(fi|x∗, εi);\n∀j = (1, . . . , k), j̸ = i :E(fj|x, εj) + U(fj|x, εj) ≤E(fj|x∗, εj) −U(fj|x∗, εj).\nThe concept of PDU is based on an uncertainty zone around the expected value\nat a given solution. Dominance decisions are only made in case the reliability of\nthe objective values is high enough in the sense that the uncertainty zones of\ntwo points to be compared do not overlap in any dimension (see Fig. 1). The\ndeﬁnition of PDU above implicitly assumes symmetric noise distributions by\nestimating only a single U(fi|x, εi) value per objective i at point x.\nExpectation.\nAs the required expected value E(fi|x, εi) cannot be observed\ndirectly, we estimate the location of the corresponding distribution based on a\nsample of m evaluations of the objective functions. To get a robust estimate, we\nconsider the median (which is an unbiased estimator of the expectation if the\nexpectation exists and the distribution is symmetric):\nE(fi|x, εi) ≈med (fim) ∀i ∈{1, ..., k}\nwith\nmed(f m) = (med(f1m|x, ε1), . . . , med(fkm|x, εk)),\n(fim|x, εi) =\n\u0002\nf 1\ni , . . . , f m\ni |x, εi\n\u0003\n,\ni = 1, . . . , k.\nTheoretically, a sample size of m →∞is required. As in practice already moder-\nate sample sizes are unrealistic, we suggest to use racing algorithms (see below)\nfor dynamically adjusting the sample size depending on the amount of variability.\n",
   "tasks": [
     {
       "key": "open-access status",
@@ -53,24 +54,6 @@
       ]
     },
     {
-      "key": "author2:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 2,
-      "author_name": "Trautmann, Heike",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "TU Dortmund University, Dortmund, Germany"
-          ],
-          "families": [
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
       "key": "author3:affiliation at time of publication",
       "field": "affiliation at time of publication",
       "target": "author",
@@ -95,8 +78,21 @@
       "target": "paper",
       "author_position": null,
       "author_name": null,
-      "why": "review_missing",
-      "values_so_far": []
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Noisy Environment",
+            "Nondominated Solution",
+            "Wire Feed Speed",
+            "Weld Bead Geometry",
+            "Noise Handling"
+          ],
+          "families": [
+            "springer"
+          ]
+        }
+      ]
     },
     {
       "key": "issn",
@@ -152,7 +148,8 @@
           "value": "Parallel Problem Solving from Nature, PPSN XI",
           "families": [
             "ris",
-            "crossref"
+            "crossref",
+            "springer"
           ]
         },
         {

@@ -1,0 +1,808 @@
+{
+  "ris_id": "31298",
+  "pdf": "output/runs/sample100/review_pdfs/31298.pdf",
+  "pdf_source": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+  "pdf_note": "title found in the PDF (publisher)",
+  "pdf_kind": "publisher",
+  "gaps": {
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Symmetry reduced three-disk and five-disk systems are studied in a microwave setup. Using harmonic inversion the distribution of the imaginary parts of the resonances is determined. With increasing opening of the systems, a spectral gap is observed for thick as well as for thin repellers and for the latter case it is compared with the known topological pressure bounds. The maxima of the distributions are found to coincide for a large range of the distance to radius parameter with half of the classical escape rate. This confirms theoretical predictions based on rigorous mathematical analysis for the spectral gap and on numerical experiments for the maxima of the distributions.",
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "abstract_inverted_index (rebuilt)"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Symmetry reduced three-disk and five-disk systems are studied in a microwave setup. Using harmonic inversion the distribution of the imaginary parts of the resonances is determined. With increasing opening of the systems, a spectral gap is observed for thick as well as for thin repellers and for the latter case it is compared with the known topological pressure bounds. The maxima of the distributions are found to coincide for a large range of the distance to radius parameter with half of the classical escape rate. This confirms theoretical predictions based on rigorous mathematical analysis for the spectral gap and on numerical experiments for the maxima of the distributions.",
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1103/physrevlett.110.164102",
+          "source_url": "https://doi.org/10.1103/physrevlett.110.164102",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1103/physrevlett.110.164102",
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1103/physrevlett.110.164102\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1103/physrevlett.110.164102",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://arxiv.org/pdf/1212.5897"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Barkhofen, Sonja",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-3978-1257",
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "openalex author ORCID 0000-0003-3978-1257"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-3978-1257",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-3978-1257/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Barkhofen, Sonja",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Fachbereich Physik, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Weich, Tobias",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Mathematik, Philipps-Universität Marburg, Hans-Meerwein-Straße, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Potzuweit, A.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Fachbereich Physik, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Stöckmann, H.-J.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Fachbereich Physik, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany"
+          ],
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author5:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 5,
+        "author_name": "Kuhl, U.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Fachbereich Physik, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany",
+            "Laboratoire de Physique de la Matière Condensée, CNRS UMR 7336, Université de Nice Sophia-Antipolis, F-06108 Nice, France"
+          ],
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02feahw73",
+              "name": "Centre National de la Recherche Scientifique"
+            },
+            {
+              "ror": "https://ror.org/01rdrb571",
+              "name": "Philipps University of Marburg"
+            },
+            {
+              "ror": "https://ror.org/042cesy50",
+              "name": "Institut de Physique de Nice"
+            },
+            {
+              "ror": "https://ror.org/02k9vew78",
+              "name": "Université Nice Sophia Antipolis"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Fachbereich Physik, Philipps-Universität Marburg, Renthof 5, 35032 Marburg, Germany",
+            "Laboratoire de Physique de la Matière Condensée, CNRS UMR 7336, Université de Nice Sophia-Antipolis, F-06108 Nice, France"
+          ],
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author6:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 6,
+        "author_name": "Zworski, M.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Department of Mathematics, University of California, Berkeley, California 94720, USA"
+          ],
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/01an7q238",
+              "name": "University of California, Berkeley"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Department of Mathematics, University of California, Berkeley, California 94720, USA"
+          ],
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "after_code": "verified_with_vor"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Potzuweit, A.",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Stöckmann, H.-J.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-8730-0281",
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "openalex author ORCID 0000-0001-8730-0281"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author5:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 5,
+        "author_name": "Kuhl, U.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-1797-4683",
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "openalex author ORCID 0000-0002-1797-4683"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author6:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 6,
+        "author_name": "Zworski, M.",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-4974-330X",
+          "source_url": "https://api.openalex.org/works/W2332692632",
+          "evidence": "openalex author ORCID 0000-0003-4974-330X"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_with_vor",
+      "value": "Experimental Observation of the Spectral Gap in Microwave n-Disk Systems",
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Experimental Observation of the Spectral Gap in Microwave n -Disk Systems",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Experimental Observation of the Spectral Gap in Microwave n-Disk Systems",
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2013",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2013,
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_with_vor",
+      "value": [
+        "Barkhofen",
+        "Weich",
+        "Potzuweit",
+        "Stöckmann",
+        "Kuhl",
+        "Zworski"
+      ],
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Barkhofen",
+            "Weich",
+            "Potzuweit",
+            "Stöckmann",
+            "Kuhl",
+            "Zworski"
+          ],
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "Barkhofen",
+            "Weich",
+            "Potzuweit",
+            "Stöckmann",
+            "Kuhl",
+            "Zworski"
+          ],
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_with_vor",
+      "value": "10.1103/physrevlett.110.164102",
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1103/physrevlett.110.164102",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "10.1103/physrevlett.110.164102",
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Physical Review Letters",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Physical Review Letters",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0031-9007",
+        "1079-7114"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0031-9007",
+            "1079-7114",
+            "1092-0145"
+          ],
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 110,
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "110",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "issue": {
+      "status": "verified_agreement",
+      "value": "16",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "16",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "164102",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "164102",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "164102",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "164102",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_one_source",
+      "value": "American Physical Society (APS)",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Barkhofen, Sonja",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Sonja Barkhofen",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Weich, Tobias",
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Tobias Weich",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:orcid": {
+      "status": "verified_agreement",
+      "value": "0000-0002-9648-6919",
+      "families": [
+        "openalex",
+        "orcid"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9648-6919",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0002-9648-6919",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0002-9648-6919/works"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "verified_with_vor",
+      "value": "Potzuweit, A.",
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "A. Potzuweit",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Potzuweit, A.",
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author4:name": {
+      "status": "verified_with_vor",
+      "value": "Stöckmann, H.-J.",
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "H.‐J. Stöckmann",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Stöckmann, H.-J.",
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author5:name": {
+      "status": "verified_with_vor",
+      "value": "Kuhl, U.",
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Ulrich Kuhl",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Kuhl, U.",
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "author6:name": {
+      "status": "verified_with_vor",
+      "value": "Zworski, M.",
+      "families": [
+        "openalex",
+        "vor"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Maciej Zworski",
+          "source_url": "https://api.openalex.org/works/W2332692632"
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": "Zworski, M.",
+          "source_url": "https://link.aps.org/accepted/10.1103/PhysRevLett.110.164102",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

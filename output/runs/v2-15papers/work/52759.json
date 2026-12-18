@@ -74,6 +74,21 @@
   "api_candidates": [
     {
       "target": "paper",
+      "field": "editors",
+      "level": "required",
+      "value": [
+        "Smith, Stephen",
+        "Correia, João",
+        "Cintrano, Christian"
+      ],
+      "source": "springer",
+      "source_url": null,
+      "evidence": "bookEditors = ['Smith, Stephen', 'Correia, João', 'Cintrano, Christian']",
+      "agreeing_sources": [],
+      "skip_verifier": false
+    },
+    {
+      "target": "paper",
       "field": "first page (or article number)",
       "level": "required",
       "value": "305",
@@ -97,6 +112,17 @@
         "openalex"
       ],
       "skip_verifier": true
+    },
+    {
+      "target": "paper",
+      "field": "abstract",
+      "level": "required",
+      "value": "The complexity of Multi-Objective (MO) continuous optimisation problems arises from a combination of different characteristics, such as the level of multi-modality. Earlier studies revealed that there is a conflict between solver convergence in objective space and solution set diversity in the decision space, which is especially important in the multi-modal setting. We build on top of this observation and investigate this trade-off in a multi-objective manner by using multi-objective automated algorithm configuration (MO-AAC) on evolutionary multi-objective algorithms (EMOA). Our results show that MO-AAC is able to find configurations that outperform the default configuration as well as configurations found by single-objective AAC in regards to objective space convergence and diversity in decision space, leading to new recommendations for high-performing default settings.",
+      "source": "springer",
+      "source_url": null,
+      "evidence": "abstract",
+      "agreeing_sources": [],
+      "skip_verifier": false
     },
     {
       "target": "paper",
@@ -134,7 +160,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4392978807",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -164,7 +190,7 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4392978807",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -180,24 +206,12 @@
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W4392978807",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
   ],
   "web_gaps": [
-    {
-      "target": "paper",
-      "field": "editors",
-      "level": "required",
-      "reason": "empty"
-    },
-    {
-      "target": "paper",
-      "field": "abstract",
-      "level": "required",
-      "reason": "empty"
-    },
     {
       "target": "paper",
       "field": "keywords",

@@ -1,0 +1,703 @@
+{
+  "ris_id": "54162",
+  "pdf": "output/runs/sample100/review_pdfs/54162.pdf",
+  "pdf_source": "https://eprints.whiterose.ac.uk/182838/1/accepted%20version.pdf",
+  "pdf_note": "title found in the PDF (open-access copy)",
+  "pdf_kind": "open-access copy",
+  "gaps": {
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1016/j.measurement.2016.09.007",
+          "source_url": "https://doi.org/10.1016/j.measurement.2016.09.007",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1016/j.measurement.2016.09.007",
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1016/j.measurement.2016.09.007\""
+        },
+        {
+          "family": "ris",
+          "source": "ris",
+          "value": "https://doi.org/10.1016/j.measurement.2016.09.007",
+          "source_url": null,
+          "evidence": "DOI already in RIS"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "green",
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "open_access.oa_status = \"green\", oa_url = https://e-space.mmu.ac.uk/627673/1/accepted%20version.pdf"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Tavana, Madjid",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2017-1723",
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "openalex author ORCID 0000-0003-2017-1723"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2017-1723",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2017-1723/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Tavana, Madjid",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Business Information Systems Department, Faculty of Business Administration and Economics, University of Paderborn, D-33098 Paderborn, Germany",
+            "Business Systems and Analytics Department, Distinguished Chair of Business Systems and Analytics, La Salle University, Philadelphia, PA 19141, USA"
+          ],
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/058kzsd48",
+              "name": "Paderborn University"
+            },
+            {
+              "ror": "https://ror.org/02beve479",
+              "name": "La Salle University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Kazemi, Mohammad Reza",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Industrial Engineering Department, Mazandaran University of Science and Technology, Babol, Iran"
+          ],
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/03s3hf581",
+              "name": "Mazandaran University of Science and Technology"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author3:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 3,
+        "author_name": "Vafadarnikjoo, Amin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-2147-6043",
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "openalex author ORCID 0000-0003-2147-6043"
+        },
+        {
+          "family": "orcid",
+          "source": "orcid",
+          "value": "0000-0003-2147-6043",
+          "source_url": "https://pub.orcid.org/v3.0/0000-0003-2147-6043/works",
+          "evidence": "ORCID works list contains this paper"
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "author3:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 3,
+        "author_name": "Vafadarnikjoo, Amin",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Management and Accounting Department, Allameh Tabataba’i University, Tehran, Iran"
+          ],
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/02cc4gc68",
+              "name": "Allameh Tabataba'i University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 4,
+        "author_name": "Mobin, Mohammadsadegh",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Industrial Engineering and Engineering Management Department, Western New England University, Springfield, MA 01119, USA"
+          ],
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "authorships[].affiliations, one per institution",
+          "ror": [
+            {
+              "ror": "https://ror.org/007cnf143",
+              "name": "Western New England University"
+            }
+          ]
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "issue": {
+      "gap": {
+        "target": "paper",
+        "field": "issue",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "semanticscholar",
+          "source": "semanticscholar",
+          "value": "Abstract Product classification using anthropometric measurements leads to ergonomic product design and user satisfaction. We propose an effective artificial immune algorithm (AIA) to classify ergonomic products with multi-criteria anthropometric measurements and tune the AIA parameters with a full factorial experimental design approach. We demonstrate the applicability and efficacy of the proposed algorithm by considering the anthropometric measurements of the hand, developing an ergonomic computer mouse, and classifying consumers into three categories. The resulting classifications are compared with expert opinions to facilitate the conformity of the computer mouse to user requirements.",
+          "evidence": "abstract",
+          "source_url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.measurement.2016.09.007"
+        }
+      ],
+      "after_code": "review_single_source"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Kazemi, Mohammad Reza",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0002-9220-1189",
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "openalex author ORCID 0000-0002-9220-1189"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author4:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 4,
+        "author_name": "Mobin, Mohammadsadegh",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0003-1740-5592",
+          "source_url": "https://api.openalex.org/works/W2517766352",
+          "evidence": "openalex author ORCID 0000-0003-1740-5592"
+        }
+      ],
+      "after_code": "verified_one_source"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "An artificial immune algorithm for ergonomic product classification using anthropometric measurements",
+      "families": [
+        "copy",
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "An artificial immune algorithm for ergonomic product classification using anthropometric measurements",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "An artificial immune algorithm for ergonomic product classification using anthropometric measurements",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        },
+        {
+          "family": "copy",
+          "source": "copy",
+          "value": "An artificial immune algorithm for ergonomic product classification using anthropometric measurements",
+          "source_url": "https://eprints.whiterose.ac.uk/182838/1/accepted%20version.pdf",
+          "evidence": "printed in the PDF (found by code)"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2016",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2016,
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2016,
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Tavana",
+        "Kazemi",
+        "Vafadarnikjoo",
+        "Mobin"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Tavana",
+            "Kazemi",
+            "Vafadarnikjoo",
+            "Mobin"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Tavana",
+            "Kazemi",
+            "Vafadarnikjoo",
+            "Mobin"
+          ],
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "doi": {
+      "status": "verified_agreement",
+      "value": "10.1016/j.measurement.2016.09.007",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1016/j.measurement.2016.09.007",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1016/j.measurement.2016.09.007",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "verified_agreement",
+      "value": "Measurement",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Measurement"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Measurement",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "issn": {
+      "status": "verified_agreement",
+      "value": [
+        "0263-2241"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "0263-2241"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "0263-2241",
+            "1873-412X"
+          ],
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_agreement",
+      "value": 94,
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "94",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "94",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "621",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "621",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "621",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "629",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "629",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "629",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Elsevier BV",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Elsevier BV",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "en",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "journal_article",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "journal-article",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "article",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Tavana, Madjid",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Madjid Tavana",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Madjid Tavana",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Kazemi, Mohammad Reza",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mohammad Reza Kazemi",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mohammad Kazemi",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    },
+    "author3:name": {
+      "status": "review_disagreement",
+      "value": "Vafadarnikjoo, Amin",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Amin Vafadarnikjoo",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Amin Vafadarnikjoo",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": [],
+      "vor_note": "the paper prints an initial that doesn't fit this first name"
+    },
+    "author4:name": {
+      "status": "verified_agreement",
+      "value": "Mobin, Mohammadsadegh",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Mohammadsadegh Mobin",
+          "source_url": "https://api.crossref.org/works/10.1016/j.measurement.2016.09.007"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Mohammadsadegh Mobin",
+          "source_url": "https://api.openalex.org/works/W2517766352"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

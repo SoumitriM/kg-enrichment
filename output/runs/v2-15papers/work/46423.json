@@ -68,20 +68,10 @@
       "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0",
       "evidence": "ISSN = ['0026-1335', '1435-926X'], issn-type = [{'value': '0026-1335', 'type': 'print'}, {'value': '1435-926X', 'type': 'electronic'}]",
       "agreeing_sources": [
-        "openalex"
+        "openalex",
+        "springer"
       ],
       "skip_verifier": true
-    },
-    {
-      "target": "paper",
-      "field": "publisher",
-      "level": "optional",
-      "value": "Springer Science and Business Media LLC",
-      "source": "crossref",
-      "source_url": "https://api.crossref.org/works/10.1007/s00184-005-0012-0",
-      "evidence": "publisher = \"Springer Science and Business Media LLC\"",
-      "agreeing_sources": [],
-      "skip_verifier": false
     },
     {
       "target": "paper",
@@ -115,12 +105,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
-        "University of Dortmund"
+        "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W2011305251",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     },
@@ -131,12 +120,11 @@
       "field": "affiliation at time of publication",
       "level": "author",
       "value": [
-        "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany",
-        "University of Dortmund"
+        "Department of Computer-Aided Statistics, University of Dortmund, Dortmund, Germany"
       ],
       "source": "openalex",
       "source_url": "https://api.openalex.org/works/W2011305251",
-      "evidence": "authorships[].raw_affiliation_strings",
+      "evidence": "authorships[].affiliations, one per institution",
       "agreeing_sources": [],
       "skip_verifier": false
     }
@@ -147,6 +135,16 @@
       "field": "keywords",
       "level": "required",
       "reason": "unreliable_for_field"
+    },
+    {
+      "target": "paper",
+      "field": "publisher",
+      "level": "optional",
+      "reason": "conflict",
+      "api_values": {
+        "crossref": "Springer Science and Business Media LLC",
+        "springer": "Springer-Verlag"
+      }
     },
     {
       "target": "paper",

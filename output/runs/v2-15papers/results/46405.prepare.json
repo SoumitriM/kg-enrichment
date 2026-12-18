@@ -118,10 +118,25 @@
             "TU Dortmund University, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2127143521",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author2:affiliation at time of publication": {
       "gap": {
@@ -139,10 +154,25 @@
             "TU Dortmund University, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2127143521",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "author3:affiliation at time of publication": {
       "gap": {
@@ -160,10 +190,25 @@
             "TU Dortmund University, Dortmund, Germany"
           ],
           "source_url": "https://api.openalex.org/works/W2127143521",
-          "evidence": "authorships[].raw_affiliation_strings"
+          "evidence": "authorships[].raw_affiliation_strings",
+          "ror": [
+            {
+              "ror": "https://ror.org/01k97gp34",
+              "name": "TU Dortmund University"
+            }
+          ]
+        },
+        {
+          "family": "vor",
+          "source": "paper_pdf",
+          "value": [
+            "TU Dortmund University, Dortmund, Germany"
+          ],
+          "source_url": "https://link.springer.com/content/pdf/10.1007/978-3-642-15844-5_8.pdf",
+          "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "after_code": "verified_one_source"
+      "after_code": "verified_with_vor"
     },
     "editors": {
       "gap": {
@@ -173,8 +218,21 @@
         "author_name": null,
         "level": "optional"
       },
-      "candidates": [],
-      "after_code": "review_missing"
+      "candidates": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": [
+            "Schaefer, Robert",
+            "Cotta, Carlos",
+            "Kołodziej, Joanna",
+            "Rudolph, Günter"
+          ],
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8",
+          "evidence": "bookEditors = ['Schaefer, Robert', 'Cotta, Carlos', 'Kołodziej, Joanna', 'Rudolph, Günter']"
+        }
+      ],
+      "after_code": "verified_one_source"
     },
     "issn": {
       "gap": {
@@ -225,6 +283,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -239,6 +298,12 @@
           "source": "openalex",
           "value": "Benchmarking Evolutionary Algorithms: Towards Exploratory Landscape Analysis",
           "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Benchmarking Evolutionary Algorithms: Towards Exploratory Landscape Analysis",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
         },
         {
           "family": "vor",
@@ -256,6 +321,7 @@
       "families": [
         "crossref",
         "openalex",
+        "springer",
         "vor"
       ],
       "support": [
@@ -270,6 +336,12 @@
           "source": "openalex",
           "value": 2010,
           "source_url": "https://api.openalex.org/works/W2127143521"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "2010",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
         },
         {
           "family": "vor",
@@ -331,20 +403,27 @@
     "venue (journal / proceedings / book title)": {
       "status": "review_disagreement",
       "value": "Proceedings of the 11th International Conference on Parallel Problem Solving from Nature: Part I",
-      "families": [],
-      "support": [],
-      "alternatives": [
+      "families": [
+        "crossref",
+        "springer"
+      ],
+      "support": [
         {
+          "family": "crossref",
+          "source": "crossref",
           "value": [
             "Parallel Problem Solving from Nature, PPSN XI"
           ],
-          "families": [
-            "crossref"
-          ],
-          "sources": [
-            "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
-          ]
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
         },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Parallel Problem Solving from Nature, PPSN XI",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
+        }
+      ],
+      "alternatives": [
         {
           "value": "Springer eBooks",
           "families": [
@@ -374,6 +453,18 @@
           ],
           "sources": [
             "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+          ]
+        },
+        {
+          "value": [
+            "978-3-642-15843-8",
+            "978-3-642-15844-5"
+          ],
+          "families": [
+            "springer"
+          ],
+          "sources": [
+            "https://link.springer.com/10.1007/978-3-642-15844-5_8"
           ]
         }
       ]
@@ -441,12 +532,26 @@
       "alternatives": []
     },
     "publisher": {
-      "status": "verified_paper_veto",
+      "status": "verified_with_vor",
       "value": "Springer-Verlag",
       "families": [
+        "crossref",
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
+        },
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "Springer Berlin Heidelberg",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",
@@ -455,17 +560,7 @@
           "evidence": "printed in the PDF (found by code)"
         }
       ],
-      "alternatives": [
-        {
-          "value": "Springer Berlin Heidelberg",
-          "families": [
-            "crossref"
-          ],
-          "sources": [
-            "https://api.crossref.org/works/10.1007/978-3-642-15844-5_8"
-          ]
-        }
-      ]
+      "alternatives": []
     },
     "language": {
       "status": "verified_agreement",
@@ -489,9 +584,16 @@
       "status": "verified_with_vor",
       "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the ’best’ one? and the second one: which algorithm should I use for my real world problem? Both are connected and neither is easy to answer. We present methods which can be used to analyse the raw data of a benchmark experiment and derive some insight regarding the answers to these questions. We employ the presented methods to analyse the BBOB’09 benchmark results and present some initial findings.",
       "families": [
+        "springer",
         "vor"
       ],
       "support": [
+        {
+          "family": "springer",
+          "source": "springer",
+          "value": "We present methods to answer two basic questions that arise when benchmarking optimization algorithms. The first one is: which algorithm is the ‘best’ one? and the second one: which algorithm should I use for my real world problem? Both are connected and neither is easy to answer. We present methods which can be used to analyse the raw data of a benchmark experiment and derive some insight regarding the answers to these questions. We employ the presented methods to analyse the BBOB’09 benchmark results and present some initial findings.",
+          "source_url": "https://link.springer.com/10.1007/978-3-642-15844-5_8"
+        },
         {
           "family": "vor",
           "source": "paper_pdf",

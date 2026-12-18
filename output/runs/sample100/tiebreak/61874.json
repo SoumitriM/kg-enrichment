@@ -1,0 +1,266 @@
+{
+  "ris_id": "61874",
+  "title": "Counting of Teams in First-Order Team Logics",
+  "year": "2025",
+  "authors": [
+    "Haak, Anselm",
+    "Kontinen, Juha",
+    "Müller, Fabian",
+    "Vollmer, Heribert",
+    "Yang, Fan"
+  ],
+  "doi": "10.1145/3771721",
+  "landing_url": "https://doi.org/10.1145/3771721",
+  "allowed_publisher_hosts": [
+    "dl.acm.org"
+  ],
+  "local_pdf": "output/runs/sample100/review_pdfs/61874.pdf",
+  "local_pdf_source": "https://content.openalex.org/works/W4415157176.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nCounting of Teams in First-Order Team Logics\nANSELM HAAK, Knowledge Representation Group, Universität Paderborn, Paderborn, Germany\nJUHA KONTINEN, Department of Mathematics and Statistics, University of Helsinki, Helsinki, Finland\nFABIAN MÜLLER and HERIBERT VOLLMER, Institut für Theoretische Informatik, Leibniz\nUniversität Hannover, Hannover, Germany\nFAN YANG, Department of Philosophy and Religious Studies, Utrecht University, Utrecht, Netherlands\nWe study descriptive complexity of counting complexity classes in the range from #P to # · NP. The proof\nof Fagin’s characterization of NP by existential second-order logic generalizes to the counting setting in\nthe following sense: The class #P can be logically described as the class of functions counting satisfying\nassignments to free relation variables in first-order formulae. This was first observed by Saluja et al. In this\narticle, we extend this study to classes beyond #P and extensions of first-order logic with team semantics.\nThese team-based logics are closely related to existential second-order logic and its fragments, hence our\nresults also shed light on the complexity of counting for extensions of first-order logic in Tarski’s semantics.\nOur results show that the class # · NP can be logically characterized by independence logic and existential\nsecond-order logic, whereas dependence logic and inclusion logic give rise to subclasses of # · NP and #P,\nrespectively. We further relate the class obtained from inclusion logic to the complexity class TotP ⊆#P.\nCCS Concepts: • Theory of computation →Models of computation; Complexity classes; Problems,\nreductions and completeness; Finite Model Theory;\nAdditional Key Words and Phrases: team-based logics, counting classes, descriptive complexity\nACM Reference format:\nAnselm Haak, Juha Kontinen, Fabian Müller, Heribert Vollmer, and Fan Yang. 2025. Counting of Teams in\nFirst-Order Team Logics. ACM Trans. Comput. Logic 27, 1, Article 5 (December 2025), 22 pages.\nhttps://doi.org/10.1145/3771721\n1\nIntroduction\nThe question of the power of counting arises in propositional and predicate logic in a number\nof contexts. Counting the number of satisfying assignments for a given propositional formula,\n#SAT, is complete for Valiant’s class #P of functions counting accepting paths of nondeterministic\nThis work was supported by the Sponsor Academy of Finland https://www.aka.fi under Grant No. 359650, by the Sponsor\nDAAD https://www.daad.de under Grant No. 57348395, and by the Sponsor DFG https://www.dfg.de under Grant No. VO\n630/8-1.\nAuthors’ Contact Information: Anselm Haak (corresponding author), Knowledge Representation Group, Universität\nPaderborn, Paderborn, Germany; e-mail: anselm.haak@uni-paderborn.de; Juha Kontinen, Department of Mathematics\nand Statistics, University of Helsinki, Helsinki, Finland; e-mail: juha.kontinen@helsinki.fi; Fabian Müller, Institut für\nTheoretische Informatik, Leibniz Universität Hannover, Hannover, Germany; e-mail: fabian.mueller@thi.uni-hannover.de;\nHeribert Vollmer, Institut für Theoretische Informatik, Leibniz Universität Hannover, Hannover, Germany; e-mail:\nvollmer@thi.uni-hannover.de; Fan Yang, Department of Philosophy and Religious Studies, Utrecht University, Utrecht,\nNetherlands; e-mail: fan.yang.c@gmail.com.\nThis work is licensed under Creative Commons Attribution International 4.0.\n© 2025 Copyright held by the owner/author(s).\nACM 1557-945X/2025/12-ART5\nhttps://doi.org/10.1145/3771721\nACM Transactions on Computational Logic, Vol. 27, No. 1, Article 5. Publication date: December 2025.\n\n--- page 2 ---\n5:2\nA. Haak et al.\npolynomial-time Turing machines [40]. Valiant also proved that #SAT even remains complete when\nrestricted to monotone 2CNF-formulae [41].\nThe class #P can be seen as the counting analogue of NP, which was shown by Fagin [15] to\ncorrespond to existential second-order logic, where the quantified relation encodes accepting\ncomputation paths of NP-machines. Hence, if we define #FOrel to count satisfying assignments to\nfree relational variables in first-order (FO-) formulae, we obtain #FOrel = #P. This result has been\nrefined to prefix classes of FO showing, e.g., that #Πrel\n2 = #P [37].\nIf we define #FOfunc in the same manner as #FOrel except that we count assignments to function\nvariables instead of relation variables, then obviously #FOfunc = #P. The situation changes for the\nprefix classes, though. In particular, unlike for #Πrel\n1 , it holds that #Πfunc\n1\n= #P, and, remarkably,\nalso arithmetic circuit classes like #AC0 can be characterized in this context [11].\nIn this article, we consider a different model-theoretic approach to the study of counting processes\nusing so-called team-based logics. In these logics, formulae with free variables are evaluated not\nfor single assignments to these variables but for sets of such assignments (called teams). Logics\nwith team semantics have been developed for the study of various dependence and independence\nconcepts important in many areas such as databases, statistics, and Bayesian networks (see, e.g.,\n[9, 20–23]) for which model counting is an important inference task (see, e.g., [6, 34]). In addition,\nteam-based logics have interesting connections to a wide range of areas such as formal semantics\nof natural language [7], social choice theory [35], and quantum information theory [1, 3, 25].\nIn team semantics, an FO-formula is satisfied by a team if and only if all its members satisfy\nthe formula individually. Interest in teams stems from the introduction of different logical atoms\ndescribing properties of teams, called team atoms, such as the value of a variable being functionally\ndependent on other variables (characterized by the dependence atom =( ¯푥,푦)), a variable being\nindependent from other variables (characterized by the independence atom ¯푦⊥¯푥¯푧), and the values of\na variable occurring as values of some other variable (characterized by the inclusion atom ¯푥⊆¯푦),\nand others [16, 19, 39].\nWe initiate in this article the study of counting for team-based logics. In our proofs, we utilize\nthe known correspondences between team-based logics and existential second-order logic (Σ1\n1) and\nits fragments (see Theorem 2.2). We want to stress that our results are also novel for existential\nsecond-order logic and its fragments, and, additionally, that there is no natural way to carry out\nthe study of the function class generated by inclusion logic, that is, FO extended by the inclusion\natom, in Tarskian semantics.\nWe define #FOteam to be the class of functions counting teams that satisfy a given FO-formula,\nand similarly for extensions of FO by team atoms. Making use of different team atoms, we give\na characterization of # · NP. While it is relatively easy to see that with every finite set 퐴of NP-\ncheckable team atoms, the class #FO(퐴)team stays a subclass of # · NP (Toda’s generalization of\n#P, see [24] for a survey of counting classes like these), we show that FO extended with the\nindependence atom is actually sufficient to characterize the full class # · NP:\n#FO(⊥)team = #Σ1\n1 = # · NP.\nThe situation with inclusion logic and dependence logic is more complex due to their strong\nclosure properties: satisfaction of formulae is closed under union for inclusion logic and is closed\ndownwards for dependence logic. We show that #FO(⊆)team is a subclass of TotP, which is a class of\ncounting problems with easy decision versions. Note that TotP is a strict subclass of #P unless P = NP\nand consequently the same holds for #FO(⊆)team. Furthermore, #FO(=(. . . ))team is a subclass of\n# · NP, which we believe to be strict as well. Interestingly, both classes contain complete problems\nfrom their respective superclasses. In establishing this result for dependence logic, we introduce\nan interesting class of monotone quantified Boolean formulae and show that the corresponding\nACM Transactions on Computational Logic, Vol. 27, No. 1, Article 5. Publication date: December 2025.\n",
+  "tasks": [
+    {
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "bronze",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author1:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 1,
+      "author_name": "Haak, Anselm",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Knowledge Representation Group, Universität Paderborn, Paderborn, Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author2:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Kontinen, Juha",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Mathematics and Statistics, University of Helsinki, Helsinki, Finland"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Müller, Fabian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institut für Theoretische Informatik, Leibniz Universität Hannover, Hannover, Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author4:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 4,
+      "author_name": "Vollmer, Heribert",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Institut für Theoretische Informatik, Leibniz Universität Hannover, Hannover, Germany"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author5:affiliation at time of publication",
+      "field": "affiliation at time of publication",
+      "target": "author",
+      "author_position": 5,
+      "author_name": "Yang, Fan",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": [
+            "Department of Philosophy and Religious Studies, Utrecht University, Utrecht, Netherlands"
+          ],
+          "families": [
+            "crossref",
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "keywords",
+      "field": "keywords",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
+      "why": "review_missing",
+      "values_so_far": []
+    },
+    {
+      "key": "ris:year",
+      "field": "year",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "2025",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": 2026,
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3771721"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:first page (or article number)",
+      "field": "first page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "3771721",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "1",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3771721"
+          ]
+        },
+        {
+          "value": "1",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4415157176"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "3771721",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "22",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3771721"
+          ]
+        },
+        {
+          "value": "22",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4415157176"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ris:abstract",
+      "field": "abstract",
+      "target": "ris value",
+      "why": "review_disagreement",
+      "author_position": null,
+      "values_so_far": [
+        {
+          "value": "<jats:p>\r\n            We study descriptive complexity of counting complexity classes in the range from #P to\r\n            <jats:inline-formula content-type=\"math/tex\">\r\n              <jats:tex-math notation=\"LaTeX\" version=\"MathJax\">\\({\\text{#}\\!\\cdot\\!\\text{NP}}\\)</jats:tex-math>\r\n            </jats:inline-formula>\r\n            . The proof of Fagin’s characterization of NP by existential second-order logic generalizes to the counting setting in the following sense: The class #P can be logically described as the class of functions counting satisfying assignments to free relation variables in first-order formulae. This was first observed by Saluja et al. (1995). In this paper we extend this study to classes beyond #P and extensions of first-order logic with team semantics. These team-based logics are closely related to existential second-order logic and its fragments, hence our results also shed light on the complexity of counting for extensions of first-order logic in Tarski’s semantics. Our results show that the class\r\n            <jats:inline-formula content-type=\"math/tex\">\r\n              <jats:tex-math notation=\"LaTeX\" version=\"MathJax\">\\({\\text{#}\\!\\cdot\\!\\text{NP}}\\)</jats:tex-math>\r\n            </jats:inline-formula>\r\n            can be logically characterized by independence logic and existential second-order logic, whereas dependence logic and inclusion logic give rise to subclasses of\r\n            <jats:inline-formula content-type=\"math/tex\">\r\n              <jats:tex-math notation=\"LaTeX\" version=\"MathJax\">\\({\\text{#}\\!\\cdot\\!\\text{NP}}\\)</jats:tex-math>\r\n            </jats:inline-formula>\r\n            and #P , respectively. We further relate the class obtained from inclusion logic to the complexity class\r\n            <jats:inline-formula content-type=\"math/tex\">\r\n              <jats:tex-math notation=\"LaTeX\" version=\"MathJax\">\\({\\text{TotP}} \\subseteq{\\text{#P}}\\)</jats:tex-math>\r\n            </jats:inline-formula>\r\n            .\r\n          </jats:p>",
+          "families": [
+            "ris"
+          ]
+        },
+        {
+          "value": "We study descriptive complexity of counting complexity classes in the range from #P to \\({\\#\\cdot \\text{NP}}\\) . The proof of Fagin’s characterization of NP by existential second-order logic generalizes to the counting setting in the following sense: The class #P can be logically described as the class of functions counting satisfying assignments to free relation variables in first-order formulae. This was first observed by Saluja et al. In this article, we extend this study to classes beyond #P and extensions of first-order logic with team semantics. These team-based logics are closely related to existential second-order logic and its fragments, hence our results also shed light on the complexity of counting for extensions of first-order logic in Tarski’s semantics. Our results show that the class \\({\\#\\cdot \\text{NP}}\\) can be logically characterized by independence logic and existential second-order logic, whereas dependence logic and inclusion logic give rise to subclasses of \\({\\#\\cdot \\text{NP}}\\) and #P, respectively. We further relate the class obtained from inclusion logic to the complexity class \\({ \\text{TotP}}\\subseteq \\text{#P}\\) .",
+          "families": [
+            "crossref"
+          ],
+          "sources": [
+            "https://api.crossref.org/works/10.1145/3771721"
+          ]
+        },
+        {
+          "value": "We study descriptive complexity of counting complexity classes in the range from #P to \\({\\#\\cdot \\text{NP}}\\). The proof of Fagin’s characterization of NP by existential second-order logic generalizes to the counting setting in the following sense: The class #P can be logically described as the class of functions counting satisfying assignments to free relation variables in first-order formulae. This was first observed by Saluja et al. In this article, we extend this study to classes beyond #P and extensions of first-order logic with team semantics. These team-based logics are closely related to existential second-order logic and its fragments, hence our results also shed light on the complexity of counting for extensions of first-order logic in Tarski’s semantics. Our results show that the class \\({\\#\\cdot \\text{NP}}\\) can be logically characterized by independence logic and existential second-order logic, whereas dependence logic and inclusion logic give rise to subclasses of \\({\\#\\cdot \\text{NP}}\\) and #P, respectively. We further relate the class obtained from inclusion logic to the complexity class \\({ \\text{TotP}}\\subseteq \\text{#P}\\).",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W4415157176"
+          ]
+        }
+      ]
+    }
+  ]
+}

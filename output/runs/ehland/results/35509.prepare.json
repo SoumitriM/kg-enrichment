@@ -1,0 +1,439 @@
+{
+  "ris_id": "35509",
+  "pdf": null,
+  "pdf_source": null,
+  "pdf_note": "no PDF (no DOI, the publisher refused the download, or no free copy)",
+  "pdf_kind": null,
+  "gaps": {
+    "doi": {
+      "gap": {
+        "target": "paper",
+        "field": "doi",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "10.1163/9789004426566_002",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002",
+          "evidence": "DOI = \"10.1163/9789004426566_002\""
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "10.1163/9789004426566_002",
+          "source_url": "https://api.openalex.org/works/W3098136633",
+          "evidence": "doi = \"https://doi.org/10.1163/9789004426566_002\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "full-text / landing-page url": {
+      "gap": {
+        "target": "paper",
+        "field": "full-text / landing-page url",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "crossref",
+          "source": "doi",
+          "value": "https://doi.org/10.1163/9789004426566_002",
+          "source_url": "https://doi.org/10.1163/9789004426566_002",
+          "evidence": "canonical DOI link"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "https://doi.org/10.1163/9789004426566_002",
+          "source_url": "https://api.openalex.org/works/W3098136633",
+          "evidence": "primary_location.landing_page_url = \"https://doi.org/10.1163/9789004426566_002\""
+        }
+      ],
+      "after_code": "verified_agreement"
+    },
+    "open-access status": {
+      "gap": {
+        "target": "paper",
+        "field": "open-access status",
+        "author_position": null,
+        "author_name": null,
+        "level": "optional"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "closed",
+          "source_url": "https://api.openalex.org/works/W3098136633",
+          "evidence": "open_access.oa_status = \"closed\", oa_url = None"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "abstract": {
+      "gap": {
+        "target": "paper",
+        "field": "abstract",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "keywords": {
+      "gap": {
+        "target": "paper",
+        "field": "keywords",
+        "author_position": null,
+        "author_name": null,
+        "level": "required"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 1,
+        "author_name": "Ehland, Christoph",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author1:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 1,
+        "author_name": "Ehland, Christoph",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    },
+    "author2:orcid": {
+      "gap": {
+        "target": "author",
+        "field": "orcid",
+        "author_position": 2,
+        "author_name": "Gohrisch, Jana",
+        "level": "author"
+      },
+      "candidates": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "0000-0001-7144-3595",
+          "source_url": "https://api.openalex.org/works/W3098136633",
+          "evidence": "openalex author ORCID 0000-0001-7144-3595"
+        }
+      ],
+      "after_code": "verified_one_source"
+    },
+    "author2:affiliation at time of publication": {
+      "gap": {
+        "target": "author",
+        "field": "affiliation at time of publication",
+        "author_position": 2,
+        "author_name": "Gohrisch, Jana",
+        "level": "author"
+      },
+      "candidates": [],
+      "after_code": "review_missing"
+    }
+  },
+  "ris_checks": {
+    "title": {
+      "status": "verified_agreement",
+      "value": "Introduction: Cross-cultural Encounters and Expressions of Power in Middlebrow Literature and Culture, 1890-1940 and the present",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Introduction: Cross-colonial Encounters and Expressions of Power in Middlebrow Literature and Culture, 1890–1940 and the Present",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Introduction: Cross-colonial Encounters and Expressions of Power in Middlebrow Literature and Culture, 1890–1940 and the Present",
+          "source_url": "https://api.openalex.org/works/W3098136633"
+        }
+      ],
+      "alternatives": []
+    },
+    "year": {
+      "status": "verified_agreement",
+      "value": "2020",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": 2020,
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": 2020,
+          "source_url": "https://api.openalex.org/works/W3098136633"
+        }
+      ],
+      "alternatives": []
+    },
+    "authors": {
+      "status": "verified_agreement",
+      "value": [
+        "Ehland",
+        "Gohrisch"
+      ],
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Ehland",
+            "Gohrisch"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": [
+            "Ehland",
+            "Gohrisch"
+          ],
+          "source_url": "https://api.openalex.org/works/W3098136633"
+        }
+      ],
+      "alternatives": []
+    },
+    "venue (journal / proceedings / book title)": {
+      "status": "review_disagreement",
+      "value": "Imperial Middlebrow",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "Imperial Middlebrow"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        }
+      ],
+      "alternatives": [
+        {
+          "value": "BRILL eBooks",
+          "families": [
+            "openalex"
+          ],
+          "sources": [
+            "https://api.openalex.org/works/W3098136633"
+          ]
+        }
+      ]
+    },
+    "isbn": {
+      "status": "verified_agreement",
+      "value": [
+        "9789004426559"
+      ],
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": [
+            "9789004426566",
+            "9789004426559"
+          ],
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        }
+      ],
+      "alternatives": []
+    },
+    "volume": {
+      "status": "verified_one_source",
+      "value": "Volume 7",
+      "families": [],
+      "support": [],
+      "alternatives": []
+    },
+    "first page (or article number)": {
+      "status": "verified_agreement",
+      "value": "1",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "1",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "1",
+          "source_url": "https://api.openalex.org/works/W3098136633"
+        }
+      ],
+      "alternatives": []
+    },
+    "last page (or article number)": {
+      "status": "verified_agreement",
+      "value": "21",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "21",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "21",
+          "source_url": "https://api.openalex.org/works/W3098136633"
+        }
+      ],
+      "alternatives": []
+    },
+    "publisher": {
+      "status": "verified_agreement",
+      "value": "Brill",
+      "families": [
+        "crossref"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "BRILL",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        }
+      ],
+      "alternatives": []
+    },
+    "language": {
+      "status": "verified_agreement",
+      "value": [
+        "eng"
+      ],
+      "families": [
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "en",
+          "source_url": "https://api.openalex.org/works/W3098136633"
+        }
+      ],
+      "alternatives": []
+    },
+    "publication type": {
+      "status": "verified_agreement",
+      "value": "book_chapter",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "book-chapter",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "book-chapter",
+          "source_url": "https://api.openalex.org/works/W3098136633"
+        }
+      ],
+      "alternatives": []
+    },
+    "author1:name": {
+      "status": "verified_agreement",
+      "value": "Ehland, Christoph",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Christoph Ehland",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Christoph Ehland",
+          "source_url": "https://api.openalex.org/works/W3098136633"
+        }
+      ],
+      "alternatives": []
+    },
+    "author2:name": {
+      "status": "verified_agreement",
+      "value": "Gohrisch, Jana",
+      "families": [
+        "crossref",
+        "openalex"
+      ],
+      "support": [
+        {
+          "family": "crossref",
+          "source": "crossref",
+          "value": "Jana Gohrisch",
+          "source_url": "https://api.crossref.org/works/10.1163/9789004426566_002"
+        },
+        {
+          "family": "openalex",
+          "source": "openalex",
+          "value": "Jana Gohrisch",
+          "source_url": "https://api.openalex.org/works/W3098136633"
+        }
+      ],
+      "alternatives": []
+    }
+  }
+}

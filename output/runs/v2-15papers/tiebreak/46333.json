@@ -15,120 +15,54 @@
   "allowed_publisher_hosts": [
     "journals.sagepub.com"
   ],
-  "local_pdf": null,
-  "local_pdf_source": null,
-  "local_pdf_kind": null,
+  "local_pdf": "output/runs/v2-15papers/review_pdfs/46333.pdf",
+  "local_pdf_source": "https://content.openalex.org/works/W3081846154.pdf",
+  "local_pdf_kind": "open-access copy",
+  "pdf_text": "\n--- page 1 ---\nhttps://doi.org/10.1177/2056305120939264\nCreative Commons Non Commercial CC BY-NC:  This article is distributed under the terms of the Creative Commons Attribution-\nNonCommercial 4.0 License (https://creativecommons.org/licenses/by-nc/4.0/) which permits non-commercial use, reproduction  \nand distribution of the work without further permission provided the original work is attributed as specified on the SAGE and Open Access pages  \n(https://us.sagepub.com/en-us/nam/open-access-at-sage).\nSocial Media + Society\nJuly-September 2020: 1­–14 \n© The Author(s) 2020\nArticle reuse guidelines: \nsagepub.com/journals-permissions\nDOI: 10.1177/2056305120939264\njournals.sagepub.com/home/sms\nArticle\nIntroduction\nSocial media platforms like Facebook, Instagram, or Twitter \nhave become an established part of the modern media diet \n(Newman et al., 2017) and communication nowadays is more \noften than ever mediated through online technologies. \nHowever, not all communication partners in online-interac-\ntions are honest interaction partners or even humans. Fully or \nsemi-automated user-accounts, so-called social bots, increas-\ningly participate in online-interactions. In contrast to other \nautomated agents (such as web-crawlers or service bots), \nsocial bots are designed for one- or many-sided communica-\ntion and the imitation of human online-behavior (Grimme \net al., 2017; Woolley, 2016). The spectrum of (assumed or \nobserved) types of social bots ranges from very simple bots \nthat automate single elements of the communication process \n(e.g., liking or sharing), over partially human-steered accounts \nwith automated elements (so-called hybrid bots, or “cyborgs”, \nsee Chu et al., 2010; Grimme et al., 2017), to autonomously \nacting agents equipped with artificial intelligence (AI) and \nlearning skills such as Microsofts’ Zo1 or Replika.ai.2\nSocial bots and their influence are heavily discussed in the \ncontext of political manipulation and disinformation (Bessi & \nFerrara, 2016; Ferrara et al., 2016; Kollanyi et al., 2016; Ross \net al., 2019), leading governments across the globe to strive \nfor regulation.3 Yet, as the detection of social bots remains a \nchallenge, the actual number of social bots and details about \ntheir realization remain unclear. Quantitatively, different \n939264 SMSXXX10.1177/2056305120939264Social Media <span class=\"symbol\" cstyle=\"Mathematical\">+</span> SocietyAssenmacher et al.\nresearch-article20202020\n1University of Münster, Germany\n2LMU Munich, Germany\nCorresponding Author:\nDennis Assenmacher, Department of Information Systems, University of \nMünster, Leonardo-Campus 3, 48149 Münster, Germany. \nEmail: dennis.assenmacher@wi.uni-muenster.de\nDemystifying Social Bots: On the \nIntelligence of Automated Social  \nMedia Actors\nDennis Assenmacher1\n, Lena Clever1,  \nLena Frischlich1,2, Thorsten Quandt1, Heike Trautmann1,  \nand Christian Grimme1\nAbstract\nRecently, social bots, (semi-) automatized accounts in social media, gained global attention in the context of public opinion \nmanipulation. Dystopian scenarios like the malicious amplification of topics, the spreading of disinformation, and the \nmanipulation of elections through “opinion machines” created headlines around the globe. As a consequence, much research \neffort has been put into the classification and detection of social bots. Yet, it is still unclear how easy an average online media \nuser can purchase social bots, which platforms they target, where they originate from, and how sophisticated these bots \nare. This work provides a much needed new perspective on these questions. By providing insights into the markets of social \nbots in the clearnet and darknet as well as an exhaustive analysis of freely available software tools for automation during \nthe last decade, we shed light on the availability and capabilities of automated profiles in social media platforms. Our results \nconfirm the increasing importance of social bot technology but also uncover an as yet unknown discrepancy of theoretical \nand practically achieved artificial intelligence in social bots: while literature reports on a high degree of intelligence for chat \nbots and assumes the same for social bots, the observed degree of intelligence in social bot implementations is limited. In \nfact, the overwhelming majority of available services and software are of supportive nature and merely provide modules of \nautomation instead of fully fledged “intelligent” social bots.\nKeywords\nsocial media analysis, social bots, misinformation, automated intelligence, human computer interaction\n\n--- page 2 ---\n2\t\nSocial Media + Society\nnumbers exists: Varol et  al. (2017) estimated a fraction of \n9%–15% of active Twitter accounts to be social bots, while \nplatforms themselves report on an absolute scale on millions \nof accounts (Roth & Harvey, 2018). Both indications should \nbe used with caution, as the evaluation of the underlying tools \napplied for detection have been found to be not sufficiently \nprecise in distinguishing social (spam) bots from other \n(human) pseudo-users or humans (Cresci et al., 2017; Grimme \net al., 2018). Hence, quantitative statements on social bots—\nrelative or absolute—remain as speculation to some extent.\nWhat is clear, however, is that social bots need a technical \ninfrastructure, which can be broadly understood as the com-\nbination of (a) the profile on a social media platform and (b) \nthe technical preconditions for partial automation of the \naccount’s behavior through the accordant platform’s \nApplication Programming Interface (API) or proprietary \nmechanisms to interact with the website or app front-end (the \nlatter is virtually equivalent to remote controlling an app or \nbrowser). In addition, (c) an algorithmic realization of the \naccount’s behavior is needed. In theory, behaviors can range \nfrom technically simple amplification tasks such as liking or \nsharing content, over the automated connection with other \naccounts, up to creating and posting own content and even \ninteracting autonomously with other accounts. Particularly, \nthese latter “intelligent” bots are those who guide dystopian \nvisions of manipulative social bots. Apart from the multiple \ntheoretical and anecdotal taxonomies, little is known about \nthe relative availability of these different types of social bots. \nThe overall goal of this work is to close this gap by providing \na comprehensive analysis of the availability, capabilities, \noperational scenarios, and implementations of social bot \nsoftware as well as commodities for sale. From this, it should \nbe derived to what extent automated agents in social and \nonline media have evolved and whether social bots should be \nunderstood as intelligent, autonomous acting, and possibly, \ndangerous players in social networks.\nContribution\nThis article is the first to provide the results of a comprehen-\nsive market analysis of the online sales areas for social bots \nand related commodities in the so-called clearnet and the \ndarknet and shows which types of social bots are accessible \nto each and every Internet user. Moreover, we use an explor-\natory knowledge discovery approach originally proposed by \nKollanyi where we crawl data from open-access social bot \ndevelopment projects shared on the most relevant online-\nrepositories such as GitHub4 (Kollanyi, 2016). Similar to \nmost of the recent research endeavors, Kollanyi’s research \nfocuses on the Twitter platform. Extending Kollanyi’s work, \nwe here consider—besides Twitter—all relevant social \nmedia platforms and further software collaboration plat-\nforms for a comprehensive overview on available software. \nThis analysis allows us to narrow down the availability of \nspecialized social bot technologies for those users with \n(slightly) higher levels of technological knowledge.5 Overall, \nthe extensive evaluation of these different data sources pro-\nvides a broad picture of the evolution and state-of-the-art of \nsocial bot technologies and their capabilities. We find that in \ncontrast to the dystopian media narratives, autonomous and \nintelligently acting “opinion machines” are not easily avail-\nable, neither for online customers in the clearnet or the dark-\nnet, nor for technologically savvy users of collaborative \nsoftware development platforms.\nStructure\nThe remainder of this paper is organized as follows. First, we \nreview the literature to define the core concepts of intelligence \nand automation underlying our work and prior research on \nsocial bots. Rooted in this state-of-the art, we present an initial \ninvestigation of the markets for social bots on (English and \nGerman) clearnet and darknet venues. Finally, we provide a \ncomprehensive overview about social bot code on free online \ncode sharing platforms. Taken together, this article provides a \ncomprehensive overview about the social bot ecosystem and \nthe developmental state of social bots, providing much needed \nempirical insights for the ongoing debate. We review this \ndebate in light of our findings in the final section.\nRelated Work\nThe investigation of intelligence in social bots demands \nsome words on the notion of intelligence, the general under-\nstanding of bots, and a summary of important related work \nbased on a structured literature review to complement the \nempirical findings of this article.\nNotions of Intelligence and Automation\nAs stated by many authors and nicely summarized by Legg \nand Hutter (2007) in a list of popular definitions of intelli-\ngence across disciplines, intelligence is still an ambiguous \nconcept. While Boring (1923) defines intelligence in a very \nindirect (and somewhat circular) way as what is measured by \nan intelligence test, Bingham (1937) defines intelligence as \n“the ability of an organism to solve new problems.” In a later \ndefinition which summarizes much of prior development in \nthe field, Gottfredson (1997) broadened the perspective, stat-\ning that\nIntelligence is a very general mental capability that [ . . . ] \ninvolves the ability to reason, plan, solve problems, think \nabstractly, comprehend complex ideas, learn quickly and learn \nfrom experience. [ . . . ] Rather, it reflects a broader and deeper \ncapability for comprehending our surroundings—catching on, \nmaking sense of things, or figuring out what to do. (p. 230)\nAlthough many other perspectives from different disci-\nplines exist, see for example, the Handbook on Intelligence \nedited by Sternberg (2000), some of the aspects stated by \nGottfredson continue to shape the aims of AI till today and \n",
   "tasks": [
     {
-      "key": "author1:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 1,
-      "author_name": "Assenmacher, Dennis",
+      "key": "last page (or article number)",
+      "field": "last page (or article number)",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
       "why": "read from the paper",
       "values_so_far": [
         {
-          "value": [
-            "University of Münster, Germany"
-          ],
+          "value": "2056305120939264",
           "families": [
-            "crossref",
-            "openalex"
+            "crossref"
           ]
         }
       ]
     },
     {
-      "key": "author2:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 2,
-      "author_name": "Clever, Lena",
+      "key": "publisher",
+      "field": "publisher",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
       "why": "read from the paper",
       "values_so_far": [
         {
-          "value": [
-            "University of Münster, Germany"
-          ],
+          "value": "SAGE Publications",
           "families": [
-            "crossref",
-            "openalex"
+            "crossref"
           ]
         }
       ]
     },
     {
-      "key": "author3:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 3,
-      "author_name": "Frischlich, Lena",
+      "key": "open-access status",
+      "field": "open-access status",
+      "target": "paper",
+      "author_position": null,
+      "author_name": null,
       "why": "read from the paper",
       "values_so_far": [
         {
-          "value": [
-            "University of Münster, Germany",
-            "LMU Munich, Germany"
-          ],
+          "value": "gold",
           "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author4:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 4,
-      "author_name": "Quandt, Thorsten",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "University of Münster, Germany"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author5:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 5,
-      "author_name": "Trautmann, Heike",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "University of Münster, Germany"
-          ],
-          "families": [
-            "crossref",
-            "openalex"
-          ]
-        }
-      ]
-    },
-    {
-      "key": "author6:affiliation at time of publication",
-      "field": "affiliation at time of publication",
-      "target": "author",
-      "author_position": 6,
-      "author_name": "Grimme, Christian",
-      "why": "read from the paper",
-      "values_so_far": [
-        {
-          "value": [
-            "University of Münster, Germany"
-          ],
-          "families": [
-            "crossref",
             "openalex"
           ]
         }
@@ -142,6 +76,54 @@
       "author_name": null,
       "why": "review_missing",
       "values_so_far": []
+    },
+    {
+      "key": "author2:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 2,
+      "author_name": "Clever, Lena",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0003-0926-6326",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author3:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 3,
+      "author_name": "Frischlich, Lena",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0001-5039-5301",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "author6:orcid",
+      "field": "orcid",
+      "target": "author",
+      "author_position": 6,
+      "author_name": "Grimme, Christian",
+      "why": "read from the paper",
+      "values_so_far": [
+        {
+          "value": "0000-0002-8608-8773",
+          "families": [
+            "openalex"
+          ]
+        }
+      ]
     }
   ]
 }
